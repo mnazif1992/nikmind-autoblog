@@ -813,7 +813,8 @@
   "angle": "ماه‌های اقامت والدین: خوشحالی، اصطکاک سر سبک زندگی، و خانه‌ای که بعد از رفتنشان یک‌دفعه خالی می‌شود.",
   "hub": "/countries/australia/",
   "region": "australia",
-  "status": "queued"
+  "status": "drafted",
+  "drafted": "2026-11-29"
  },
  {
   "id": "T088",
@@ -836,7 +837,8 @@
   "angle": "دورترین نقطه از خانه: پرواز طولانی، اختلاف ساعت زیاد و جمع کوچک ایرانی. کنار آمدن با دوری و ساختن زندگی در اوکلند و بقیه‌ی شهرها.",
   "hub": "/countries/new-zealand/",
   "region": "other",
-  "status": "queued"
+  "status": "drafted",
+  "drafted": "2026-11-29"
  },
  {
   "id": "T075",
