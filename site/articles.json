@@ -966,5 +966,31 @@
   "lang": "en",
   "url": "/en/blog/caring-for-aging-parents-in-the-us/",
   "title": "Caring for Aging Immigrant Parents in the US: Their Loneliness, Your Exhaustion"
+ },
+ {
+  "slug": "living-far-from-family-perth",
+  "lang": "fa",
+  "url": "/blog/living-far-from-family-perth/",
+  "title": "دوری از خانواده در پرت استرالیا: وقتی خبرها زودتر از تو می‌رسند",
+  "image_prompt": "A person seen from behind sitting on the back step of a single-storey brick house in suburban Perth at dusk, a phone held to their ear, a small curved Persian tea glass (estekan) on a saucer beside them, a half-packed carry-on suitcase visible through the open sliding door, a lemon tree and a pink-orange sky over low rooftops."
+ },
+ {
+  "slug": "living-far-from-family-perth",
+  "lang": "en",
+  "url": "/en/blog/living-far-from-family-perth/",
+  "title": "Living in Perth Far From Family: When Bad News Travels Faster Than You Can"
+ },
+ {
+  "slug": "survival-job-canada-depression",
+  "lang": "fa",
+  "url": "/blog/survival-job-canada-depression/",
+  "title": "کار غیرتخصصی در کانادا و افت روحی: وقتی تخصصت پشت در می‌ماند",
+  "image_prompt": "Early winter dawn in a Canadian city, a person seen from behind in a high-visibility vest and steel-toe boots walking across a snowy lot toward a large warehouse loading dock, a small steel thermos and a lunch bag in one hand, breath visible in the cold air, pale blue sky and warm orange dock lamps."
+ },
+ {
+  "slug": "survival-job-canada-depression",
+  "lang": "en",
+  "url": "/en/blog/survival-job-canada-depression/",
+  "title": "Survival Job Canada Depression: When Your Career Is on Hold"
  }
 ]
