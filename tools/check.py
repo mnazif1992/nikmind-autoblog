@@ -53,6 +53,12 @@ def check_lang(lang, a, slug, links, arts, errs, warns):
         if not h.startswith("/") and not h.startswith("https://"): errs.append(P + f"bad href {h}")
     3 <= len(internal) <= 6 or errs.append(P + f"{len(internal)} internal links (3–6)")
     CTA[lang] in hrefs or errs.append(P + f"CTA {CTA[lang]} missing")
+    external = [h for h in hrefs if h.startswith("https://")]
+    bad = [h for h in external if re.search(r"wikipedia\.org", h)]
+    for h in bad: errs.append(P + f"external source not allowed: {h}")
+    len(external) >= 1 or errs.append(P + "no external source link (need 2-3 real pages you opened)")
+    len(external) >= 2 or warns.append(P + f"{len(external)} external source link(s); aim for 2-3")
+    len(external) <= 4 or warns.append(P + f"{len(external)} external links; keep it to 2-3")
     faq = a.get("faq") or []
     (len(faq) == 0 or 3 <= len(faq) <= 5) or errs.append(P + "FAQ needs 3–5 items")
     low = norm(json.dumps(a, ensure_ascii=False))
