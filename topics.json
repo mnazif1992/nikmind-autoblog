@@ -1810,5 +1810,93 @@
   "cluster": "migration",
   "angle": "تصمیم سخت ماندن یا برگشتن؛ چطور فکر کنیم نه اینکه چه کنیم",
   "status": "queued"
+ },
+ {
+  "id": "T167",
+  "slug": "news-anxiety-iran-abroad",
+  "fa_keyword": "اضطراب اخبار ایران",
+  "en_keyword": "news anxiety iran diaspora",
+  "cluster": "politics",
+  "track": "political-psychology",
+  "byline": "zeynab",
+  "angle": "وقتی از دور خبرهای سنگین ایران را دنبال می‌کنی: چرا بدن و ذهن واکنش نشان می‌دهد، مرز سالم با خبر، و چطور بی‌خبر نشوی ولی غرق هم نشوی",
+  "status": "queued"
+ },
+ {
+  "id": "T168",
+  "slug": "political-arguments-family",
+  "fa_keyword": "بحث سیاسی در خانواده",
+  "en_keyword": "political arguments with family",
+  "cluster": "politics",
+  "track": "political-psychology",
+  "byline": "zeynab",
+  "angle": "وقتی بحث سیاسی با پدر و مادر یا خواهر و برادر به دعوا می‌رسد؛ روانشناسی قطبی‌شدن و راه‌های حرف زدن بدون بریدن رابطه، هر دیدگاهی که داری",
+  "status": "queued"
+ },
+ {
+  "id": "T169",
+  "slug": "survivor-guilt-living-abroad",
+  "fa_keyword": "عذاب وجدان زندگی در خارج",
+  "en_keyword": "survivor guilt living abroad",
+  "cluster": "politics",
+  "track": "political-psychology",
+  "byline": "zeynab",
+  "angle": "احساس گناه از اینکه تو در امنیتی و عزیزانت در سختی؛ این حس از کجا می‌آید و چطور به جای فلج کردن، به کار درست تبدیلش کنی",
+  "status": "queued"
+ },
+ {
+  "id": "T170",
+  "slug": "doomscrolling-iran-news",
+  "fa_keyword": "دنبال کردن مداوم اخبار",
+  "en_keyword": "doomscrolling anxiety",
+  "cluster": "politics",
+  "track": "political-psychology",
+  "byline": "zeynab",
+  "angle": "چرخه‌ی اسکرول بی‌پایان خبر در شب‌های بحرانی، اثرش بر خواب و تمرکز، و عادت‌های عملی برای مصرف آگاهانه‌ی خبر",
+  "status": "queued"
+ },
+ {
+  "id": "T171",
+  "slug": "collective-grief-diaspora",
+  "fa_keyword": "سوگ جمعی",
+  "en_keyword": "collective grief diaspora",
+  "cluster": "politics",
+  "track": "political-psychology",
+  "byline": "zeynab",
+  "angle": "سوگ برای اتفاقی که برای یک جمع یا یک کشور افتاده، وقتی کسی دور و برت آن را نمی‌فهمد؛ نشانه‌ها و راه‌های سوگواری سالم از دور",
+  "status": "queued"
+ },
+ {
+  "id": "T172",
+  "slug": "friendships-political-polarization",
+  "fa_keyword": "قهر سیاسی با دوستان",
+  "en_keyword": "friendships ending over politics",
+  "cluster": "politics",
+  "track": "political-psychology",
+  "byline": "zeynab",
+  "angle": "وقتی دوستی‌های قدیمی سر مواضع سیاسی ترک برمی‌دارد؛ روانشناسی گروه و هویت، و تصمیم برای ماندن یا فاصله گرفتن بدون کینه",
+  "status": "queued"
+ },
+ {
+  "id": "T173",
+  "slug": "activism-burnout-diaspora",
+  "fa_keyword": "فرسودگی فعالیت اجتماعی",
+  "en_keyword": "activist burnout",
+  "cluster": "politics",
+  "track": "political-psychology",
+  "byline": "zeynab",
+  "angle": "فرسودگی کسانی که از خارج برای همدردی و کمک فعالیت می‌کنند؛ نشانه‌های فرسودگی و نگه داشتن انگیزه بدون از دست دادن سلامت روان",
+  "status": "queued"
+ },
+ {
+  "id": "T174",
+  "slug": "hopelessness-political-news",
+  "fa_keyword": "ناامیدی از آینده",
+  "en_keyword": "feeling hopeless about the future",
+  "cluster": "politics",
+  "track": "political-psychology",
+  "byline": "zeynab",
+  "angle": "حس درماندگی و ناامیدی بعد از دوره‌های طولانی خبر بد؛ فرق ناامیدی با واقع‌بینی و راه‌های پس گرفتن حس اثرگذاری در زندگی خودت",
+  "status": "queued"
  }
 ]

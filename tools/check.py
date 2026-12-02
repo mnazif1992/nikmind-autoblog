@@ -15,6 +15,11 @@ CTA = {"fa": "/#precounsel", "en": "/en/#precounsel"}
 IMAGE_PROMPT_BAD = ["text", "words", "letters", "sign", "signboard", "caption", "logo", "brand", "crying", "tears", "blood", "bloody", "wound",
                     "hospital", "syringe", "pills", "nude", "naked", "suicide", "self-harm", "weapon", "gun", "cartoon", "illustration", "painting", "anime"]
 
+POLITICS_BYLINE = "zeynab"
+POLITICS_AUTHOR_PAGE = {"fa": "/therapists/zeinab-nikdanesh/", "en": "/en/therapists/zeinab-nikdanesh/"}
+POLITICS_IMAGE_BAD = ["flag", "flags", "protest", "protests", "protester", "rally", "march", "banner", "placard", "slogan", "map",
+                      "television", "tv", "newspaper", "headline", "ballot", "vote", "parliament", "soldier", "police", "riot"]
+
 def text(h): return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(h))).strip()
 def norm(s): return s.replace("‌", " ").lower()
 
@@ -95,9 +100,23 @@ def main(path):
             pw = set(re.findall(r"[a-z]{4,}", (x.get("image_prompt") or "").lower()))
             if words and pw and len(words & pw) / len(words) > 0.6:
                 warns.append(f"image_prompt is very close to the cover of {x.get('slug')} — make the scene specific to this article"); break
+    # monthly political-psychology article: always under Ms. Nikdanesh's byline, no political imagery; no byline anywhere else
+    topic = next((x for x in json.load(open(ROOT / "topics.json", encoding="utf-8")) if x.get("id") == d.get("topic_id")), {})
+    political = d.get("track") == "political-psychology" or topic.get("cluster") == "politics"
+    if political:
+        d.get("track") == "political-psychology" or errs.append('politics topic: add "track": "political-psychology" at the top level')
+        d.get("byline") == POLITICS_BYLINE or errs.append(f'politics topic: add "byline": "{POLITICS_BYLINE}" at the top level')
+        if isinstance(ip, str):
+            pol = [w for w in POLITICS_IMAGE_BAD if re.search(r"\b" + re.escape(w) + r"\b", ip.lower())]
+            if pol: errs.append("image_prompt: no political imagery (" + ", ".join(pol) + ")")
+    elif "byline" in d:
+        errs.append('only political-psychology articles carry a "byline"; remove it')
     for lang in ["fa", "en"]:
         if not isinstance(d.get(lang), dict): errs.append(f"{lang} version missing"); continue
         check_lang(lang, d[lang], slug, links, arts, errs, warns)
+        if political and isinstance(d[lang].get("body_html"), str):
+            href = POLITICS_AUTHOR_PAGE[lang]
+            href in d[lang]["body_html"] or warns.append(f"{lang.upper()}: link to Ms. Nikdanesh's page ({href})")
     for w in warns: print("WARN ", w)
     for e in errs: print("ERROR", e)
     print("OK" if not errs else f"{len(errs)} error(s)")
