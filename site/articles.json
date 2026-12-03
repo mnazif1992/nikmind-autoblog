@@ -1187,5 +1187,18 @@
   "lang": "en",
   "url": "/en/blog/making-friends-in-sweden/",
   "title": "Making Friends in Sweden: When the Invitation Never Comes"
+ },
+ {
+  "slug": "remote-work-isolation-melbourne",
+  "lang": "fa",
+  "url": "/blog/remote-work-isolation-melbourne/",
+  "title": "تنهایی دورکاری در ملبورن: وقتی کار از خانه راه آشنایی با شهر را می‌بندد",
+  "image_prompt": "A laptop with its lid half closed on a small kitchen table in a Melbourne rental flat at late afternoon, a single ceramic mug and a small curved Persian tea glass beside it, a rain jacket and house keys hung by the front door, a tram passing in the grey street outside the window, soft overcast light."
+ },
+ {
+  "slug": "remote-work-isolation-melbourne",
+  "lang": "en",
+  "url": "/en/blog/remote-work-isolation-melbourne/",
+  "title": "Remote Work Isolation in Melbourne: When Working From Home Keeps the City Out"
  }
 ]
