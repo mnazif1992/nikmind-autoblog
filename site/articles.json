@@ -1135,5 +1135,31 @@
   "lang": "en",
   "url": "/en/blog/first-home-buyer-stress-perth/",
   "title": "First Home Buyer Stress Perth: Making Your Biggest Money Decision in a New Country"
+ },
+ {
+  "slug": "news-anxiety-iran-abroad",
+  "lang": "fa",
+  "url": "/blog/news-anxiety-iran-abroad/",
+  "title": "اضطراب اخبار ایران از دور: باخبر بمان، غرق نشو",
+  "image_prompt": "A smartphone lying face down on a wooden bedside table beside a small curved Persian tea glass (estekan) on a saucer, early morning light through thin linen curtains of a small rented apartment abroad, a folded wool blanket on an unmade bed, a quiet calm room."
+ },
+ {
+  "slug": "news-anxiety-iran-abroad",
+  "lang": "en",
+  "url": "/en/blog/news-anxiety-iran-abroad/",
+  "title": "News Anxiety in the Iranian Diaspora: Staying Informed Without Drowning"
+ },
+ {
+  "slug": "iranian-doctors-residency-stress-usa",
+  "lang": "fa",
+  "url": "/blog/iranian-doctors-residency-stress-usa/",
+  "title": "فشار رزیدنتی پزشکان ایرانی در آمریکا: شروع دوباره بعد از سال‌ها طبابت",
+  "image_prompt": "Early morning after a night shift, a doctor seen from behind sitting in a parked car on the top level of an open parking garage in an American city, navy scrubs, a stethoscope resting on the passenger seat next to a paper cup of coffee and a phone, pale dawn light coming through the concrete openings."
+ },
+ {
+  "slug": "iranian-doctors-residency-stress-usa",
+  "lang": "en",
+  "url": "/en/blog/iranian-doctors-residency-stress-usa/",
+  "title": "Residency Stress for Iranian Doctors in the USA: Starting Over After Years of Practice"
  }
 ]
