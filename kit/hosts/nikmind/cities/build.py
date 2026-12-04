@@ -3,7 +3,8 @@ import importlib, json, sys
 group = sys.argv[1]
 mods = {"au": ["au_perth", "au_sydney", "au_melbourne", "au_brisbane", "au_adelaide", "au_country"],
         "ca": ["ca_toronto", "ca_vancouver", "ca_montreal", "ca_ottawa", "ca_calgary", "ca_edmonton", "ca_country", "nz_auckland", "nz_country"],
-        "us1": ["us_los_angeles", "us_orange_county", "us_san_diego", "us_san_francisco", "us_seattle", "us_houston"]}[group]
+        "us1": ["us_los_angeles", "us_orange_county", "us_san_diego", "us_san_francisco", "us_seattle", "us_houston"],
+        "us2": ["us_dallas", "us_chicago", "us_boston", "us_atlanta", "us_washington_dc", "us_new_york", "us_country"]}[group]
 pages = []
 for m in mods:
     try:

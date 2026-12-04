@@ -45,6 +45,8 @@ should read this file first. Then it does the next group in the table below, the
 - Google reviews: the live site shows only the rating (۴.۹ / 4.9), never the review count (decided earlier). The snapshot is older
   and still says «از ۱۵۲ نظر واقعی در گوگل»; the script doesn't touch that text, so live pages stay right, but a preview built from
   the snapshot must strip the count first (hero «از نظرهای واقعی در گوگل», reviews «نظرهای گوگل», contact «۴.۹ در گوگل»; EN alike).
+- Preview: `python3 preview.py <group>.json <snapshot-root-after-the-run> <out.html> "<title>"` builds one self-contained page
+  (site CSS and icons from the snapshot, live links, no review count); copy it under /home/claude and publish it as an artifact.
 - Similarity check: 5-word shingles over the visible text of all 51 city pages per language; report the share of
   shingles found on ≥80% of pages ("template") and overlap with the closest page.
 - Server run (one block, by the user, as meysam or mrnazif):
@@ -58,8 +60,8 @@ should read this file first. Then it does the next group in the table below, the
 | 1 | Australia: Perth, Sydney, Melbourne, Brisbane, Adelaide + country page | live 13 Azar 1405 (commit 7094c72, backup /home/mrnazif/backup-cities-20261204-192531), checked in Chrome |
 | 2 | Canada: Toronto, Vancouver, Montreal, Ottawa, Calgary, Edmonton + New Zealand: Auckland + both country pages | live 13 Azar 1405 (commit c193236, backup /home/mrnazif/backup-cities-20261204-200243; Australia re-run in the same go), checked live |
 | 3 | USA part 1: Los Angeles, Orange County, San Diego, San Francisco, Seattle, Houston | live 13 Azar 1405 (commit 849a26e, backup /home/mrnazif/backup-cities-20261204-202830), checked live (LA, SF EN) |
-| 4 | USA part 2: Dallas, Chicago, Boston, Atlanta, Washington DC, New York + USA country page | next (sources and city lists already in `us_common.py`) |
-| 5 | Germany (7 cities), Austria (Vienna), Switzerland (Zurich) + country pages | |
+| 4 | USA part 2: Dallas, Chicago, Boston, Atlanta, Washington DC, New York + USA country page | written 14 Azar 1405 (`us2.json`), tested locally, preview published (https://claude.ai/artifact/GkqpnMaFcVLz14yLVv7t6H); **waiting for the user's OK, then the server run** |
+| 5 | Germany (7 cities), Austria (Vienna), Switzerland (Zurich) + country pages | next |
 | 6 | UK (London, Manchester), Netherlands (3), Belgium (Brussels), France (Paris), Italy (Milan) + country pages | |
 | 7 | Sweden (3), Norway (Oslo), Denmark (Copenhagen) + country pages | |
 | 8 | Turkey (Istanbul, Ankara), UAE (Dubai, Abu Dhabi), Armenia (Yerevan) + country pages | |
@@ -119,6 +121,30 @@ Similarity after the rewrite (local test, Persian / English): template share 34�
 Similarity (local test on the snapshot with the au, ca and us1 runs applied; visible text without header/footer and switched-off blocks,
 so the numbers run a little lower than the earlier ones): Persian template share 24–29%, closest page 36–41%; English 28–35%, 38–47%
 (Toronto measured the same way: 27% / 39%). On the snapshot aliakbar-askari is not pre-rendered (San Francisco shows 5 cards there, 6 live).
+
+## USA part 2: angles used
+
+- Dallas: second migration from California (Texas REALTORS: ~77,000 Californians in 2024, top source), grief you think you have no right to,
+  DFW ~6,000 (2000) → ~30,000 in Plano/Frisco/Allen/McKinney (Wikipedia), car-dependent suburbs isolate the non-driving spouse/parent,
+  two counties two lines: NTBHA 866-260-8000 (Dallas), LifePath 877-422-5939 (Collin).
+- Chicago: small but diverse community (Encyclopedia of Chicago: 6-10k city, up to 30k metro; Azeri, Kurds, Baháʼís, Iranian Jews), Assyrians
+  from Urmia since the 1890s, Wilmette the only Baháʼí temple in North America, layered identity, couples from two families, free CDPH mental
+  health centers regardless of insurance/status (312-747-1020, 211).
+- Boston: >82,000 international students, 17.6% of enrolment, highest share (Boston Indicators), imposter syndrome, ABH Nov 2026 brief:
+  adults 8.6 weeks / children 19.1 weeks to first assessment (2024), PhD/postdoc, doctors back in residency, Mass. BHHL 833-773-2445.
+- Atlanta: ~8,300 in core metro counties, ~11,000 in Georgia (AJC from Census), kids bullied at school when Iran is in the news (CAIR GA in AJC),
+  CDC lost 2,400 positions in 2025 and ~a quarter of staff by year end (FOX 5, KFF Health News), GCAL 1-800-715-4225 answers 988 in Georgia.
+- Washington DC: Pew 40,000 metro, Virginia 30,000, security clearance and family in Iran as "foreign influence" (DOHA decisions, one granted,
+  one denied), self-censoring contact with home, 54,000 federal jobs lost in 2025 (Brookings via Washington Times), three lines:
+  DC Access 1-888-793-4357, Montgomery 240-777-4000, Fairfax CSB 703-573-5679; FAQ on Google Meet and records.
+- New York: NYC vacancy 1.4% in 2023, lowest since 1968 (HPD), burnout, Pew 45,000 metro (2nd after LA), Great Neck Mashadi/Tehrani Jewish
+  community, matchmaking, divorce "fairly uncommon" (Long Island Press 2025), second generation; NYC 988 (ex NYC Well), NYC Mental Health Connect (Oct 2026).
+- USA country page: Pew 750,000, 59% immigrants, 79% naturalised, median age 54 (immigrants) vs 19 (US-born), state counts, travel ban
+  (9 June 2025; immediate-relative exception removed 1 Jan 2026, NIAC), USCIS hold 2 Dec 2025 vacated June 2026 (Pitt OIS), insurance, payment line,
+  cities grouped by region.
+
+Similarity (local test on the snapshot with au, ca, us1 and us2 applied): Persian template 22-26%, closest page 38-43%; English 25-32%, 45-47%.
+On the snapshot aliakbar-askari is not pre-rendered (Dallas and the USA page show one card fewer there).
 
 ## Open item
 
