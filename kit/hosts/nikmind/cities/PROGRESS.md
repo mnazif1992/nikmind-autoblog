@@ -61,8 +61,8 @@ should read this file first. Then it does the next group in the table below, the
 | 2 | Canada: Toronto, Vancouver, Montreal, Ottawa, Calgary, Edmonton + New Zealand: Auckland + both country pages | live 13 Azar 1405 (commit c193236, backup /home/mrnazif/backup-cities-20261204-200243; Australia re-run in the same go), checked live |
 | 3 | USA part 1: Los Angeles, Orange County, San Diego, San Francisco, Seattle, Houston | live 13 Azar 1405 (commit 849a26e, backup /home/mrnazif/backup-cities-20261204-202830), checked live (LA, SF EN) |
 | 4 | USA part 2: Dallas, Chicago, Boston, Atlanta, Washington DC, New York + USA country page | live 14 Azar 1405 (commit 27a7277, backup /home/mrnazif/backup-cities-20261204-205110; preview https://claude.ai/artifact/GkqpnMaFcVLz14yLVv7t6H), checked live: 14/14 pages, FAQ 5 = JSON-LD 5, 3 reviews, picks incl. aliakbar-askari, no review count |
-| 5 | Germany (7 cities), Austria (Vienna), Switzerland (Zurich) + country pages | next |
-| 6 | UK (London, Manchester), Netherlands (3), Belgium (Brussels), France (Paris), Italy (Milan) + country pages | |
+| 5 | Germany (7 cities), Austria (Vienna), Switzerland (Zurich) + country pages | written 14 Azar 1405 (`de.json`, preview https://claude.ai/artifact/HaiRcts5Lw8unprqfky4tm), local test passed (24/24 written, no JS errors, FAQ counts match); waiting for the user's OK and the server run |
+| 6 (next) | UK (London, Manchester), Netherlands (3), Belgium (Brussels), France (Paris), Italy (Milan) + country pages | |
 | 7 | Sweden (3), Norway (Oslo), Denmark (Copenhagen) + country pages | |
 | 8 | Turkey (Istanbul, Ankara), UAE (Dubai, Abu Dhabi), Armenia (Yerevan) + country pages | |
 
@@ -145,6 +145,23 @@ so the numbers run a little lower than the earlier ones): Persian template share
 
 Similarity (local test on the snapshot with au, ca, us1 and us2 applied): Persian template 22-26%, closest page 38-43%; English 25-32%, 45-47%.
 On the snapshot aliakbar-askari is not pre-rendered (Dallas and the USA page show one card fewer there).
+
+## Germany, Austria, Switzerland: angles used
+
+- Shared sources in `de_common.py`; the build group is `de`. Similar pairs: Cologne = settled community waiting (6,085 flat, ~12-month wait for a naturalisation appointment);
+  Düsseldorf = growing newcomers (4,765 → 5,110 in 2024), doctors waiting for Approbation (IW: health care 11.2% of Iranian employees; NRW report on language).
+  Frankfurt = services, long hours, airport farewells, consulate closed Nov 2024; Stuttgart = car-industry layoffs (Bosch ~13,000, Schwieberdingen 1,750), identity tied to the job.
+- Berlin: 50% one-person households (Mikrozensus 2025, Friedrichshain-Kreuzberg 59.2%), Iranian naturalisations 872 → 1,619 (5th group), Berliner Krisendienst 030 390 63 00.
+- Hamburg: 12,271 Iranian nationals end 2025, 865 naturalised in 2025, carpet merchants in the Speicherstadt since the 1888 free port, generations and family businesses, Krisentelefon 040 428 11 3000 (hours).
+- Munich: KVB median wait 108 days in 2025 (93 in 2019), Germany's priciest rents, 545 Iranian students (WS 2024/25), Krisendienste Bayern 0800 655 3000 with Farsi interpreters.
+- Vienna: free clinical psychology on the Kasse since Jan 2026 (145 psychologists, ~2,250 sign-ups in 100 days, up to 4 weeks), InterNations 2022 friendliness last (46% vs 18%), Lautenberg/HIAS transit (33,000+ since 2000, closed Feb 2026), PSD 01 31330.
+- Zurich: ETH security screening of applicants from sanctioned countries incl. Iran (~1,250 reviewed, 80+ rejected), KVG Anordnungsmodell since July 2022 (15 + 15 sessions), EIU 2023 joint most expensive, 143 / Aerztefon 0800 33 66 55 / 144.
+- Germany page: IW 162,000 nationals, 256,000 immigrants (99,000 naturalised), 40.3% here ≤3 years, 43.3% degree holders; BPtK ~142 days; 116117; consulates closed; payment line.
+  Austria page: Kasse 120,700 sessions a year until 2029, Iran 6th in asylum applications 2025 (467), 142 / 147. Switzerland page: doctor's order, ETH, 143 / 147 / 144.
+- Not used (no reliable source found): Iranian population counts for Vienna, Zurich and Switzerland; the 2026 war in Iran (earlier groups don't mention it either).
+
+Similarity (local test, all five groups applied): Persian template 19–23%, closest page 37–43%; English 23–28%, 45–50%.
+On the snapshot arman-khazaei and aliakbar-askari are not pre-rendered (Cologne, Stuttgart, Switzerland show one card fewer there).
 
 ## Open item
 
