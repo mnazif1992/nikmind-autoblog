@@ -8,7 +8,8 @@ mods = {"au": ["au_perth", "au_sydney", "au_melbourne", "au_brisbane", "au_adela
         "de": ["de_berlin", "de_hamburg", "de_munich", "de_frankfurt", "de_cologne", "de_dusseldorf", "de_stuttgart", "de_country",
                "at_vienna", "at_country", "ch_zurich", "ch_country"],
         "eu": ["uk_london", "uk_manchester", "uk_country", "nl_amsterdam", "nl_rotterdam", "nl_the_hague", "nl_country",
-               "be_brussels", "be_country", "fr_paris", "fr_country", "it_milan", "it_country"]}[group]
+               "be_brussels", "be_country", "fr_paris", "fr_country", "it_milan", "it_country"],
+        "nord": ["se_stockholm", "se_gothenburg", "se_malmo", "se_country", "no_oslo", "no_country", "dk_copenhagen", "dk_country"]}[group]
 pages = []
 for m in mods:
     try:

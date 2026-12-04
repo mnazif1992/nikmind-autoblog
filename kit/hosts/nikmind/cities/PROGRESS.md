@@ -63,8 +63,8 @@ should read this file first. Then it does the next group in the table below, the
 | 4 | USA part 2: Dallas, Chicago, Boston, Atlanta, Washington DC, New York + USA country page | live 14 Azar 1405 (commit 27a7277, backup /home/mrnazif/backup-cities-20261204-205110; preview https://claude.ai/artifact/GkqpnMaFcVLz14yLVv7t6H), checked live: 14/14 pages, FAQ 5 = JSON-LD 5, 3 reviews, picks incl. aliakbar-askari, no review count |
 | 5 | Germany (7 cities), Austria (Vienna), Switzerland (Zurich) + country pages | live 14 Azar 1405 (commit ecb063a, backup /home/mrnazif/backup-cities-20261204-211816; preview https://claude.ai/artifact/HaiRcts5Lw8unprqfky4tm), 24/24 written, sitemap lastmod 24; checked live (Berlin FA, Zurich EN, Germany FA): new content, right FAQ count, picks, no review count |
 | 6 | UK (London, Manchester), Netherlands (Amsterdam, Rotterdam, The Hague), Belgium (Brussels), France (Paris), Italy (Milan) + 5 country pages | live 14 Azar 1405 (commit 90051d5, backup /home/mrnazif/backup-cities-20261204-214610; preview https://claude.ai/artifact/FzgVwLrxM6osYzGrfP6cXX), 26/26 written, sitemap lastmod 26; checked live (London FA, Rotterdam EN, Netherlands FA): new content, 5 FAQs, picks with Dr. Nikdanesh first, no review count, removed content absent |
-| 7 (next) | Sweden (3), Norway (Oslo), Denmark (Copenhagen) + country pages | |
-| 8 | Turkey (Istanbul, Ankara), UAE (Dubai, Abu Dhabi), Armenia (Yerevan) + country pages | |
+| 7 | Sweden (Stockholm, Gothenburg, Malmö), Norway (Oslo), Denmark (Copenhagen) + 3 country pages | written 14 Azar 1405 (build group `nord`, preview https://claude.ai/artifact/37ZjNeZ4vCecvi6VcQsFb7), local test 16/16 written, 5 FAQs, 3 reviews, no JS errors; waiting for the server run |
+| 8 (next) | Turkey (Istanbul, Ankara), UAE (Dubai, Abu Dhabi), Armenia (Yerevan) + country pages | |
 
 ## Australia: angles used (so later groups don't repeat them)
 
@@ -202,3 +202,30 @@ that is already trimmed, so re-running `au.json` is safe and fixes those 12 page
 
 Similarity (local test, all six groups applied): Persian template 21–25%, closest page 39–45%; English 25–28%, 45–48%.
 On the snapshot aliakbar-askari is not pre-rendered (Amsterdam, The Hague, Netherlands page show one card fewer there).
+
+## Sweden, Norway, Denmark: angles used
+
+- Shared sources in `nord_common.py`; the build group is `nord`. Population figures come from the statistics offices' own APIs (SCB TAB6646/TAB6030, SSB 09817, DST FOLK1C),
+  linked directly so the exact rows can be checked. `preview.py` now reads the five untrimmed reviews from Istanbul; when group 8 runs, point it at a page that stays untouched
+  (or keep a copy of the original snapshot root for the preview).
+- Stockholm: 12,419 city / 32,852 county (17,421 in 2000), suburbs Solna 2,715, Järfälla 2,650, Sollentuna 2,197; ageing first generation and Persian-language care home Persikan
+  in Tensta (2010; 2023 city report), dementia study (second language fades, J Cross-Cult Gerontol 2023); work permit 90% median salary rule (1 June 2026, renewals from 2 Dec 2026);
+  Internetpsykiatri (Region Stockholm, open to all Sweden); S:t Göran psychiatric emergency; Mind 90101.
+- Gothenburg: more Iran-born than Stockholm municipality (13,332 vs 12,419; 9,418 vs 8,405 in 2000), settled community and midlife; Volvo Cars May 2025 (~3,000 roles,
+  ~1,200 jobs in Sweden, ~1,000 consultants; HQ and R&D in Gothenburg), consultant life between projects; Östra psychiatric emergency; 90101, Hjälplinjen 90390.
+- Malmö: 4,504 Malmö, 1,518 Lund, Skåne 9,094 (5,100 in 2000); ~21,000 Sweden→eastern Denmark commuters in 2024 (+10%, Region Skåne 2026); Swedish inner-border checks since 2015,
+  extended in six-month steps (to 11 Nov 2026); three languages a day; partner left at home; Lund students; Malmö adult psychiatric emergency and BUP Skåne.
+- Oslo: 5,309 immigrants + 1,649 Norwegian-born (Bærum 1,199, Asker 701); second generation 25–39: 62.7% degree vs 52.5% (SSB Q4 2023), success as a debt, Janteloven vs pride;
+  Rask psykisk helsehjelp (free, no referral, couples sessions in Gamle Oslo); legevakt 116 117 incl. Psykososial akuttjeneste; 113; 116 123; 22 40 00 40.
+- Copenhagen: study immigrations 259 (2019) → 2,320 (2024) (ministry answer to Folketing, June 2025); Copenhagen 3,610 + 1,112, Capital Region 11,999 + 2,928 (DST Oct 2026);
+  SIRI rules from 1 Oct 2026 (job-seeking stay 3→1 year, no accompanying partner; PhD exempt); long-distance couples; 18–24 free psychologist via regions from 1 Oct 2026 (30-day start);
+  Psykiatrisk Center København 38 64 73 60, 1813, Livslinien 70 201 201 (11–05).
+- Sweden page: 87,292 Iran-born (end 2025), county split; citizenship 8 years + self-support + knowledge requirement (6 June 2026, no transition; language test by 1 Oct 2027);
+  family immigration stricter (1 Oct 2026); work permit rule; vårdgaranti 3/90 days (Östergötland 38% >90 days, March 2025); payment line.
+  Norway page: 20,650 + 5,847 (16,462 + 3,999 in 2016), city counts; fastlege → DPS, wait 46 days 2025 (55 in 2024), ~43 in 2026 (FHI); Rask psykisk helsehjelp; payment line.
+  Denmark page: 23,337 + 5,491 (17,881 in 2021, 15,817 in 2016), most arrivals on study permits (2,320 of 2,794 in 2024); psychologist subsidy with referral, 18–24 free,
+  psychiatrist free; SIRI rules; 1813 / 1818; Livslinien; payment line.
+- Not used: the 2026 war and Norway's return suspension/deportation cases (earlier groups don't mention the war either); asylum topics.
+
+Similarity (local test, all seven groups applied): Persian template 21–24%, closest page 35–42%; English 26–28%, 47–51%.
+On the snapshot aliakbar-askari is not pre-rendered (Malmö shows one card fewer there).

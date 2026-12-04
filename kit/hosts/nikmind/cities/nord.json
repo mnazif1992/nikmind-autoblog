@@ -1,0 +1,850 @@
+[
+ {
+  "path": "cities/stockholm/index.html",
+  "description": "روانشناس ایرانی در استکهلم: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، بدون ارجاع vårdcentral. برای مراقبت از پدر و مادر سالمند، تمدید اجازه‌ی کار و فشار زندگی در حومه. خط 90101 و گفت‌وگوی اول رایگان.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از استکهلم",
+  "tagline": "بین نگرانی برای پدر و مادر و نگرانی برای اقامت، جایی برای خودت.",
+  "subtitle": "جلسه‌ها تصویری و ۴۵ دقیقه‌ای‌اند و ارجاع لازم ندارند. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است و دانشجوها تخفیف دارند.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>استکهلم · سوئد</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در استکهلم، از سولنا تا یارفالا</h2>\n      <p class=\"reveal\">از هر جای استکهلم و حومه‌اش می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ بدون ارجاع vårdcentral و بدون صف، در هر ساعتی که برایت راحت است. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">طبق آمار SCB، آخر ۲۰۲۵ در خود شهر استکهلم <b>۱۲٬۴۱۹</b> نفر متولد ایران زندگی می‌کردند و در کل استان استکهلم <b>۳۲٬۸۵۲</b> نفر. سال ۲۰۰۰ عدد استان ۱۷٬۴۲۱ بود؛ یعنی در ۲۵ سال تقریباً دو برابر شده، و بیشترِ این رشد بیرون از شهر اتفاق افتاده است.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">سولنا ۲٬۷۱۵ نفر، یارفالا ۲٬۶۵۰ و سولنتونا ۲٬۱۹۷. اگر در یکی از این‌ها خانه داری و هر روز با pendeltåg به شهر می‌آیی، استثنا نیستی؛ تصویر معمول ایرانیِ استکهلم همین است.</p>\n    <p class=\"city-src\"><a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6646/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=00,01,0180,1480,1280,0380,12,14&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=0000086S&valueCodes%5BTid%5D=2025\" target=\"_blank\" rel=\"noopener noreferrer\">SCB، جدول TAB6646، پایان ۲۰۲۵</a>، <a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6646/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=1281,1283,1401,0184,0123,0126,0127,0163&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=0000086S&valueCodes%5BTid%5D=2025\" target=\"_blank\" rel=\"noopener noreferrer\">SCB، کمون‌های حومه</a>، <a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6030/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=0180,1480,1280,01,14,12&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=000003WN&valueCodes%5BTid%5D=2000,2014\" target=\"_blank\" rel=\"noopener noreferrer\">SCB، جدول TAB6030، سال ۲۰۰۰</a></p>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Europe/Stockholm\" data-tz-b=\"Asia/Tehran\" data-locale=\"fa-IR\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">الان در استکهلم</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">الان در تهران</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">وقت جلسه را هر ساعتی که برایت راحت باشد می‌گذاریم.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-generations\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">دو نسل در یک شهر</span>\n      <h2 class=\"reveal\">یکی نگران پدر و مادرش است، یکی نگران تمدید اقامتش</h2>\n      <p class=\"reveal\">استکهلم هم خانه‌ی کسانی است که دهه‌ی شصت خورشیدی آمدند، هم مقصد مهندس‌هایی که چند سال پیش با قرارداد کار رسیدند. این دو گروه کمتر همدیگر را می‌بینند، ولی هر دو این روزها با یک چیز درگیرند: آینده‌ای که دست خودشان نیست.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-heart\"></use></svg>وقتی مادر سوئدی را فراموش می‌کند</h3>\n        <p>پاییز ۲۰۱۰ شرکت Kavat Vård در تنستا خانه‌ی سالمندان «Persikan» را برای فارسی‌زبان‌ها باز کرد. گزارش بازرسی شهر در ۲۰۲۳ می‌گوید بیشتر کارکنانش فارسی حرف می‌زنند و عیدها و جشن‌های ایرانی آنجا برگزار می‌شود.</p>\n        <p>پژوهشی که سال ۲۰۲۳ در یک خانه‌ی سالمندان فرهنگی برای ایرانی‌های مبتلا به دمانس در سوئد انجام شد، نشان می‌دهد زبان دوم با بیماری کم‌رنگ می‌شود و خاطره‌های دور از امروز پررنگ‌تر. خیلی از این پدر و مادرها دیر و برای کنار بچه‌ها بودن آمده بودند.</p>\n        <p>از نگاه یک درمانگر، سخت‌ترین بخش این ماجرا اغلب مال بچه‌هاست: حس گناه وقتی پدر یا مادر را به خانه‌ی سالمندان می‌سپاری، و سوگ برای کسی که هنوز زنده است ولی دیگر تو را مثل قبل نمی‌شناسد.</p>\n        <p class=\"city-src\"><a href=\"https://sverigesradio.se/artikel/4347999\" target=\"_blank\" rel=\"noopener noreferrer\">Sveriges Radio، ۲۰۱۱</a>، <a href=\"https://ssan.stockholm.se/anonym/webdokument/Delade%20dokument/V%C3%A5rd-%20och%20omsorgsboende/Uppf%C3%B6ljningsrapporter%202023/Uppf%C3%B6ljningsrapport%20%20Kavat%20V%C3%A5rd%20Persikan-Bejtona%20%202023.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">شهر استکهلم، گزارش ۲۰۲۳</a>، <a href=\"https://link.springer.com/10.1007/s10823-023-09490-6\" target=\"_blank\" rel=\"noopener noreferrer\">Journal of Cross-Cultural Gerontology، ۲۰۲۳</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-briefcase\"></use></svg>تمدید اجازه‌ی کار، با قاعده‌ی تازه</h3>\n        <p>از ۱۱ خرداد ۱۴۰۵ حقوقِ متقاضی اجازه‌ی کار در سوئد باید دست‌کم ۹۰ درصد میانه‌ی حقوق کشور باشد. برای تمدیدها یک دوره‌ی گذار گذاشتند که ۱۰ آذر تمام شد؛ به گفته‌ی Migrationsverket از ۱۱ آذر ۱۴۰۵ همین سقف تازه برای تمدید هم حساب می‌شود.</p>\n        <p>کسی که اقامتش به یک قرارداد و یک عدد بسته است، معمولاً سر کار کمتر «نه» می‌گوید، دیرتر شغل عوض می‌کند و شب‌های پیش از جواب پرونده بد می‌خوابد. اگر تو هم در این وضعیتی، جلسه جای خوبی است برای جدا کردن ترسِ واقعی از ترسی که فقط در سرت بزرگ شده.</p>\n        <p class=\"city-src\"><a href=\"https://www.migrationsverket.se/nyheter/2026-04-17-nya-regler-for-arbetstillstand-fran-1-juni-2026.html\" target=\"_blank\" rel=\"noopener noreferrer\">Migrationsverket، قواعد ۱ ژوئن ۲۰۲۶</a>، <a href=\"https://www.migrationsverket.se/Privatpersoner/Arbeta-i-Sverige/Anstalld/Krav-for-arbetstillstand/Forsorjningskrav-for-arbetstillstand.html\" target=\"_blank\" rel=\"noopener noreferrer\">Migrationsverket، دوره‌ی گذار تمدید</a></p>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">کمک در استکهلم</span>\n      <h2 class=\"reveal\">پیش از صف، یک راه آنلاین هم داری</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-net\"></use></svg>Internetpsykiatri در هودینگه</h3>\n        <p>Region Stockholm یک واحد درمان اینترنتی دارد که از هر جای سوئد می‌شود به آن درخواست داد: KBT برای افسردگی، اضطراب اجتماعی، پانیک، OCD، بی‌خوابی و اضطراب سلامتی، با تمرین‌های هفتگی و تماس آنلاین با روانشناس. هزینه‌اش همان هزینه‌ی معمول ویزیت است. اگر خواندن متن سوئدی برایت راحت است، این گزینه را جدی بگیر.</p>\n        <p class=\"city-src\"><a href=\"https://www.1177.se/hitta-vard/kontaktkort/Internetpsykiatri-Psykiatri-Sydvast/\" target=\"_blank\" rel=\"noopener noreferrer\">1177، کارت Internetpsykiatri</a>، <a href=\"https://www.1177.se/Stockholm/om-1177-vardguiden/e-tjanster-pa-1177-vardguiden/det-har-kan-du-gora-nar-du-loggat-in/stod-och-behandling-pa-natet/kbt-pa-natet/\" target=\"_blank\" rel=\"noopener noreferrer\">1177 Stockholm، KBT via nätet</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه‌ی فارسی با نیک‌مایند</h3>\n        <p>درمانگرهای نیک‌مایند در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند. Region Stockholm هزینه‌ی جلسه را نمی‌دهد؛ با این حال یک جلسه معمولاً از جلسه‌ی خصوصی بی‌پوشش در استکهلم ارزان‌تر است، صف ندارد و حرف‌هایت را به زبان خودت می‌زنی.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه شهر استکهلم · راه‌ها\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>اگر همین حالا حالت خوب نیست</h3>\n      <p>نیک‌مایند خدمات اورژانسی ندارد. در خطر فوری <bdi class=\"num\" dir=\"ltr\">112</bdi> را بگیر. اورژانس روانپزشکی بیمارستان S:t Göran شبانه‌روز باز است (برای ۱۸ سال به بالا). Mind Självmordslinjen با <bdi class=\"num\" dir=\"ltr\">90101</bdi> و چت mind.se شبانه‌روزی جواب می‌دهد و برای راهنمایی درباره‌ی این‌که کجا بروی، <bdi class=\"num\" dir=\"ltr\">1177</bdi> همیشه هست.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.1177.se/Stockholm/hitta-vard/kontaktkort/Psykiatrisk-akutmottagning/\" target=\"_blank\" rel=\"noopener noreferrer\">1177، اورژانس روانپزشکی S:t Göran</a>، <a href=\"https://mind.se/en/are-you-experiencing-suicidal-thoughts/\" target=\"_blank\" rel=\"noopener noreferrer\">Mind</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">برای خواندن</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/family-counseling-iranians-abroad/\"><span>مشاوره خانواده برای ایرانیان خارج از کشور: وقتی نقش‌ها در خانه جابه‌جا می‌شوند</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/immigration-stress/\"><span>استرس مهاجرت: از کجا می‌آید و چطور مدیریتش کنی</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/dark-winter-sweden/\"><span>زمستان تاریک سوئد و حال روحی: وقتی ساعت سه بعدازظهر شب می‌شود</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">شهرهای دیگر سوئد و نزدیک‌ها</p></div><div class=\"city-others reveal\"><a href=\"/cities/gothenburg/\">گوتنبرگ</a><a href=\"/cities/malmo/\">مالمو</a><a href=\"/countries/sweden/\">روانشناس ایرانی در سوئد</a><a href=\"/cities/oslo/\">اسلو</a><a href=\"/countries/norway/\">روانشناس ایرانی در نروژ</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "پنج درمانگر برای خانواده، سوگ و فشار کار",
+   "p": "روانشناس بالینی، مشاور خانواده و روان‌درمانگر. فهرست کامل بیش از ۴۰ درمانگر در صفحه‌ی درمانگرهاست.",
+   "pick": [
+    "meysam-nikdanesh",
+    "mina-ansari",
+    "fatemeh-abazari",
+    "yousef-asmari",
+    "hani-rahimi"
+   ]
+  },
+  "reviews": [
+   0,
+   3,
+   4
+  ],
+  "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از استکهلم",
+  "faqs": [
+   {
+    "q": "از استکهلم چه ساعتی می‌توانم جلسه بگیرم؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت استکهلم هماهنگ می‌کنیم."
+   },
+   {
+    "q": "مادرم در خانه‌ی سالمندان است و دیگر سوئدی حرف نمی‌زند؛ جلسه برای خود من است یا برای او؟",
+    "a": "اغلب برای خودِ تو. حس گناه، خستگیِ رفت‌وآمد و سوگ برای کسی که هنوز هست، موضوع‌های رایج جلسه‌اند. اگر بخواهی، چند جلسه را هم با خواهر و برادرهایت برای تقسیم مسئولیت‌ها می‌گذاریم."
+   },
+   {
+    "q": "پرونده‌ی تمدید اجازه‌ی کارم در جریان است و خواب ندارم؛ کمکی از جلسه برمی‌آید؟",
+    "a": "درباره‌ی خود پرونده نظر حقوقی نمی‌دهیم. ولی می‌شود روی بی‌خوابی، نگرانی‌ای که مدام در ذهنت تکرار می‌شود و تصمیم‌های کاری‌ای که از ترس گرفته می‌شوند کار کرد."
+   },
+   {
+    "q": "همسرم سوئدی است و فارسی نمی‌داند؛ جلسه‌ی مشترک ممکن است؟",
+    "a": "بله. دکتر نیک‌دانش، دکتر رضازاده و دکتر غضنفری جلسه به انگلیسی دارند. موقع رزرو بگو تا هماهنگ شود."
+   },
+   {
+    "q": "در صف vårdcentral یا psykiatrin هستم؛ می‌توانم هم‌زمان با شما جلسه داشته باشم؟",
+    "a": "بله. وقتی درمان در سوئد شروع شد، بهتر است هر دو درمانگر در جریان باشند. اگر از جلسه ناراضی بودی، درمانگرت بدون هزینه عوض می‌شود و بازپرداخت ظرف ۷۲ ساعت انجام می‌شود."
+   }
+  ],
+  "cta": {
+   "eb": "از استکهلم",
+   "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، رایگان",
+   "p": "بگو در استکهلم چه چیزی سنگین شده؛ درمانگری پیشنهاد می‌شود که با همین موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/cities/stockholm/index.html",
+  "description": "Farsi-speaking therapist in Stockholm: 45-minute online sessions in Farsi or English, no vårdcentral referral. For caring for ageing parents, work permit renewals and Swedish-Iranian couples. Mind 90101 and first conversation free.",
+  "h1_sub": "Online sessions in Farsi, from Stockholm",
+  "tagline": "Between your parents' needs and your own, room for you.",
+  "subtitle": "Video sessions of 45 minutes, no referral needed. The first 20-minute conversation is free and students get a discount.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>Stockholm · Sweden</span>\n      <h2 class=\"reveal\">A Farsi-speaking therapist in Stockholm, for the children of the eighties generation</h2>\n      <p class=\"reveal\">Wherever you are in greater Stockholm, NikMind offers 45-minute online sessions in Farsi or English with no vårdcentral referral and no queue, at a time that suits you. The first 20-minute conversation is free.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">01</span>33,000 people, mostly outside the city</h3>\n        <p>SCB counted 32,852 people born in Iran in Stockholm County at the end of 2025, almost twice the 17,421 of 2000. Only 12,419 of them live in Stockholm municipality itself; Solna, Järfälla and Sollentuna each have more than 2,000.</p>\n        <p class=\"city-src\"><a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6646/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=00,01,0180,1480,1280,0380,12,14&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=0000086S&valueCodes%5BTid%5D=2025\" target=\"_blank\" rel=\"noopener noreferrer\">SCB, table TAB6646</a>، <a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6646/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=1281,1283,1401,0184,0123,0126,0127,0163&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=0000086S&valueCodes%5BTid%5D=2025\" target=\"_blank\" rel=\"noopener noreferrer\">SCB, suburbs</a>، <a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6030/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=0180,1480,1280,01,14,12&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=000003WN&valueCodes%5BTid%5D=2000,2014\" target=\"_blank\" rel=\"noopener noreferrer\">SCB, 2000</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">02</span>Parents who are getting old here</h3>\n        <p>If your parents came in the 1980s, they may now be in their seventies or eighties. A Persian-language care home, Persikan, opened in Tensta in 2010; a 2023 study in a Swedish care home for Iranians with dementia found that Swedish, learned late in life, often fades as the illness progresses.</p>\n        <p>Children caught between Swedish ideas of independence and Iranian ideas of duty often carry a quiet guilt about care homes. That guilt is worth talking about before it turns into exhaustion.</p>\n        <p class=\"city-src\"><a href=\"https://sverigesradio.se/artikel/4347999\" target=\"_blank\" rel=\"noopener noreferrer\">Sveriges Radio, 2011</a>، <a href=\"https://link.springer.com/10.1007/s10823-023-09490-6\" target=\"_blank\" rel=\"noopener noreferrer\">Journal of Cross-Cultural Gerontology, 2023</a></p>\n      </article>\n    </div>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Europe/Stockholm\" data-tz-b=\"Asia/Tehran\" data-locale=\"en-GB\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">Now in Stockholm</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">Now in Tehran</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">We'll book your session for whatever time suits you.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">Help in Stockholm</span>\n      <h2 class=\"reveal\">An online option before the queue</h2>\n    </div>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-sand\"><svg class=\"ic\"><use href=\"#i-briefcase\"></use></svg></span>Work permit renewals</h3>\n        <p>Since 2 December 2026, renewals must meet the new salary floor of 90% of Sweden's median wage, the same as new applications since June. When your stay depends on one contract, it's hard to switch off.</p>\n        <div class=\"acts\"><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Individual Therapy\" data-source=\"City page Stockholm (EN) · work\">Book for this</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-users\"></use></svg></span>Swedish-Iranian couples</h3>\n        <p>One of you grew up with lagom, the other with tarof. Sessions in English or Farsi, whichever works for you both.</p>\n        <div class=\"acts\"><a href=\"/en/blog/marriage-counseling-iranians-abroad/\">Read: Online Couples Therapy for Iranians Abroad</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Couples Therapy\" data-source=\"City page Stockholm (EN) · couples\">Book for this</button></div>\n      </article>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.migrationsverket.se/Privatpersoner/Arbeta-i-Sverige/Anstalld/Krav-for-arbetstillstand/Forsorjningskrav-for-arbetstillstand.html\" target=\"_blank\" rel=\"noopener noreferrer\">Migrationsverket</a></p>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-net\"></use></svg>Internetpsykiatri</h3>\n        <p>Region Stockholm runs an internet CBT service anyone in Sweden can apply to, for depression, social anxiety, panic, OCD, insomnia and health anxiety, with online contact with a psychologist. It costs the same as an ordinary visit, and works best if you're comfortable reading Swedish.</p>\n        <p class=\"city-src\"><a href=\"https://www.1177.se/hitta-vard/kontaktkort/Internetpsykiatri-Psykiatri-Sydvast/\" target=\"_blank\" rel=\"noopener noreferrer\">1177</a>، <a href=\"https://www.1177.se/Stockholm/om-1177-vardguiden/e-tjanster-pa-1177-vardguiden/det-har-kan-du-gora-nar-du-loggat-in/stod-och-behandling-pa-natet/kbt-pa-natet/\" target=\"_blank\" rel=\"noopener noreferrer\">1177 Stockholm</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>Sessions with NikMind</h3>\n        <p>Our therapists work in Tehran and hold licences from Iran's Psychology and Counselling Organization or Medical Council, so the region won't cover the fee. A session usually still costs less than an uncovered private one in Stockholm, and there's no queue.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"City page Stockholm (EN) · options\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>Book the free 20-minute conversation</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>If you're not safe right now</h3>\n      <p>NikMind is not an emergency service. In immediate danger, call <bdi class=\"num\" dir=\"ltr\">112</bdi>. The psychiatric emergency unit at S:t Göran's Hospital is open 24/7 for adults. Mind's suicide line answers on <bdi class=\"num\" dir=\"ltr\">90101</bdi> and by chat at mind.se, day and night, in Swedish or English.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.1177.se/Stockholm/hitta-vard/kontaktkort/Psykiatrisk-akutmottagning/\" target=\"_blank\" rel=\"noopener noreferrer\">1177</a>، <a href=\"https://help.unhcr.org/sweden/where-to-find-help-in-sweden/helpline-services/\" target=\"_blank\" rel=\"noopener noreferrer\">UNHCR Sweden</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">More to read</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/family-counseling-iranians-abroad/\"><span>Family Therapy in Farsi: Help for Iranian Families Adjusting to Life Abroad</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/dark-winter-sweden/\"><span>The Dark Winter Sweden Mood Slump: When Night Falls at 3 PM</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">More in Sweden and nearby</p></div><div class=\"city-others reveal\"><a href=\"/en/cities/gothenburg/\">Gothenburg</a><a href=\"/en/cities/malmo/\">Malmö</a><a href=\"/en/countries/sweden/\">Farsi-speaking therapists in Sweden</a><a href=\"/en/cities/oslo/\">Oslo</a><a href=\"/en/countries/norway/\">Farsi-speaking therapists in Norway</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "Five therapists for family, grief and work pressure",
+   "p": "Clinical psychologists, a family counsellor and psychotherapists. The full list of 40+ therapists is on the therapists page.",
+   "pick": [
+    "meysam-nikdanesh",
+    "mina-ansari",
+    "fatemeh-abazari",
+    "yousef-asmari",
+    "hani-rahimi"
+   ]
+  },
+  "reviews": [
+   0,
+   3,
+   4
+  ],
+  "faq_h2": "Common questions from Stockholm",
+  "faqs": [
+   {
+    "q": "What times can I book from Stockholm?",
+    "a": "Whenever suits you. When you book, we set the session in Stockholm time."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "My father has dementia and has stopped speaking Swedish. Is therapy for him or for me?",
+    "a": "Usually for you: the guilt, the tiredness and the grief for someone who is still here. If it helps, we can also hold a few sessions with your siblings to share the load."
+   },
+   {
+    "q": "I'm already in a Swedish queue. Can I see you in the meantime?",
+    "a": "Yes. Once Swedish care starts, it helps if both therapists know about each other."
+   },
+   {
+    "q": "What if the therapist isn't the right fit?",
+    "a": "Tell us and we'll switch you to someone else, free. A refund for a session you weren't happy with goes through within 72 hours."
+   }
+  ],
+  "cta": {
+   "eb": "From Stockholm",
+   "h2": "A free 20-minute conversation",
+   "p": "Tell us what has become heavy in Stockholm. We'll suggest a therapist who has worked with the same thing."
+  }
+ },
+ {
+  "path": "cities/gothenburg/index.html",
+  "description": "روانشناس ایرانی در گوتنبرگ: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، بدون ارجاع vårdcentral. برای فشار کار مشاوره‌ای و تعدیل‌ها، رابطه‌ی زوج‌های قدیمی و دوستی‌های دیرجوش. اورژانس Östra و گفت‌وگوی اول رایگان.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از گوتنبرگ",
+  "tagline": "فارسی‌زبان، ولی بیرون از حلقه‌ی آشناهای گوتنبرگ.",
+  "subtitle": "جلسه‌ها تصویری و ۴۵ دقیقه‌ای‌اند و ارجاع لازم ندارند. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است و دانشجوها تخفیف دارند.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>گوتنبرگ · سوئد</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در گوتنبرگ، شهری که ایرانی‌هایش از استکهلم بیشترند</h2>\n      <p class=\"reveal\">از گوتنبرگ، مولندال یا کونگسباکا می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ بدون ارجاع vårdcentral، در هر ساعتی که برایت راحت است. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>۱۳٬۳۳۲ در برابر ۱۲٬۴۱۹</h3>\n        <p>خیلی‌ها فکر می‌کنند بزرگ‌ترین جمع ایرانی سوئد در شهر استکهلم است. آمار SCB چیز دیگری می‌گوید: آخر ۲۰۲۵ در کمون گوتنبرگ ۱۳٬۳۳۲ نفر متولد ایران زندگی می‌کردند و در کمون استکهلم ۱۲٬۴۱۹ نفر. سال ۲۰۰۰ هم همین‌طور بود: ۹٬۴۱۸ در برابر ۸٬۴۰۵.</p>\n        <p class=\"city-src\"><a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6646/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=00,01,0180,1480,1280,0380,12,14&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=0000086S&valueCodes%5BTid%5D=2025\" target=\"_blank\" rel=\"noopener noreferrer\">SCB، جدول TAB6646</a>، <a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6030/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=0180,1480,1280,01,14,12&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=000003WN&valueCodes%5BTid%5D=2000,2014\" target=\"_blank\" rel=\"noopener noreferrer\">SCB، سال ۲۰۰۰</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>جامعه‌ای که جا افتاده</h3>\n        <p>رشد گوتنبرگ آرام‌تر از استکهلم بوده؛ یعنی بخش بزرگی از ایرانی‌های این شهر سال‌هاست اینجا هستند، بچه‌هایشان اینجا بزرگ شده‌اند و حالا خودشان پدر و مادرند. از نگاه یک درمانگر، دغدغه‌ی چنین جمعی کمتر «تازه رسیده‌ام» است و بیشتر سؤال‌های میان‌سالی: رابطه‌ای که بعد از بیست سال خسته شده، نوجوانی که به زبان دیگری فکر می‌کند، و این‌که «حالا که ماندیم، چه ساخته‌ایم؟»</p>\n      </article>\n    </div>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Europe/Stockholm\" data-tz-b=\"Asia/Tehran\" data-locale=\"fa-IR\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">الان در گوتنبرگ</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">الان در تهران</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">وقت جلسه را هر ساعتی که برایت راحت باشد می‌گذاریم.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-pressure\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">شهر ولوو</span>\n      <h2 class=\"reveal\">وقتی «پروژه‌ات تمام شد» یعنی کارت تمام شد</h2>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">ستاد Volvo Cars و بیشتر بخش‌های توسعه‌ی محصول، بازاریابی و اداری‌اش در گوتنبرگ است. خرداد ۱۴۰۴ شرکت اعلام کرد حدود سه هزار موقعیت را کم می‌کند: حدود ۱٬۲۰۰ شغل اداری در سوئد و نزدیک هزار نقش که دست مشاوران قراردادی بود، و بیشترِ این مشاوران هم در سوئد کار می‌کردند.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">بخشی از مهندس‌های گوتنبرگ از طریق شرکت‌های مشاوره روی پروژه‌های همین صنعت کار می‌کنند. زندگی مشاور قراردادی ریتم خودش را دارد: هر چند ماه یک پروژه، و همیشه این سؤال که بعدی کی و کجاست. وقتی پروژه بسته می‌شود، کسی رسماً «اخراج» نشده، ولی تو فردا جایی برای رفتن نداری؛ و توضیح دادنش به خانواده‌ای که در ایران فکر می‌کند «در ولوو کار می‌کنی» سخت‌تر از خود اتفاق است.</p>\n    <p class=\"city-src\"><a href=\"https://www.volvocars.com/se/media/press-releases/B5C8124D9D4C3A55/\" target=\"_blank\" rel=\"noopener noreferrer\">Volvo Cars، اطلاعیه‌ی خرداد ۱۴۰۴</a>، <a href=\"https://mb.cision.com/Main/23617/4192532/3559029.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Volvo Cars، محل ستاد و بخش‌ها</a></p>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-sand\"><svg class=\"ic\"><use href=\"#i-briefcase\"></use></svg></span>بین دو پروژه</h3>\n        <p>روزهای بی‌کاری که اسمش «bench» است، و حسی که آرام‌آرام از «منتظرم» به «به درد نمی‌خورم» می‌رسد. می‌شود این دو را از هم جدا کرد.</p>\n        <div class=\"acts\"><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"درمان فردی\" data-source=\"صفحه شهر گوتنبرگ · کار\">رزرو در این موضوع</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-users\"></use></svg></span>زوجی که بیست سال است اینجاست</h3>\n        <p>بچه‌ها بزرگ شده‌اند و حالا دو نفر در خانه مانده‌اند که مدت‌هاست فقط درباره‌ی بچه‌ها حرف زده‌اند. زوج‌درمانی به فارسی برای پیدا کردن دوباره‌ی همدیگر.</p>\n        <div class=\"acts\"><a href=\"/blog/marriage-counseling-iranians-abroad/\">بخوان: مشاوره ازدواج برای ایرانیان خارج</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"زوج‌درمانی\" data-source=\"صفحه شهر گوتنبرگ · زوج\">رزرو در این موضوع</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-powder\"><svg class=\"ic\"><use href=\"#i-heart\"></use></svg></span>دوستی‌ای که دیر شکل می‌گیرد</h3>\n        <p>همکار سوئدی سال‌هاست مهربان است ولی هیچ‌وقت تو را به خانه‌اش دعوت نکرده. این را با «من مشکل دارم» یکی نگیر.</p>\n        <div class=\"acts\"><a href=\"/blog/making-friends-in-sweden/\">بخوان: دوست پیدا کردن در سوئد</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"درمان فردی\" data-source=\"صفحه شهر گوتنبرگ · تنهایی\">رزرو در این موضوع</button></div>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">کمک در گوتنبرگ</span>\n      <h2 class=\"reveal\">شب و آخر هفته، Östra باز است</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-phone\"></use></svg>اورژانس روانپزشکی Östra</h3>\n        <p>اورژانس روانپزشکی بیمارستان Östra (Sahlgrenska) شبانه‌روز و همه‌ی روزهای هفته به بزرگسالان ۱۸ سال به بالا خدمت می‌دهد. اگر مطمئن نیستی باید بروی یا نه، اول با <bdi class=\"num\" dir=\"ltr\">1177</bdi> تماس بگیر.</p>\n        <p class=\"city-src\"><a href=\"https://www.1177.se/Vastra-Gotaland/hitta-vard/kontaktkort/Psykiatrisk-akutmottagning-Ostra-Goteborg/\" target=\"_blank\" rel=\"noopener noreferrer\">1177 Västra Götaland</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه‌ی فارسی با نیک‌مایند</h3>\n        <p>در شهری که ایرانی‌ها زیادند، پیدا کردن کسی که فارسی بفهمد ولی آشنای آشنا نباشد کار ساده‌ای نیست. درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند. منطقه هزینه را نمی‌دهد، ولی جلسه معمولاً از جلسه‌ی خصوصی بی‌پوشش در گوتنبرگ ارزان‌تر است.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه شهر گوتنبرگ · راه‌ها\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>اگر همین حالا حالت خوب نیست</h3>\n      <p>نیک‌مایند خدمات اورژانسی ندارد. در خطر فوری <bdi class=\"num\" dir=\"ltr\">112</bdi> را بگیر. Mind Självmordslinjen با <bdi class=\"num\" dir=\"ltr\">90101</bdi> و Hjälplinjen با <bdi class=\"num\" dir=\"ltr\">90390</bdi> هر دو شبانه‌روزی‌اند.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://mind.se/en/are-you-experiencing-suicidal-thoughts/\" target=\"_blank\" rel=\"noopener noreferrer\">Mind</a>، <a href=\"https://ki.se/nasp/information-och-stod/hjalplinjer-och-stod\" target=\"_blank\" rel=\"noopener noreferrer\">Karolinska Institutet، فهرست خطوط کمک</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">برای خواندن</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/making-friends-in-sweden/\"><span>دوست پیدا کردن در سوئد: وقتی دعوتی که منتظرش هستی نمی‌رسد</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/bilingual-children/\"><span>کودک دوزبانه در خانواده‌ی ایرانی مهاجر: زبان، هویت و نگرانی‌های پدر و مادر</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">شهرهای دیگر سوئد و نزدیک‌ها</p></div><div class=\"city-others reveal\"><a href=\"/cities/stockholm/\">استکهلم</a><a href=\"/cities/malmo/\">مالمو</a><a href=\"/countries/sweden/\">روانشناس ایرانی در سوئد</a><a href=\"/cities/oslo/\">اسلو</a><a href=\"/countries/norway/\">روانشناس ایرانی در نروژ</a><a href=\"/cities/copenhagen/\">کپنهاگ</a><a href=\"/countries/denmark/\">روانشناس ایرانی در دانمارک</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "پنج درمانگر برای کار، رابطه و میان‌سالی",
+   "p": "روان‌درمانگر، زوج‌درمانگر، درمانگر تحلیلی و روانشناس بالینی. فهرست کامل بیش از ۴۰ درمانگر در صفحه‌ی درمانگرهاست.",
+   "pick": [
+    "meysam-nikdanesh",
+    "nima-khazri",
+    "mohammadreza-mohseni",
+    "farimah-farhangi",
+    "fatemeh-shabani"
+   ]
+  },
+  "reviews": [
+   1,
+   2,
+   4
+  ],
+  "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از گوتنبرگ",
+  "faqs": [
+   {
+    "q": "از گوتنبرگ چه ساعتی می‌توانم جلسه بگیرم؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت گوتنبرگ هماهنگ می‌کنیم."
+   },
+   {
+    "q": "در گوتنبرگ همه همدیگر را می‌شناسند؛ از کجا مطمئن باشم حرفم جایی نمی‌رود؟",
+    "a": "درمانگرهای ما در تهران‌اند و در حلقه‌ی آشناهای تو نیستند. جلسه‌ها ضبط نمی‌شوند، روی Google Meet برگزار می‌شوند و یادداشت‌ها فقط دست درمانگر است."
+   },
+   {
+    "q": "پروژه‌ام تمام شده و هنوز کار تازه ندارم؛ جلسه در این فاصله کمک می‌کند؟",
+    "a": "می‌تواند کمک کند تا این دوره را بدون فروریختن اعتمادبه‌نفس بگذرانی: خواب، روزهای بی‌برنامه، حرف زدن با خانواده و تصمیم درباره‌ی قدم بعدی."
+   },
+   {
+    "q": "پسرم نوجوان است و فارسی را فقط می‌فهمد؛ درمانگر کودک و نوجوان دارید؟",
+    "a": "بله. درمانگرهای کودک و نوجوان ما با خود نوجوان و با پدر و مادر کار می‌کنند. اگر نوجوان راحت‌تر انگلیسی حرف می‌زند، موقع رزرو بگو."
+   },
+   {
+    "q": "اگر با درمانگرم جور نشدم چه؟",
+    "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر از جلسه ناراضی بودی و بازپرداخت خواستی، ظرف ۷۲ ساعت انجام می‌شود."
+   }
+  ],
+  "cta": {
+   "eb": "از گوتنبرگ",
+   "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، رایگان",
+   "p": "بگو در گوتنبرگ چه چیزی سنگین شده؛ درمانگری پیشنهاد می‌شود که با همین موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/cities/gothenburg/index.html",
+  "description": "Farsi-speaking therapist in Gothenburg: 45-minute online sessions in Farsi or English, no referral. For consultants between projects, long marriages and a big community where everyone knows everyone. First conversation free.",
+  "h1_sub": "Online sessions in Farsi, from Gothenburg",
+  "tagline": "Someone who speaks Farsi, outside your Gothenburg circle.",
+  "subtitle": "Video sessions of 45 minutes, no referral needed. The first 20-minute conversation is free and students get a discount.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>Gothenburg · Sweden</span>\n      <h2 class=\"reveal\">A Farsi-speaking therapist in Gothenburg, Sweden's most Iranian city</h2>\n      <p class=\"reveal\">From Gothenburg, Mölndal or Kungsbacka, NikMind offers 45-minute online sessions in Farsi or English with no referral, at a time that suits you. The first 20-minute conversation is free.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">Measured by municipality, Gothenburg, not Stockholm, has Sweden's largest Iran-born population: 13,332 people at the end of 2025 against 12,419 in Stockholm, according to SCB. It has been that way since at least 2000. Plenty of people who grew up here as children of those first arrivals are now raising children of their own.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">Being part of a large, settled community has its comforts. It can also mean that finding someone who understands Farsi but sits outside your circle is harder than it sounds.</p>\n    <p class=\"city-src\"><a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6646/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=00,01,0180,1480,1280,0380,12,14&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=0000086S&valueCodes%5BTid%5D=2025\" target=\"_blank\" rel=\"noopener noreferrer\">SCB, table TAB6646</a>، <a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6030/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=0180,1480,1280,01,14,12&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=000003WN&valueCodes%5BTid%5D=2000,2014\" target=\"_blank\" rel=\"noopener noreferrer\">SCB, 2000</a></p>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Europe/Stockholm\" data-tz-b=\"Asia/Tehran\" data-locale=\"en-GB\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">Now in Gothenburg</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">Now in Tehran</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">We'll book your session for whatever time suits you.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-pressure\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">Work in a Volvo town</span>\n      <h2 class=\"reveal\">When the assignment ends</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-briefcase\"></use></svg>3,000 roles, many of them consultants</h3>\n        <p>In May 2025 Volvo Cars, whose head office and R&D are mainly in Gothenburg, announced about 3,000 fewer positions: roughly 1,200 jobs in Sweden and about 1,000 roles held by consultants, most of them Sweden-based.</p>\n        <p>Consultants rarely get 'fired'. The project just ends, and with it the routine, the colleagues and the sense of being useful. If that has happened to you, it can feel like a private failure. It usually isn't.</p>\n        <p class=\"city-src\"><a href=\"https://www.volvocars.com/se/media/press-releases/B5C8124D9D4C3A55/\" target=\"_blank\" rel=\"noopener noreferrer\">Volvo Cars, May 2025</a>، <a href=\"https://mb.cision.com/Main/23617/4192532/3559029.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Volvo Cars</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-users\"></use></svg>Mixed couples, twenty years in</h3>\n        <p>Kids grown, two people left at the kitchen table, one Swedish and one Iranian, both tired. Couples sessions in English work well when only one of you speaks Farsi.</p>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>If you're not safe right now</h3>\n      <p>NikMind is not an emergency service. In immediate danger, call <bdi class=\"num\" dir=\"ltr\">112</bdi>. The psychiatric emergency unit at Östra Hospital is open 24/7 for adults; call <bdi class=\"num\" dir=\"ltr\">1177</bdi> if you're unsure where to go. Mind's suicide line (<bdi class=\"num\" dir=\"ltr\">90101</bdi>) answers day and night in Swedish or English.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.1177.se/Vastra-Gotaland/hitta-vard/kontaktkort/Psykiatrisk-akutmottagning-Ostra-Goteborg/\" target=\"_blank\" rel=\"noopener noreferrer\">1177 Västra Götaland</a>، <a href=\"https://help.unhcr.org/sweden/where-to-find-help-in-sweden/helpline-services/\" target=\"_blank\" rel=\"noopener noreferrer\">UNHCR Sweden</a></p>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>Sessions with NikMind</h3>\n        <p>Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council, so the region won't pay. One session usually costs less than an uncovered private one in Gothenburg.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"City page Gothenburg (EN) · options\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>Book the free 20-minute conversation</button></div>\n      </article>\n    </div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">More to read</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/making-friends-in-sweden/\"><span>Making Friends in Sweden: When the Invitation Never Comes</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/marriage-counseling-iranians-abroad/\"><span>Farsi Speaking Marriage Counselor: Online Couples Therapy for Iranians Abroad</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">More in Sweden and nearby</p></div><div class=\"city-others reveal\"><a href=\"/en/cities/stockholm/\">Stockholm</a><a href=\"/en/cities/malmo/\">Malmö</a><a href=\"/en/countries/sweden/\">Farsi-speaking therapists in Sweden</a><a href=\"/en/cities/oslo/\">Oslo</a><a href=\"/en/countries/norway/\">Farsi-speaking therapists in Norway</a><a href=\"/en/cities/copenhagen/\">Copenhagen</a><a href=\"/en/countries/denmark/\">Farsi-speaking therapists in Denmark</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "Five therapists for work, couples and midlife",
+   "p": "A psychotherapist, a couples therapist, an analytic therapist and a clinical psychologist. The full list of 40+ therapists is on the therapists page.",
+   "pick": [
+    "meysam-nikdanesh",
+    "nima-khazri",
+    "mohammadreza-mohseni",
+    "farimah-farhangi",
+    "fatemeh-shabani"
+   ]
+  },
+  "reviews": [
+   1,
+   2,
+   4
+  ],
+  "faq_h2": "Common questions from Gothenburg",
+  "faqs": [
+   {
+    "q": "What times can I book from Gothenburg?",
+    "a": "Whenever suits you. When you book, we set the session in Swedish time."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "Everyone knows everyone here. How private is this?",
+    "a": "Your therapist works in Tehran, well outside your circle. Sessions aren't recorded, they run on Google Meet, and notes stay with your therapist."
+   },
+   {
+    "q": "My consulting project ended and I haven't found the next one. Can sessions help?",
+    "a": "They can help you get through the gap without losing your footing: sleep, structure, what to tell family, and how to decide what comes next."
+   },
+   {
+    "q": "What if the therapist isn't the right fit?",
+    "a": "Changing therapist is free; just say so. If you'd like a refund for a session, it goes through within 72 hours."
+   }
+  ],
+  "cta": {
+   "eb": "From Gothenburg",
+   "h2": "A free 20-minute conversation",
+   "p": "Tell us what has become heavy in Gothenburg. We'll suggest a therapist who has worked with the same thing."
+  }
+ },
+ {
+  "path": "cities/malmo/index.html",
+  "description": "روانشناس ایرانی در مالمو: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، از مالمو، لوند یا محل کارت در کپنهاگ. برای رفت‌وآمد روزانه روی پل، خستگی سه‌زبانه، رابطه و دانشجوهای لوند. گفت‌وگوی اول رایگان.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از مالمو",
+  "tagline": "کار آن طرف پل، خانه این طرف؛ جلسه هر دو طرف.",
+  "subtitle": "جلسه‌ها تصویری و ۴۵ دقیقه‌ای‌اند و ارجاع لازم ندارند. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است و دانشجوها تخفیف دارند.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>مالمو · سوئد</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در مالمو، برای زندگی‌ای که روی پل می‌گذرد</h2>\n      <p class=\"reveal\">از مالمو، لوند یا هلسینگبوری می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ بدون ارجاع و صف، در هر ساعتی که برایت راحت است. حتی اگر روزهایت در کپنهاگ می‌گذرد. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">آخر ۲۰۲۵، طبق آمار SCB، ۴٬۵۰۴ نفر متولد ایران در مالمو و ۱٬۵۱۸ نفر در لوند زندگی می‌کردند. در کل استان اسکونه عدد به ۹٬۰۹۴ می‌رسد؛ سال ۲۰۰۰ این عدد ۵٬۱۰۰ بود.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">چیزی که مالمو را از بقیه‌ی شهرهای سوئد جدا می‌کند، پل است. گزارش ۲۰۲۶ منطقه‌ی اسکونه می‌گوید در ۲۰۲۴ حدود ۲۱ هزار نفر در سوئد زندگی می‌کردند و هر روز برای کار به شرق دانمارک می‌رفتند؛ ۱۰ درصد بیشتر از سال قبلش، و بیشترشان بین ۲۵ تا ۵۴ ساله.</p>\n    <p class=\"city-src\"><a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6646/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=00,01,0180,1480,1280,0380,12,14&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=0000086S&valueCodes%5BTid%5D=2025\" target=\"_blank\" rel=\"noopener noreferrer\">SCB، جدول TAB6646</a>، <a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6646/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=1281,1283,1401,0184,0123,0126,0127,0163&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=0000086S&valueCodes%5BTid%5D=2025\" target=\"_blank\" rel=\"noopener noreferrer\">SCB، لوند</a>، <a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6030/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=0180,1480,1280,01,14,12&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=000003WN&valueCodes%5BTid%5D=2000,2014\" target=\"_blank\" rel=\"noopener noreferrer\">SCB، سال ۲۰۰۰</a>، <a href=\"https://utveckling.skane.se/siteassets/publikationer/2026-rapport-oresundspendling.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Region Skåne، گزارش رفت‌وآمد اورسوند ۲۰۲۶</a></p>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Europe/Stockholm\" data-tz-b=\"Asia/Tehran\" data-locale=\"fa-IR\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">الان در مالمو</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">الان در تهران</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">وقت جلسه را هر ساعتی که برایت راحت باشد می‌گذاریم.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-bridge\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">یک روز، دو کشور</span>\n      <h2 class=\"reveal\">اگر کارت آن طرف آب است</h2>\n      <p class=\"reveal\">مالمو و کپنهاگ را یک پل به هم وصل می‌کند؛ ولی روزِ کسی که هر دو را زندگی می‌کند، خیلی بلندتر از طول این پل است.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>کارت شناسایی در ایستگاه Hyllie</h3>\n        <p>سوئد از ۲۰۱۵ در مرز داخلی با دانمارک کنترل گذاشته و آن را هر شش ماه تمدید کرده؛ آخرین تمدیدی که دولت اعلام کرد تا ۲۰ آبان ۱۴۰۵ بود. برای کسی که هر روز رد می‌شود، این یعنی صفِ پیش‌بینی‌ناپذیر و این حس کوچک ولی دائمی که «باید ثابت کنم اجازه دارم اینجا باشم».</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>سه زبان پیش از ناهار</h3>\n        <p>جلسه‌ی کاری به دانمارکی یا انگلیسی، مدرسه‌ی بچه به سوئدی، تلفن مادر به فارسی. خستگیِ زبانی واقعی است و اغلب به اسم «بی‌حوصلگی» یا «زودرنجی» دیده می‌شود.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">۰۳</span>کسی که در خانه می‌ماند</h3>\n        <p>وقتی یک نفر هر روز به کپنهاگ می‌رود و دیگری در مالمو کار یا شبکه‌ای ندارد، فاصله فقط جغرافیایی نیست. زوج‌درمانی به فارسی کمک می‌کند این عدم‌تعادل پیش از آن‌که به دلخوری تبدیل شود دیده شود.</p>\n      </article>\n    </div>\n    <p class=\"city-src\"><a href=\"https://regeringen.se/pressmeddelanden/2026/05/fortsatt-behov-av-granskontroll-vid-inre-grans/\" target=\"_blank\" rel=\"noopener noreferrer\">دولت سوئد، ۱۴۰۵</a>، <a href=\"https://data.riksdagen.se/fil/5B10BE29-050F-4BB1-A4A2-FFCE68B54C71\" target=\"_blank\" rel=\"noopener noreferrer\">Riksdagen</a></p>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-graduation\"></use></svg></span>دانشجوی لوند</h3>\n        <p>شهر کوچک دانشگاهی، دوستانی که هر ترم عوض می‌شوند و پولی که از ایران دیر می‌رسد. دانشجوها در نیک‌مایند تخفیف دارند.</p>\n        <div class=\"acts\"><a href=\"/blog/moving-abroad-alone/\">بخوان: مهاجرت به تنهایی</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"درمان فردی\" data-source=\"صفحه شهر مالمو · دانشجو\">رزرو در این موضوع</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-powder\"><svg class=\"ic\"><use href=\"#i-heart\"></use></svg></span>دلتنگی</h3>\n        <p>شهری که از ایران خیلی دور نیست اگر با هواپیما حساب کنی، و خیلی دور است وقتی عید را تنها می‌گذرانی.</p>\n        <div class=\"acts\"><a href=\"/blog/homesickness-family-after-immigration/\">بخوان: دلتنگی خانواده بعد از مهاجرت</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"درمان فردی\" data-source=\"صفحه شهر مالمو · دلتنگی\">رزرو در این موضوع</button></div>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">کمک در مالمو</span>\n      <h2 class=\"reveal\">اورژانس روانپزشکی مالمو شبانه‌روزی است</h2>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>اگر همین حالا حالت خوب نیست</h3>\n      <p>نیک‌مایند خدمات اورژانسی ندارد. در خطر فوری <bdi class=\"num\" dir=\"ltr\">112</bdi> را بگیر. اورژانس روانپزشکی بزرگسالان مالمو شبانه‌روز باز است؛ برای زیر ۱۸ سال، اورژانس BUP مالمو که به همه‌ی اسکونه خدمت می‌دهد. Mind Självmordslinjen با <bdi class=\"num\" dir=\"ltr\">90101</bdi> و چت mind.se هم همیشه جواب می‌دهد.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.1177.se/Skane/hitta-vard/kontaktkort/Akutmottagning-vuxenpsykiatri-Malmo/\" target=\"_blank\" rel=\"noopener noreferrer\">1177 Skåne، اورژانس روانپزشکی بزرگسالان</a>، <a href=\"https://www.1177.se/Skane/hitta-vard/kontaktkort/Akutmottagning-Barn-och-ungdomspsykiatri-Malmo/\" target=\"_blank\" rel=\"noopener noreferrer\">1177 Skåne، اورژانس BUP</a>، <a href=\"https://mind.se/en/are-you-experiencing-suicidal-thoughts/\" target=\"_blank\" rel=\"noopener noreferrer\">Mind</a></p>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه‌ی فارسی با نیک‌مایند</h3>\n        <p>مهم نیست امروز در مالمو هستی یا پشت میزت در کپنهاگ؛ جلسه آنلاین است و از هر دو طرف پل وصل می‌شوی. درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند. بیمه‌ی سوئد یا دانمارک هزینه را نمی‌دهد، ولی جلسه معمولاً از جلسه‌ی خصوصی بی‌پوشش ارزان‌تر است.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه شهر مالمو · راه‌ها\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">برای خواندن</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/long-distance-relationship-immigration/\"><span>رابطه از راه دور بعد از مهاجرت: چطور نگهش داری و کی نگران شوی</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/making-friends-in-sweden/\"><span>دوست پیدا کردن در سوئد: وقتی دعوتی که منتظرش هستی نمی‌رسد</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">شهرهای دیگر سوئد و آن طرف پل</p></div><div class=\"city-others reveal\"><a href=\"/cities/stockholm/\">استکهلم</a><a href=\"/cities/gothenburg/\">گوتنبرگ</a><a href=\"/countries/sweden/\">روانشناس ایرانی در سوئد</a><a href=\"/cities/copenhagen/\">کپنهاگ</a><a href=\"/countries/denmark/\">روانشناس ایرانی در دانمارک</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "پنج درمانگر برای خستگی، رابطه و تنهایی",
+   "p": "روان‌درمانگر و زوج‌درمانگر، درمانگر فردی و روانشناس بالینی. فهرست کامل بیش از ۴۰ درمانگر در صفحه‌ی درمانگرهاست.",
+   "pick": [
+    "meysam-nikdanesh",
+    "aliakbar-askari",
+    "nazanin-mirzakhani",
+    "ali-nazemzadeh",
+    "zahra-asl-soleimani"
+   ]
+  },
+  "reviews": [
+   0,
+   1,
+   2
+  ],
+  "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از مالمو",
+  "faqs": [
+   {
+    "q": "از مالمو چه ساعتی می‌توانم جلسه بگیرم؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت مالمو هماهنگ می‌کنیم؛ مالمو و کپنهاگ هم‌ساعت‌اند."
+   },
+   {
+    "q": "در مالمو زندگی می‌کنم و در کپنهاگ کار؛ می‌توانم از محل کار وصل شوم؟",
+    "a": "بله، از هر جایی که اینترنت و کمی حریم خصوصی داشته باشی. خیلی‌ها یک اتاق جلسه‌ی خالی یا ساعت ناهار را انتخاب می‌کنند."
+   },
+   {
+    "q": "همسرم دانمارکی است؛ زوج‌درمانی به انگلیسی دارید؟",
+    "a": "بله. دکتر نیک‌دانش، دکتر رضازاده و دکتر غضنفری جلسه به انگلیسی دارند. موقع رزرو بگو تا هماهنگ شود."
+   },
+   {
+    "q": "دانشجوی لوند هستم؛ تخفیف دانشجویی شامل من می‌شود؟",
+    "a": "بله، دانشجوهای لوند و دانشگاه مالمو هم. عکس کارت دانشجویی‌ات را در واتس‌اپ بفرست تا تخفیف اعمال شود."
+   },
+   {
+    "q": "اگر با درمانگرم جور نشدم چه؟",
+    "a": "کافی است بگویی؛ درمانگر دیگری بدون هزینه معرفی می‌شود. اگر جلسه‌ای به دردت نخورد و پولت را خواستی، ظرف ۷۲ ساعت برمی‌گردد."
+   }
+  ],
+  "cta": {
+   "eb": "از مالمو",
+   "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، رایگان",
+   "p": "بگو در مالمو، یا روی پل، چه چیزی سنگین شده؛ درمانگری پیشنهاد می‌شود که با همین موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/cities/malmo/index.html",
+  "description": "Farsi-speaking therapist in Malmö: 45-minute online sessions in Farsi or English, from Malmö, Lund or your office in Copenhagen. For bridge commuters, mixed couples and Lund students. First conversation free.",
+  "h1_sub": "Online sessions in Farsi, from Malmö",
+  "tagline": "Work on one side, home on the other. Sessions on both.",
+  "subtitle": "Video sessions of 45 minutes, no referral needed. The first 20-minute conversation is free and students get a discount.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>Malmö · Sweden</span>\n      <h2 class=\"reveal\">A Farsi-speaking therapist in Malmö, on either side of the bridge</h2>\n      <p class=\"reveal\">From Malmö, Lund or your desk in Copenhagen, NikMind offers 45-minute online sessions in Farsi or English with no referral, at a time that suits you. The first 20-minute conversation is free.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">01</span>21,000 daily crossings</h3>\n        <p>Region Skåne's 2026 commuting report counts about 21,000 people who lived in Sweden and worked in eastern Denmark in 2024, up 10% on the year before. Most are between 25 and 54. Swedish border checks on arrivals from Denmark, in place since 2015, have been renewed in six-month steps ever since.</p>\n        <p class=\"city-src\"><a href=\"https://utveckling.skane.se/siteassets/publikationer/2026-rapport-oresundspendling.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Region Skåne, 2026</a>، <a href=\"https://regeringen.se/pressmeddelanden/2026/05/fortsatt-behov-av-granskontroll-vid-inre-grans/\" target=\"_blank\" rel=\"noopener noreferrer\">Government of Sweden, 2026</a>، <a href=\"https://data.riksdagen.se/fil/5B10BE29-050F-4BB1-A4A2-FFCE68B54C71\" target=\"_blank\" rel=\"noopener noreferrer\">Riksdagen</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">02</span>A smaller community</h3>\n        <p>SCB counted 4,504 Iran-born residents in Malmö and 1,518 in Lund at the end of 2025. Small enough that a Farsi-speaking therapist nearby may well know your family.</p>\n        <p class=\"city-src\"><a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6646/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=00,01,0180,1480,1280,0380,12,14&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=0000086S&valueCodes%5BTid%5D=2025\" target=\"_blank\" rel=\"noopener noreferrer\">SCB</a>، <a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6646/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=1281,1283,1401,0184,0123,0126,0127,0163&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=0000086S&valueCodes%5BTid%5D=2025\" target=\"_blank\" rel=\"noopener noreferrer\">SCB, Lund</a></p>\n      </article>\n    </div>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Europe/Stockholm\" data-tz-b=\"Asia/Tehran\" data-locale=\"en-GB\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">Now in Malmö</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">Now in Tehran</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">We'll book your session for whatever time suits you.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">Help in Malmö</span>\n      <h2 class=\"reveal\">What tends to come up here</h2>\n    </div>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-users\"></use></svg></span>Swedish, Danish, Iranian</h3>\n        <p>Mixed couples across two Nordic languages and Farsi at home. Sessions in English give everyone the same footing.</p>\n        <div class=\"acts\"><a href=\"/en/blog/marriage-counseling-iranians-abroad/\">Read: Online Couples Therapy for Iranians Abroad</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Couples Therapy\" data-source=\"City page Malmo (EN) · couples\">Book for this</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-sand\"><svg class=\"ic\"><use href=\"#i-briefcase\"></use></svg></span>The commute that eats the day</h3>\n        <p>Two systems, two languages, one train. Fatigue that looks like irritability is often just that: fatigue.</p>\n        <div class=\"acts\"><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Individual Therapy\" data-source=\"City page Malmo (EN) · work\">Book for this</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>If you're not safe right now</h3>\n      <p>NikMind is not an emergency service. In immediate danger, call <bdi class=\"num\" dir=\"ltr\">112</bdi>. Malmö's adult psychiatric emergency unit is open 24/7, and the child and adolescent unit serves all of Skåne. Mind's suicide line answers on <bdi class=\"num\" dir=\"ltr\">90101</bdi>, day and night, in Swedish or English.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.1177.se/Skane/hitta-vard/kontaktkort/Akutmottagning-vuxenpsykiatri-Malmo/\" target=\"_blank\" rel=\"noopener noreferrer\">1177 Skåne</a>، <a href=\"https://help.unhcr.org/sweden/where-to-find-help-in-sweden/helpline-services/\" target=\"_blank\" rel=\"noopener noreferrer\">UNHCR Sweden</a></p>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>Sessions with NikMind</h3>\n        <p>Online, so it doesn't matter which side of the bridge you're on that day. Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council; Swedish and Danish insurers won't pay, but a session usually costs less than an uncovered private one.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"City page Malmo (EN) · options\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>Book the free 20-minute conversation</button></div>\n      </article>\n    </div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">More to read</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/long-distance-relationship-immigration/\"><span>Long Distance Relationship After Moving Abroad: What Helps and What to Watch For</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/making-friends-in-sweden/\"><span>Making Friends in Sweden: When the Invitation Never Comes</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">More in Sweden and across the bridge</p></div><div class=\"city-others reveal\"><a href=\"/en/cities/stockholm/\">Stockholm</a><a href=\"/en/cities/gothenburg/\">Gothenburg</a><a href=\"/en/countries/sweden/\">Farsi-speaking therapists in Sweden</a><a href=\"/en/cities/copenhagen/\">Copenhagen</a><a href=\"/en/countries/denmark/\">Farsi-speaking therapists in Denmark</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "Five therapists for fatigue, couples and loneliness",
+   "p": "A psychotherapist and couples therapist, individual therapists and a clinical psychologist. The full list of 40+ therapists is on the therapists page.",
+   "pick": [
+    "meysam-nikdanesh",
+    "aliakbar-askari",
+    "nazanin-mirzakhani",
+    "ali-nazemzadeh",
+    "zahra-asl-soleimani"
+   ]
+  },
+  "reviews": [
+   0,
+   1,
+   2
+  ],
+  "faq_h2": "Common questions from Malmö",
+  "faqs": [
+   {
+    "q": "What times can I book from Malmö?",
+    "a": "Whenever suits you. When you book, we set the session in Malmö time, which is the same as Copenhagen."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "I live in Malmö but work in Copenhagen. Can I join from the office?",
+    "a": "Yes, from anywhere with internet and a bit of privacy. Many people book an empty meeting room or their lunch break."
+   },
+   {
+    "q": "I'm a student in Lund. Is there a discount?",
+    "a": "Yes, Lund and Malmö University students included. Send a photo of your student card on WhatsApp and we'll apply it."
+   },
+   {
+    "q": "What if the therapist isn't the right fit?",
+    "a": "We'll move you to another therapist at no cost. And if a session didn't work for you, the refund is processed within 72 hours."
+   }
+  ],
+  "cta": {
+   "eb": "From Malmö",
+   "h2": "A free 20-minute conversation",
+   "p": "Tell us what has become heavy, in Malmö or on the bridge. We'll suggest a therapist who has worked with the same thing."
+  }
+ },
+ {
+  "path": "countries/sweden/index.html",
+  "description": "روانشناس ایرانی در سوئد: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی یا انگلیسی از هر شهر. شهروندی هشت‌ساله، شرط‌های تازه‌ی خانواده و اجازه‌ی کار، vårdcentral و خط 90101، و صفحه‌های استکهلم، گوتنبرگ و مالمو.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از هر جای سوئد",
+  "tagline": "انتظار طولانی‌تر شد؛ لازم نیست تنها منتظر بمانی.",
+  "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ارجاع لازم ندارد. وقت جلسه را با ساعت شهر خودت هماهنگ می‌کنیم و گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
+  "sections_html": "<!-- ===================== COUNTRY: SWEDEN ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-globe\"></use></svg>سوئد</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در سوئد، برای ۸۷ هزار نفر و چند قانون تازه</h2>\n      <p class=\"reveal\">از استکهلم، گوتنبرگ، مالمو، اوپسالا یا هر شهر کوچک‌تری در سوئد می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ بدون ارجاع vårdcentral، به فارسی یا انگلیسی، در هر ساعتی که برایت راحت است.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">طبق آمار SCB، آخر ۲۰۲۵ در سوئد <b>۸۷٬۲۹۲</b> نفر متولد ایران زندگی می‌کردند. بیشترشان در سه استان‌اند: استکهلم ۳۲٬۸۵۲، وسترا گوتالاند ۲۱٬۲۸۹ و اسکونه ۹٬۰۹۴؛ اوپسالا هم ۴٬۰۵۱ نفر دارد.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">برای سه شهر صفحه‌ی جدا داریم: <a href=\"/cities/stockholm/\">استکهلم</a> (پدر و مادرهایی که پیر می‌شوند و اجازه‌های کاری که تمدید می‌شوند)، <a href=\"/cities/gothenburg/\">گوتنبرگ</a> (بزرگ‌ترین جمع ایرانی یک کمون سوئد) و <a href=\"/cities/malmo/\">مالمو</a> (زندگی دو طرف پل). برای بقیه‌ی سوئد، همین صفحه.</p>\n    <p class=\"city-src\"><a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6646/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=00,01,0180,1480,1280,0380,12,14&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=0000086S&valueCodes%5BTid%5D=2025\" target=\"_blank\" rel=\"noopener noreferrer\">SCB، جدول TAB6646، پایان ۲۰۲۵</a></p>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-rules\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">۱۴۰۵ در سوئد</span>\n      <h2 class=\"reveal\">سالی که قواعد ماندن سخت‌تر شد</h2>\n      <p class=\"reveal\">سه تغییر امسال روی زندگی خیلی از ایرانی‌های سوئد اثر گذاشته. هیچ‌کدام موضوع روان‌درمانی نیست، ولی هر سه را بارها در جلسه‌ها می‌شنویم؛ چون هر سه انتظار را طولانی‌تر کرده‌اند.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>شهروندی: از پنج سال به هشت سال</h3>\n        <p>از ۱۶ خرداد ۱۴۰۵ حداقل اقامت برای درخواست شهروندی سوئد از پنج سال به هشت سال رسیده و شرط درآمد کافی هم اضافه شده است. این قاعده بدون دوره‌ی گذار اجرا شد؛ یعنی پرونده‌هایی هم که پیش از آن داده شده بودند و هنوز جواب نگرفته بودند، با قاعده‌ی تازه بررسی می‌شوند. شرط دانستن زبان سوئدی و شناخت جامعه هم اضافه شده و آزمون زبانش حداکثر تا مهر ۱۴۰۶ راه می‌افتد.</p>\n        <p>برای کسی که سال‌ها روزشماری کرده، این یعنی برگشتن به خانه‌ی اول. ناامیدی‌ای که از این‌جا می‌آید واقعی است و ارزش حرف زدن دارد.</p>\n        <p class=\"city-src\"><a href=\"https://www.migrationsverket.se/nyheter/2026-05-06-nya-regler-for-svenskt-medborgarskap-fran-6-juni-2026.html\" target=\"_blank\" rel=\"noopener noreferrer\">Migrationsverket، اردیبهشت ۱۴۰۵</a>، <a href=\"https://www.riksdagen.se/en/news/articles/2026/apr/29/more-stringent-requirements-for-swedish_cmsda89d1d5-5403-402f-9a7c-61b4ed37538den/\" target=\"_blank\" rel=\"noopener noreferrer\">Riksdagen</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>آوردن خانواده، با شرط‌های بیشتر</h3>\n        <p>از ۹ مهر ۱۴۰۵ شرط تأمین مالی برای آوردن همسر و خانواده سخت‌تر شده و برای تمدید هم حساب می‌شود؛ کسی که خودش اقامت موقت دارد، اصولاً باید دست‌کم دو سال در سوئد اقامت داشته باشد.</p>\n        <p class=\"city-src\"><a href=\"https://www.riksdagen.se/en/news/articles/2026/aug/13/stricter-conditions-for-family-member-immigration_cms6d2d6ad2-0408-4d5f-92f4-222ee3afee3fen/\" target=\"_blank\" rel=\"noopener noreferrer\">Riksdagen، مرداد ۱۴۰۵</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">۰۳</span>اجازه‌ی کار، با حقوق بالاتر</h3>\n        <p>حداقل حقوق برای اجازه‌ی کار از ۱۱ خرداد ۱۴۰۵ به ۹۰ درصد میانه‌ی حقوق سوئد رسید و از ۱۱ آذر برای تمدیدها هم اجرا می‌شود.</p>\n        <p class=\"city-src\"><a href=\"https://www.migrationsverket.se/Privatpersoner/Arbeta-i-Sverige/Anstalld/Krav-for-arbetstillstand/Forsorjningskrav-for-arbetstillstand.html\" target=\"_blank\" rel=\"noopener noreferrer\">Migrationsverket</a></p>\n      </article>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-stethoscope\"></use></svg>vårdcentral و 1177</h3>\n        <p>در سوئد معمولاً اول به vårdcentral می‌روی یا با <bdi class=\"num\" dir=\"ltr\">1177</bdi> تماس می‌گیری. طبق قانون vårdgaranti باید ظرف سه روز در مراقبت اولیه ارزیابی شوی و نوبت اول متخصص حداکثر ۹۰ روز طول بکشد؛ در عمل گاهی بیشتر طول می‌کشد؛ مثلاً در Östergötland در مارس ۲۰۲۵، ۳۸ درصدِ کسانی که در صف بودند بیش از ۹۰ روز برای اولین تماس با متخصص صبر کرده بودند. جلسه معمولاً به سوئدی است و گاهی با مترجم.</p>\n        <p class=\"city-src\"><a href=\"https://socialstyrelsen.se/statistik-och-data/statistik/alla-statistikamnen/lagesbild-och-statistik-tillganglighet-vantetider-och-vardgaranti-i-halso-och-sjukvard/\" target=\"_blank\" rel=\"noopener noreferrer\">Socialstyrelsen</a>، <a href=\"https://via.tt.se/files/2006808/3906464/173211/sv\" target=\"_blank\" rel=\"noopener noreferrer\">Vårdföretagarna، ۲۰۲۵</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه با نیک‌مایند از سوئد</h3>\n        <p>درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند، پس region هزینه را نمی‌دهد. در عوض صف و مترجم در کار نیست و روانپزشک‌های ما در صورت نیاز برای پزشک خودت گزارش کتبی انگلیسی می‌نویسند.</p>\n        <p>از سوئد چند راه برای پرداخت داریم؛ <a href=\"/#faq\">روش‌های پرداخت را اینجا ببین</a>.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه کشور سوئد · قواعد\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>اگر در خطری</h3>\n      <p>در همه‌ی سوئد <bdi class=\"num\" dir=\"ltr\">112</bdi> شماره‌ی اورژانس است. Mind Självmordslinjen با <bdi class=\"num\" dir=\"ltr\">90101</bdi> و چت mind.se، و Hjälplinjen با <bdi class=\"num\" dir=\"ltr\">90390</bdi>، هر دو شبانه‌روزی‌اند. برای این‌که بدانی کجا بروی، <bdi class=\"num\" dir=\"ltr\">1177</bdi> را بگیر.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://mind.se/en/are-you-experiencing-suicidal-thoughts/\" target=\"_blank\" rel=\"noopener noreferrer\">Mind</a>، <a href=\"https://ki.se/nasp/information-och-stod/hjalplinjer-och-stod\" target=\"_blank\" rel=\"noopener noreferrer\">Karolinska Institutet</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">درباره‌ی زندگی در سوئد</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/dark-winter-sweden/\"><span>زمستان تاریک سوئد و حال روحی: وقتی ساعت سه بعدازظهر شب می‌شود</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/making-friends-in-sweden/\"><span>دوست پیدا کردن در سوئد: وقتی دعوتی که منتظرش هستی نمی‌رسد</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/regret-after-immigration/\"><span>پشیمانی از مهاجرت: حس طبیعی یا زنگ خطر؟</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">شهرها و کشورهای نزدیک</p></div><div class=\"city-others reveal\"><a href=\"/cities/stockholm/\">استکهلم</a><a href=\"/cities/gothenburg/\">گوتنبرگ</a><a href=\"/cities/malmo/\">مالمو</a><a href=\"/countries/norway/\">نروژ</a><a href=\"/countries/denmark/\">دانمارک</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "چند درمانگر از تیم ما",
+   "p": "روان‌درمانگر، روانپزشک و روانکاو، و درمانگر کودک و نوجوان. دکتر نیک‌دانش، دکتر رضازاده و دکتر غضنفری جلسه به انگلیسی هم دارند.",
+   "pick": [
+    "meysam-nikdanesh",
+    "mohammad-ghazanfari",
+    "zahra-rezazadeh",
+    "sareh-askari",
+    "azin-fathi"
+   ]
+  },
+  "reviews": [
+   1,
+   3,
+   4
+  ],
+  "faq_h2": "پرسش‌های ایرانی‌های سوئد",
+  "faqs": [
+   {
+    "q": "region یا بیمه هزینه‌ی جلسه را می‌دهد؟",
+    "a": "معمولاً نه، چون درمانگرهای نیک‌مایند پروانه‌ی ایران را دارند. اگر کارفرما یا بیمه مدرکی بخواهد، نامه و گواهی جلسه می‌نویسیم؛ پذیرفتنش با خود آن‌هاست."
+   },
+   {
+    "q": "از سوئد چه ساعتی جلسه برگزار می‌شود؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت سوئد هماهنگ می‌کنیم."
+   },
+   {
+    "q": "هزینه را چطور از سوئد پرداخت کنم؟",
+    "a": "چند راه داریم: پرداخت یورویی یا دلاری، با ارز دیجیتال یا واریز ریالی از حساب ایران. هنگام رزرو، پشتیبانی راهی را که برایت ساده‌تر است هماهنگ می‌کند."
+   },
+   {
+    "q": "پرونده‌ی شهروندی‌ام با قانون تازه عقب افتاد و خیلی به‌هم ریخته‌ام؛ جلسه کمکی می‌کند؟",
+    "a": "درباره‌ی خود پرونده نظر حقوقی نمی‌دهیم. ولی ناامیدی، خشم و حس معلق بودن بعد از چنین خبری موضوع جلسه است، و می‌شود کمک کرد که زندگی تا رسیدن جواب متوقف نماند."
+   },
+   {
+    "q": "روانپزشک شما می‌تواند برایم دارو بنویسد؟",
+    "a": "نسخه‌ای که داروخانه‌ی سوئد قبول کند باید از پزشک دارای مجوز در سوئد یا اتحادیه‌ی اروپا باشد. روانپزشک ما ارزیابی می‌کند و برای پزشک خودت گزارش کتبی انگلیسی می‌نویسد."
+   }
+  ],
+  "cta": {
+   "eb": "از سوئد",
+   "h2": "از گفت‌وگوی رایگان شروع کن",
+   "p": "در ۲۰ دقیقه بگو چه چیزی سنگین است و کجای سوئدی؛ درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/countries/sweden/index.html",
+  "description": "Farsi-speaking therapists for Iranians across Sweden: 45-minute online sessions in Farsi or English from any city. Eight-year citizenship, new family and work permit rules, Mind 90101, and pages for Stockholm, Gothenburg and Malmö.",
+  "h1_sub": "Online sessions in Farsi, from anywhere in Sweden",
+  "tagline": "The waits got longer. You don't have to wait alone.",
+  "subtitle": "Video sessions of 45 minutes, no referral needed. We match the time to your city, and the first 20-minute conversation is free.",
+  "sections_html": "<!-- ===================== COUNTRY: SWEDEN ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-globe\"></use></svg>Sweden</span>\n      <h2 class=\"reveal\">Farsi-speaking therapists across Sweden</h2>\n      <p class=\"reveal\">From Stockholm, Gothenburg, Malmö, Uppsala or a small town up north, NikMind offers 45-minute online sessions in Farsi or English with no referral, at a time that suits you.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">SCB counted 87,292 people born in Iran living in Sweden at the end of 2025, most of them in the Stockholm, Västra Götaland and Skåne regions. We have separate pages for <a href=\"/en/cities/stockholm/\">Stockholm</a>, <a href=\"/en/cities/gothenburg/\">Gothenburg</a> and <a href=\"/en/cities/malmo/\">Malmö</a>; for everywhere else, this page is for you.</p>\n    <p class=\"city-src\"><a href=\"https://api.scb.se/ov0104/v2beta/api/v2/tables/TAB6646/data?lang=sv&outputFormat=csv&valueCodes%5BRegion%5D=00,01,0180,1480,1280,0380,12,14&valueCodes%5BFodelseregion%5D=IR&valueCodes%5BKon%5D=*&valueCodes%5BContentsCode%5D=0000086S&valueCodes%5BTid%5D=2025\" target=\"_blank\" rel=\"noopener noreferrer\">SCB, table TAB6646</a></p>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-rules\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">Sweden in 2026</span>\n      <h2 class=\"reveal\">A year of longer waits</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">01</span>Citizenship after eight years</h3>\n        <p>Since 6 June 2026 the main residence requirement for Swedish citizenship is eight years instead of five, with a new self-support requirement, and pending applications were moved onto the new rules. Knowledge of Swedish and Swedish society is now required too, with a language test due by October 2027 at the latest. If you'd been counting down, that can feel like being sent back to square one.</p>\n        <p class=\"city-src\"><a href=\"https://www.migrationsverket.se/nyheter/2026-05-06-nya-regler-for-svenskt-medborgarskap-fran-6-juni-2026.html\" target=\"_blank\" rel=\"noopener noreferrer\">Migrationsverket</a>، <a href=\"https://www.riksdagen.se/en/news/articles/2026/apr/29/more-stringent-requirements-for-swedish_cmsda89d1d5-5403-402f-9a7c-61b4ed37538den/\" target=\"_blank\" rel=\"noopener noreferrer\">Riksdagen</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">02</span>Family and work permits</h3>\n        <p>Stricter maintenance requirements for bringing family apply from 1 October 2026, and work permits now need a salary of at least 90% of the Swedish median, for renewals too since 2 December 2026.</p>\n        <p class=\"city-src\"><a href=\"https://www.riksdagen.se/en/news/articles/2026/aug/13/stricter-conditions-for-family-member-immigration_cms6d2d6ad2-0408-4d5f-92f4-222ee3afee3fen/\" target=\"_blank\" rel=\"noopener noreferrer\">Riksdagen</a>، <a href=\"https://www.migrationsverket.se/Privatpersoner/Arbeta-i-Sverige/Anstalld/Krav-for-arbetstillstand/Forsorjningskrav-for-arbetstillstand.html\" target=\"_blank\" rel=\"noopener noreferrer\">Migrationsverket</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>Therapy with NikMind from Sweden</h3>\n        <p>Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council, so your region won't pay. No queue, no interpreter, and English reports for your doctor from our psychiatrists if needed.</p>\n        <p>There are several ways to pay from Sweden; <a href=\"/en/#faq\">see the payment options here</a>.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"Country page Sweden (EN) · rules\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>Book the free 20-minute conversation</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>If you're in danger</h3>\n      <p>Across Sweden, <bdi class=\"num\" dir=\"ltr\">112</bdi> is the emergency number. Mind's suicide line (<bdi class=\"num\" dir=\"ltr\">90101</bdi>) and Hjälplinjen (<bdi class=\"num\" dir=\"ltr\">90390</bdi>) both answer around the clock; <bdi class=\"num\" dir=\"ltr\">1177</bdi> tells you where to go.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://help.unhcr.org/sweden/where-to-find-help-in-sweden/helpline-services/\" target=\"_blank\" rel=\"noopener noreferrer\">UNHCR Sweden</a>، <a href=\"https://ki.se/nasp/information-och-stod/hjalplinjer-och-stod\" target=\"_blank\" rel=\"noopener noreferrer\">Karolinska Institutet</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">About life in Sweden</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/dark-winter-sweden/\"><span>The Dark Winter Sweden Mood Slump: When Night Falls at 3 PM</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/making-friends-in-sweden/\"><span>Making Friends in Sweden: When the Invitation Never Comes</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">Cities and nearby countries</p></div><div class=\"city-others reveal\"><a href=\"/en/cities/stockholm/\">Stockholm</a><a href=\"/en/cities/gothenburg/\">Gothenburg</a><a href=\"/en/cities/malmo/\">Malmö</a><a href=\"/en/countries/norway/\">Norway</a><a href=\"/en/countries/denmark/\">Denmark</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "A few of our therapists",
+   "p": "Psychotherapists, a psychiatrist and psychoanalyst, and a child and adolescent therapist. Dr. Nikdanesh, Dr. Rezazadeh and Dr. Ghazanfari also hold sessions in English.",
+   "pick": [
+    "meysam-nikdanesh",
+    "mohammad-ghazanfari",
+    "zahra-rezazadeh",
+    "sareh-askari",
+    "azin-fathi"
+   ]
+  },
+  "reviews": [
+   1,
+   3,
+   4
+  ],
+  "faq_h2": "Questions from Iranians in Sweden",
+  "faqs": [
+   {
+    "q": "Will my region or insurer pay for sessions?",
+    "a": "Usually not, because NikMind's therapists are licensed in Iran. If your employer or insurer asks, we can write a letter and session certificates; whether they accept them is up to them."
+   },
+   {
+    "q": "What time are sessions from Sweden?",
+    "a": "Whenever suits you. When you book, we set the session in Swedish time."
+   },
+   {
+    "q": "How do I pay from Sweden?",
+    "a": "There are several ways: euros or dollars, cryptocurrency or a rial transfer from an Iranian account. When you book, our team will arrange whichever is easiest for you."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "Can your psychiatrist prescribe for me?",
+    "a": "A prescription a Swedish pharmacy will accept has to come from a doctor licensed in Sweden or the EU. Our psychiatrist can assess you and write an English report for your own doctor."
+   }
+  ],
+  "cta": {
+   "eb": "From Sweden",
+   "h2": "Start with a free conversation",
+   "p": "Tell us in 20 minutes what's weighing on you and where in Sweden you are. We'll suggest a therapist who has worked with the same thing."
+  }
+ },
+ {
+  "path": "cities/oslo/index.html",
+  "description": "روانشناس ایرانی در اسلو: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، بدون ارجاع fastlege و صف DPS. برای نسل دوم و فشار موفقیت، انتخاب‌های متفاوت از انتظار خانواده و رابطه. legevakt و گفت‌وگوی اول رایگان.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از اسلو",
+  "tagline": "موفق بودن کافی نیست، اگر خسته‌ای.",
+  "subtitle": "جلسه‌ها تصویری و ۴۵ دقیقه‌ای‌اند و ارجاع لازم ندارند. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است و دانشجوها تخفیف دارند.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>اسلو · نروژ</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در اسلو، برای بچه‌هایی که «باید موفق می‌شدند»</h2>\n      <p class=\"reveal\">از اسلو، بروم یا آسکر می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ بدون ارجاع fastlege و بدون صف DPS، در هر ساعتی که برایت راحت است. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">طبق آمار SSB، آغاز ۲۰۲۶ در اسلو ۵٬۳۰۹ مهاجر ایرانی و ۱٬۶۴۹ نروژی‌زاده با پدر و مادر ایرانی زندگی می‌کردند. در غرب شهر هم جمع کوچکی هست: ۱٬۱۹۹ مهاجر ایرانی در بروم و ۷۰۱ نفر در آسکر.</p>\n    <p class=\"city-src\"><a href=\"https://data.ssb.no/api/pxwebapi/v2/tables/09817/data?lang=en&outputFormat=csv&valueCodes%5BRegion%5D=0,0301&valueCodes%5BInnvandrKat%5D=B,C&valueCodes%5BLandbakgrunn%5D=456&valueCodes%5BContentsCode%5D=Personer1&valueCodes%5BTid%5D=2016,2026\" target=\"_blank\" rel=\"noopener noreferrer\">SSB، جدول 09817، آغاز ۲۰۲۶</a>، <a href=\"https://data.ssb.no/api/pxwebapi/v2/tables/09817/data?lang=en&outputFormat=csv&valueCodes%5BRegion%5D=4601,1103,3201,5001,3203&valueCodes%5BInnvandrKat%5D=B&valueCodes%5BLandbakgrunn%5D=456&valueCodes%5BContentsCode%5D=Personer1&valueCodes%5BTid%5D=2026\" target=\"_blank\" rel=\"noopener noreferrer\">SSB، بروم و آسکر</a></p>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Europe/Oslo\" data-tz-b=\"Asia/Tehran\" data-locale=\"fa-IR\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">الان در اسلو</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">الان در تهران</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">وقت جلسه را هر ساعتی که برایت راحت باشد می‌گذاریم.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-gen\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">نسل دوم</span>\n      <h2 class=\"reveal\">۶۲٫۷ درصد</h2>\n      <p class=\"reveal\">این عدد سهم نروژی‌زاده‌های ۲۵ تا ۳۹ ساله با پدر و مادر ایرانی است که تحصیلات دانشگاهی دارند؛ آمار SSB برای سه‌ماهه‌ی آخر ۲۰۲۳. برای هم‌سن‌هایشان بدون پیشینه‌ی مهاجرت، این عدد ۵۲٫۵ درصد است.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/nesten-8-av-10-av-norskfodte-med-innvandrerforeldre-er-sysselsatt/tabell-1.norskfodte-med-innvandrerforeldre-25-39-ar-etter-utdanningsniva-og-utvalgte-land.prosent.4.kvartal-2023\" target=\"_blank\" rel=\"noopener noreferrer\">SSB، جدول ۱، فصل چهارم ۲۰۲۳</a></p>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">۰۱</span>موفقیت به‌عنوان بدهی</h3>\n        <p>پشت این عدد خیلی وقت‌ها جمله‌ای است که کسی بلند نگفته ولی همه شنیده‌اند: «ما همه‌چیز را رها کردیم که تو اینجا کسی بشوی.» در اتاق درمان، این جمله گاهی شکل پزشکی را می‌گیرد که هیچ‌وقت نمی‌خواست پزشک شود، یا مهندسی که با هر ارتقای شغلی خسته‌تر می‌شود.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۲</span>وقتی راه دیگری می‌خواهی</h3>\n        <p>تصمیم به تغییر رشته، ترک یک شغل امن یا ازدواج با کسی بیرون از انتظار خانواده، برای فرزند مهاجر فقط یک تصمیم شخصی نیست؛ حس می‌کند دارد قراردادی نانوشته را می‌شکند. جلسه جایی است که می‌شود این قرارداد را دید، بی‌آن‌که مجبور باشی پدر و مادرت را مقصر کنی.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-sand\">۰۳</span>فروتنی نروژی، غرور ایرانی</h3>\n        <p>در خانه یاد گرفتی موفقیتت را نشان بدهی، و بیرون یاد گرفتی همان را کوچک جلوه بدهی. جابه‌جا شدن مدام بین این دو، آدم را درباره‌ی این‌که واقعاً چقدر ارزش دارد سردرگم می‌کند.</p>\n      </article>\n    </div>\n    <div class=\"city-cta reveal\">\n      <h3>اگر این‌ها آشناست</h3>\n      <p>درمانگری که هر دو فرهنگ را می‌فهمد، کمک می‌کند بفهمی کدام انتظار مال خودت است و کدام را فقط به ارث برده‌ای.</p>\n      <div class=\"row\">\n        <button class=\"btn btn-primary\" data-booking=\"\" data-source=\"صفحه شهر اسلو · نسل دوم\"><svg class=\"ic\"><use href=\"#i-calendar-heart\"></use></svg>رزرو جلسه</button>\n        <a class=\"btn btn-outline\" href=\"https://wa.me/989017235974?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%A7%D8%B3%D9%84%D9%88%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85%20%D9%88%20%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87%E2%80%8C%DB%8C%20%D8%AC%D9%84%D8%B3%D9%87%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%AF%D8%A7%D8%B1%D9%85.\" target=\"_blank\" rel=\"noopener noreferrer\"><svg class=\"ic\" style=\"color:#22a35a\"><use href=\"#i-message\"></use></svg>پیام در واتس‌اپ</a>\n      </div>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">کمک در اسلو</span>\n      <h2 class=\"reveal\">یک در رایگان، بدون ارجاع</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-check-circle\"></use></svg>Rask psykisk helsehjelp</h3>\n        <p>بسیاری از بخش‌های (bydel) اسلو، از گرورود و استوونر تا اولرن و نوردستراند، برنامه‌ی «کمک سریع روانی» دارند: رایگان، بدون ارجاع پزشک، برای اضطراب، افسردگی خفیف تا متوسط و بی‌خوابی، از ۱۶ سالگی (در بعضی بخش‌ها ۱۸). خودت در ساعت تلفن تماس می‌گیری. در Gamle Oslo برای زوج‌های بی‌فرزند حتی چند جلسه زوج‌درمانی هم دارند.</p>\n        <p class=\"city-src\"><a href=\"https://www.oslo.kommune.no/helse-og-omsorg/helsetjenester/psykisk-helsehjelp/rask-psykisk-helsehjelp/rask-psykisk-helsehjelp-bydel-gamle-oslo/\" target=\"_blank\" rel=\"noopener noreferrer\">شهر اسلو، Gamle Oslo</a>، <a href=\"https://www.oslo.kommune.no/helse-og-omsorg/helsetjenester/psykisk-helsehjelp/trenger-du-noen-a-snakke-med/\" target=\"_blank\" rel=\"noopener noreferrer\">شهر اسلو، فهرست کمک‌ها</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه‌ی فارسی با نیک‌مایند</h3>\n        <p>درمانگرهای نیک‌مایند در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند. Helfo هزینه را نمی‌دهد؛ ولی اگر چیزی که می‌خواهی بگویی به فارسی راحت‌تر گفته می‌شود، یا ماجرا بیشتر از چند جلسه‌ی کوتاه است، این راه کنار بقیه هست.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه شهر اسلو · راه‌ها\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>اگر همین حالا حالت خوب نیست</h3>\n      <p>نیک‌مایند خدمات اورژانسی ندارد. در خطر جانی <bdi class=\"num\" dir=\"ltr\">113</bdi> را بگیر. legevakt اسلو با <bdi class=\"num\" dir=\"ltr\">116 117</bdi> شبانه‌روزی است و بخش روانپزشکی و «Psykososial akuttjeneste» رایگان و بدون ارجاع دارد. Mental Helse با <bdi class=\"num\" dir=\"ltr\">116 123</bdi> و Kirkens SOS با <bdi class=\"num\" dir=\"ltr\">22 40 00 40</bdi> هم همیشه جواب می‌دهند.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.oslo.kommune.no/helse-og-omsorg/helsetjenester/psykisk-helsehjelp/trenger-du-noen-a-snakke-med/\" target=\"_blank\" rel=\"noopener noreferrer\">شهر اسلو</a>، <a href=\"https://www.helsenorge.no/en/psykisk-helse/help-if-you-are-struggling-with-mental-health/\" target=\"_blank\" rel=\"noopener noreferrer\">helsenorge</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">برای خواندن</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/family-counseling-iranians-abroad/\"><span>مشاوره خانواده برای ایرانیان خارج از کشور: وقتی نقش‌ها در خانه جابه‌جا می‌شوند</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/marriage-counseling-iranians-abroad/\"><span>مشاوره ازدواج برای ایرانیان خارج از کشور: زوج‌درمانی آنلاین به فارسی</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">کشور نروژ و شهرهای نزدیک</p></div><div class=\"city-others reveal\"><a href=\"/countries/norway/\">روانشناس ایرانی در نروژ</a><a href=\"/cities/stockholm/\">استکهلم</a><a href=\"/cities/gothenburg/\">گوتنبرگ</a><a href=\"/cities/malmo/\">مالمو</a><a href=\"/countries/sweden/\">روانشناس ایرانی در سوئد</a><a href=\"/cities/copenhagen/\">کپنهاگ</a><a href=\"/countries/denmark/\">روانشناس ایرانی در دانمارک</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "پنج درمانگر برای فشار، فرسودگی و رابطه با خانواده",
+   "p": "روان‌درمانگر، روانشناس سلامت و روانشناس بالینی. فهرست کامل بیش از ۴۰ درمانگر در صفحه‌ی درمانگرهاست.",
+   "pick": [
+    "meysam-nikdanesh",
+    "zahra-rezazadeh",
+    "sadaf-mafhoom",
+    "farimah-zare",
+    "saeedeh-izadi"
+   ]
+  },
+  "reviews": [
+   1,
+   3,
+   4
+  ],
+  "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از اسلو",
+  "faqs": [
+   {
+    "q": "از اسلو چه ساعتی می‌توانم جلسه بگیرم؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت اسلو هماهنگ می‌کنیم."
+   },
+   {
+    "q": "فارسی‌ام برای حرف زدن از احساسات کافی نیست؛ جلسه به انگلیسی دارید؟",
+    "a": "بله. دکتر نیک‌دانش، دکتر رضازاده و دکتر غضنفری جلسه به انگلیسی دارند. خیلی‌ها هم جلسه را با هر دو زبان پیش می‌برند؛ هر کلمه‌ای که زودتر آمد."
+   },
+   {
+    "q": "پدر و مادرم به روان‌درمانی اعتقاد ندارند؛ لازم است بدانند؟",
+    "a": "نه. جلسه مال خودت است و محرمانه می‌ماند. اگر روزی خواستی چند جلسه‌ی خانوادگی هم داشته باشید، این امکان هست."
+   },
+   {
+    "q": "Rask psykisk helsehjelp را امتحان کرده‌ام؛ فرق شما چیست؟",
+    "a": "آن برنامه کوتاه و برای مشکلات خفیف تا متوسط است و جای خودش را دارد. با ما می‌توانی جلسه‌ها را به فارسی و تا هر وقت لازم است ادامه دهی، با درمانگری که پیشینه‌ی خانوادگی‌ات را بی‌توضیح می‌فهمد."
+   },
+   {
+    "q": "اگر با درمانگرم جور نشدم چه؟",
+    "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر از جلسه ناراضی بودی و بازپرداخت خواستی، ظرف ۷۲ ساعت انجام می‌شود."
+   }
+  ],
+  "cta": {
+   "eb": "از اسلو",
+   "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، رایگان",
+   "p": "بگو در اسلو چه چیزی سنگین شده؛ درمانگری پیشنهاد می‌شود که با همین موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/cities/oslo/index.html",
+  "description": "Therapist for Iranian-Norwegians in Oslo: 45-minute online sessions in English or Farsi, no fastlege referral or DPS queue. For second-generation pressure, burnout and family expectations. legevakt 116 117 and first conversation free.",
+  "h1_sub": "Online sessions in Farsi or English, from Oslo",
+  "tagline": "Doing well isn't the same as feeling well.",
+  "subtitle": "Video sessions of 45 minutes, no referral needed. The first 20-minute conversation is free and students get a discount.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>Oslo · Norway</span>\n      <h2 class=\"reveal\">A therapist in Oslo who gets both your Norwegian and your Iranian side</h2>\n      <p class=\"reveal\">From Oslo, Bærum or Asker, NikMind offers 45-minute online sessions in English or Farsi with no fastlege referral and no DPS queue, at a time that suits you. The first 20-minute conversation is free.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">01</span>62.7% vs 52.5%</h3>\n        <p>Statistics Norway found that 62.7% of Norwegian-born 25–39-year-olds with Iranian parents had a university or college degree in late 2023, against 52.5% of people their age without an immigrant background.</p>\n        <p>Behind that number there is often a sentence nobody says out loud but everyone heard growing up: we gave up everything so you could become someone here. It can push you far. It can also leave you exhausted at 32, unsure which ambitions are yours.</p>\n        <p class=\"city-src\"><a href=\"https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/nesten-8-av-10-av-norskfodte-med-innvandrerforeldre-er-sysselsatt/tabell-1.norskfodte-med-innvandrerforeldre-25-39-ar-etter-utdanningsniva-og-utvalgte-land.prosent.4.kvartal-2023\" target=\"_blank\" rel=\"noopener noreferrer\">SSB, Q4 2023</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">02</span>Janteloven at work, pride at home</h3>\n        <p>Outside, you learned to play your achievements down. At home, you learned to show them. Switching between the two all day can blur how you actually see yourself.</p>\n      </article>\n    </div>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Europe/Oslo\" data-tz-b=\"Asia/Tehran\" data-locale=\"en-GB\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">Now in Oslo</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">Now in Tehran</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">We'll book your session for whatever time suits you.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">Help in Oslo</span>\n      <h2 class=\"reveal\">Free, no referral, and us</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-check-circle\"></use></svg>Rask psykisk helsehjelp</h3>\n        <p>Many Oslo districts, from Grorud and Stovner to Ullern, offer free, short-term help for mild to moderate anxiety, depression and sleep problems, with no GP referral; you call them yourself. Gamle Oslo even offers a few couples sessions for couples without children.</p>\n        <p class=\"city-src\"><a href=\"https://www.oslo.kommune.no/helse-og-omsorg/helsetjenester/psykisk-helsehjelp/rask-psykisk-helsehjelp/rask-psykisk-helsehjelp-bydel-gamle-oslo/\" target=\"_blank\" rel=\"noopener noreferrer\">Oslo kommune</a>، <a href=\"https://www.oslo.kommune.no/helse-og-omsorg/helsetjenester/psykisk-helsehjelp/trenger-du-noen-a-snakke-med/\" target=\"_blank\" rel=\"noopener noreferrer\">Oslo kommune</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>Sessions with NikMind</h3>\n        <p>Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council, so Helfo won't pay. What you get is someone who understands the family story without footnotes, for as long as you need.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"City page Oslo (EN) · options\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>Book the free 20-minute conversation</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>If you're not safe right now</h3>\n      <p>NikMind is not an emergency service. If it's life or death, call <bdi class=\"num\" dir=\"ltr\">113</bdi>. Oslo's legevakt (<bdi class=\"num\" dir=\"ltr\">116 117</bdi>) is open 24/7, including psychiatric help and a free crisis service with no referral. Mental Helse (<bdi class=\"num\" dir=\"ltr\">116 123</bdi>) and Kirkens SOS (<bdi class=\"num\" dir=\"ltr\">22 40 00 40</bdi>) answer around the clock.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.oslo.kommune.no/helse-og-omsorg/helsetjenester/psykisk-helsehjelp/trenger-du-noen-a-snakke-med/\" target=\"_blank\" rel=\"noopener noreferrer\">Oslo kommune</a>، <a href=\"https://www.helsenorge.no/en/psykisk-helse/help-if-you-are-struggling-with-mental-health/\" target=\"_blank\" rel=\"noopener noreferrer\">helsenorge</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">More to read</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/family-counseling-iranians-abroad/\"><span>Family Therapy in Farsi: Help for Iranian Families Adjusting to Life Abroad</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/marriage-counseling-iranians-abroad/\"><span>Farsi Speaking Marriage Counselor: Online Couples Therapy for Iranians Abroad</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">Norway and nearby</p></div><div class=\"city-others reveal\"><a href=\"/en/countries/norway/\">Farsi-speaking therapists in Norway</a><a href=\"/en/cities/stockholm/\">Stockholm</a><a href=\"/en/cities/gothenburg/\">Gothenburg</a><a href=\"/en/cities/malmo/\">Malmö</a><a href=\"/en/countries/sweden/\">Farsi-speaking therapists in Sweden</a><a href=\"/en/cities/copenhagen/\">Copenhagen</a><a href=\"/en/countries/denmark/\">Farsi-speaking therapists in Denmark</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "Five therapists for pressure, burnout and family",
+   "p": "Psychotherapists, a health psychologist and a clinical psychologist. The full list of 40+ therapists is on the therapists page.",
+   "pick": [
+    "meysam-nikdanesh",
+    "zahra-rezazadeh",
+    "sadaf-mafhoom",
+    "farimah-zare",
+    "saeedeh-izadi"
+   ]
+  },
+  "reviews": [
+   1,
+   3,
+   4
+  ],
+  "faq_h2": "Common questions from Oslo",
+  "faqs": [
+   {
+    "q": "What times can I book from Oslo?",
+    "a": "Whenever suits you. When you book, we set the session in Oslo time."
+   },
+   {
+    "q": "My Farsi isn't good enough to talk about feelings. Can we use English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book. Many people mix both languages, whichever word comes first."
+   },
+   {
+    "q": "Do my parents need to know?",
+    "a": "No. Sessions are yours and confidential. If you ever want a few family sessions too, that's possible."
+   },
+   {
+    "q": "I've tried Rask psykisk helsehjelp. How is this different?",
+    "a": "That programme is short and aimed at mild to moderate problems, and it's worth using. With us you can keep going as long as you need, with someone who knows the cultural background without you having to explain it."
+   },
+   {
+    "q": "What if the therapist isn't the right fit?",
+    "a": "Tell us and we'll switch you to someone else, free. A refund for a session you weren't happy with goes through within 72 hours."
+   }
+  ],
+  "cta": {
+   "eb": "From Oslo",
+   "h2": "A free 20-minute conversation",
+   "p": "Tell us what has become heavy. We'll suggest a therapist who has worked with the same thing."
+  }
+ },
+ {
+  "path": "countries/norway/index.html",
+  "description": "روانشناس ایرانی در نروژ: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی یا انگلیسی از هر شهر، بدون ارجاع fastlege. صف DPS، کمک سریع روانی رایگان، خط‌های 116 123 و 116 117، و صفحه‌ی اسلو. گفت‌وگوی اول رایگان.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از هر جای نروژ",
+  "tagline": "در شهری که روانشناس فارسی‌زبان ندارد، یک جلسه فاصله داری.",
+  "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ارجاع لازم ندارد. وقت جلسه را با ساعت شهر خودت هماهنگ می‌کنیم و گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
+  "sections_html": "<!-- ===================== COUNTRY: NORWAY ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-globe\"></use></svg>نروژ</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در نروژ، از برگن تا ترومسو</h2>\n      <p class=\"reveal\">از هر شهر نروژ می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ بدون ارجاع fastlege و بدون صف DPS، به فارسی یا انگلیسی، در هر ساعتی که برایت راحت است.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>۲۰٬۶۵۰ + ۵٬۸۴۷</h3>\n        <p>آمار SSB برای آغاز ۲۰۲۶: ۲۰٬۶۵۰ مهاجر ایرانی و ۵٬۸۴۷ نروژی‌زاده با پدر و مادر ایرانی. ده سال پیش این دو عدد ۱۶٬۴۶۲ و ۳٬۹۹۹ بود؛ نسل دوم سریع‌تر از نسل اول رشد کرده است.</p>\n        <p class=\"city-src\"><a href=\"https://data.ssb.no/api/pxwebapi/v2/tables/09817/data?lang=en&outputFormat=csv&valueCodes%5BRegion%5D=0,0301&valueCodes%5BInnvandrKat%5D=B,C&valueCodes%5BLandbakgrunn%5D=456&valueCodes%5BContentsCode%5D=Personer1&valueCodes%5BTid%5D=2016,2026\" target=\"_blank\" rel=\"noopener noreferrer\">SSB، جدول 09817</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>پراکنده در شهرها</h3>\n        <p>اسلو ۵٬۳۰۹ نفر دارد و بعد بروم ۱٬۱۹۹، تروندهایم ۹۳۵، برگن ۸۹۲، استاوانگر ۸۴۵ و آسکر ۷۰۱. <a href=\"/cities/oslo/\">صفحه‌ی اسلو</a> را ببین؛ برای بقیه‌ی شهرها، که جمع ایرانی‌شان کوچک‌تر و پراکنده‌تر است، همین صفحه.</p>\n        <p class=\"city-src\"><a href=\"https://data.ssb.no/api/pxwebapi/v2/tables/09817/data?lang=en&outputFormat=csv&valueCodes%5BRegion%5D=0,0301&valueCodes%5BInnvandrKat%5D=B,C&valueCodes%5BLandbakgrunn%5D=456&valueCodes%5BContentsCode%5D=Personer1&valueCodes%5BTid%5D=2016,2026\" target=\"_blank\" rel=\"noopener noreferrer\">SSB، اسلو</a>، <a href=\"https://data.ssb.no/api/pxwebapi/v2/tables/09817/data?lang=en&outputFormat=csv&valueCodes%5BRegion%5D=4601,1103,3201,5001,3203&valueCodes%5BInnvandrKat%5D=B&valueCodes%5BLandbakgrunn%5D=456&valueCodes%5BContentsCode%5D=Personer1&valueCodes%5BTid%5D=2026\" target=\"_blank\" rel=\"noopener noreferrer\">SSB، شهرهای دیگر</a></p>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-rules\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">سیستم سلامت نروژ</span>\n      <h2 class=\"reveal\">fastlege، DPS و یک میان‌بر رایگان</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>اول fastlege</h3>\n        <p>در نروژ پزشک عمومی (fastlege) نیازت را می‌سنجد و اگر لازم باشد به خدمات تخصصی، مثل DPS، ارجاع می‌دهد.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>صف DPS کوتاه‌تر شده، ولی هنوز صف است</h3>\n        <p>طبق داده‌های FHI، میانگین انتظار برای خدمات سلامت روان بزرگسالان در ۲۰۲۵، ۴۶ روز بود و یک سال قبلش ۵۵ روز. در هشت ماه اول ۲۰۲۶ هم حدود ۴۳ روز.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">۰۳</span>Rask psykisk helsehjelp</h3>\n        <p>خیلی از شهرداری‌ها، از جمله بخش‌های اسلو، برنامه‌ی «کمک سریع روانی» دارند: رایگان و بدون ارجاع، برای اضطراب و افسردگی خفیف تا متوسط. ارزش دارد اول از شهرداری خودت بپرسی.</p>\n      </article>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.helsenorge.no/en/psykisk-helse/help-if-you-are-struggling-with-mental-health/\" target=\"_blank\" rel=\"noopener noreferrer\">helsenorge</a>، <a href=\"https://www.fhi.no/nyheter/2026/ventetider-og-aktivitet-i-spesialisthelsetjenesten-i-2025/\" target=\"_blank\" rel=\"noopener noreferrer\">FHI، ۲۰۲۵</a>، <a href=\"https://www.fhi.no/nyheter/2026/aktivitet-og-ventetid-i-spesialisthelsetjenesten-ved-utgangen-av-august-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">FHI، شهریور ۱۴۰۵</a>، <a href=\"https://www.oslo.kommune.no/helse-og-omsorg/helsetjenester/psykisk-helsehjelp/rask-psykisk-helsehjelp/rask-psykisk-helsehjelp-bydel-gamle-oslo/\" target=\"_blank\" rel=\"noopener noreferrer\">شهر اسلو</a></p>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه با نیک‌مایند از نروژ</h3>\n        <p>درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند؛ Helfo هزینه را نمی‌دهد. ولی در شهری که شاید هیچ روانشناس فارسی‌زبانی نداشته باشد، می‌توانی همین هفته جلسه داشته باشی، و روانپزشک‌های ما در صورت نیاز برای fastlege گزارش کتبی انگلیسی می‌نویسند.</p>\n        <p>از نروژ چند راه برای پرداخت داریم؛ <a href=\"/#faq\">روش‌های پرداخت را اینجا ببین</a>.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه کشور نروژ · قواعد\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>اگر در خطری</h3>\n      <p>وقتی پای جان در میان است، <bdi class=\"num\" dir=\"ltr\">113</bdi> را بگیر. legevakt با <bdi class=\"num\" dir=\"ltr\">116 117</bdi> در همه‌ی نروژ شبانه‌روزی است. Mental Helse (<bdi class=\"num\" dir=\"ltr\">116 123</bdi>) و Kirkens SOS (<bdi class=\"num\" dir=\"ltr\">22 40 00 40</bdi>) هم همیشه جواب می‌دهند.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.helsenorge.no/en/psykisk-helse/help-if-you-are-struggling-with-mental-health/\" target=\"_blank\" rel=\"noopener noreferrer\">helsenorge</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">درباره‌ی زندگی در نروژ</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/loneliness-after-immigration/\"><span>تنهایی بعد از مهاجرت: چرا سراغت می‌آید و چه کمکی می‌کند</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/news-anxiety-iran-abroad/\"><span>اضطراب اخبار ایران از دور: باخبر بمان، غرق نشو</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/bilingual-children/\"><span>کودک دوزبانه در خانواده‌ی ایرانی مهاجر: زبان، هویت و نگرانی‌های پدر و مادر</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">شهرها و کشورهای نزدیک</p></div><div class=\"city-others reveal\"><a href=\"/cities/oslo/\">اسلو</a><a href=\"/countries/sweden/\">سوئد</a><a href=\"/countries/denmark/\">دانمارک</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "چند درمانگر از تیم ما",
+   "p": "روان‌درمانگر، درمانگر تحلیلی، روانپزشک و درمانگر کودک و نوجوان. دکتر نیک‌دانش، دکتر رضازاده و دکتر غضنفری جلسه به انگلیسی هم دارند.",
+   "pick": [
+    "meysam-nikdanesh",
+    "zahra-rezazadeh",
+    "elham-shariati",
+    "fariba-kamali",
+    "sareh-askari"
+   ]
+  },
+  "reviews": [
+   0,
+   1,
+   3
+  ],
+  "faq_h2": "پرسش‌های ایرانی‌های نروژ",
+  "faqs": [
+   {
+    "q": "Helfo یا بیمه هزینه‌ی جلسه را می‌دهد؟",
+    "a": "معمولاً نه، چون درمانگرهای نیک‌مایند پروانه‌ی ایران را دارند. اگر کارفرما یا NAV مدرکی بخواهد، نامه و گواهی جلسه می‌نویسیم؛ پذیرفتنش با خود آن‌هاست."
+   },
+   {
+    "q": "از نروژ چه ساعتی جلسه برگزار می‌شود؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت نروژ هماهنگ می‌کنیم."
+   },
+   {
+    "q": "هزینه را چطور از نروژ پرداخت کنم؟",
+    "a": "چند راه داریم: پرداخت ارزی، با ارز دیجیتال یا واریز ریالی از حساب ایران. هنگام رزرو، پشتیبانی راهی را که برایت ساده‌تر است هماهنگ می‌کند."
+   },
+   {
+    "q": "در صف DPS هستم؛ می‌توانم تا آن موقع با شما جلسه داشته باشم؟",
+    "a": "بله. وقتی درمان در نروژ شروع شد، بهتر است هر دو درمانگر در جریان باشند تا کارها هم‌جهت پیش برود."
+   },
+   {
+    "q": "روانپزشک شما می‌تواند دارو بنویسد؟",
+    "a": "نسخه‌ای که داروخانه‌ی نروژ قبول کند باید از پزشک دارای مجوز در نروژ باشد. روانپزشک ما ارزیابی می‌کند و برای fastlege گزارش کتبی انگلیسی می‌نویسد."
+   }
+  ],
+  "cta": {
+   "eb": "از نروژ",
+   "h2": "از گفت‌وگوی رایگان شروع کن",
+   "p": "در ۲۰ دقیقه بگو چه چیزی سنگین است و کجای نروژی؛ درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/countries/norway/index.html",
+  "description": "Farsi-speaking therapists for Iranians across Norway: 45-minute online sessions in Farsi or English from any city, no fastlege referral. DPS waits, free Rask psykisk helsehjelp, 116 123 and 116 117, and a page for Oslo.",
+  "h1_sub": "Online sessions in Farsi, from anywhere in Norway",
+  "tagline": "No Farsi-speaking therapist in your town? You're one session away.",
+  "subtitle": "Video sessions of 45 minutes, no referral needed. We match the time to your city, and the first 20-minute conversation is free.",
+  "sections_html": "<!-- ===================== COUNTRY: NORWAY ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-globe\"></use></svg>Norway</span>\n      <h2 class=\"reveal\">Farsi-speaking therapists across Norway</h2>\n      <p class=\"reveal\">From Bergen, Trondheim, Stavanger or anywhere else in Norway, NikMind offers 45-minute online sessions in Farsi or English with no fastlege referral, at a time that suits you.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">Statistics Norway counted 20,650 immigrants from Iran and 5,847 Norwegian-born people with Iranian parents at the start of 2026. Ten years earlier the second figure was 3,999, so the Norwegian-born generation is growing fastest. Outside <a href=\"/en/cities/oslo/\">Oslo</a> (5,309), the largest groups are in Bærum, Trondheim, Bergen and Stavanger, each under 1,200.</p>\n    <p class=\"city-src\"><a href=\"https://data.ssb.no/api/pxwebapi/v2/tables/09817/data?lang=en&outputFormat=csv&valueCodes%5BRegion%5D=0,0301&valueCodes%5BInnvandrKat%5D=B,C&valueCodes%5BLandbakgrunn%5D=456&valueCodes%5BContentsCode%5D=Personer1&valueCodes%5BTid%5D=2016,2026\" target=\"_blank\" rel=\"noopener noreferrer\">SSB, table 09817</a>، <a href=\"https://data.ssb.no/api/pxwebapi/v2/tables/09817/data?lang=en&outputFormat=csv&valueCodes%5BRegion%5D=4601,1103,3201,5001,3203&valueCodes%5BInnvandrKat%5D=B&valueCodes%5BLandbakgrunn%5D=456&valueCodes%5BContentsCode%5D=Personer1&valueCodes%5BTid%5D=2026\" target=\"_blank\" rel=\"noopener noreferrer\">SSB, municipalities</a></p>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-rules\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">Norway's system</span>\n      <h2 class=\"reveal\">Fastlege, DPS, and a free shortcut</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">01</span>Shorter queues, still queues</h3>\n        <p>Your fastlege assesses you and can refer you on to specialist care. FHI puts the average wait for adult mental health care at 46 days in 2025, down from 55, and about 43 days in early 2026.</p>\n        <p class=\"city-src\"><a href=\"https://www.helsenorge.no/en/psykisk-helse/help-if-you-are-struggling-with-mental-health/\" target=\"_blank\" rel=\"noopener noreferrer\">helsenorge</a>، <a href=\"https://www.fhi.no/nyheter/2026/ventetider-og-aktivitet-i-spesialisthelsetjenesten-i-2025/\" target=\"_blank\" rel=\"noopener noreferrer\">FHI</a>، <a href=\"https://www.fhi.no/nyheter/2026/aktivitet-og-ventetid-i-spesialisthelsetjenesten-ved-utgangen-av-august-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">FHI, Aug 2026</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">02</span>Rask psykisk helsehjelp</h3>\n        <p>Many municipalities, including many of Oslo's districts, run free short-term help with no referral for mild to moderate anxiety and depression. Ask yours first.</p>\n        <p class=\"city-src\"><a href=\"https://www.oslo.kommune.no/helse-og-omsorg/helsetjenester/psykisk-helsehjelp/rask-psykisk-helsehjelp/rask-psykisk-helsehjelp-bydel-gamle-oslo/\" target=\"_blank\" rel=\"noopener noreferrer\">Oslo kommune</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>Therapy with NikMind from Norway</h3>\n        <p>Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council, so Helfo won't pay. But you can start this week, in Farsi or English, and our psychiatrists can write an English report for your fastlege.</p>\n        <p>There are several ways to pay from Norway; <a href=\"/en/#faq\">see the payment options here</a>.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"Country page Norway (EN) · rules\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>Book the free 20-minute conversation</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>If you're in danger</h3>\n      <p>If it's life or death, call <bdi class=\"num\" dir=\"ltr\">113</bdi>. Legevakt (<bdi class=\"num\" dir=\"ltr\">116 117</bdi>) is open 24/7 across Norway. Mental Helse (<bdi class=\"num\" dir=\"ltr\">116 123</bdi>) and Kirkens SOS (<bdi class=\"num\" dir=\"ltr\">22 40 00 40</bdi>) answer around the clock.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.helsenorge.no/en/psykisk-helse/help-if-you-are-struggling-with-mental-health/\" target=\"_blank\" rel=\"noopener noreferrer\">helsenorge</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">About life in Norway</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/loneliness-after-immigration/\"><span>Loneliness After Moving Abroad: Why It Happens and What Helps</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/news-anxiety-iran-abroad/\"><span>News Anxiety in the Iranian Diaspora: Staying Informed Without Drowning</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">Nearby</p></div><div class=\"city-others reveal\"><a href=\"/en/cities/oslo/\">Oslo</a><a href=\"/en/countries/sweden/\">Sweden</a><a href=\"/en/countries/denmark/\">Denmark</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "A few of our therapists",
+   "p": "A psychotherapist, an analytic therapist, a psychiatrist and a child and adolescent therapist. Dr. Nikdanesh, Dr. Rezazadeh and Dr. Ghazanfari also hold sessions in English.",
+   "pick": [
+    "meysam-nikdanesh",
+    "zahra-rezazadeh",
+    "elham-shariati",
+    "fariba-kamali",
+    "sareh-askari"
+   ]
+  },
+  "reviews": [
+   0,
+   1,
+   3
+  ],
+  "faq_h2": "Questions from Iranians in Norway",
+  "faqs": [
+   {
+    "q": "Will Helfo or my insurer pay for sessions?",
+    "a": "Usually not, because NikMind's therapists are licensed in Iran. If your employer or NAV asks, we can write a letter and session certificates; whether they accept them is up to them."
+   },
+   {
+    "q": "What time are sessions from Norway?",
+    "a": "Whenever suits you. When you book, we set the session in Norwegian time."
+   },
+   {
+    "q": "How do I pay from Norway?",
+    "a": "There are several ways: foreign currency, cryptocurrency or a rial transfer from an Iranian account. When you book, our team will arrange whichever is easiest for you."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "Can your psychiatrist prescribe for me?",
+    "a": "A prescription a Norwegian pharmacy will accept has to come from a doctor licensed in Norway. Our psychiatrist can assess you and write an English report for your fastlege."
+   }
+  ],
+  "cta": {
+   "eb": "From Norway",
+   "h2": "Start with a free conversation",
+   "p": "Tell us in 20 minutes what's weighing on you and where in Norway you are. We'll suggest a therapist who has worked with the same thing."
+  }
+ },
+ {
+  "path": "cities/copenhagen/index.html",
+  "description": "روانشناس ایرانی در کپنهاگ: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، بدون ارجاع پزشک. برای دانشجوها، زوج‌هایی که قانون تازه جدایشان کرده و اضطراب یک‌ساله‌ی کاریابی. خط 1813، تخفیف دانشجویی و گفت‌وگوی اول رایگان.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از کپنهاگ",
+  "tagline": "درس اینجا، دل جای دیگر؛ حرفش را به فارسی بزن.",
+  "subtitle": "جلسه‌ها تصویری و ۴۵ دقیقه‌ای‌اند و ارجاع لازم ندارند. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است و دانشجوها تخفیف دارند.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>کپنهاگ · دانمارک</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در کپنهاگ، برای دانشجوها و کسانی که با آن‌ها آمده‌اند</h2>\n      <p class=\"reveal\">از کپنهاگ، فردریکسبرگ یا هر جای منطقه‌ی پایتخت می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ بدون ارجاع پزشک عمومی، در هر ساعتی که برایت راحت است. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است و دانشجوها تخفیف دارند.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-graduation\"></use></svg>از ۲۵۹ به ۲٬۳۲۰</h3>\n        <p>وزارت مهاجرت دانمارک در پاسخ به پارلمان، ورودهای ایرانی‌ها را بر اساس نوع اقامت شمرده است: ورود با اقامت تحصیلی در ۲۰۱۹، ۲۵۹ مورد بود و در ۲۰۲۴ به ۲٬۳۲۰ رسید؛ حدود نُه برابر. این عدد ورودها را می‌شمارد، نه آدم‌ها را، ولی جهت را روشن نشان می‌دهد.</p>\n        <p>نتیجه را در آمار جمعیت هم می‌شود دید: طبق داده‌های DST، مهر ۱۴۰۵ در منطقه‌ی پایتخت ۱۱٬۹۹۹ مهاجر ایرانی و ۲٬۹۲۸ فرزندِ دانمارک‌زاده‌شان زندگی می‌کردند؛ در خود کمون کپنهاگ ۳٬۶۱۰ و ۱٬۱۱۲ نفر.</p>\n        <p class=\"city-src\"><a href=\"https://www.ft.dk/samling/20241/almdel/uui/spm/385/svar/2149655/3043066.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">وزارت مهاجرت دانمارک، پاسخ به پارلمان، ۱۴۰۴</a>، <a href=\"https://api.statbank.dk/v1/data/FOLK1C/CSV?lang=en&OMR%C3%85DE=000,084,101,147&HERKOMST=4,3&IELAND=5438&Tid=2026K4\" target=\"_blank\" rel=\"noopener noreferrer\">DST، جدول FOLK1C، مهر ۱۴۰۵</a></p>\n      </article>\n    </div>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Europe/Copenhagen\" data-tz-b=\"Asia/Tehran\" data-locale=\"fa-IR\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">الان در کپنهاگ</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">الان در تهران</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">وقت جلسه را هر ساعتی که برایت راحت باشد می‌گذاریم.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-students\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">قانون ۹ مهر</span>\n      <h2 class=\"reveal\">دانشجو آمدن به دانمارک از پاییز ۱۴۰۵ عوض شده</h2>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">طبق اطلاعیه‌ی SIRI، برای دانشجوهای غیراروپایی دوره‌های لیسانس و فوق‌لیسانس که از ۹ مهر ۱۴۰۵ به بعد درخواست داده‌اند، دو چیز تغییر کرده است: اقامتِ جست‌وجوی کار بعد از فارغ‌التحصیلی از سه سال به یک سال رسیده، و همسر یا شریک زندگی دیگر نمی‌تواند به‌عنوان همراه اقامت بگیرد. دانشجوهای دکترا شامل این تغییر نیستند.</p>\n    <p class=\"city-src\"><a href=\"https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/09/SIRI---Nye-regler-for-studerende\" target=\"_blank\" rel=\"noopener noreferrer\">SIRI، ۸ مهر ۱۴۰۵</a></p>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>زوج‌هایی که یکی‌شان آن طرف مانده</h3>\n        <p>برای خیلی‌ها برنامه این بود که با هم بیایند. حالا یکی در کپنهاگ درس می‌خواند و دیگری در تهران منتظر است. رابطه‌ی راه دور با اختلاف ساعت و تماس تصویری، مهارتی است که می‌شود یادش گرفت.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>ساعتی که از روز اول شروع به کار می‌کند</h3>\n        <p>وقتی می‌دانی بعد از مدرک فقط یک سال برای پیدا کردن کار داری، ترم اول هم زیر سایه‌ی ترم آخر می‌گذرد. اضطراب آینده می‌تواند تمرکزِ همین امروز را بگیرد.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">۰۳</span>کسانی که پیش از قانون آمده‌اند</h3>\n        <p>اگر پیش از ۹ مهر آمده‌ای، قواعد قبلی برایت می‌ماند؛ ولی دیدنِ دوستی که حالا نمی‌تواند خانواده‌اش را بیاورد، حس گناه بازمانده را هم با خودش دارد.</p>\n      </article>\n    </div>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-users\"></use></svg></span>رابطه از راه دور</h3>\n        <p>زوج‌درمانی آنلاین، حتی وقتی یکی از شما در ایران است و دیگری در کپنهاگ.</p>\n        <div class=\"acts\"><a href=\"/blog/long-distance-relationship-immigration/\">بخوان: رابطه از راه دور بعد از مهاجرت</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"زوج‌درمانی\" data-source=\"صفحه شهر کپنهاگ · زوج\">رزرو در این موضوع</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-sand\"><svg class=\"ic\"><use href=\"#i-graduation\"></use></svg></span>فشار درس و کار</h3>\n        <p>کلاس به انگلیسی، کار پاره‌وقت، و دانمارکی‌ای که هنوز جا نیفتاده. اگر خوابت به‌هم ریخته، زودتر حرف بزن.</p>\n        <div class=\"acts\"><a href=\"/blog/moving-abroad-alone/\">بخوان: مهاجرت به تنهایی</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"درمان فردی\" data-source=\"صفحه شهر کپنهاگ · دانشجو\">رزرو در این موضوع</button></div>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">کمک در کپنهاگ</span>\n      <h2 class=\"reveal\">اگر ۱۸ تا ۲۴ ساله‌ای، روانشناس رایگان داری</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-stethoscope\"></use></svg>روانشناس با ارجاع پزشک</h3>\n        <p>در دانمارک با ارجاع پزشک عمومی، برای چند گروه مشخص (از جمله اضطراب و افسردگی خفیف تا متوسط) بخشی از هزینه‌ی روانشناس پرداخت می‌شود. اگر ۱۸ تا ۲۴ ساله‌ای و اضطراب یا افسردگی خفیف تا متوسط داری، درمان رایگان است؛ از ۹ مهر ۱۴۰۵ این درمان را منطقه‌ها می‌دهند و حق داری ظرف ۳۰ روز شروع کنی. روانپزشک هم با ارجاع رایگان است.</p>\n        <p class=\"city-src\"><a href=\"https://www.borger.dk/sundhed-og-sygdom/psykolog-og-psykiatri/Psykologer-og-psykiatere\" target=\"_blank\" rel=\"noopener noreferrer\">borger.dk</a>، <a href=\"https://via.ritzau.dk/pressemeddelelse/15217374/region-midtjylland-klar-med-nyt-psykologtilbud-til-unge-voksne?lang=da\" target=\"_blank\" rel=\"noopener noreferrer\">Region Midtjylland، مهر ۱۴۰۵</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه‌ی فارسی با نیک‌مایند</h3>\n        <p>درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند؛ sygesikring هزینه را نمی‌دهد. ولی ارجاع لازم نیست، به فارسی حرف می‌زنی و جلسه معمولاً از جلسه‌ی خصوصی بی‌پوشش در کپنهاگ ارزان‌تر است.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه شهر کپنهاگ · راه‌ها\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>اگر همین حالا حالت خوب نیست</h3>\n      <p>نیک‌مایند خدمات اورژانسی ندارد. در خطر فوری <bdi class=\"num\" dir=\"ltr\">112</bdi> را بگیر. در منطقه‌ی پایتخت <bdi class=\"num\" dir=\"ltr\">1813</bdi> (به دانمارکی و انگلیسی) راهنمایی‌ات می‌کند و اورژانس روانپزشکی Psykiatrisk Center København شبانه‌روز باز است: <bdi class=\"num\" dir=\"ltr\">38 64 73 60</bdi>. Livslinien با <bdi class=\"num\" dir=\"ltr\">70 201 201</bdi> هر روز از ۱۱ صبح تا ۵ بامداد جواب می‌دهد.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.regionh.dk/english/healthcare-services/emergency/pages/psychiatric-help.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">Region Hovedstaden</a>، <a href=\"https://help.unhcr.org/denmark/?p=162\" target=\"_blank\" rel=\"noopener noreferrer\">UNHCR Denmark</a>، <a href=\"https://www.sundhed.dk/borger/trivsel/boern-og-unge-i-fokus/akut-hjaelp/\" target=\"_blank\" rel=\"noopener noreferrer\">sundhed.dk</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">برای خواندن</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/long-distance-relationship-immigration/\"><span>رابطه از راه دور بعد از مهاجرت: چطور نگهش داری و کی نگران شوی</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/anxiety-after-immigration/\"><span>اضطراب بعد از مهاجرت: چرا می‌آید و چه کاری از دستت برمی‌آید</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">کشور دانمارک و شهرهای نزدیک</p></div><div class=\"city-others reveal\"><a href=\"/countries/denmark/\">روانشناس ایرانی در دانمارک</a><a href=\"/cities/stockholm/\">استکهلم</a><a href=\"/cities/gothenburg/\">گوتنبرگ</a><a href=\"/cities/malmo/\">مالمو</a><a href=\"/countries/sweden/\">روانشناس ایرانی در سوئد</a><a href=\"/cities/oslo/\">اسلو</a><a href=\"/countries/norway/\">روانشناس ایرانی در نروژ</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "پنج درمانگر برای اضطراب، رابطه از راه دور و فشار درس",
+   "p": "روان‌درمانگرهای EFT و ACT، روانشناس بالینی و روانشناس سلامت. فهرست کامل بیش از ۴۰ درمانگر در صفحه‌ی درمانگرهاست.",
+   "pick": [
+    "meysam-nikdanesh",
+    "mohammad-ghazanfari",
+    "negin-milani",
+    "mohammadhossein-farvardin",
+    "hadis-negahdari"
+   ]
+  },
+  "reviews": [
+   2,
+   3,
+   4
+  ],
+  "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از کپنهاگ",
+  "faqs": [
+   {
+    "q": "از کپنهاگ چه ساعتی می‌توانم جلسه بگیرم؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت کپنهاگ هماهنگ می‌کنیم."
+   },
+   {
+    "q": "همسرم به خاطر قانون تازه نتوانست بیاید؛ می‌توانیم با هم جلسه داشته باشیم؟",
+    "a": "بله. زوج‌درمانی آنلاین است؛ هر کدام از جای خودتان وصل می‌شوید، یکی در کپنهاگ و یکی در ایران."
+   },
+   {
+    "q": "تخفیف دانشجویی چطور است؟",
+    "a": "دانشجوها تخفیف دارند. در واتس‌اپ بپرس تا با کارت دانشجویی یا نامه‌ی دانشگاه هماهنگ شود."
+   },
+   {
+    "q": "۲۳ ساله‌ام؛ روانشناس رایگان دانمارک بهتر نیست؟",
+    "a": "اگر ارجاع پزشک می‌گیری و به انگلیسی یا دانمارکی راحتی، حتماً از آن استفاده کن. اگر می‌خواهی به فارسی حرف بزنی یا تا رسیدن نوبت کسی کنارت باشد، ما هستیم."
+   },
+   {
+    "q": "اگر با درمانگرم جور نشدم چه؟",
+    "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر از جلسه ناراضی بودی و بازپرداخت خواستی، ظرف ۷۲ ساعت انجام می‌شود."
+   }
+  ],
+  "cta": {
+   "eb": "از کپنهاگ",
+   "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، رایگان",
+   "p": "بگو در کپنهاگ چه چیزی سنگین شده؛ درمانگری پیشنهاد می‌شود که با همین موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/cities/copenhagen/index.html",
+  "description": "Farsi-speaking therapist in Copenhagen: 45-minute online sessions in Farsi or English, no GP referral. For students, couples separated by the October 2026 rules and the one-year job hunt. 1813, student discount and first conversation free.",
+  "h1_sub": "Online sessions in Farsi, from Copenhagen",
+  "tagline": "Studying here, heart elsewhere.",
+  "subtitle": "Video sessions of 45 minutes, no referral needed. The first 20-minute conversation is free and students get a discount.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>Copenhagen · Denmark</span>\n      <h2 class=\"reveal\">A Farsi-speaking therapist in Copenhagen, for students and the people they left behind</h2>\n      <p class=\"reveal\">From Copenhagen, Frederiksberg or anywhere in the Capital Region, NikMind offers 45-minute online sessions in Farsi or English with no GP referral, at a time that suits you. The first 20-minute conversation is free and students get a discount.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">Denmark's immigration ministry told parliament that Iranian arrivals on study permits rose from 259 in 2019 to 2,320 in 2024. Statistics Denmark counted 11,999 Iran-born residents and 2,928 Danish-born descendants in the Capital Region in October 2026.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">Then the rules changed. For non-EU bachelor's and master's students applying from 1 October 2026, partners can no longer come as accompanying family, and the job-seeking stay after graduation is one year instead of three. PhD students are not affected.</p>\n    <p class=\"city-src\"><a href=\"https://www.ft.dk/samling/20241/almdel/uui/spm/385/svar/2149655/3043066.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Ministry of Immigration, 2025</a>، <a href=\"https://api.statbank.dk/v1/data/FOLK1C/CSV?lang=en&OMR%C3%85DE=000,084,101,147&HERKOMST=4,3&IELAND=5438&Tid=2026K4\" target=\"_blank\" rel=\"noopener noreferrer\">DST, FOLK1C</a>، <a href=\"https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/09/SIRI---Nye-regler-for-studerende\" target=\"_blank\" rel=\"noopener noreferrer\">SIRI, 30 Sept 2026</a></p>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Europe/Copenhagen\" data-tz-b=\"Asia/Tehran\" data-locale=\"en-GB\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">Now in Copenhagen</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">Now in Tehran</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">We'll book your session for whatever time suits you.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">Help in Copenhagen</span>\n      <h2 class=\"reveal\">Free if you're 18 to 24</h2>\n    </div>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-users\"></use></svg></span>Couples split by the rules</h3>\n        <p>One of you in Copenhagen, one still in Iran. Online couples sessions work from both ends.</p>\n        <div class=\"acts\"><a href=\"/en/blog/long-distance-relationship-immigration/\">Read: Long Distance Relationship After Moving Abroad</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Couples Therapy\" data-source=\"City page Copenhagen (EN) · couples\">Book for this</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-sand\"><svg class=\"ic\"><use href=\"#i-graduation\"></use></svg></span>A one-year clock</h3>\n        <p>Knowing you'll have twelve months to find work after graduating can cast a shadow over every semester before it.</p>\n        <div class=\"acts\"><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Individual Therapy\" data-source=\"City page Copenhagen (EN) · students\">Book for this</button></div>\n      </article>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-stethoscope\"></use></svg>Danish psychologists</h3>\n        <p>With a GP referral, part of a psychologist's fee is covered for set groups, including mild to moderate anxiety and depression. If you're 18 to 24 with mild to moderate anxiety or depression it's free, and since October 2026 the regions must start treatment within 30 days. Psychiatrists are free with a referral.</p>\n        <p class=\"city-src\"><a href=\"https://www.borger.dk/sundhed-og-sygdom/psykolog-og-psykiatri/Psykologer-og-psykiatere\" target=\"_blank\" rel=\"noopener noreferrer\">borger.dk</a>، <a href=\"https://via.ritzau.dk/pressemeddelelse/15217374/region-midtjylland-klar-med-nyt-psykologtilbud-til-unge-voksne?lang=da\" target=\"_blank\" rel=\"noopener noreferrer\">Region Midtjylland</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>Sessions with NikMind</h3>\n        <p>Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council, so your sygesikring won't pay. No referral, though, and a session usually costs less than an uncovered private one in Copenhagen.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"City page Copenhagen (EN) · options\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>Book the free 20-minute conversation</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>If you're not safe right now</h3>\n      <p>NikMind is not an emergency service. In immediate danger, call <bdi class=\"num\" dir=\"ltr\">112</bdi>. In the Capital Region, <bdi class=\"num\" dir=\"ltr\">1813</bdi> answers in Danish and English, and the psychiatric emergency unit at Psykiatrisk Center København is open 24/7 on <bdi class=\"num\" dir=\"ltr\">38 64 73 60</bdi>. Livslinien (<bdi class=\"num\" dir=\"ltr\">70 201 201</bdi>) answers daily from 11:00 to 05:00.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.regionh.dk/english/healthcare-services/emergency/pages/psychiatric-help.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">Region Hovedstaden</a>، <a href=\"https://help.unhcr.org/denmark/?p=162\" target=\"_blank\" rel=\"noopener noreferrer\">UNHCR Denmark</a>، <a href=\"https://www.sundhed.dk/borger/trivsel/boern-og-unge-i-fokus/akut-hjaelp/\" target=\"_blank\" rel=\"noopener noreferrer\">sundhed.dk</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">More to read</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/long-distance-relationship-immigration/\"><span>Long Distance Relationship After Moving Abroad: What Helps and What to Watch For</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/moving-abroad-alone/\"><span>Moving Abroad Alone: Freedom, Loneliness and Finding Your People</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">Denmark and nearby</p></div><div class=\"city-others reveal\"><a href=\"/en/countries/denmark/\">Farsi-speaking therapists in Denmark</a><a href=\"/en/cities/stockholm/\">Stockholm</a><a href=\"/en/cities/gothenburg/\">Gothenburg</a><a href=\"/en/cities/malmo/\">Malmö</a><a href=\"/en/countries/sweden/\">Farsi-speaking therapists in Sweden</a><a href=\"/en/cities/oslo/\">Oslo</a><a href=\"/en/countries/norway/\">Farsi-speaking therapists in Norway</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "Five therapists for anxiety, long-distance couples and study pressure",
+   "p": "EFT and ACT therapists, a clinical psychologist and a health psychologist. The full list of 40+ therapists is on the therapists page.",
+   "pick": [
+    "meysam-nikdanesh",
+    "mohammad-ghazanfari",
+    "negin-milani",
+    "mohammadhossein-farvardin",
+    "hadis-negahdari"
+   ]
+  },
+  "reviews": [
+   2,
+   3,
+   4
+  ],
+  "faq_h2": "Common questions from Copenhagen",
+  "faqs": [
+   {
+    "q": "What times can I book from Copenhagen?",
+    "a": "Whenever suits you. When you book, we set the session in Copenhagen time."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "My partner couldn't join me because of the new rules. Can we do sessions together?",
+    "a": "Yes. Couples sessions are online, so each of you joins from where you are."
+   },
+   {
+    "q": "How does the student discount work?",
+    "a": "Ask on WhatsApp and we'll confirm it with your student card or a university letter."
+   },
+   {
+    "q": "What if the therapist isn't the right fit?",
+    "a": "Tell us and we'll switch you to someone else, free. A refund for a session you weren't happy with goes through within 72 hours."
+   }
+  ],
+  "cta": {
+   "eb": "From Copenhagen",
+   "h2": "A free 20-minute conversation",
+   "p": "Tell us what has become heavy in Copenhagen. We'll suggest a therapist who has worked with the same thing."
+  }
+ },
+ {
+  "path": "countries/denmark/index.html",
+  "description": "روانشناس ایرانی در دانمارک: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی یا انگلیسی از هر شهر، بدون ارجاع پزشک. موج تازه‌ی دانشجوها، قواعد مهر ۱۴۰۵، روانشناس رایگان ۱۸ تا ۲۴ سال، خط Livslinien و صفحه‌ی کپنهاگ.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از هر جای دانمارک",
+  "tagline": "دو نسل ایرانی در یک کشور کوچک؛ جلسه برای هر دو.",
+  "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ارجاع لازم ندارد. وقت جلسه را با ساعت شهر خودت هماهنگ می‌کنیم و گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
+  "sections_html": "<!-- ===================== COUNTRY: DENMARK ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-globe\"></use></svg>دانمارک</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در دانمارک، در کشوری که ایرانی‌هایش جوان‌تر شده‌اند</h2>\n      <p class=\"reveal\">از کپنهاگ، آرهوس، اودنسه، آلبورگ یا هر شهر دیگری در دانمارک می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ بدون ارجاع پزشک، به فارسی یا انگلیسی، در هر ساعتی که برایت راحت است.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">طبق داده‌های DST، مهر ۱۴۰۵ در دانمارک <b>۲۳٬۳۳۷</b> مهاجر ایرانی و ۵٬۴۹۱ فرزندِ دانمارک‌زاده‌شان زندگی می‌کردند. پنج سال قبل عدد مهاجرها ۱۷٬۸۸۱ بود؛ یعنی حدود ۳۰ درصد رشد در پنج سال، بعد از رشدی آرام‌تر در پنج سالِ پیش از آن (۱۵٬۸۱۷ در ۲۰۱۶).</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">بیشترِ ورودهای این سال‌ها با اقامت تحصیلی بوده است. وزارت مهاجرت دانمارک به پارلمان گفته ورود ایرانی‌ها با اقامت تحصیلی از ۲۵۹ مورد در ۲۰۱۹ به ۲٬۳۲۰ در ۲۰۲۴ رسید؛ از ۲٬۷۹۴ ورود ایرانی در آن سال. نسلی که دهه‌ی شصت به‌عنوان پناهنده آمد، حالا کنار نسلی زندگی می‌کند که با کوله‌پشتی و پذیرش دانشگاه آمده. <a href=\"/cities/copenhagen/\">صفحه‌ی کپنهاگ</a> بیشتر درباره‌ی همین نسل دوم است.</p>\n    <p class=\"city-src\"><a href=\"https://api.statbank.dk/v1/data/FOLK1C/CSV?lang=en&OMR%C3%85DE=000,084,101,147&HERKOMST=4,3&IELAND=5438&Tid=2026K4\" target=\"_blank\" rel=\"noopener noreferrer\">DST، جدول FOLK1C، مهر ۱۴۰۵</a>، <a href=\"https://api.statbank.dk/v1/data/FOLK1C/CSV?lang=en&OMR%C3%85DE=000,101&HERKOMST=4&IELAND=5438&Tid=2016K4,2021K4\" target=\"_blank\" rel=\"noopener noreferrer\">DST، ۲۰۱۶ و ۲۰۲۱</a>، <a href=\"https://www.ft.dk/samling/20241/almdel/uui/spm/385/svar/2149655/3043066.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">وزارت مهاجرت دانمارک، ۱۴۰۴</a></p>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-rules\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">چیزهایی که در همه‌ی دانمارک یکی است</span>\n      <h2 class=\"reveal\">روانشناس با ارجاع، و یک تغییر بزرگ برای دانشجوها</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>روانشناس و روانپزشک</h3>\n        <p>با ارجاع پزشک عمومی، برای گروه‌های مشخص (از جمله اضطراب و افسردگی خفیف تا متوسط) بخشی از هزینه‌ی روانشناس پرداخت می‌شود و برای ۱۸ تا ۲۴ ساله‌ها درمان رایگان است. از ۹ مهر ۱۴۰۵ این درمانِ رایگان را منطقه‌ها می‌دهند و جوان‌ها حق دارند ظرف ۳۰ روز شروع کنند. روانپزشک با ارجاع رایگان است.</p>\n        <p class=\"city-src\"><a href=\"https://www.borger.dk/sundhed-og-sygdom/psykolog-og-psykiatri/Psykologer-og-psykiatere\" target=\"_blank\" rel=\"noopener noreferrer\">borger.dk</a>، <a href=\"https://via.ritzau.dk/pressemeddelelse/15217374/region-midtjylland-klar-med-nyt-psykologtilbud-til-unge-voksne?lang=da\" target=\"_blank\" rel=\"noopener noreferrer\">Region Midtjylland</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>دانشجوها از ۹ مهر ۱۴۰۵</h3>\n        <p>برای دانشجوهای غیراروپایی لیسانس و فوق‌لیسانس که از این تاریخ درخواست می‌دهند، اقامت جست‌وجوی کار بعد از تحصیل یک سال شده (به جای سه سال) و همسر دیگر به‌عنوان همراه اقامت نمی‌گیرد. دکترا شامل نیست.</p>\n        <p class=\"city-src\"><a href=\"https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/09/SIRI---Nye-regler-for-studerende\" target=\"_blank\" rel=\"noopener noreferrer\">SIRI</a></p>\n      </article>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه با نیک‌مایند از دانمارک</h3>\n        <p>درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند؛ sygesikring هزینه را نمی‌دهد. در عوض ارجاع لازم نیست، به زبان خودت حرف می‌زنی و روانپزشک‌های ما در صورت نیاز برای پزشک خودت گزارش کتبی انگلیسی می‌نویسند.</p>\n        <p>از دانمارک چند راه برای پرداخت داریم؛ <a href=\"/#faq\">روش‌های پرداخت را اینجا ببین</a>.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه کشور دانمارک · قواعد\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>اگر در خطری</h3>\n      <p>در همه‌ی دانمارک <bdi class=\"num\" dir=\"ltr\">112</bdi> شماره‌ی اورژانس است. برای کمک فوری غیرجانی، در منطقه‌ی پایتخت <bdi class=\"num\" dir=\"ltr\">1813</bdi> و در Sjælland <bdi class=\"num\" dir=\"ltr\">1818</bdi> را بگیر. Livslinien با <bdi class=\"num\" dir=\"ltr\">70 201 201</bdi> هر روز از ۱۱ صبح تا ۵ بامداد جواب می‌دهد.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://via.ritzau.dk/pressemeddelelse/15093826/regioner-styrker-den-akutte-hjaelp-til-borgere-i-psykisk-krise?lang=da\" target=\"_blank\" rel=\"noopener noreferrer\">Region Hovedstaden و Region Sjælland</a>، <a href=\"https://www.sundhed.dk/borger/trivsel/boern-og-unge-i-fokus/akut-hjaelp/\" target=\"_blank\" rel=\"noopener noreferrer\">sundhed.dk</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">درباره‌ی زندگی در دانمارک</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/loneliness-after-immigration/\"><span>تنهایی بعد از مهاجرت: چرا سراغت می‌آید و چه کمکی می‌کند</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/long-distance-relationship-immigration/\"><span>رابطه از راه دور بعد از مهاجرت: چطور نگهش داری و کی نگران شوی</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/culture-shock-after-immigration/\"><span>شوک فرهنگی بعد از مهاجرت: مراحلش، غافلگیری‌ها و راه سازگاری</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">شهرها و کشورهای نزدیک</p></div><div class=\"city-others reveal\"><a href=\"/cities/copenhagen/\">کپنهاگ</a><a href=\"/cities/malmo/\">مالمو</a><a href=\"/countries/sweden/\">سوئد</a><a href=\"/countries/norway/\">نروژ</a><a href=\"/countries/germany/\">آلمان</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "چند درمانگر از تیم ما",
+   "p": "روان‌درمانگر، زوج‌درمانگر و درمانگر کودک و نوجوان. دکتر نیک‌دانش، دکتر رضازاده و دکتر غضنفری جلسه به انگلیسی هم دارند.",
+   "pick": [
+    "meysam-nikdanesh",
+    "mohammad-ghazanfari",
+    "atefeh-mohammadi",
+    "mohammadreza-mohseni",
+    "nazanin-mirzakhani"
+   ]
+  },
+  "reviews": [
+   1,
+   2,
+   3
+  ],
+  "faq_h2": "پرسش‌های ایرانی‌های دانمارک",
+  "faqs": [
+   {
+    "q": "sygesikring یا بیمه هزینه‌ی جلسه را می‌دهد؟",
+    "a": "معمولاً نه، چون درمانگرهای نیک‌مایند پروانه‌ی ایران را دارند. اگر کارفرما یا بیمه مدرکی بخواهد، نامه و گواهی جلسه می‌نویسیم؛ پذیرفتنش با خود آن‌هاست."
+   },
+   {
+    "q": "از دانمارک چه ساعتی جلسه برگزار می‌شود؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت دانمارک هماهنگ می‌کنیم."
+   },
+   {
+    "q": "هزینه را چطور از دانمارک پرداخت کنم؟",
+    "a": "چند راه داریم: پرداخت ارزی، با ارز دیجیتال یا واریز ریالی از حساب ایران. هنگام رزرو، پشتیبانی راهی را که برایت ساده‌تر است هماهنگ می‌کند."
+   },
+   {
+    "q": "در آرهوس دانشجو هستم و همسرم در ایران مانده؛ زوج‌درمانی از راه دور ممکن است؟",
+    "a": "بله. هر کدام از جای خودتان وصل می‌شوید. دانشجوها هم تخفیف دارند؛ شرایطش را در واتس‌اپ بپرس."
+   },
+   {
+    "q": "روانپزشک شما می‌تواند دارو بنویسد؟",
+    "a": "نسخه‌ای که داروخانه‌ی دانمارک قبول کند باید از پزشک دارای مجوز در دانمارک یا اتحادیه‌ی اروپا باشد. روانپزشک ما ارزیابی می‌کند و برای پزشک خودت گزارش کتبی انگلیسی می‌نویسد."
+   }
+  ],
+  "cta": {
+   "eb": "از دانمارک",
+   "h2": "از گفت‌وگوی رایگان شروع کن",
+   "p": "در ۲۰ دقیقه بگو چه چیزی سنگین است و کجای دانمارکی؛ درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/countries/denmark/index.html",
+  "description": "Farsi-speaking therapists for Iranians across Denmark: 45-minute online sessions in Farsi or English from any city, no referral. A new wave of students, the October 2026 rules, free psychologists for 18–24s, Livslinien and a Copenhagen page.",
+  "h1_sub": "Online sessions in Farsi, from anywhere in Denmark",
+  "tagline": "Two generations of Iranians in one small country.",
+  "subtitle": "Video sessions of 45 minutes, no referral needed. We match the time to your city, and the first 20-minute conversation is free.",
+  "sections_html": "<!-- ===================== COUNTRY: DENMARK ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-globe\"></use></svg>Denmark</span>\n      <h2 class=\"reveal\">Farsi-speaking therapists across Denmark</h2>\n      <p class=\"reveal\">From Copenhagen, Aarhus, Odense, Aalborg or anywhere else in Denmark, NikMind offers 45-minute online sessions in Farsi or English with no referral, at a time that suits you.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">Statistics Denmark counted 23,337 immigrants from Iran and 5,491 Danish-born descendants in October 2026. The immigrant figure was 17,881 five years earlier and 15,817 in 2016: growth sped up to about 30% in five years, and most Iranian arrivals in those years came on study permits (2,320 of 2,794 in 2024).</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">If your parents came as refugees in the 1980s, you may now share the country with a very different, younger wave of Iranians. See our <a href=\"/en/cities/copenhagen/\">Copenhagen page</a> for more on them.</p>\n    <p class=\"city-src\"><a href=\"https://api.statbank.dk/v1/data/FOLK1C/CSV?lang=en&OMR%C3%85DE=000,084,101,147&HERKOMST=4,3&IELAND=5438&Tid=2026K4\" target=\"_blank\" rel=\"noopener noreferrer\">DST, FOLK1C</a>، <a href=\"https://api.statbank.dk/v1/data/FOLK1C/CSV?lang=en&OMR%C3%85DE=000,101&HERKOMST=4&IELAND=5438&Tid=2016K4,2021K4\" target=\"_blank\" rel=\"noopener noreferrer\">DST, 2016 and 2021</a>، <a href=\"https://www.ft.dk/samling/20241/almdel/uui/spm/385/svar/2149655/3043066.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Ministry of Immigration, 2025</a></p>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-rules\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">The same everywhere in Denmark</span>\n      <h2 class=\"reveal\">Psychologists with a referral, free if you're young</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">01</span>Psychologists and psychiatrists</h3>\n        <p>With a GP referral, part of a psychologist's fee is covered for set groups, including mild to moderate anxiety and depression. For 18 to 24-year-olds it's free, and since October 2026 the regions must start treatment within 30 days. Psychiatrists are free with a referral.</p>\n        <p class=\"city-src\"><a href=\"https://www.borger.dk/sundhed-og-sygdom/psykolog-og-psykiatri/Psykologer-og-psykiatere\" target=\"_blank\" rel=\"noopener noreferrer\">borger.dk</a>، <a href=\"https://via.ritzau.dk/pressemeddelelse/15217374/region-midtjylland-klar-med-nyt-psykologtilbud-til-unge-voksne?lang=da\" target=\"_blank\" rel=\"noopener noreferrer\">Region Midtjylland</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">02</span>Students since 1 October 2026</h3>\n        <p>Non-EU bachelor's and master's students applying from that date get one year, not three, to look for work after graduating, and partners can no longer come as accompanying family. PhD students are exempt.</p>\n        <p class=\"city-src\"><a href=\"https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/09/SIRI---Nye-regler-for-studerende\" target=\"_blank\" rel=\"noopener noreferrer\">SIRI</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>Therapy with NikMind from Denmark</h3>\n        <p>Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council, so sygesikring won't pay. No referral needed, and our psychiatrists can write an English report for your own doctor.</p>\n        <p>There are several ways to pay from Denmark; <a href=\"/en/#faq\">see the payment options here</a>.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"Country page Denmark (EN) · rules\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>Book the free 20-minute conversation</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>If you're in danger</h3>\n      <p>Across Denmark, <bdi class=\"num\" dir=\"ltr\">112</bdi> is the emergency number. For urgent help that isn't life-threatening, call <bdi class=\"num\" dir=\"ltr\">1813</bdi> in the Capital Region or <bdi class=\"num\" dir=\"ltr\">1818</bdi> in Zealand. Livslinien (<bdi class=\"num\" dir=\"ltr\">70 201 201</bdi>) answers daily from 11:00 to 05:00.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://via.ritzau.dk/pressemeddelelse/15093826/regioner-styrker-den-akutte-hjaelp-til-borgere-i-psykisk-krise?lang=da\" target=\"_blank\" rel=\"noopener noreferrer\">Capital Region and Region Zealand</a>، <a href=\"https://www.sundhed.dk/borger/trivsel/boern-og-unge-i-fokus/akut-hjaelp/\" target=\"_blank\" rel=\"noopener noreferrer\">sundhed.dk</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">About life in Denmark</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/loneliness-after-immigration/\"><span>Loneliness After Moving Abroad: Why It Happens and What Helps</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/long-distance-relationship-immigration/\"><span>Long Distance Relationship After Moving Abroad: What Helps and What to Watch For</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">Nearby</p></div><div class=\"city-others reveal\"><a href=\"/en/cities/copenhagen/\">Copenhagen</a><a href=\"/en/cities/malmo/\">Malmö</a><a href=\"/en/countries/sweden/\">Sweden</a><a href=\"/en/countries/norway/\">Norway</a><a href=\"/en/countries/germany/\">Germany</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "A few of our therapists",
+   "p": "Psychotherapists, a couples therapist and a child and adolescent therapist. Dr. Nikdanesh, Dr. Rezazadeh and Dr. Ghazanfari also hold sessions in English.",
+   "pick": [
+    "meysam-nikdanesh",
+    "mohammad-ghazanfari",
+    "atefeh-mohammadi",
+    "mohammadreza-mohseni",
+    "nazanin-mirzakhani"
+   ]
+  },
+  "reviews": [
+   1,
+   2,
+   3
+  ],
+  "faq_h2": "Questions from Iranians in Denmark",
+  "faqs": [
+   {
+    "q": "Will sygesikring or my insurer pay for sessions?",
+    "a": "Usually not, because NikMind's therapists are licensed in Iran. If your employer or insurer asks, we can write a letter and session certificates; whether they accept them is up to them."
+   },
+   {
+    "q": "What time are sessions from Denmark?",
+    "a": "Whenever suits you. When you book, we set the session in Danish time."
+   },
+   {
+    "q": "How do I pay from Denmark?",
+    "a": "There are several ways: foreign currency, cryptocurrency or a rial transfer from an Iranian account. When you book, our team will arrange whichever is easiest for you."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "Can your psychiatrist prescribe for me?",
+    "a": "A prescription a Danish pharmacy will accept has to come from a doctor licensed in Denmark or the EU. Our psychiatrist can assess you and write an English report for your own doctor."
+   }
+  ],
+  "cta": {
+   "eb": "From Denmark",
+   "h2": "Start with a free conversation",
+   "p": "Tell us in 20 minutes what's weighing on you and where in Denmark you are. We'll suggest a therapist who has worked with the same thing."
+  }
+ }
+]

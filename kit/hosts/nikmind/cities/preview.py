@@ -31,7 +31,7 @@ def team(lang):
 
 
 TEAM = {"fa": team("fa"), "en": team("en")}
-untouched = open(f"{root}/cities/stockholm/index.html", encoding="utf-8").read()  # a page no group has trimmed yet (group 7): all 5 reviews
+untouched = open(f"{root}/cities/istanbul/index.html", encoding="utf-8").read()  # a page no group has trimmed yet (group 8): all 5 reviews
 i = untouched.find("reviews:"); arr = untouched[i:untouched.find("]", i)]
 REVIEWS = [(H.unescape(a), H.unescape(t)) for a, t in re.findall(r'author:\s*"([^"]+)"[^}]*?text:\s*"((?:[^"\\]|\\.)*)"', arr)]
 
