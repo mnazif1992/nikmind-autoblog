@@ -8,9 +8,9 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 ALLOWED = {"p", "h2", "h3", "h4", "ul", "ol", "li", "strong", "em", "b", "i", "a", "blockquote", "br", "table", "thead", "tbody", "tr", "th", "td"}
 BANNED = {  # phrases that make text read machine-written; site/profile.json can add more per language
     "fa": ["در دنیای امروز", "به بررسی", "می‌پردازیم", "با ما همراه باشید", "در نهایت می‌توان گفت", "لازم به ذکر است", "حائز اهمیت",
-           "نقش کلیدی", "در این مقاله", "به طور کلی"],
+           "نقش کلیدی", "در این مقاله", "به طور کلی", "این نوشته درباره", "این نوشته می‌گوید", "اینجا می‌بینیم"],
     "en": ["in today's fast-paced", "delve", "navigate the complexities", "it's important to note", "it is important to note",
-           "tapestry", "embark", "in conclusion", "game-changer", "unlock the"],
+           "tapestry", "embark", "in conclusion", "game-changer", "unlock the", "this article looks at", "this guide walks", "in this article", "picture this"],
 }
 IMAGE_PROMPT_BAD = ["text", "words", "letters", "sign", "signboard", "caption", "logo", "brand", "crying", "tears", "blood", "bloody", "wound",
                     "hospital", "syringe", "pills", "nude", "naked", "suicide", "self-harm", "weapon", "gun", "cartoon", "illustration", "painting", "anime"]

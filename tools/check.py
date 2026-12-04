@@ -25,7 +25,21 @@ def norm(s): return s.replace("‌", " ").lower()
 
 # Answer first: the opening paragraph answers the title's question; no stock scene openings.
 BANNED_OPENINGS = {"fa": ["فرض کن", "فرض کنید", "تصور کن", "تصور کنید"], "en": ["imagine", "picture", "let's say", "let us say", "say you"]}
+# Clock-and-scene openings ("It's 2 a.m.", «ساعت سه نصف شب است»): a scene, not an answer.
+SCENE_OPENING = {
+    "fa": re.compile(r"^(ساعت|نیمه ?شب|نصف شب|صبح|ظهر|عصر|غروب|شب|آخر ماه|اول ماه|جمعه|شنبه|یکشنبه|دوشنبه|سه ?شنبه|چهارشنبه|پنج ?شنبه)[^.؟!،]{0,20} است[.،\s]"),
+    "en": re.compile(r"^(it'?s|it is)\s+(\d|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|midnight|noon|early|late|the end|the start|friday|saturday|sunday|monday|tuesday|wednesday|thursday|morning|evening|night)\b"),
+}
+# The text must not introduce itself ("this article looks at…", «این نوشته درباره‌ی…»): signposting reads as machine-written.
+SIGNPOST = {
+    "fa": re.compile(r"این نوشته(?! ?ها)|این مقاله|در این نوشته|این جا می بینیم|اینجا می بینیم|در ادامه می (خوانی|خوانید|بینیم|بینی|گوییم)"),
+    "en": re.compile(r"\bthis (article|guide|post|piece)\b|\bin this (article|guide|post)\b|\bwe'?ll (look|explore|walk)\b|\bbelow,? we\b|\bread on\b"),
+}
 FIRST_P_MAX_WORDS = 90
+RECENT_OPENINGS = 10   # compare the opening with this many of the latest drafts
+
+def sentences(t):
+    return [x for x in re.split(r"(?<=[.!?؟])\s+", t) if x.strip()]
 
 def check_opening(lang, a, P, errs, warns):
     m = re.search(r"<p>(.*?)</p>", a["body_html"], re.S)
@@ -35,10 +49,49 @@ def check_opening(lang, a, P, errs, warns):
     start = norm(first)[:40]
     for b in BANNED_OPENINGS[lang]:
         if start.startswith(norm(b)): errs.append(P + f"first paragraph starts with «{b}» — start with the direct answer"); break
+    if SCENE_OPENING[lang].search(norm(first)):
+        errs.append(P + "first paragraph opens with a clock/scene line — open with the direct answer; scenes go in paragraph 2+")
     n = len(first.split())
     n <= FIRST_P_MAX_WORDS or errs.append(P + f"first paragraph has {n} words — keep it to a 2–3 sentence answer (max {FIRST_P_MAX_WORDS})")
-    norm(a["primary_keyword"]) in norm(first) or warns.append(P + "primary keyword not in the first paragraph (the answer)")
+    two = " ".join(sentences(first)[:2])
+    norm(a["primary_keyword"]) in norm(two) or errs.append(
+        P + "primary keyword not in the first two sentences — the first two sentences must answer the title's question")
 
+def check_signpost(lang, a, P, errs):
+    found = SIGNPOST[lang].search(norm(text(a["body_html"])))
+    if found: errs.append(P + f"the text introduces itself («{found.group(0)}») — cut it; end the first paragraph on something real about the topic")
+
+def opening_shape(a, k=3):
+    """First words of the opening; the primary keyword counts as one word "<kw>" so "<kw> یعنی …" is caught as one template."""
+    m = re.search(r"<p>(.*?)</p>", (a or {}).get("body_html") or "", re.S)
+    if not m: return ()
+    t = re.sub(r"[^\w\s]", " ", norm(text(m.group(1))))
+    kw = re.sub(r"[^\w\s]", " ", norm((a or {}).get("primary_keyword") or "")).split()
+    words = t.split()
+    if kw and words[:len(kw)] == kw: words = ["<kw>"] + words[len(kw):]
+    return tuple(words[:k])
+
+def check_variety(path, d, errs, warns):
+    """Same opening template as one of the latest drafts (same first three words, or "<keyword> + same word")."""
+    me = pathlib.Path(path).resolve()
+    recent = [f for f in sorted((ROOT / "drafts").glob("*.json")) if f.resolve() != me][-RECENT_OPENINGS:]
+    others = []
+    for f in recent:
+        try: others.append((f.name, json.load(open(f, encoding="utf-8"))))
+        except Exception: pass
+    for lang in [k for k in ("fa", "en", "ar") if isinstance(d.get(k), dict)]:
+        mine = opening_shape(d[lang])
+        if len(mine) < 2: continue
+        L = lang.upper() + ": "
+        if mine[0] == "<kw>" and others and opening_shape(others[-1][1].get(lang))[:1] == ("<kw>",):
+            errs.append(L + f"opens with the keyword, like the previous article {others[-1][0]} — pick another opening shape (guide: «شکل شروع را عوض کن»)")
+        shapes = [(name, opening_shape(o.get(lang))) for name, o in others]
+        same = [n for n, t in shapes if mine[:2] == t[:2] and (mine[0] == "<kw>" or mine == t)]
+        if same:
+            errs.append(L + f"same opening template as {same[-1]} («{' '.join(mine[:2])} …») — pick another opening shape (guide: «شکل شروع را عوض کن»)")
+        elif mine[0] != "<kw>":
+            first = [n for n, t in shapes if mine[:1] == t[:1]]
+            if first: warns.append(L + f"first word is the same as in {first[-1]} — vary the opening")
 # Repeat check: same slug once place names and filler words are removed = same topic in another place.
 FILLER = {"in", "from", "for", "the", "to", "of", "a", "an", "and", "with", "after", "when", "as", "on", "at", "your", "you",
           "iranian", "iranians", "persian", "farsi", "us", "uk", "usa", "australia", "australian", "canada", "canadian",
@@ -70,9 +123,10 @@ def check_repeat(slug, arts, links, errs, warns):
 
 def check_lang(lang, a, slug, links, arts, errs, warns):
     P = lang.upper() + ": "
-    for k in ["title", "seo_title", "meta_description", "excerpt", "body_html", "primary_keyword"]:
-        if not isinstance(a.get(k), str) or not a[k].strip(): errs.append(P + f"missing {k}")
-    if errs: return
+    missing = [k for k in ["title", "seo_title", "meta_description", "excerpt", "body_html", "primary_keyword"]
+               if not isinstance(a.get(k), str) or not a[k].strip()]
+    for k in missing: errs.append(P + f"missing {k}")
+    if missing: return
     if lang == "fa" and re.search("[يك]", json.dumps(a, ensure_ascii=False)): errs.append(P + "Arabic ي/ك found")
     n = len(a["seo_title"]);       (30 <= n <= 60) or errs.append(P + f"seo_title {n} chars (30–60)")
     n = len(a["meta_description"]); (120 <= n <= 160) or errs.append(P + f"meta_description {n} chars (120–160)")
@@ -91,6 +145,7 @@ def check_lang(lang, a, slug, links, arts, errs, warns):
     elif wc < lo: warns.append(P + f"{wc} words (target {lo}+)")
     kw in norm(" ".join(t.split()[:110])) or errs.append(P + "keyword not in first ~100 words")
     check_opening(lang, a, P, errs, warns)
+    check_signpost(lang, a, P, errs)
     h2 = re.findall(r"<h2>(.*?)</h2>", body, re.S)
     len(h2) >= 3 or errs.append(P + f"only {len(h2)} H2")
     any(kw in norm(text(x)) for x in h2) or warns.append(P + "keyword not in any H2")
@@ -126,6 +181,7 @@ def main(path):
     if any(x.get("slug") == slug for x in arts): errs.append("slug already drafted before")
     pathlib.Path(path).name.endswith(f"-{slug}.json") or errs.append("file name must be YYYY-MM-DD-<slug>.json")
     check_repeat(slug, arts, links, errs, warns)
+    check_variety(path, d, errs, warns)
     iq = d.get("image_queries")
     if not (isinstance(iq, list) and 2 <= len(iq) <= 3 and all(isinstance(q, str) and 2 <= len(q.split()) <= 5 and q.isascii() for q in iq)):
         errs.append("image_queries must be 2–3 short English phrases")

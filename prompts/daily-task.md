@@ -2,9 +2,11 @@
 
 The site gets **1 article a day**, written in **1 run** (around 11:47 Tehran time). Fewer, better articles: Google treats a burst of look-alike articles as mass-produced content, and one weak article hurts the whole site. A reviewer approves at most one article every other day in Telegram, so writing more only piles up unapproved drafts.
 
-Four rules come before everything else in this task (details in the guide):
-- **Answer first.** The first 2–3 sentences of the body answer the title's question directly. Scenes and examples come after that.
-- **No stock openings.** Never start an article (or its first paragraph) with «فرض کن», «تصور کن», "Imagine", "Picture" or "Let's say".
+Six rules come before everything else in this task (details in the guide, section «شروع مقاله»):
+- **Answer first.** The first 2–3 sentences of the body answer the title's question directly, and the primary keyword is in the first two sentences. Scenes and examples come after that.
+- **No stock openings.** Never start an article (or its first paragraph) with «فرض کن», «تصور کن», "Imagine", "Picture", "Say you" or "Let's say", and never with a clock-and-scene line («ساعت سه نصف شب است…», "It's 2 a.m.…").
+- **No signposting.** Never introduce the article itself: no «این نوشته درباره‌ی…», «این نوشته می‌گوید…», «اینجا می‌بینیم…», "This article looks at…", "This guide walks through…", anywhere in the text. The first paragraph ends on something real about the topic.
+- **A different opening every day.** Read the first paragraph of the last 10 files in `drafts/` and pick an opening shape from the guide that they used least. The first three words must not repeat any of them, in either language.
 - **At least 2 real sources** per language version, pages you opened in this run, linked on the sentence they support.
 - **No repeated topic.** Before writing, check the topic against every earlier article and every city/country page (step 4).
 
@@ -65,7 +67,7 @@ A second scheduled task runs every hour.
 1. Attach and clone the repo as in step 1 (`git clone --depth 1`), then read `requests.json` at the repo root. It looks like `{"pending": 1, "updated": "..."}`.
    - If the file is missing, or `pending` is 0 or missing, stop immediately and write nothing.
 2. If `pending` is greater than 0, write `min(pending, 2)` articles following steps 1–9 above, with these differences:
-   - Ignore the daily count in step 3 (on-demand drafts do not count toward the 5).
+   - Ignore the daily count in step 3 (on-demand drafts do not count toward the daily article).
    - Take the next queued topics, skipping any that already have a draft file and any with `"cluster": "politics"` (those come only from the monthly rule). The repeat check in step 4 applies here too.
    - Add `"on_demand": true` to the top level of each draft JSON.
    - Commit message: `drafts (on demand): <date> <slugs>`.
