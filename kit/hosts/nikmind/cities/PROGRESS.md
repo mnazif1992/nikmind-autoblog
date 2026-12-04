@@ -57,8 +57,8 @@ should read this file first. Then it does the next group in the table below, the
 | --- | --- | --- |
 | 1 | Australia: Perth, Sydney, Melbourne, Brisbane, Adelaide + country page | live 13 Azar 1405 (commit 7094c72, backup /home/mrnazif/backup-cities-20261204-192531), checked in Chrome |
 | 2 | Canada: Toronto, Vancouver, Montreal, Ottawa, Calgary, Edmonton + New Zealand: Auckland + both country pages | live 13 Azar 1405 (commit c193236, backup /home/mrnazif/backup-cities-20261204-200243; Australia re-run in the same go), checked live |
-| 3 | USA part 1: Los Angeles, Orange County, San Diego, San Francisco, Seattle, Houston | next |
-| 4 | USA part 2: Dallas, Chicago, Boston, Atlanta, Washington DC, New York + USA country page | |
+| 3 | USA part 1: Los Angeles, Orange County, San Diego, San Francisco, Seattle, Houston | written 14 Azar 1405 (`us1.json`), tested locally, preview sent; waiting for the user's OK before the server run |
+| 4 | USA part 2: Dallas, Chicago, Boston, Atlanta, Washington DC, New York + USA country page | next (sources and city lists already in `us_common.py`) |
 | 5 | Germany (7 cities), Austria (Vienna), Switzerland (Zurich) + country pages | |
 | 6 | UK (London, Manchester), Netherlands (3), Belgium (Brussels), France (Paris), Italy (Milan) + country pages | |
 | 7 | Sweden (3), Norway (Oslo), Denmark (Copenhagen) + country pages | |
@@ -98,6 +98,27 @@ overlap with the closest page 79–91% → 33–45%. English: 32–41% and 33–
 - New Zealand page: city counts (Auckland, Christchurch, Wellington, Hamilton), Access and Choice, 1737, payment line.
 
 Similarity after the rewrite (local test, Persian / English): template share 34–41% / 35–42%; closest page 40–46% / 41–48%.
+
+## USA part 1: angles used
+
+- Los Angeles: Pew 2026 (230,000 in the LA metro, incl. OC), Farsi is one of LA County DMH's 13 threshold languages, the aging first
+  generation (Chapman 2026: ~27% aged 60+), the sandwich generation, couples and "what people will say", LA County Help Line (800) 854-7771.
+- Orange County: Irvine 11,230 (3.6%), Laguna Niguel ~5%, OC ~37,000 (ACS 2019–23 via Neilsberg), the teen who must be "the best",
+  the parent who gave up a career, three generations nearby, cross-cultural marriage, OC Links (855) 625-4657 with Farsi-speaking navigators.
+- San Diego: single-entry student visas + the June 2025 entry ban (grief without a funeral), PhD/postdoc dependence (Pew 25,000; Chapman:
+  postsecondary teachers 3rd most common job), ACL (888) 724-7240 = local 988 with a Farsi brochure, campus counselling.
+- San Francisco: Pew SF 40,000 + San Jose 30,000, H-1B 60-day grace period (USCIS), money stress on two incomes, H-4 spouse, burnout,
+  SF access line (415) 255-3737 and Suicide Prevention (415) 781-0500, Santa Clara (800) 704-0900, company EAP.
+- Seattle: 226 cloudy days (Redfin/NOAA), Seattle Freeze + PEMCO 2019, ~15,000 in Washington state (Chapman), seasonal pattern,
+  endless performance reviews, Crisis Connections (866) 427-4747, WA Warm Line (877) 500-9276.
+- Houston: Texas 16.5% uninsured in 2025 (TPR, Census), Hurricane Beryl (~2.2 million CenterPoint customers without power, July 2024),
+  Texas ~55,000 (Pew), children scared of storms, teens between two cultures, Harris Center 713-970-7000.
+- English pages name the therapists who see clients in English (Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh, Dr. Mohammad Ghazanfari).
+- Not used yet (left for group 4 / the USA country page): green-card backlog, college admissions pressure, burnout in New York, Boston imposter syndrome.
+
+Similarity (local test on the snapshot with the au, ca and us1 runs applied; visible text without header/footer and switched-off blocks,
+so the numbers run a little lower than the earlier ones): Persian template share 24–29%, closest page 36–41%; English 28–35%, 38–47%
+(Toronto measured the same way: 27% / 39%). On the snapshot aliakbar-askari is not pre-rendered (San Francisco shows 5 cards there, 6 live).
 
 ## Open item
 
