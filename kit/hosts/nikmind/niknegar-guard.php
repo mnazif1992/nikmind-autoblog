@@ -161,7 +161,7 @@ $res = with_state(function (array &$s) {
         if ($moved) { $f = AB . "/state/posts-$lang.json"; keep($f); json_save($f, $posts); good("$lang: $moved card picture address(es) taken from the live index"); }
         $mine = [];
         foreach (posts($lang) as $p) $mine[$p['slug']] = function_exists('card_html') ? card_html($lang, $p) : '';
-        preg_match_all('#href="([^"]+)"#', $m[1], $hh);
+        preg_match_all('#<a\b[^>]*\bhref="([^"#][^"]*)"#', $m[1], $hh);   // card links only (not icon refs like href="#i-clock")
         $gone = [];
         foreach (array_unique($hh[1]) as $h) {
             $slug = basename(rtrim((string)parse_url($h, PHP_URL_PATH), '/'));

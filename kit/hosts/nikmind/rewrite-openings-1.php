@@ -14,8 +14,9 @@ declare(strict_types=1);
 
 $AB_DIR = rtrim($argv[1] ?? '/home/mrnazif/autoblog', '/');
 if (!is_file("$AB_DIR/core.php")) { echo "✗ Nik-Negar not found in $AB_DIR\n"; exit(1); }
-$NEW = json_decode((string)@file_get_contents(__DIR__ . '/openings-1.json'), true);
-if (!is_array($NEW)) { echo "✗ openings-1.json missing next to this script\n"; exit(1); }
+$JSON = $argv[2] ?? __DIR__ . '/openings-1.json';   // optional second argument: another texts file (e.g. openings-domestic-1.json)
+$NEW = json_decode((string)@file_get_contents($JSON), true);
+if (!is_array($NEW)) { echo "✗ $JSON missing or not valid\n"; exit(1); }
 require "$AB_DIR/core.php";
 
 $BK = AB . '/backups/openings-1-' . date('Ymd-His');
