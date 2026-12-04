@@ -212,7 +212,7 @@ def transform(h, p):
     if not revs or max(keep) >= len(revs):
         raise Skip('reviews')
     h = h[:i] + '[' + ', '.join(revs[k] for k in keep) + ']' + h[j:]
-    m = re.search(r'(id="reviewTrack"[^>]*>)([\s\S]*?)(</div>\s*<button class="crsl-btn next")', h)
+    m = re.search(r'(id="reviewTrack"[^>]*>)([\s\S]*?)(</div>\s*<button class="carousel-btn next")', h)
     if m:
         items = re.findall(r'<div class="review">[\s\S]*?</article>\s*</div>', m.group(2))
         if len(items) == len(revs):

@@ -47,7 +47,7 @@ should read this file first. Then it does the next group in the table below, the
 
 | Chat | Pages (each FA + EN) | Status |
 | --- | --- | --- |
-| 1 | Australia: Perth, Sydney, Melbourne, Brisbane, Adelaide + country page | content done 13 Azar 1405, waiting for the server run |
+| 1 | Australia: Perth, Sydney, Melbourne, Brisbane, Adelaide + country page | live 13 Azar 1405 (commit 7094c72, backup /home/mrnazif/backup-cities-20261204-192531), checked in Chrome |
 | 2 | Canada: Toronto, Vancouver, Montreal, Ottawa, Calgary, Edmonton + New Zealand: Auckland + both country pages | next |
 | 3 | USA part 1: Los Angeles, Orange County, San Diego, San Francisco, Seattle, Houston | |
 | 4 | USA part 2: Dallas, Chicago, Boston, Atlanta, Washington DC, New York + USA country page | |
@@ -70,3 +70,10 @@ should read this file first. Then it does the next group in the table below, the
 
 Similarity after the rewrite (local test on the snapshot, Persian): template share 67–76% → 32–42%;
 overlap with the closest page 79–91% → 33–45%. English: 32–41% and 33–45%.
+
+## Open item
+
+On the 12 Australia pages the raw HTML still holds all 5 pre-rendered review cards (the visible page shows the chosen 3,
+because the script re-renders from the trimmed DATA.reviews). Cause: the review-track end anchor was wrong
+(`crsl-btn next`; the live markup is `carousel-btn next`), fixed after that run. When the next group runs, also trim
+the pre-rendered cards of these 12 pages to the authors left in DATA.reviews.
