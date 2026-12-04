@@ -20,7 +20,8 @@ fa_sections = (
             "از هر ده نفرشان حدود هفت نفر شهروند استرالیا شده‌اند. یعنی بیشترشان دیگر تازه‌وارد نیستند؛ مسئله‌ها هم از جنس سال اول نیست.")
         + P("آنچه در سیدنی زیاد به اتاق درمان می‌آید، بیشتر از دلتنگی، فرسودگی است: اجاره‌ای که هر سال بالا می‌رود، رفت‌وآمد یک‌ساعته، کار دوم برای اینکه قسط‌ها برسد، "
             "و رابطه‌ای که دیگر وقتی برای خودش ندارد. جمعِ ایرانیِ بزرگ هم همیشه کمک نیست؛ گاهی فقط جای بیشتری برای مقایسه‌شدن است.")
-        + f'    {src([(ABS, "ABS، سرشماری ۲۰۲۱: متولدان ایران در سیدنی بزرگ")])}\n',
+        + f'    {src([(ABS, "ABS، سرشماری ۲۰۲۱: متولدان ایران در سیدنی بزرگ")])}\n'
+        + clock_block("Australia/Sydney", "سیدنی"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-pressure", head(
         "زندگی در سیدنی",
@@ -108,7 +109,8 @@ en_sections = (
              "and around seven in ten of them are Australian citizens. Most are well past their first year, and so are their problems.")
         + PE("What Sydney brings into the therapy room is more often exhaustion than homesickness: rent that climbs every year, an hour's commute each way, a second job to keep up with repayments, "
              "and a relationship with no time left for itself. A big Iranian network isn't always a comfort either; sometimes it is just more people to be compared with.")
-        + f'    {src([(ABS, "ABS 2021 Census: people in Greater Sydney born in Iran")])}\n',
+        + f'    {src([(ABS, "ABS 2021 Census: people in Greater Sydney born in Iran")])}\n'
+        + clock_block("Australia/Sydney", "Sydney", "en", "en-AU"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-pressure", head(
         "Life in Sydney", "Three pressures Sydney people rarely talk about", None, eyebrow_icon="i-briefcase")

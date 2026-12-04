@@ -25,7 +25,8 @@ fa_sections = (
                 "طبق پروفایل دولت ویکتوریا، بیشترِ جامعه‌ی ایرانی در حومه‌های شمال‌شرقی ملبورن زندگی می‌کنند؛ مانینگهام و ویتلسی بیشترین جمعیت با تبار ایرانی را دارند. "
                 "اگر آنجا زندگی می‌کنی، احتمال اینکه درمانگر فارسی‌زبانِ محلی‌ات را در مهمانی ببینی کم نیست."],
                 n=2, sources=[(VIC, "پروفایل جامعه‌ی ایرانی ویکتوریا")]),
-        ]),
+        ])
+        + clock_block("Australia/Melbourne", "ملبورن"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-free", head(
         "کمک رایگان در ویکتوریا",
@@ -117,7 +118,8 @@ en_sections = (
                 "According to the Victorian Government profile, most of the Iranian community lives in Melbourne's north-eastern suburbs, with Manningham and Whittlesea having the largest numbers of people of Iranian ancestry. "
                 "If that's your area, there's a fair chance you'd run into a local Farsi-speaking therapist socially."],
                 n=2, lang="en", sources=[(VIC, "Victorian Government: Iranian community profile")]),
-        ]),
+        ])
+        + clock_block("Australia/Melbourne", "Melbourne", "en", "en-AU"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-free", head(
         "Free help in Victoria", "The routes open to you in Melbourne",

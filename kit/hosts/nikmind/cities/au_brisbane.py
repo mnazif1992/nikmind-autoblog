@@ -23,7 +23,8 @@ fa_sections = (
                 "مدرک بالا کنار وضعیتی که هنوز قطعی نشده، سال‌های اول را اغلب به یک سؤال گره می‌زند: «اگر نشد چه؟» "
                 "این سؤال وقتی بی‌جواب بماند، کم‌کم خودش را در بی‌خوابی، زودرنجی و دعوای خانگی نشان می‌دهد."],
                 n=1, sources=[(ABS, "ABS، سرشماری ۲۰۲۱: متولدان ایران در بریزبن بزرگ")]),
-        ]),
+        ])
+        + clock_block("Australia/Brisbane", "بریزبن"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-options", head(
         "در بریزبن", "اول از کجا شروع کنی؟",
@@ -110,7 +111,8 @@ en_sections = (
                 "That mix, high qualifications and an unfinished status, often means the first years run on one question: what if it doesn't work out? "
                 "Left unanswered, it tends to show up as poor sleep, irritability and arguments at home."],
                 n=1, lang="en", sources=[(ABS, "ABS 2021 Census: people in Greater Brisbane born in Iran")]),
-        ]),
+        ])
+        + clock_block("Australia/Brisbane", "Brisbane", "en", "en-AU"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-options", head("In Brisbane", "Where to start", "If you're not sure which route suits you, start at the top of this list.")
         + cards([

@@ -25,7 +25,8 @@ fa_sections = (
                 "این همان ماه‌هایی است که اضطراب جاافتادن از همه بیشتر است و پیدا کردن پزشک خانواده هم وقت می‌برد.",
                 "جلسه‌ی آنلاین به MSP و ارجاع وابسته نیست؛ از هفته‌ی اول می‌شود شروع کرد."],
                 n=3, sources=[(MSP_WAIT, "دولت بریتیش کلمبیا، دوره‌ی انتظار MSP")]),
-        ]),
+        ])
+        + clock_block("Etc/GMT+7", "ونکوور"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-help", head(
         "کمک در بریتیش کلمبیا",
@@ -118,7 +119,8 @@ en_sections = (
                 "If one of you is Iranian and the other isn't, or you grew up between two cultures, sessions can be in English with a therapist who knows both sides. "
                 "Ask for an English-speaking therapist when you book."],
                 n=3, lang="en"),
-        ]),
+        ])
+        + clock_block("Etc/GMT+7", "Vancouver", "en", "en-CA"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-help", head(
         "Help in British Columbia",

@@ -20,7 +20,8 @@ fa_sections = (
                 "از نگاه یک روان‌درمانگر، سخت‌ترین بخش این دوره درآمد نیست؛ این است که آدم هویتش را با شغلش یکی کرده و حالا نمی‌داند «کی هستم اگر آن شغل نیستم». "
                 '<a href="/blog/job-search-stress-toronto/">بخوان: استرس کاریابی در تورنتو</a>'],
                 n=2),
-        ]),
+        ])
+        + clock_block("America/Toronto", "تورنتو"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-routes", head(
         "راه‌ها در تورنتو",
@@ -123,7 +124,8 @@ en_sections = (
                 "If you grew up in the GTA, therapy in English is easy to find. Some people still want a therapist who knows what a Persian family dinner feels like, "
                 "or one who can see their parents, who think in Farsi, in the same room."],
                 n=2, lang="en"),
-        ]),
+        ])
+        + clock_block("America/Toronto", "Toronto", "en", "en-CA"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-routes", head(
         "Options in Toronto",

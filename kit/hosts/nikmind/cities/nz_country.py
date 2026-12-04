@@ -22,7 +22,8 @@ fa_sections = (
         eyebrow_icon="i-globe")
         + prose(["در سرشماری ۲۰۲۳، این تعداد در شهرهای اصلی قومیت خود را ایرانی یا پارسی گفته‌اند. بیشتر ایرانی‌های نیوزیلند در اوکلندند و برای اوکلند صفحه‌ی جدا داریم."])
         + city_nums("fa")
-        + f'    {src([(NZ_ETH, "Stats NZ از طریق Figure.NZ، سرشماری ۲۰۲۳")])}\n',
+        + f'    {src([(NZ_ETH, "Stats NZ از طریق Figure.NZ، سرشماری ۲۰۲۳")])}\n'
+        + clock_block("Pacific/Auckland", "نیوزیلند"),
         comment="COUNTRY: NEW ZEALAND")
     + section("country-rules", head(
         "در همه‌ی نیوزیلند", "آنچه در هر شهری یکی است", None)
@@ -90,7 +91,8 @@ en_sections = (
         eyebrow_icon="i-globe")
         + prose(["In the 2023 Census, these numbers of people in the main cities gave their ethnicity as Iranian or Persian. Most of New Zealand's Iranians live in Auckland, which has its own page."])
         + city_nums("en")
-        + f'    {src([(NZ_ETH, "Stats NZ via Figure.NZ, 2023 Census")])}\n',
+        + f'    {src([(NZ_ETH, "Stats NZ via Figure.NZ, 2023 Census")])}\n'
+        + clock_block("Pacific/Auckland", "New Zealand", "en", "en-NZ"),
         comment="COUNTRY: NEW ZEALAND")
     + section("country-rules", head(
         "Across New Zealand", "What's the same wherever you live", None)

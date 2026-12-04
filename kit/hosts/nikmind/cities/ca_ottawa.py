@@ -24,7 +24,8 @@ fa_sections = (
                 "اتاوا شهر کارمندی و آرامی است و زمستان‌هایش طولانی. جمع ایرانی‌اش از تورنتو و ونکوور خیلی کوچک‌تر است. "
                 "برای تازه‌وارد، به‌خصوص کسی که تنها آمده، این آرامی می‌تواند زود به تنهایی تبدیل شود."],
                 n=3, sources=[(CBC_OTT, "CBC به نقل از Statistics Canada")]),
-        ]),
+        ])
+        + clock_block("America/Toronto", "اتاوا"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-life", head(
         "زندگی در اتاوا",
@@ -121,7 +122,8 @@ en_sections = (
                 "Ottawa is a quiet government town with long winters. Its Iranian community is far smaller than Toronto's or Vancouver's. "
                 "For someone new, especially someone who came alone, the calm can turn into isolation quickly."],
                 n=3, lang="en", sources=[(CBC_OTT, "CBC, from Statistics Canada")]),
-        ]),
+        ])
+        + clock_block("America/Toronto", "Ottawa", "en", "en-CA"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-life", head(
         "Life in Ottawa",

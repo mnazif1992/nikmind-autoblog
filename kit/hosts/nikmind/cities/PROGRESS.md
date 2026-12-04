@@ -26,8 +26,9 @@ should read this file first. Then it does the next group in the table below, the
   all stay; write what really differs. If a city truly lacks material, ask the user before any 301.
 - English pages are written for English readers (second generation, mixed couples), not translated line by line.
 - **Session times (user, 13 Azar 1405):** the clinic books clients at any hour that suits them. Do not stress time differences or
-  say sessions happen only in the local morning/evening, and do not print the clinic's working hours or a live clock on these pages.
-  The only time line is the FAQ: «هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت {شهر} هماهنگ می‌کنیم…».
+  say sessions happen only in the local morning/evening, and do not print the clinic's working hours. The live clock (city beside
+  Tehran) stays: one `clock_block()` at the end of the first section of every city page (and New Zealand's country page), with the
+  line «وقت جلسه را هر ساعتی که برایت راحت باشد می‌گذاریم». The FAQ line is: «هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت {شهر} هماهنگ می‌کنیم…».
   (Edmonton's dark winter mornings stay, because they are about mood, not session times.)
 
 ## How it works

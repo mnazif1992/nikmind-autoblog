@@ -23,7 +23,8 @@ fa_sections = (
                 "وقتی یکی برای درس یا کار آمده و دیگری همراهش، معمولاً دومی است که روزهای طولانی و تاریک را در خانه می‌گذراند، دنبال کار است و دوستی ندارد. "
                 "گاهی حال بدِ همسر همراه دیده نمی‌شود، چون «او که درگیر درس نیست». جلسه‌ی فردی برای همسر همراه هم به همان اندازه مهم است."],
                 n=2),
-        ]),
+        ])
+        + clock_block("Etc/GMT+6", "ادمونتون"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-help", head(
         "کمک در ادمونتون",
@@ -109,7 +110,8 @@ en_sections = (
                 "When one of you came for study or work and the other followed, it's usually the second who spends the long dark days at home, job hunting, without friends. "
                 "Their low mood often goes unnoticed because \"they're not the one under pressure\". Individual sessions for the accompanying partner matter just as much."],
                 n=2, lang="en"),
-        ]),
+        ])
+        + clock_block("Etc/GMT+6", "Edmonton", "en", "en-CA"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-help", head(
         "Help in Edmonton",

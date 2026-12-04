@@ -117,3 +117,15 @@ def section(sid, inner, cls="section", comment=None):
 
 def prose(paragraphs):
     return "".join(f'    <p class="reveal" style="margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)">{p}</p>\n' for p in paragraphs)
+
+
+def clock_block(tz, place, lang="fa", locale=None):
+    """live clock of the city beside Tehran, with one line saying any session time is fine (no hours, no emphasis)"""
+    if lang == "fa":
+        c = clock(tz, f"الان در {place}", "الان در تهران", "fa", locale)
+        note = "وقت جلسه را هر ساعتی که برایت راحت باشد می‌گذاریم."
+    else:
+        c = clock(tz, f"Now in {place}", "Now in Tehran", "en", locale)
+        note = "We'll book your session for whatever time suits you."
+    return (f'    <div class="reveal" style="margin-top:1.75rem">{c}'
+            f'<p style="text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem">{note}</p></div>\n')

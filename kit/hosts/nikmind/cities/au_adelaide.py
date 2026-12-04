@@ -30,7 +30,8 @@ fa_sections = (
                 "این رقم برای کسانی که کارفرما حمایتشان کرده بود ۱۳٪ بود.",
                 "مهندسی که انبار می‌چیند یا پزشکی که هنوز امتحان می‌دهد، فقط درآمد از دست نداده؛ تصویرش از خودش هم ترک خورده. این ترک را می‌شود ترمیم کرد، ولی معمولاً تنهایی نه."],
                 n=2, sources=[(FLINDERS, "دانشگاه فلیندرز، ۲۰۲۲")]),
-        ]),
+        ])
+        + clock_block("Australia/Adelaide", "آدلاید"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-options", head("در آدلاید", "کمک فوری، کمک محلی، کمک به فارسی", None)
         + cards([
@@ -106,7 +107,8 @@ en_sections = (
                 "A Flinders University study of government data found that <b>32%</b> of migrants sponsored by South Australia were working in jobs below their skill level, compared with 13% of employer-sponsored migrants.",
                 "An engineer stacking shelves or a doctor still sitting exams hasn't only lost income; their picture of themselves has cracked too. That can be repaired, but rarely alone."],
                 n=2, lang="en", sources=[(FLINDERS, "Flinders University, 2022")]),
-        ]),
+        ])
+        + clock_block("Australia/Adelaide", "Adelaide", "en", "en-AU"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-options", head("In Adelaide", "Urgent help, local help, help in Farsi", None)
         + cards([

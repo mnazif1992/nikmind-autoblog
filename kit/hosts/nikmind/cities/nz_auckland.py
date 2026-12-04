@@ -19,7 +19,8 @@ fa_sections = (
                 "بسیاری از مهاجرهای کاری با ویزای AEWV آمده‌اند. برای عوض کردن کارفرما، شغل یا محل کار با این ویزا، باید درخواست تغییر شرایط یا ویزای تازه داد.",
                 "از نگاه درمانگر این یعنی گاهی آدم در کاری که اذیتش می‌کند می‌ماند، چون رفتن هزینه‌ی اقامتی دارد. این حس گیر افتادن، اگر حرفش زده نشود، به خانه و رابطه هم می‌رسد."],
                 n=2, sources=[(NZ_AEWV, "Immigration New Zealand، AEWV")]),
-        ]),
+        ])
+        + clock_block("Pacific/Auckland", "اوکلند"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-far", head(
         "دورترین نقطه",
@@ -113,7 +114,8 @@ en_sections = (
                 "Many work migrants hold an Accredited Employer Work Visa. Changing employer, job or location on it means applying for a job change or a new visa.",
                 "Clinically, that sometimes means staying in a job that is wearing you down because leaving carries a residency cost. That feeling of being stuck, left unspoken, spills over into home and relationships."],
                 n=2, lang="en", sources=[(NZ_AEWV, "Immigration New Zealand: AEWV")]),
-        ]),
+        ])
+        + clock_block("Pacific/Auckland", "Auckland", "en", "en-NZ"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-far", head(
         "The far end of the map",

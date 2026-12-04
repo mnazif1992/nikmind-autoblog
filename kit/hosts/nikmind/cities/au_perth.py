@@ -29,7 +29,8 @@ fa_sections = (
                 "این سوگی است که دوروبری‌هایت نمی‌بینند و برای همین بیشتر می‌ماند. حرف‌زدن درباره‌اش کمک می‌کند، حتی اگر ماه‌ها گذشته باشد. "
                 '<a href="/blog/living-far-from-family-perth/">بخوان: دوری از خانواده در پرت استرالیا</a>'],
                 n=2),
-        ]),
+        ])
+        + clock_block("Australia/Perth", "پرت استرالیا"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-fifo", head(
         "کار فایفو",
@@ -140,7 +141,8 @@ en_sections = (
                 "Grief that nobody around you sees tends to stay longer. It helps to talk about it, even months later. "
                 '<a href="/en/blog/living-far-from-family-perth/">Read: Living in Perth far from family</a>'],
                 n=2, lang="en"),
-        ]),
+        ])
+        + clock_block("Australia/Perth", "Perth", "en", "en-AU"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-fifo", head(
         "FIFO life",

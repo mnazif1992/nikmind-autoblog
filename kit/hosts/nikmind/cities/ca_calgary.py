@@ -19,7 +19,8 @@ fa_sections = (
                 "در خیلی از خانواده‌ها تصمیم کوچ را یک نفر گرفته و دیگری همراه شده. اگر کار تازه خوب پیش برود همه‌چیز آرام است؛ اگر نه، «تو گفتی بیاییم» وسط هر دعوایی برمی‌گردد.",
                 "زوج‌درمانی جای امنی است که این حرف ناگفته گفته شود، پیش از آنکه به سرزنش همیشگی تبدیل شود."],
                 n=2),
-        ]),
+        ])
+        + clock_block("Etc/GMT+6", "کلگری"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-family", head(
         "خانواده در جابه‌جایی",
@@ -112,7 +113,8 @@ en_sections = (
                 "In many families one person made the call and the other followed. If the new job goes well, all is calm; if not, \"you wanted this\" comes back in every argument. "
                 "Couples therapy is a safe place to say what's gone unsaid, before it hardens into blame."],
                 n=2, lang="en"),
-        ]),
+        ])
+        + clock_block("Etc/GMT+6", "Calgary", "en", "en-CA"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-family", head(
         "Families on the move",

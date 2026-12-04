@@ -30,7 +30,8 @@ fa_sections = (
                 "این انتظار طولانی معمولاً خودش را به شکل بی‌خوابی، چک کردن مدام ایمیل و دعوای بی‌دلیل در خانه نشان می‌دهد. "
                 '<a href="/blog/waiting-for-canadian-pr-anxiety/">بخوان: استرس انتظار اقامت دائم کانادا</a>'],
                 n=3),
-        ]),
+        ])
+        + clock_block("America/Toronto", "مونترال"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-steps", head(
         "مسیر کمک در کبک",
@@ -127,7 +128,8 @@ en_sections = (
                 "Long waits tend to show up as insomnia, compulsive inbox checking and arguments that seem to come from nowhere. "
                 '<a href="/en/blog/waiting-for-canadian-pr-anxiety/">Read: Waiting for Canadian PR</a>'],
                 n=3, lang="en"),
-        ]),
+        ])
+        + clock_block("America/Toronto", "Montreal", "en", "en-CA"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-steps", head(
         "Getting help in Quebec",
