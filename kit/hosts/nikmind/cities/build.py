@@ -1,0 +1,12 @@
+"""python3 build.py au  -> au.json (all pages of that group, in order)"""
+import importlib, json, sys
+group = sys.argv[1]
+mods = {"au": ["au_perth", "au_sydney", "au_melbourne", "au_brisbane", "au_adelaide", "au_country"]}[group]
+pages = []
+for m in mods:
+    try:
+        pages += importlib.import_module(m).PAGES
+    except ModuleNotFoundError as e:
+        print("skip", m, e)
+json.dump(pages, open(group + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print(len(pages), "pages ->", group + ".json")

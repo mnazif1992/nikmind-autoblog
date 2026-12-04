@@ -1,0 +1,72 @@
+# City and country pages of iranian.nikmindclinic.com: rewrite progress
+
+A new chat that is asked to continue the city and country pages (it might be told «صفحه‌های شهر، ادامه»)
+should read this file first. Then it does the next group in the table below, the same way.
+
+## Rules (agreed with the user, 13 Azar 1405)
+
+- Pages must **not** look alike. The page shape is not fixed: headings, order, length and angle come from the city itself.
+  Only these parts are on every page: the answer in the first 2–3 lines, booking buttons and form, local crisis numbers,
+  a row of 4–6 therapists (Dr. Meysam Nikdanesh always first), 3 of the 5 Google reviews, and 4–6 FAQs about that city.
+- Pieces of the first outline that can be used where they fit: time difference with a live clock, the Iran-born
+  population from the country's statistics office, the local health system, free local services, the city's own
+  pressures seen through a therapist's eyes, community/students, NikMind's own card, crisis numbers, blog links.
+- Write each city's challenges as a psychotherapist would see them, grounded in real facts with sources. Never claim
+  clinic data that does not exist (no "our clients from X mostly…"). Every number comes from a page actually opened.
+- No prices: no local psychologist fees and no NikMind fees. It is fine to say a NikMind session usually costs less
+  than an uncovered private session in that country (no figures).
+- Facts the clinic confirmed: sessions are 45 minutes; the first 20-minute conversation is free (do not call it a
+  "clinical supervisor" session); student discount exists (details on WhatsApp); refunds are processed within 72 hours;
+  free therapist change; letters/certificates for insurers on request; hours 9:30–22:30 Tehran time, every day.
+- Licence wording: therapists hold licences from Iran's Psychology and Counselling Organization or the Medical Council.
+  Do not stress that they are "not registered in your country".
+- Payment methods: one sentence with a link on country pages only (`/#faq`, `/en/#faq`), never on city pages.
+- In Persian, always write «پرت استرالیا», never «پرت» alone. No competitor names. The site addresses the reader as «تو».
+- Similar city pairs (Malmö/Gothenburg, Rotterdam/The Hague, Cologne/Düsseldorf, Stuttgart/Frankfurt, Ankara/Istanbul …)
+  all stay; write what really differs. If a city truly lacks material, ask the user before any 301.
+- English pages are written for English readers (second generation, mixed couples), not translated line by line.
+
+## How it works
+
+- Content: `cities/<group>_<city>.py` (helpers in `lib.py`) → `python3 build.py <group>` → `<group>.json`.
+- Script: `../cities-pages.py <group>.json` replaces the city block (#city … up to #how), switches off the shared
+  home blocks (how, precounsel, services, licensed, pricing, latest-articles) as hidden stubs that keep their ids,
+  picks therapists (`data-pick` + a small patch of the render line), trims DATA.reviews, swaps the FAQ in the
+  visible HTML, FAQPage JSON-LD and DATA.faqs, rewrites hero lines, meta/og description, therapist and FAQ headings
+  and the final CTA, checks, backs up to /home/mrnazif/backup-cities-<time>/ and updates the sitemap lastmod.
+- Local test: snapshot pages are on branch `snapshot-iranian` (`out/…`, from 18 Nov, older than live; some newer
+  therapists are missing there, which only shows as a note). Copy them to a temp root and run
+  `python3 ../cities-pages.py <group>.json /tmp/root`, then render with headless Chrome (no JS errors, sections, FAQ count).
+- Similarity check: 5-word shingles over the visible text of all 51 city pages per language; report the share of
+  shingles found on ≥80% of pages ("template") and overlap with the closest page.
+- Server run (one block, by the user, as meysam or mrnazif):
+  `cd /tmp && curl -fsSLO https://raw.githubusercontent.com/mnazif1992/nikmind-autoblog/<sha>/kit/hosts/nikmind/cities-pages.py && curl -fsSLO https://raw.githubusercontent.com/mnazif1992/nikmind-autoblog/<sha>/kit/hosts/nikmind/cities/<group>.json && sudo -u mrnazif python3 /tmp/cities-pages.py /tmp/<group>.json`
+  Then check the live pages in Chrome.
+
+## Groups
+
+| Chat | Pages (each FA + EN) | Status |
+| --- | --- | --- |
+| 1 | Australia: Perth, Sydney, Melbourne, Brisbane, Adelaide + country page | content done 13 Azar 1405, waiting for the server run |
+| 2 | Canada: Toronto, Vancouver, Montreal, Ottawa, Calgary, Edmonton + New Zealand: Auckland + both country pages | next |
+| 3 | USA part 1: Los Angeles, Orange County, San Diego, San Francisco, Seattle, Houston | |
+| 4 | USA part 2: Dallas, Chicago, Boston, Atlanta, Washington DC, New York + USA country page | |
+| 5 | Germany (7 cities), Austria (Vienna), Switzerland (Zurich) + country pages | |
+| 6 | UK (London, Manchester), Netherlands (3), Belgium (Brussels), France (Paris), Italy (Milan) + country pages | |
+| 7 | Sweden (3), Norway (Oslo), Denmark (Copenhagen) + country pages | |
+| 8 | Turkey (Istanbul, Ankara), UAE (Dubai, Abu Dhabi), Armenia (Yerevan) + country pages | |
+
+## Australia: angles used (so later groups don't repeat them)
+
+- Perth: FIFO families, small and highly educated community (54.5% degree), grief from a distance, fixed 4.5 h.
+- Sydney: largest community, burnout/rent/commute/money in couples, why online when local Farsi therapists exist.
+- Melbourne: lowest citizenship share (53.1%), long "temporary" lives, Victoria's free services (Wellbeing Locals,
+  Partners in Wellbeing), students, grey winter, remote work.
+- Brisbane: newer community (~60% citizens, 56.5% degree), visa waiting, first year in a spread-out city, fixed 6.5 h.
+- Adelaide: regional visa (3 years), skill mismatch (Flinders: 32% SA state-sponsored), Iranian Association since 1987,
+  24/7 Urgent Mental Health Care Centre.
+- Australia: Better Access + Nov 2025 MyMedicare change, Medicare Mental Health Centres + TIS interpreter, OSHC, time
+  zones of all five cities, payment line.
+
+Similarity after the rewrite (local test on the snapshot, Persian): template share 67–76% → 32–42%;
+overlap with the closest page 79–91% → 33–45%. English: 32–41% and 33–45%.
