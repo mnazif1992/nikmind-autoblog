@@ -84,7 +84,7 @@ function opening_problems(string $lang, array $x): array {
     $body = (string)($x['body_clean'] ?? $x['body_html'] ?? '');
     if (!preg_match('#<p>(.*?)</p>#s', $body, $m)) return ['no opening paragraph'];
     $first = nrm(plain($m[1])); $p = [];
-    foreach (BANNED_OPEN[$lang] ?? [] as $b) if (str_starts_with($first, $b)) { $p[] = "opens with «$b»"; break; }
+    foreach (BANNED_OPEN[$lang] ?? [] as $b) if (str_starts_with($first, $b)) { $p[] = "opens with «{$b}»"; break; }
     if (isset(SCENE[$lang]) && preg_match(SCENE[$lang], $first)) $p[] = 'opens with a clock/scene line';
     $s = preg_split('/(?<=[.!?؟])\s+/u', $first);
     $kw = nrm((string)($x['primary_keyword'] ?? ''));
@@ -99,7 +99,10 @@ $res = with_state(function (array &$s) {
     /* 1. code */
     say("\n1) Does Nik-Negar rewrite llms.txt or the main sitemap?");
     $hits = [];
-    foreach (array_merge(glob(AB . '/*.php') ?: [], glob(AB . '/*/*.php') ?: []) as $f) {
+    // only Nik-Negar's own code (what cron, the webhook and the panel load), not one-off scripts kept in the same folder
+    $kit = ['bootstrap', 'core', 'lib', 'images', 'ondemand', 'access', 'topics', 'reviews', 'run', 'update'];
+    $files = array_filter(array_map(fn($n) => AB . "/$n.php", $kit), 'is_file');
+    foreach (array_merge($files, glob(AB . '/panel/*.php') ?: []) as $f) {
         foreach (file($f) ?: [] as $i => $line) {
             if (stripos($line, 'llms') !== false) $hits[] = basename($f) . ':' . ($i + 1) . ' llms';
             if (preg_match('/(write_file|file_put_contents)\s*\(.*sitemap\.xml/i', $line) && !str_contains($line, 'sitemap-blog') && !str_contains($line, 'state/sitemap-'))
