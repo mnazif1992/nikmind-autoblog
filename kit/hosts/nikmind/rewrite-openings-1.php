@@ -35,6 +35,7 @@ function swap_opening(string $body, array $old, array $new): ?string {
 $res = with_state(function (array &$s) use ($NEW, $BK) {
     $ok = 0; $bad = 0; $seen = [];
     foreach ($s['drafts'] as $key => $meta) {
+        $key = (string)$key;   // numeric keys come back from PHP arrays as int
         $slug = (string)($meta['slug'] ?? '');
         if (!isset($NEW[$slug])) continue;
         $seen[$slug] = true;
@@ -43,6 +44,10 @@ $res = with_state(function (array &$s) use ($NEW, $BK) {
         $f = AB . "/drafts/$key.json";
         $a = json_decode((string)@file_get_contents($f), true);
         if (!is_array($a)) { echo "  ✗ $slug: draft not readable\n"; $bad++; continue; }
+        $already = true;
+        foreach ($NEW[$slug]['langs'] as $lang => $x)
+            if (!preg_match('#<p>(.*?)</p>#s', (string)($a[$lang]['body_clean'] ?? ''), $fp) || plain1($fp[1]) !== plain1($x['new'][0])) $already = false;
+        if ($already) { echo "  ✓ $slug: new opening already in place\n"; $ok++; continue; }
         $fail = [];
         foreach ($NEW[$slug]['langs'] as $lang => $x) {
             $clean = swap_opening((string)($a[$lang]['body_clean'] ?? ''), $x['old'], $x['new']);
