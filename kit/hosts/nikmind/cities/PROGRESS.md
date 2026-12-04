@@ -42,6 +42,9 @@ should read this file first. Then it does the next group in the table below, the
 - Local test: snapshot pages are on branch `snapshot-iranian` (`out/…`, from 18 Nov, older than live; some newer
   therapists are missing there, which only shows as a note). Copy them to a temp root and run
   `python3 ../cities-pages.py <group>.json /tmp/root`, then render with headless Chrome (no JS errors, sections, FAQ count).
+- Google reviews: the live site shows only the rating (۴.۹ / 4.9), never the review count (decided earlier). The snapshot is older
+  and still says «از ۱۵۲ نظر واقعی در گوگل»; the script doesn't touch that text, so live pages stay right, but a preview built from
+  the snapshot must strip the count first (hero «از نظرهای واقعی در گوگل», reviews «نظرهای گوگل», contact «۴.۹ در گوگل»; EN alike).
 - Similarity check: 5-word shingles over the visible text of all 51 city pages per language; report the share of
   shingles found on ≥80% of pages ("template") and overlap with the closest page.
 - Server run (one block, by the user, as meysam or mrnazif):
