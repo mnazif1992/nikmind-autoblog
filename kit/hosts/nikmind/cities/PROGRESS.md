@@ -176,13 +176,14 @@ that is already trimmed, so re-running `au.json` is safe and fixes those 12 page
 
 - Shared sources in `eu_common.py`; the build group is `eu`. `preview.py` now reads the five untrimmed reviews from Stockholm (London is trimmed now);
   when group 7 runs, point it at a page of group 8 (e.g. Istanbul).
-- London: Barnet ~12,000 Iran-born (largest in UK, +55% since 2011), a tight community and wanting someone outside the circle; living on alert (MI5 Oct 2025:
-  20+ potentially lethal Iran-backed plots in a year; Zeraati stabbed in Wimbledon, March 2024); NHS Talking Therapies (75% within 6 weeks, avg 50 days first→second); 111 option 2.
+- London: Barnet ~12,000 Iran-born (largest in UK, +55% since 2011), a tight community and wanting someone outside the circle; two generations (too British for parents,
+  too Iranian for colleagues); NHS Talking Therapies (75% within 6 weeks, avg 50 days first→second); 111 option 2.
+  User (14 Azar): no content on Iranian state threats/plots in the UK and no named journalists; no real private persons' names on any page.
 - Manchester: asylum dispersal (North West 25 per 10,000, Manchester 1,715 supported, Sept 2026), Iran in the top 6 claim nationalities, 12-month work ban then
   Immigration Salary List only, health professionals may work after 12 months since 26 March 2026; GM 0800 line closed Nov 2025, 111 + text 07480 635134, crisis spaces.
 - UK page: Migration Observatory (114,000 Iran-born; 63,000 asylum claims 2016–25; 58% grant 2025), earned settlement 10 years, B2 English for ILR from 26 March 2027, 111.
 - Amsterdam: social housing wait 9.8 years (2024), 5,839 + Amstelveen 1,032, 30%→27% expat ruling from 2027, Dutch directness, HAP 088 003 0600.
-- Rotterdam: 14 May 1940 commemoration essay by Tina Rahimy (born Urmia 1975, fled 1987, arrived 1991), war-childhood generation now in midlife, two generations, Erasmus;
+- Rotterdam: 14 May 1940 bombing and rebuilding as a mirror for Iranians who came after war and displacement (no named person, at the user's request), war-childhood generation now in midlife, two generations, Erasmus;
   HAP Zuid 010 290 9888, De Luisterlijn 088 0767 000.
 - The Hague: 520 international organisations (2025, +211% since 2005), over half of residents immigrant background, international schools, Delft 1,263; accompanying partner,
   third-culture kids, contracts ending; Hadoks 070 346 96 69 / 070 210 20 60; ggz 24 weeks.
@@ -191,7 +192,7 @@ that is already trimmed, so re-running `au.json` is safe and fixes those 12 page
 - Brussels: 1,250 Iranian nationals + 4,160 Belgians of Iranian origin (Uccle, Jette, Ixelles), "no single Iranian community", 37.2% non-Belgians, Commission 33,000+ staff,
   friendships with an end date; CHS 02 648 40 14, 0800 32 123, 1813, 107; first-line psychology (no amounts).
 - Belgium page: ~12,000 Iranian immigrants (CGRS 2023), long-term sick record 576,643 (end 2025), 137,454 depression/burnout (end 2023, +44% in 5 years), 106/107/1813.
-- Paris: Rue des Entrepreneurs (15th) since the late 1970s, 5,944 Iranians in France in 1978, ageing exile generation, Nassehi-Behnam on generation gaps; Préfecture de police
+- Paris: Rue des Entrepreneurs (15th) since the late 1970s, 5,944 Iranians in France in 1978, ageing exile generation, sociological research on generation gaps (CEMOTI, no author name); Préfecture de police
   case (Dec 2025 appointment set for Sept 2026, three months after expiry), ~119,000 applications a year; 3114, SOS Amitié, SOS Help (English).
 - France page: INSEE 21,300 Iran-born (2017), 2,671 Iranian students (2022–23, +36%, 60% women), renewals 117 days in 2025 (58 in 2019), 41% of ombudsman complaints, Mon soutien psy without prescription since May 2025 (no amounts).
 - Milan: ~2,800 city / 3,500+ metro, half students (Polimi, Città Studi), permit renewal needs passed exams (1 then 2), single room 704 €/month (rent, not a therapy fee), guilt toward family;

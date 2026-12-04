@@ -12,9 +12,9 @@ fa_sections = (
             "در منطقه‌ی ۱۵ پاریس، کوچه‌ی آنتروپرنور (Rue des Entrepreneurs) و خیابان‌های کنارش از اواخر دهه‌ی ۵۰ خورشیدی به «تهران کوچک» معروف شده‌اند. "
             "پیش از انقلاب، طبق پژوهشی در مجله‌ی Migrations Société، فقط ۵٬۹۴۴ ایرانی در کل فرانسه بودند؛ بعد از ۱۳۵۷ این عدد چند برابر شد و پاریس مرکز تبعیدی‌ها و خانواده‌هایشان شد.",
             "آن نسل حالا هفتاد و هشتادساله است. از نگاه یک درمانگر، جاهایی که در جلسه به آن برمی‌گردیم زیاد آشناست: پدر و مادری که «موقت» آمدند و چهل سال ماندند، "
-            "بچه‌هایی که فرانسوی بزرگ شدند و حالا مراقب همان پدر و مادرند، و فاصله‌ی نسلی که ویدا ناصحی‌بهنام، جامعه‌شناس، درباره‌ی خانواده‌های ایرانی در تبعید فرانسه نوشته است.",
+            "بچه‌هایی که فرانسوی بزرگ شدند و حالا مراقب همان پدر و مادرند، و فاصله‌ی نسلی که پژوهش‌های جامعه‌شناسی درباره‌ی خانواده‌های ایرانی در تبعید فرانسه هم به آن پرداخته‌اند.",
         ])
-        + f'    {src([(PAR_15, "Sortiraparis، مهر ۱۴۰۴"), (FR_1978, "Migrations Société، ۲۰۱۵"), (PAR_FAMILY, "CEMOTI، ناصحی‌بهنام")])}\n'
+        + f'    {src([(PAR_15, "Sortiraparis، مهر ۱۴۰۴"), (FR_1978, "Migrations Société، ۲۰۱۵"), (PAR_FAMILY, "CEMOTI")])}\n'
         + clock_block("Europe/Paris", "پاریس"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-wait", head(
@@ -106,8 +106,8 @@ en_sections = (
             card("Little Tehran, 15th arrondissement", [
                 "Rue des Entrepreneurs and the streets around it have been a small Iranian neighbourhood since the late 1970s. Before the revolution, France had only 5,944 Iranians; after 1979 Paris became the centre of exile.",
                 "That generation is now in its seventies and eighties. Their children grew up French, and many are now caring for parents who came \"for a while\" and stayed forty years. "
-                "Sociologist Vida Nassehi-Behnam wrote about how exile reshaped roles and widened the generation gap in these families."],
-                n=1, lang="en", sources=[(PAR_15, "Sortiraparis, Oct 2025"), (FR_1978, "Migrations Société, 2015"), (PAR_FAMILY, "CEMOTI, Nassehi-Behnam")]),
+                "Sociological research on these families describes how exile reshaped roles and widened the generation gap."],
+                n=1, lang="en", sources=[(PAR_15, "Sortiraparis, Oct 2025"), (FR_1978, "Migrations Société, 2015"), (PAR_FAMILY, "CEMOTI")]),
             card("The renewal that arrives after the card expires", [
                 "A 2026 report by France's rights ombudsman describes a Paris police prefecture case: a renewal appointment booked in December 2025 was set for September 2026, three months after the residence card expired. "
                 "Paris handles about 119,000 applications a year, more than any other prefecture."],

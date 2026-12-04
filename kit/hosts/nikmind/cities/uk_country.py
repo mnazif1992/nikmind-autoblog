@@ -4,8 +4,8 @@ S = "صفحه کشور بریتانیا"
 
 
 def city_links(lang):
-    items = [("/cities/london/", "لندن", "بارنت، فینچلی و زندگی گوش‌به‌زنگ"), ("/cities/manchester/", "منچستر", "شمال غرب و ماه‌های انتظار پناهندگی")] if lang == "fa" else \
-            [("/en/cities/london/", "London", "Barnet, Finchley and living on alert"), ("/en/cities/manchester/", "Manchester", "The North West and asylum waiting")]
+    items = [("/cities/london/", "لندن", "بارنت، فینچلی و فاصله‌ی نسل‌ها"), ("/cities/manchester/", "منچستر", "شمال غرب و ماه‌های انتظار پناهندگی")] if lang == "fa" else \
+            [("/en/cities/london/", "London", "Barnet, Finchley and two generations"), ("/en/cities/manchester/", "Manchester", "The North West and asylum waiting")]
     a = "".join(f'<a href="{u}"><b>{t}</b>&nbsp;· {d}</a>' for u, t, d in items)
     return f'    <div class="city-others reveal" style="margin-top:1.25rem">{a}</div>\n'
 

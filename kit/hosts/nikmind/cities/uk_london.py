@@ -4,7 +4,7 @@ S = "صفحه شهر لندن"
 fa_sections = (
     section("city", head(
         "لندن · بریتانیا",
-        "روانشناس ایرانی در لندن، از فینچلی تا ویمبلدون",
+        "روانشناس ایرانی در لندن، از فینچلی تا کرویدن",
         "از هر محله‌ی لندن می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ بی‌نیاز از ارجاع GP و بدون صف NHS، در هر ساعتی که برایت راحت است. "
         "گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
         eyebrow_icon="i-map-pin")
@@ -16,12 +16,11 @@ fa_sections = (
         ])
         + f'    {src([(BARNET_IRAN, "شورای بارنت"), (BARNET_CENSUS, "بارنت، گزارش مهاجرت سرشماری ۲۰۲۱")])}\n'
         + cards([
-            card("وقتی ترس سیاسی وارد زندگی روزمره می‌شود", [
-                "رئیس MI5 در مهر ۱۴۰۴ گفت فقط در یک سال، بیش از ۲۰ توطئه‌ی بالقوه مرگبار با پشتیبانی ایران را در بریتانیا رصد کرده‌اند. "
-                "فروردین ۱۴۰۳ هم پوریا زراعتی، مجری ایران‌اینترنشنال، جلوی خانه‌اش در ویمبلدون چاقو خورد.",
-                "لازم نیست روزنامه‌نگار یا فعال باشی تا این خبرها رویت اثر بگذارد. در جلسه‌ها زیاد می‌شنویم که کسی پیش از هر پست، دو بار فکر می‌کند؛ "
-                "یا در جمع ایرانی‌ها حرفش را نصفه می‌زند، یا شب‌ها با کوچک‌ترین صدایی از خواب می‌پرد. این گوش‌به‌زنگ بودن دائمی خسته‌کننده است و می‌شود رویش کار کرد."],
-                icon="i-shield-check", sources=[(MI5_2025, "The National، به نقل از رئیس MI5"), (ZERAATI, "CPJ، فروردین ۱۴۰۳")]),
+            card("دو نسل زیر یک سقف لندنی", [
+                "نسلی که چهل سال پیش آمد، حالا پدربزرگ و مادربزرگ است؛ بچه‌هایش انگلیسی فکر می‌کنند و نوه‌ها فارسی را فقط می‌فهمند. "
+                "در جلسه‌ها زیاد می‌شنویم که کسی وسط این دو ایستاده: برای پدر و مادر «زیادی انگلیسی» است و برای همکارها «زیادی ایرانی».",
+                "این حس که در هیچ‌کدام کامل نیستی، می‌تواند سال‌ها بی‌صدا بماند و بعد در یک دعوای خانوادگی یا یک بحران کاری بیرون بزند. با درمانگری که هر دو طرف را می‌فهمد، می‌شود رویش کار کرد."],
+                icon="i-users"),
         ])
         + clock_block("Europe/London", "لندن"),
         comment="CITY: LOCAL CONTEXT")
@@ -75,7 +74,7 @@ PICK = ["meysam-nikdanesh", "sareh-askari", "mohammadreza-mohseni", "negin-milan
 
 fa = {
     "path": "cities/london/index.html",
-    "description": "روانشناس ایرانی در لندن: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، بدون ارجاع GP و صف NHS. برای فشار هزینه‌ها، ویزای کاری، رابطه و گوش‌به‌زنگی همیشگی. ۱۱۱ گزینه‌ی سلامت روان و گفت‌وگوی اول رایگان.",
+    "description": "روانشناس ایرانی در لندن: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، بدون ارجاع GP و صف NHS. برای فشار هزینه‌ها، ویزای کاری، رابطه و فاصله‌ی نسل‌ها. ۱۱۱ گزینه‌ی سلامت روان و گفت‌وگوی اول رایگان.",
     "h1_sub": "جلسه‌ی آنلاین به فارسی، از لندن",
     "tagline": "کسی که فارسی می‌فهمد، بیرون از حلقه‌ی آشناها.",
     "subtitle": "جلسه‌ها تصویری و ۴۵ دقیقه‌ای‌اند. ارجاع لازم نیست، گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است و دانشجوها تخفیف دارند.",
@@ -115,10 +114,10 @@ en_sections = (
                 "Barnet Council says around 12,000 people born in Iran live in the borough, more than anywhere else in the UK, and its Census 2021 briefing shows that number up about 55% since 2011.",
                 "If you grew up in that world and now live in Hackney or Croydon, or you married into it, you may know the pull both ways: the warmth, and the feeling that everyone will hear about everything."],
                 n=1, lang="en", sources=[(BARNET_IRAN, "Barnet Council"), (BARNET_CENSUS, "Barnet Census 2021 migration briefing")]),
-            card("Living with a low hum of threat", [
-                "In October 2025 the head of MI5 said the service had tracked more than 20 potentially lethal Iran-backed plots in a single year. In March 2024 the Iran International presenter Pouria Zeraati was stabbed outside his home in Wimbledon.",
-                "You don't have to be a journalist to feel it. Some people stop posting, or talk less freely around other Iranians. Therapy is a place where that constant alertness can be named and eased."],
-                n=2, lang="en", sources=[(MI5_2025, "The National, citing MI5"), (ZERAATI, "CPJ, April 2024")]),
+            card("Between two generations", [
+                "Grandparents who arrived forty years ago, parents who think in English, children who understand Farsi but answer in English. "
+                "Many people we see feel too British for their parents and too Iranian for their colleagues. That in-between can stay quiet for years, then surface in a family row or a crisis at work."],
+                n=2, lang="en"),
         ])
         + clock_block("Europe/London", "London", "en", "en-GB"),
         comment="CITY: LOCAL CONTEXT")
@@ -159,7 +158,7 @@ en_sections = (
 
 en = {
     "path": "en/cities/london/index.html",
-    "description": "Farsi-speaking therapist in London: 45-minute online sessions in Farsi or English, no GP referral or NHS wait. For money and work pressure, couples and second generation, and living on alert. First conversation free.",
+    "description": "Farsi-speaking therapist in London: 45-minute online sessions in Farsi or English, no GP referral or NHS wait. For money and work pressure, couples and the gap between generations. First conversation free.",
     "h1_sub": "Online sessions in Farsi, from London",
     "tagline": "Someone who gets the Farsi, outside your circle.",
     "subtitle": "Video sessions of 45 minutes, no referral needed. The first 20-minute conversation is free and students get a discount.",

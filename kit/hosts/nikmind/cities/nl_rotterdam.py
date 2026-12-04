@@ -9,13 +9,10 @@ fa_sections = (
         "گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
         eyebrow_icon="i-map-pin")
         + prose([
-            "روتردام هر سال ۱۴ مه بمباران ۱۹۴۰ را یاد می‌کند؛ روزی که مرکز شهر از بین رفت. در ۲۰۰۹ متن این مراسم را تینا رحیمی نوشت، فیلسوفی از دانشگاه اراسموس که "
-            "سال ۱۹۷۵ در ارومیه به دنیا آمده بود. او از بمباران کرمانشاه و ارومیه در جنگ و پناه بردن به زیرزمین‌ها نوشت، از چهار سال زندگی بی‌مدرک در آنکارا، "
-            "و از روزی در ۱۳۷۰ که خانواده‌اش به کولسینگل رسیدند و پرسیدند: مرکز این شهر کجاست؟",
-            "برای او روتردام شهری بود که قلبش را از دست داده و با ساختن دوباره زنده مانده. این تصویر برای خیلی از ایرانی‌های این شهر آشناست. "
+            "روتردام هر سال ۱۴ مه بمباران ۱۹۴۰ را یاد می‌کند؛ روزی که مرکز شهر از بین رفت و شهر بعدها تکه‌تکه از نو ساخته شد. "
+            "برای خیلی از ایرانی‌هایی که در دهه‌های ۶۰ و ۷۰ خورشیدی، بعد از جنگ و آوارگی به این شهر رسیدند، این تصویر آشناست: زندگی‌ای که قلبش را جا گذاشته و با ساختن دوباره سر پا مانده.",
             "از نگاه یک درمانگر، نسلی که کودکی‌اش با آژیر و پناهگاه گذشت حالا چهل‌وچندساله است؛ و گاهی یک صدای بلند، یک خبر، یا سؤال ساده‌ی بچه‌ی خودش، آن ترس قدیمی را برمی‌گرداند.",
         ])
-        + f'    {src([(RDAM_RAHIMY, "آرشیو شهر روتردام، «شهرهای ویران»، ۲۰۰۹")])}\n'
         + clock_block("Europe/Amsterdam", "روتردام"),
         comment="CITY: LOCAL CONTEXT")
     + section("city-pressure", head(
@@ -103,11 +100,11 @@ en_sections = (
         "The first 20-minute conversation is free.",
         eyebrow_icon="i-map-pin")
         + cards([
-            card("\"Where is the centre of this city?\"", [
-                "In 2009 Rotterdam's 14 May essay, remembering the 1940 bombing, was written by Tina Rahimy, an Erasmus University philosopher born in Urmia in 1975. "
-                "She wrote about shelters during the bombing of Iranian cities, four undocumented years in Ankara, and arriving on the Coolsingel in 1991 asking where the centre was.",
-                "For her, Rotterdam was a city that lost its heart and kept living by rebuilding. Many children of that generation are now raising teenagers of their own, and sometimes a loud noise or the news brings old fear back."],
-                n=1, lang="en", sources=[(RDAM_RAHIMY, "Rotterdam City Archives, 2009")]),
+            card("A city that rebuilt itself", [
+                "Every 14 May Rotterdam remembers the 1940 bombing that destroyed its centre, and the city was rebuilt piece by piece. "
+                "Many Iranians who arrived here in the 1980s and 90s, after war and displacement, know that story from the inside: a life that lost its centre and kept going by rebuilding.",
+                "The children who grew up with sirens and shelters are now in their forties, often raising teenagers of their own, and sometimes a loud noise or the news brings the old fear back."],
+                n=1, lang="en"),
             card("A working city", [
                 "About 4,100 people of Iranian origin live in Rotterdam, second only to Amsterdam (CBS via allecijfers). Port jobs, Erasmus MC, Erasmus University: a lot of people here are too busy rebuilding to talk about how they feel."],
                 n=2, lang="en", sources=[(NL_POP, "allecijfers, from CBS, 2026")]),

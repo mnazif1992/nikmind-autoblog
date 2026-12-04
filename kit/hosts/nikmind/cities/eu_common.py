@@ -15,9 +15,6 @@ CAB_SW = "https://www.citizensadvice.org.uk/immigration/how-changes-to-immigrati
 # London
 BARNET_IRAN = "https://www.barnet.gov.uk/node"
 BARNET_CENSUS = "https://cdn-wp.datapress.cloud/barnet/20230317155540/Census-2021-Migration-Briefing-v2.pdf"
-MI5_2025 = "https://www.thenationalnews.com/news/uk/2025/10/16/iranian-threat-to-uk-ramps-up-with-20-plots-uncovered-last-year"
-ZERAATI = "https://cpj.org/2024/04/exiled-iranian-journalist-pouria-zeraati-stabbed-in-london/amp/"
-MI5_JARVIS = "https://therecord.media/iran-britain-kidnapping-murder-plots-dan-jarvis-mi5"
 
 # Manchester
 ASY_SUPPORT = "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-are-in-the-uk-asylum-system"
@@ -42,7 +39,6 @@ NL_27 = "https://business.gov.nl/amendments/30-percent-ruling-compensation-down-
 AMS_HAP = "https://www.iamsterdam.com/en/living/settling-in/medical-care-and-insurance/doctors"
 
 # Rotterdam
-RDAM_RAHIMY = "https://stadsarchief.rotterdam.nl/sites/default/files/2025-05/2009_t-rahimy_verwoeste-steden.pdf"
 RDAM_HAP = "https://www.rotterdamuas.com/go/living-in-rotterdam/health/general-practitioner/"
 
 # The Hague
