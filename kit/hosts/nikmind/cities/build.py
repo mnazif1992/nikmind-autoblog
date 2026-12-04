@@ -6,7 +6,9 @@ mods = {"au": ["au_perth", "au_sydney", "au_melbourne", "au_brisbane", "au_adela
         "us1": ["us_los_angeles", "us_orange_county", "us_san_diego", "us_san_francisco", "us_seattle", "us_houston"],
         "us2": ["us_dallas", "us_chicago", "us_boston", "us_atlanta", "us_washington_dc", "us_new_york", "us_country"],
         "de": ["de_berlin", "de_hamburg", "de_munich", "de_frankfurt", "de_cologne", "de_dusseldorf", "de_stuttgart", "de_country",
-               "at_vienna", "at_country", "ch_zurich", "ch_country"]}[group]
+               "at_vienna", "at_country", "ch_zurich", "ch_country"],
+        "eu": ["uk_london", "uk_manchester", "uk_country", "nl_amsterdam", "nl_rotterdam", "nl_the_hague", "nl_country",
+               "be_brussels", "be_country", "fr_paris", "fr_country", "it_milan", "it_country"]}[group]
 pages = []
 for m in mods:
     try:

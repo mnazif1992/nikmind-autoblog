@@ -62,8 +62,8 @@ should read this file first. Then it does the next group in the table below, the
 | 3 | USA part 1: Los Angeles, Orange County, San Diego, San Francisco, Seattle, Houston | live 13 Azar 1405 (commit 849a26e, backup /home/mrnazif/backup-cities-20261204-202830), checked live (LA, SF EN) |
 | 4 | USA part 2: Dallas, Chicago, Boston, Atlanta, Washington DC, New York + USA country page | live 14 Azar 1405 (commit 27a7277, backup /home/mrnazif/backup-cities-20261204-205110; preview https://claude.ai/artifact/GkqpnMaFcVLz14yLVv7t6H), checked live: 14/14 pages, FAQ 5 = JSON-LD 5, 3 reviews, picks incl. aliakbar-askari, no review count |
 | 5 | Germany (7 cities), Austria (Vienna), Switzerland (Zurich) + country pages | live 14 Azar 1405 (commit ecb063a, backup /home/mrnazif/backup-cities-20261204-211816; preview https://claude.ai/artifact/HaiRcts5Lw8unprqfky4tm), 24/24 written, sitemap lastmod 24; checked live (Berlin FA, Zurich EN, Germany FA): new content, right FAQ count, picks, no review count |
-| 6 (next) | UK (London, Manchester), Netherlands (3), Belgium (Brussels), France (Paris), Italy (Milan) + country pages | |
-| 7 | Sweden (3), Norway (Oslo), Denmark (Copenhagen) + country pages | |
+| 6 | UK (London, Manchester), Netherlands (Amsterdam, Rotterdam, The Hague), Belgium (Brussels), France (Paris), Italy (Milan) + 5 country pages | written 14 Azar 1405, build group `eu` (26 pages), local test 26/26, preview https://claude.ai/artifact/FzgVwLrxM6osYzGrfP6cXX; waiting for the user's OK before the server run |
+| 7 (next) | Sweden (3), Norway (Oslo), Denmark (Copenhagen) + country pages | |
 | 8 | Turkey (Istanbul, Ankara), UAE (Dubai, Abu Dhabi), Armenia (Yerevan) + country pages | |
 
 ## Australia: angles used (so later groups don't repeat them)
@@ -171,3 +171,33 @@ because the script re-renders from the trimmed DATA.reviews). Cause: the review-
 the pre-rendered cards of these 12 pages to the authors left in DATA.reviews.
 **Resolved and applied live (13 Azar):** step 6 now matches pre-rendered cards to DATA.reviews by author and skips re-trimming a page
 that is already trimmed, so re-running `au.json` is safe and fixes those 12 pages. The server block for group 2 runs `au.json` again.
+
+## UK, Netherlands, Belgium, France, Italy: angles used
+
+- Shared sources in `eu_common.py`; the build group is `eu`. `preview.py` now reads the five untrimmed reviews from Stockholm (London is trimmed now);
+  when group 7 runs, point it at a page of group 8 (e.g. Istanbul).
+- London: Barnet ~12,000 Iran-born (largest in UK, +55% since 2011), a tight community and wanting someone outside the circle; living on alert (MI5 Oct 2025:
+  20+ potentially lethal Iran-backed plots in a year; Zeraati stabbed in Wimbledon, March 2024); NHS Talking Therapies (75% within 6 weeks, avg 50 days first→second); 111 option 2.
+- Manchester: asylum dispersal (North West 25 per 10,000, Manchester 1,715 supported, Sept 2026), Iran in the top 6 claim nationalities, 12-month work ban then
+  Immigration Salary List only, health professionals may work after 12 months since 26 March 2026; GM 0800 line closed Nov 2025, 111 + text 07480 635134, crisis spaces.
+- UK page: Migration Observatory (114,000 Iran-born; 63,000 asylum claims 2016–25; 58% grant 2025), earned settlement 10 years, B2 English for ILR from 26 March 2027, 111.
+- Amsterdam: social housing wait 9.8 years (2024), 5,839 + Amstelveen 1,032, 30%→27% expat ruling from 2027, Dutch directness, HAP 088 003 0600.
+- Rotterdam: 14 May 1940 commemoration essay by Tina Rahimy (born Urmia 1975, fled 1987, arrived 1991), war-childhood generation now in midlife, two generations, Erasmus;
+  HAP Zuid 010 290 9888, De Luisterlijn 088 0767 000.
+- The Hague: 520 international organisations (2025, +211% since 2005), over half of residents immigrant background, international schools, Delft 1,263; accompanying partner,
+  third-culture kids, contracts ending; Hadoks 070 346 96 69 / 070 210 20 60; ggz 24 weeks.
+- Netherlands page: 65,721 Iranian origin (2026; 50,646 first gen, 15,075 second, 16,897 nationals), ggz 101,134 waiting (Oct 2025), 24 weeks, intake 14 vs 4;
+  ~1,200 Iranian students unable to receive money (NOS June 2026, THE July 2026; permit tied to enrolment); 113 now free. The war is not mentioned (only sanctions, banks, rial).
+- Brussels: 1,250 Iranian nationals + 4,160 Belgians of Iranian origin (Uccle, Jette, Ixelles), "no single Iranian community", 37.2% non-Belgians, Commission 33,000+ staff,
+  friendships with an end date; CHS 02 648 40 14, 0800 32 123, 1813, 107; first-line psychology (no amounts).
+- Belgium page: ~12,000 Iranian immigrants (CGRS 2023), long-term sick record 576,643 (end 2025), 137,454 depression/burnout (end 2023, +44% in 5 years), 106/107/1813.
+- Paris: Rue des Entrepreneurs (15th) since the late 1970s, 5,944 Iranians in France in 1978, ageing exile generation, Nassehi-Behnam on generation gaps; Préfecture de police
+  case (Dec 2025 appointment set for Sept 2026, three months after expiry), ~119,000 applications a year; 3114, SOS Amitié, SOS Help (English).
+- France page: INSEE 21,300 Iran-born (2017), 2,671 Iranian students (2022–23, +36%, 60% women), renewals 117 days in 2025 (58 in 2019), 41% of ombudsman complaints, Mon soutien psy without prescription since May 2025 (no amounts).
+- Milan: ~2,800 city / 3,500+ metro, half students (Polimi, Città Studi), permit renewal needs passed exams (1 then 2), single room 704 €/month (rent, not a therapy fee), guilt toward family;
+  Telefono Amico 02 2327 2327 / WhatsApp 324 011 72 52.
+- Italy page: 23,626 residents (1 Jan 2025, 11,837 in 2019), 83.4% study permits, Milan 3,830 / Turin 3,782 / Rome 2,867; 14,515 students, 10,112 on scholarships;
+  SSN voluntary enrolment for students ~150 → 700 €/year (2024); Bonus psicologo (no amounts).
+
+Similarity (local test, all six groups applied): Persian template 21–25%, closest page 39–45%; English 25–28%, 45–48%.
+On the snapshot aliakbar-askari is not pre-rendered (Amsterdam, The Hague, Netherlands page show one card fewer there).
