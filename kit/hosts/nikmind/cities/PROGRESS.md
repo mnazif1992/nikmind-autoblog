@@ -56,7 +56,7 @@ should read this file first. Then it does the next group in the table below, the
 | Chat | Pages (each FA + EN) | Status |
 | --- | --- | --- |
 | 1 | Australia: Perth, Sydney, Melbourne, Brisbane, Adelaide + country page | live 13 Azar 1405 (commit 7094c72, backup /home/mrnazif/backup-cities-20261204-192531), checked in Chrome |
-| 2 | Canada: Toronto, Vancouver, Montreal, Ottawa, Calgary, Edmonton + New Zealand: Auckland + both country pages | built 13 Azar 1405 (`ca.json`), tested on the snapshot, preview https://claude.ai/artifact/JXNznxZkXRMyGXgDQ9QXnG — waiting for the user's OK, then server run |
+| 2 | Canada: Toronto, Vancouver, Montreal, Ottawa, Calgary, Edmonton + New Zealand: Auckland + both country pages | live 13 Azar 1405 (commit c193236, backup /home/mrnazif/backup-cities-20261204-200243; Australia re-run in the same go), checked live |
 | 3 | USA part 1: Los Angeles, Orange County, San Diego, San Francisco, Seattle, Houston | next |
 | 4 | USA part 2: Dallas, Chicago, Boston, Atlanta, Washington DC, New York + USA country page | |
 | 5 | Germany (7 cities), Austria (Vienna), Switzerland (Zurich) + country pages | |
@@ -105,5 +105,5 @@ On the 12 Australia pages the raw HTML still holds all 5 pre-rendered review car
 because the script re-renders from the trimmed DATA.reviews). Cause: the review-track end anchor was wrong
 (`crsl-btn next`; the live markup is `carousel-btn next`), fixed after that run. When the next group runs, also trim
 the pre-rendered cards of these 12 pages to the authors left in DATA.reviews.
-**Resolved in the script (13 Azar):** step 6 now matches pre-rendered cards to DATA.reviews by author and skips re-trimming a page
+**Resolved and applied live (13 Azar):** step 6 now matches pre-rendered cards to DATA.reviews by author and skips re-trimming a page
 that is already trimmed, so re-running `au.json` is safe and fixes those 12 pages. The server block for group 2 runs `au.json` again.
