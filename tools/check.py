@@ -23,6 +23,51 @@ POLITICS_IMAGE_BAD = ["flag", "flags", "protest", "protests", "protester", "rall
 def text(h): return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(h))).strip()
 def norm(s): return s.replace("‌", " ").lower()
 
+# Answer first: the opening paragraph answers the title's question; no stock scene openings.
+BANNED_OPENINGS = {"fa": ["فرض کن", "فرض کنید", "تصور کن", "تصور کنید"], "en": ["imagine", "picture", "let's say", "let us say", "say you"]}
+FIRST_P_MAX_WORDS = 90
+
+def check_opening(lang, a, P, errs, warns):
+    m = re.search(r"<p>(.*?)</p>", a["body_html"], re.S)
+    if not m or not a["body_html"].lstrip().startswith("<p>"):
+        errs.append(P + "body must start with a short answer paragraph <p>…</p>"); return
+    first = text(m.group(1))
+    start = norm(first)[:40]
+    for b in BANNED_OPENINGS[lang]:
+        if start.startswith(norm(b)): errs.append(P + f"first paragraph starts with «{b}» — start with the direct answer"); break
+    n = len(first.split())
+    n <= FIRST_P_MAX_WORDS or errs.append(P + f"first paragraph has {n} words — keep it to a 2–3 sentence answer (max {FIRST_P_MAX_WORDS})")
+    norm(a["primary_keyword"]) in norm(first) or warns.append(P + "primary keyword not in the first paragraph (the answer)")
+
+# Repeat check: same slug once place names and filler words are removed = same topic in another place.
+FILLER = {"in", "from", "for", "the", "to", "of", "a", "an", "and", "with", "after", "when", "as", "on", "at", "your", "you",
+          "iranian", "iranians", "persian", "farsi", "us", "uk", "usa", "australia", "australian", "canada", "canadian",
+          "germany", "german", "europe", "european", "american", "british", "dutch", "swedish", "turkish"}
+
+def place_words(links):
+    words = set()
+    for l in links.get("en", []) + links.get("fa", []):
+        m = re.match(r"(?:/en)?/(?:cities|countries)/([a-z0-9-]+)/$", l["url"])
+        if m: words |= set(m.group(1).split("-"))
+    return words
+
+def topic_core(slug, places):
+    return frozenset(w for w in slug.split("-") if w not in places and w not in FILLER)
+
+def check_repeat(slug, arts, links, errs, warns):
+    places = place_words(links)
+    core = topic_core(slug, places)
+    if len(core) < 2: return
+    for x in arts:
+        s = x.get("slug", "")
+        if s == slug or x.get("lang") != "fa": continue
+        c = topic_core(s, places)
+        if not c: continue
+        if c == core:
+            errs.append(f"same topic as /blog/{s}/ with only a different place — pick another topic (mark this one \"duplicate\")"); return
+        if len(core & c) / len(core | c) >= 0.75:
+            warns.append(f"very close to /blog/{s}/ — make sure it answers a different question")
+
 def check_lang(lang, a, slug, links, arts, errs, warns):
     P = lang.upper() + ": "
     for k in ["title", "seo_title", "meta_description", "excerpt", "body_html", "primary_keyword"]:
@@ -45,6 +90,7 @@ def check_lang(lang, a, slug, links, arts, errs, warns):
     if wc < 900 or wc > 2800: errs.append(P + f"{wc} words (server min 900)")
     elif wc < lo: warns.append(P + f"{wc} words (target {lo}+)")
     kw in norm(" ".join(t.split()[:110])) or errs.append(P + "keyword not in first ~100 words")
+    check_opening(lang, a, P, errs, warns)
     h2 = re.findall(r"<h2>(.*?)</h2>", body, re.S)
     len(h2) >= 3 or errs.append(P + f"only {len(h2)} H2")
     any(kw in norm(text(x)) for x in h2) or warns.append(P + "keyword not in any H2")
@@ -61,8 +107,7 @@ def check_lang(lang, a, slug, links, arts, errs, warns):
     external = [h for h in hrefs if h.startswith("https://")]
     bad = [h for h in external if re.search(r"wikipedia\.org", h)]
     for h in bad: errs.append(P + f"external source not allowed: {h}")
-    len(external) >= 1 or errs.append(P + "no external source link (need 2-3 real pages you opened)")
-    len(external) >= 2 or warns.append(P + f"{len(external)} external source link(s); aim for 2-3")
+    len(external) >= 2 or errs.append(P + f"{len(external)} external source link(s) — need at least 2 real pages you opened in this run")
     len(external) <= 4 or warns.append(P + f"{len(external)} external links; keep it to 2-3")
     faq = a.get("faq") or []
     (len(faq) == 0 or 3 <= len(faq) <= 5) or errs.append(P + "FAQ needs 3–5 items")
@@ -80,6 +125,7 @@ def main(path):
     re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug) and len(slug) <= 60 or errs.append("bad slug")
     if any(x.get("slug") == slug for x in arts): errs.append("slug already drafted before")
     pathlib.Path(path).name.endswith(f"-{slug}.json") or errs.append("file name must be YYYY-MM-DD-<slug>.json")
+    check_repeat(slug, arts, links, errs, warns)
     iq = d.get("image_queries")
     if not (isinstance(iq, list) and 2 <= len(iq) <= 3 and all(isinstance(q, str) and 2 <= len(q.split()) <= 5 and q.isascii() for q in iq)):
         errs.append("image_queries must be 2–3 short English phrases")

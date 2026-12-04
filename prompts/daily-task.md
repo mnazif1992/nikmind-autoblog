@@ -1,6 +1,12 @@
 # Daily task — write today's articles (fa + en) for iranian.nikmindclinic.com
 
-The site gets **5 articles a day**, written in **3 runs** (around 06:47, 11:47 and 16:47 Tehran time): 2, 2, then 1. The same scheduled task fires three times; each run writes up to 2.
+The site gets **1 article a day**, written in **1 run** (around 11:47 Tehran time). Fewer, better articles: Google treats a burst of look-alike articles as mass-produced content, and one weak article hurts the whole site. A reviewer approves at most one article every other day in Telegram, so writing more only piles up unapproved drafts.
+
+Four rules come before everything else in this task (details in the guide):
+- **Answer first.** The first 2–3 sentences of the body answer the title's question directly. Scenes and examples come after that.
+- **No stock openings.** Never start an article (or its first paragraph) with «فرض کن», «تصور کن», "Imagine", "Picture" or "Let's say".
+- **At least 2 real sources** per language version, pages you opened in this run, linked on the sentence they support.
+- **No repeated topic.** Before writing, check the topic against every earlier article and every city/country page (step 4).
 
 Run every day. The person is not watching; do not ask questions. Decide, do it, and keep the final message short.
 
@@ -12,12 +18,13 @@ Run every day. The person is not watching; do not ask questions. Decide, do it, 
    - `site/articles.json`
 3. Today's date is the current date in Asia/Tehran.
    - Count today's files in `drafts/` (`drafts/<today>-*.json`) that do **not** have `"on_demand": true`. Call it `done`.
-   - If `done` is 5 or more, stop. Today is already done.
-   - Otherwise this run writes `min(2, 5 - done)` articles.
-   - **Monthly political-psychology article.** Once a month the site publishes one article on political psychology under the name of Ms. Nikdanesh (byline id `zeynab`). Look at this month's drafts (`drafts/<YYYY-MM>-*.json`, current month in Asia/Tehran). If none of them has `"track": "political-psychology"`, the first article of this run is the next queued topic with `"cluster": "politics"`, written by the guide's section on political psychology. It counts toward the day's 5 like any other article. If this month already has one, do not write another.
+   - If `done` is 1 or more, stop. Today is already done.
+   - Otherwise this run writes 1 article.
+   - **Monthly political-psychology article.** Once a month the site publishes one article on political psychology under the name of Ms. Nikdanesh (byline id `zeynab`). Look at this month's drafts (`drafts/<YYYY-MM>-*.json`, current month in Asia/Tehran). If none of them has `"track": "political-psychology"`, today's article is the next queued topic with `"cluster": "politics"`, written by the guide's section on political psychology. It is the day's one article. If this month already has one, do not write another.
 4. Pick the next topics with `"status": "queued"`, in file order. Topics with `"cluster": "politics"` are only written through the monthly rule above; skip them here. The owner reorders, adds and removes topics from the Telegram panel: file order is the priority, and topics with `"status": "removed"` must never be written.
    - The queue is built around the site's location pages: most topics have a `hub` (a city or country page such as `/cities/perth/` or `/countries/usa/`) and a `region` (`australia`, `usa` or `other`). Australia and the USA come first; the file order already mixes them.
    - Do not write two articles with the same `hub` on the same day (check today's drafts too). If the next topic's `hub` is already used today, take the next queued one and leave the skipped topic where it is.
+   - **Repeat check, before writing.** Compare the topic with every title and slug in `site/articles.json` and with the city/country pages in `site/links.json`. Skip it if an earlier article already answers the same question, if it is the same question with only another city or country name ("regret after immigration" → "regret after immigration to Canada"), or if its question is the city/country page's own job ("Iranian psychologist in X", "online therapy in X"). For a skipped topic set `"status": "duplicate"` and a short `"note"` naming the earlier article or page, then take the next queued topic. A topic about the same place is fine only when the problem itself is different.
 5. For each topic, write `drafts/<date>-<slug>.json`:
    - It holds both the Persian and the English version, in the format in the guide.
    - Use the topic's `slug`, `fa_keyword`, `en_keyword` and `angle`.
@@ -43,13 +50,13 @@ Run every day. The person is not watching; do not ask questions. Decide, do it, 
    - follows the keyword rules in the guide: real search phrases Iranians abroad use, not "free/chat" phrases, not cities inside Iran;
    - does not duplicate an existing topic or article, and does not repeat an angle another city already has (no "loneliness in X" for every city);
    - has `"status": "queued"`.
-8. Commit with the message `drafts: <date> <slug1>, <slug2>` and push to `main`.
+8. Commit with the message `drafts: <date> <slug>` and push to `main`.
    - If the push is rejected, pull with rebase and push again, once.
 9. The website server picks up new files in `drafts/` within 15 minutes and sends them to Telegram for approval. Do not touch anything else.
 
 Final message: one line per article (slug and Persian title), or the reason nothing was written.
 
-The website publishes approved articles at the times in `site/schedule.json` (5 a day). Do not edit that file.
+The website publishes approved articles at the times in `site/schedule.json`. Do not edit that file.
 
 ## On-demand mode (the "✍️ new article" button in Telegram)
 
@@ -59,7 +66,7 @@ A second scheduled task runs every hour.
    - If the file is missing, or `pending` is 0 or missing, stop immediately and write nothing.
 2. If `pending` is greater than 0, write `min(pending, 2)` articles following steps 1–9 above, with these differences:
    - Ignore the daily count in step 3 (on-demand drafts do not count toward the 5).
-   - Take the next queued topics, skipping any that already have a draft file and any with `"cluster": "politics"` (those come only from the monthly rule).
+   - Take the next queued topics, skipping any that already have a draft file and any with `"cluster": "politics"` (those come only from the monthly rule). The repeat check in step 4 applies here too.
    - Add `"on_demand": true` to the top level of each draft JSON.
    - Commit message: `drafts (on demand): <date> <slugs>`.
 3. Never edit `requests.json`. The website server lowers `pending` by itself when it receives a draft marked `on_demand`. If your push is rejected because the server changed `requests.json` meanwhile, pull with rebase and push again.
