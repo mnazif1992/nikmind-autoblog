@@ -60,7 +60,7 @@ should read this file first. Then it does the next group in the table below, the
 | 1 | Australia: Perth, Sydney, Melbourne, Brisbane, Adelaide + country page | live 13 Azar 1405 (commit 7094c72, backup /home/mrnazif/backup-cities-20261204-192531), checked in Chrome |
 | 2 | Canada: Toronto, Vancouver, Montreal, Ottawa, Calgary, Edmonton + New Zealand: Auckland + both country pages | live 13 Azar 1405 (commit c193236, backup /home/mrnazif/backup-cities-20261204-200243; Australia re-run in the same go), checked live |
 | 3 | USA part 1: Los Angeles, Orange County, San Diego, San Francisco, Seattle, Houston | live 13 Azar 1405 (commit 849a26e, backup /home/mrnazif/backup-cities-20261204-202830), checked live (LA, SF EN) |
-| 4 | USA part 2: Dallas, Chicago, Boston, Atlanta, Washington DC, New York + USA country page | written 14 Azar 1405 (`us2.json`), tested locally, preview published (https://claude.ai/artifact/GkqpnMaFcVLz14yLVv7t6H); **waiting for the user's OK, then the server run** |
+| 4 | USA part 2: Dallas, Chicago, Boston, Atlanta, Washington DC, New York + USA country page | live 14 Azar 1405 (commit 27a7277, backup /home/mrnazif/backup-cities-20261204-205110; preview https://claude.ai/artifact/GkqpnMaFcVLz14yLVv7t6H), checked live: 14/14 pages, FAQ 5 = JSON-LD 5, 3 reviews, picks incl. aliakbar-askari, no review count |
 | 5 | Germany (7 cities), Austria (Vienna), Switzerland (Zurich) + country pages | next |
 | 6 | UK (London, Manchester), Netherlands (3), Belgium (Brussels), France (Paris), Italy (Milan) + country pages | |
 | 7 | Sweden (3), Norway (Oslo), Denmark (Copenhagen) + country pages | |
