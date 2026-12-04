@@ -1,7 +1,8 @@
 """python3 build.py au  -> au.json (all pages of that group, in order)"""
 import importlib, json, sys
 group = sys.argv[1]
-mods = {"au": ["au_perth", "au_sydney", "au_melbourne", "au_brisbane", "au_adelaide", "au_country"]}[group]
+mods = {"au": ["au_perth", "au_sydney", "au_melbourne", "au_brisbane", "au_adelaide", "au_country"],
+        "ca": ["ca_toronto", "ca_vancouver", "ca_montreal", "ca_ottawa", "ca_calgary", "ca_edmonton", "ca_country", "nz_auckland", "nz_country"]}[group]
 pages = []
 for m in mods:
     try:

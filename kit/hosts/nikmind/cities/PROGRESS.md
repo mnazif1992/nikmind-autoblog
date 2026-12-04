@@ -48,8 +48,8 @@ should read this file first. Then it does the next group in the table below, the
 | Chat | Pages (each FA + EN) | Status |
 | --- | --- | --- |
 | 1 | Australia: Perth, Sydney, Melbourne, Brisbane, Adelaide + country page | live 13 Azar 1405 (commit 7094c72, backup /home/mrnazif/backup-cities-20261204-192531), checked in Chrome |
-| 2 | Canada: Toronto, Vancouver, Montreal, Ottawa, Calgary, Edmonton + New Zealand: Auckland + both country pages | next |
-| 3 | USA part 1: Los Angeles, Orange County, San Diego, San Francisco, Seattle, Houston | |
+| 2 | Canada: Toronto, Vancouver, Montreal, Ottawa, Calgary, Edmonton + New Zealand: Auckland + both country pages | built 13 Azar 1405 (`ca.json`), tested on the snapshot, preview https://claude.ai/artifact/JXNznxZkXRMyGXgDQ9QXnG — waiting for the user's OK, then server run |
+| 3 | USA part 1: Los Angeles, Orange County, San Diego, San Francisco, Seattle, Houston | next |
 | 4 | USA part 2: Dallas, Chicago, Boston, Atlanta, Washington DC, New York + USA country page | |
 | 5 | Germany (7 cities), Austria (Vienna), Switzerland (Zurich) + country pages | |
 | 6 | UK (London, Manchester), Netherlands (3), Belgium (Brussels), France (Paris), Italy (Milan) + country pages | |
@@ -71,9 +71,31 @@ should read this file first. Then it does the next group in the table below, the
 Similarity after the rewrite (local test on the snapshot, Persian): template share 67–76% → 32–42%;
 overlap with the closest page 79–91% → 33–45%. English: 32–41% and 33–45%.
 
+## Canada and New Zealand: angles used
+
+- Toronto: morning/lunch sessions only (no evenings), York Region (Iran 2nd birthplace of recent immigrants, 5,290), comparison in a big
+  community, "Canadian experience" and survival jobs, OSP (self-referral), ConnexOntario, Good2Talk, psychiatrist + English report for the GP.
+- Vancouver: BC permanent daylight time since Mar 2026 (10.5 h all year, clock uses Etc/GMT+7), North Shore, friends leaving for Alberta
+  (37,650 vs 22,400 in 2023), MSP wait, 310-6789, Here2Talk, rent and couples.
+- Montreal: three-language fatigue, Bill 96 six-month rule (health exception), RAMQ wait, two-stage immigration wait, 811 option 2, PQPTM,
+  children as interpreters, 1-866-APPELLE.
+- Ottawa: Ottawa/Gatineau split (two provinces), no Iranian embassy since 2012, recent immigrants 3.1%→4.4%, quiet government town,
+  Counselling Connect, OSP via The Royal, Distress Centre 613-238-3311.
+- Calgary: second migration (record 55,107 in 2023), the partner who didn't want to move, kids changing schools, energy-sector layoffs,
+  Alberta Time since 1 Nov 2026 (9.5 h all year, Etc/GMT+6), Distress Centre 403-266-4357.
+- Edmonton: ~10 am winter sunrise after Alberta Time, graduate students, the accompanying partner, Access 24/7, newcomer counselling (EMCN).
+- Auckland: evening sessions (only place with after-work slots), news from Iran arriving at night, 3,984 Iranian/Persian (2023), AEWV tied to
+  employer, Access and Choice at the GP, 1737.
+- Canada page: 213,160 Iran-born, Iran 9th birthplace of recent immigrants (4th in 2016), province-by-province summary, 2026 clock changes.
+- New Zealand page: city counts (Auckland, Christchurch, Wellington, Hamilton), Access and Choice, 1737, payment line.
+
+Similarity after the rewrite (local test, Persian / English): template share 32–40% / 32–41%; closest page 37–43% / 38–45%.
+
 ## Open item
 
 On the 12 Australia pages the raw HTML still holds all 5 pre-rendered review cards (the visible page shows the chosen 3,
 because the script re-renders from the trimmed DATA.reviews). Cause: the review-track end anchor was wrong
 (`crsl-btn next`; the live markup is `carousel-btn next`), fixed after that run. When the next group runs, also trim
 the pre-rendered cards of these 12 pages to the authors left in DATA.reviews.
+**Resolved in the script (13 Azar):** step 6 now matches pre-rendered cards to DATA.reviews by author and skips re-trimming a page
+that is already trimmed, so re-running `au.json` is safe and fixes those 12 pages. The server block for group 2 runs `au.json` again.

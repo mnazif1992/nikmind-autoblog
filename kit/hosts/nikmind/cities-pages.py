@@ -205,18 +205,30 @@ def transform(h, p):
         h = h.replace(JS_OLD, JS_NEW, 1)
     elif JS_NEW not in h:
         raise Skip('therapist render line')
-    # 6. reviews: keep the chosen ones (DATA.reviews and the pre-rendered cards)
+    # 6. reviews: keep the chosen ones (DATA.reviews and the pre-rendered cards).
+    #    A page already trimmed by an earlier run (DATA.reviews has exactly len(keep) items) is left as it is,
+    #    and in both cases the pre-rendered cards are matched to DATA.reviews by author name.
     i, j = js_array(h, 'reviews')
     revs = split_top(h[i:j])
     keep = p['reviews']
-    if not revs or max(keep) >= len(revs):
+    if len(revs) == len(keep) and len(revs) < 5:
+        kept = revs
+    elif revs and max(keep) < len(revs):
+        kept = [revs[k] for k in keep]
+        h = h[:i] + '[' + ', '.join(kept) + ']' + h[j:]
+    else:
         raise Skip('reviews')
-    h = h[:i] + '[' + ', '.join(revs[k] for k in keep) + ']' + h[j:]
+    authors = [re.search(r'author:\s*"([^"]+)"', r).group(1) for r in kept]
     m = re.search(r'(id="reviewTrack"[^>]*>)([\s\S]*?)(</div>\s*<button class="carousel-btn next")', h)
     if m:
         items = re.findall(r'<div class="review">[\s\S]*?</article>\s*</div>', m.group(2))
-        if len(items) == len(revs):
-            h = h[:m.start(2)] + '\n' + '\n'.join(items[k] for k in keep) + '\n' + h[m.end(2):]
+        by = {}
+        for it in items:
+            a = re.search(r'<p class="review-author">([^<]+)</p>', it)
+            if a:
+                by.setdefault(a.group(1).strip(), it)
+        if all(a in by for a in authors):
+            h = h[:m.start(2)] + '\n' + '\n'.join(by[a] for a in authors) + '\n' + h[m.end(2):]
         else:
             notes.append('review cards not pre-rendered as expected (%d)' % len(items))
     h = re.sub(r'(id="reviewDots"[^>]*>)[\s\S]*?(</div>)', r'\1\2', h, count=1)

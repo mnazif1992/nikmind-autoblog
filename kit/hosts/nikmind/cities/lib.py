@@ -73,8 +73,8 @@ def topics(items):
     return '    <div class="city-topics">\n' + "".join(items) + '    </div>\n'
 
 
-def clock(tz, label_here, label_tehran, lang="fa"):
-    loc = "fa-IR" if lang == "fa" else "en-AU"
+def clock(tz, label_here, label_tehran, lang="fa", locale=None):
+    loc = locale or ("fa-IR" if lang == "fa" else "en-AU")
     return (f'<div class="city-clock" data-city-clock data-tz-a="{tz}" data-tz-b="Asia/Tehran" data-locale="{loc}">'
             f'<div><p class="t" data-a>--:--</p><p class="l">{label_here}</p></div>'
             f'<div><p class="t" data-b>--:--</p><p class="l">{label_tehran}</p></div></div>')
