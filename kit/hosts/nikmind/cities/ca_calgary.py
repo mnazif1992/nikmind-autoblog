@@ -6,7 +6,7 @@ fa_sections = (
         "کلگری · آلبرتا",
         "روانشناس ایرانی در کلگری: برای کسی که دوباره مهاجرت کرده",
         "در کلگری مرکز بحران (Distress Centre) شبانه‌روز با تلفن، پیامک و چت جواب می‌دهد و خط سلامت روان آلبرتا هم رایگان است؛ هر دو انگلیسی. "
-        "برای درمان ادامه‌دار به فارسی، نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای دارد که به وقت کلگری از نیمه‌شب تا ۱ بعدازظهر برگزار می‌شود؛ بیشتر مراجعان صبح زود را انتخاب می‌کنند.",
+        "برای درمان ادامه‌دار به فارسی، نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای دارد، در ساعتی که برای خودت راحت است.",
         eyebrow_icon="i-map-pin")
         + cards([
             card("مهاجرت دوم", [
@@ -19,10 +19,6 @@ fa_sections = (
                 "در خیلی از خانواده‌ها تصمیم کوچ را یک نفر گرفته و دیگری همراه شده. اگر کار تازه خوب پیش برود همه‌چیز آرام است؛ اگر نه، «تو گفتی بیاییم» وسط هر دعوایی برمی‌گردد.",
                 "زوج‌درمانی جای امنی است که این حرف ناگفته گفته شود، پیش از آنکه به سرزنش همیشگی تبدیل شود."],
                 n=2),
-            card("ساعتی که دیگر عوض نمی‌شود", [
-                "آلبرتا از ۱ نوامبر ۲۰۲۶ روی «ساعت آلبرتا» (UTC-6) مانده و دیگر ساعت را عقب نمی‌کشد. پس کلگری حالا <b>تمام سال ۹ ساعت و نیم</b> از تهران عقب‌تر است.",
-                "جلسه‌ی ۷ صبح کلگری، ۴:۳۰ بعدازظهر تهران است؛ پیش از رفتن سر کار یا رساندن بچه‌ها به مدرسه."],
-                n=3, extra=clock("Etc/GMT+6", "الان در کلگری", "الان در تهران"), sources=[(AB_TIME, "دولت آلبرتا، ساعت آلبرتا")]),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-family", head(
@@ -40,8 +36,8 @@ fa_sections = (
                   "کار در شرکت‌های نفت و انرژی خوب پول می‌دهد ولی دوره‌های تعدیل نیرو هم دارد. نگرانی همیشگی از اخراج، حتی وقتی کار هست، آدم را خسته می‌کند.",
                   f"{S} · کار", "درمان فردی"),
         ])
-        + inline_cta("از کلگری، صبح زود",
-                     "جلسه‌ی ۴۵ دقیقه‌ای به فارسی، پیش از شروع روز. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است و درمانگر را اگر لازم شد بی‌هزینه عوض می‌کنیم.",
+        + inline_cta("از کلگری، به فارسی",
+                     "جلسه‌ی ۴۵ دقیقه‌ای به فارسی، برای خودت یا با همسرت. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است و درمانگر را اگر لازم شد بی‌هزینه عوض می‌کنیم.",
                      f"{S} · میانه", "سلام، از کلگری پیام می‌دهم و درباره‌ی جلسه سؤال دارم."),
         cls="section bg-fade-down")
     + section("city-help", head(
@@ -71,8 +67,8 @@ fa_sections = (
 
 fa = {
     "path": "cities/calgary/index.html",
-    "description": "روانشناس ایرانی در کلگری: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، صبح‌ها به وقت کلگری، بدون ارجاع. برای خانواده‌هایی که از تورنتو و ونکوور آمده‌اند. گفت‌وگوی اول رایگان.",
-    "h1_sub": "جلسه‌ی آنلاین به فارسی، صبح‌ها به وقت کلگری",
+    "description": "روانشناس ایرانی در کلگری: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، در هر ساعتی که راحتی، بدون ارجاع. برای خانواده‌هایی که از تورنتو و ونکوور آمده‌اند. گفت‌وگوی اول رایگان.",
+    "h1_sub": "جلسه‌ی آنلاین به فارسی، از کلگری",
     "tagline": "کوچ دوم را هم نباید تنها از سر گذراند.",
     "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ارجاع پزشک لازم ندارد. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
     "sections_html": fa_sections,
@@ -83,7 +79,7 @@ fa = {
     "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از کلگری",
     "faqs": [
         {"q": "از کلگری چه ساعتی می‌توانم جلسه بگیرم؟",
-         "a": "از نوامبر ۲۰۲۶ کلگری تمام سال ۹ ساعت و نیم از تهران عقب‌تر است. ساعت کاری ما به وقت کلگری از نیمه‌شب تا ۱ بعدازظهر است؛ صبح زود بیشترین جا را دارد."},
+         "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت کلگری هماهنگ می‌کنیم؛ لازم نیست اختلاف ساعت را خودت حساب کنی."},
         {"q": "تازه از استان دیگری آمده‌ایم؛ می‌توانیم زوج‌درمانی را آنلاین شروع کنیم؟",
          "a": "بله. جلسه‌ی مشترک آنلاین است و شکل جلسه‌ی اول، مشترک یا جدا، را درمانگر با شما تعیین می‌کند."},
         {"q": "برای بچه‌ام که مدرسه‌اش عوض شده جلسه دارید؟",
@@ -94,7 +90,7 @@ fa = {
          "a": "درمانگر را بدون هزینه عوض می‌کنیم و اگر بازپرداخت بخواهی، ظرف ۷۲ ساعت انجام می‌شود."},
     ],
     "cta": {"eb": "از کلگری", "h2": "از گفت‌وگوی رایگان شروع کنید",
-            "p": "۲۰ دقیقه، خودت یا با همسرت، تا ببینیم کدام درمانگر برای شروع بهتر است؛ در ساعتی پیش از شروع روزِ کلگری."},
+            "p": "۲۰ دقیقه، خودت یا با همسرت، تا ببینیم کدام درمانگر برای شروع بهتر است؛ در ساعتی که برایتان راحت است."},
 }
 
 # ---------------------------------------------------------------- English
@@ -104,7 +100,7 @@ en_sections = (
         "Calgary · Alberta",
         "A Farsi-speaking therapist in Calgary, for people who moved twice",
         "In Calgary the Distress Centre answers by phone, text and chat around the clock, and Alberta's Mental Health Help Line is free; both are in English. "
-        "For ongoing therapy in Farsi, NikMind runs 45-minute online sessions from midnight to 1 pm Calgary time, and most clients pick early mornings.",
+        "For ongoing therapy in Farsi, NikMind offers 45-minute online sessions at a time that suits you.",
         eyebrow_icon="i-map-pin")
         + cards([
             card("The second migration", [
@@ -116,10 +112,6 @@ en_sections = (
                 "In many families one person made the call and the other followed. If the new job goes well, all is calm; if not, \"you wanted this\" comes back in every argument. "
                 "Couples therapy is a safe place to say what's gone unsaid, before it hardens into blame."],
                 n=2, lang="en"),
-            card("A clock that no longer changes", [
-                "Since 1 November 2026 Alberta has stayed on Alberta Time (UTC-6) all year, so Calgary is now <b>9.5 hours behind Tehran all year</b>. "
-                "A 7 am session in Calgary is 4:30 pm in Tehran, before work or the school run."],
-                n=3, lang="en", extra=clock("Etc/GMT+6", "Now in Calgary", "Now in Tehran", "en", "en-CA"), sources=[(AB_TIME, "Government of Alberta: Alberta Time")]),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-family", head(
@@ -137,8 +129,8 @@ en_sections = (
                   "Oil and energy jobs pay well but come with rounds of layoffs. Constant worry about the next cut wears you down even when the work is there.",
                   f"{E} · work", "Individual Therapy", lang="en"),
         ])
-        + inline_cta("From Calgary, early morning",
-                     "A 45-minute session in Farsi before your day starts. The first 20-minute conversation is free, and we'll change your therapist at no cost if needed.",
+        + inline_cta("From Calgary, in Farsi",
+                     "A 45-minute session in Farsi, on your own or with your partner. The first 20-minute conversation is free, and we'll change your therapist at no cost if needed.",
                      f"{E} · mid-page", "Hi, I'm in Calgary and have a question about sessions.", lang="en"),
         cls="section bg-fade-down")
     + section("city-help", head(
@@ -168,8 +160,8 @@ en_sections = (
 
 en = {
     "path": "en/cities/calgary/index.html",
-    "description": "Farsi-speaking therapist for Iranians in Calgary: 45-minute online sessions in the morning, no referral. For families who moved from Toronto or Vancouver. First conversation free.",
-    "h1_sub": "Online sessions in Farsi, Calgary mornings",
+    "description": "Farsi-speaking therapist for Iranians in Calgary: 45-minute online sessions at a time that suits you, no referral. For families who moved from Toronto or Vancouver. First conversation free.",
+    "h1_sub": "Online sessions in Farsi, from Calgary",
     "tagline": "You shouldn't have to do the second move alone either.",
     "subtitle": "Sessions are by video, last 45 minutes and need no referral. The first 20-minute conversation is free.",
     "sections_html": en_sections,
@@ -180,7 +172,7 @@ en = {
     "faq_h2": "Common questions about therapy from Calgary",
     "faqs": [
         {"q": "What times can I book from Calgary?",
-         "a": "Since November 2026 Calgary is 9.5 hours behind Tehran all year. Our hours run from midnight to 1 pm Calgary time; early mornings have the most availability."},
+         "a": "Whenever suits you. When you book, we set the session in Calgary time, so you don't have to work out the time difference yourself."},
         {"q": "We just moved from another province. Can we start couples therapy online?",
          "a": "Yes. Joint sessions are online, and your therapist will agree with you whether the first session is joint or separate."},
         {"q": "Do you see children who've had to change schools?",
@@ -191,7 +183,7 @@ en = {
          "a": "We'll change your therapist at no cost, and refunds, if you ask for one, are processed within 72 hours."},
     ],
     "cta": {"eb": "From Calgary", "h2": "Start with a free conversation",
-            "p": "Twenty minutes, on your own or with your partner, to work out which therapist to start with, before the Calgary day begins."},
+            "p": "Twenty minutes, on your own or with your partner, to work out which therapist to start with, at a time that suits you."},
 }
 
 PAGES = [fa, en]

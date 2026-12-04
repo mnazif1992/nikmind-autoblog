@@ -25,6 +25,10 @@ should read this file first. Then it does the next group in the table below, the
 - Similar city pairs (Malmö/Gothenburg, Rotterdam/The Hague, Cologne/Düsseldorf, Stuttgart/Frankfurt, Ankara/Istanbul …)
   all stay; write what really differs. If a city truly lacks material, ask the user before any 301.
 - English pages are written for English readers (second generation, mixed couples), not translated line by line.
+- **Session times (user, 13 Azar 1405):** the clinic books clients at any hour that suits them. Do not stress time differences or
+  say sessions happen only in the local morning/evening, and do not print the clinic's working hours or a live clock on these pages.
+  The only time line is the FAQ: «هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت {شهر} هماهنگ می‌کنیم…».
+  (Edmonton's dark winter mornings stay, because they are about mood, not session times.)
 
 ## How it works
 
@@ -58,38 +62,38 @@ should read this file first. Then it does the next group in the table below, the
 
 ## Australia: angles used (so later groups don't repeat them)
 
-- Perth: FIFO families, small and highly educated community (54.5% degree), grief from a distance, fixed 4.5 h.
+- Perth: FIFO families, small and highly educated community (54.5% degree), grief from a distance.
 - Sydney: largest community, burnout/rent/commute/money in couples, why online when local Farsi therapists exist.
 - Melbourne: lowest citizenship share (53.1%), long "temporary" lives, Victoria's free services (Wellbeing Locals,
   Partners in Wellbeing), students, grey winter, remote work.
-- Brisbane: newer community (~60% citizens, 56.5% degree), visa waiting, first year in a spread-out city, fixed 6.5 h.
+- Brisbane: newer community (~60% citizens, 56.5% degree), visa waiting, first year in a spread-out city.
 - Adelaide: regional visa (3 years), skill mismatch (Flinders: 32% SA state-sponsored), Iranian Association since 1987,
   24/7 Urgent Mental Health Care Centre.
-- Australia: Better Access + Nov 2025 MyMedicare change, Medicare Mental Health Centres + TIS interpreter, OSHC, time
-  zones of all five cities, payment line.
+- Australia: Better Access + Nov 2025 MyMedicare change, Medicare Mental Health Centres + TIS interpreter, OSHC, payment line.
+  (Time cards and clocks were removed from all Australia pages on 13 Azar; they go live with the group 2 run.)
 
 Similarity after the rewrite (local test on the snapshot, Persian): template share 67–76% → 32–42%;
 overlap with the closest page 79–91% → 33–45%. English: 32–41% and 33–45%.
 
 ## Canada and New Zealand: angles used
 
-- Toronto: morning/lunch sessions only (no evenings), York Region (Iran 2nd birthplace of recent immigrants, 5,290), comparison in a big
+- Toronto: York Region (Iran 2nd birthplace of recent immigrants, 5,290), comparison in a big
   community, "Canadian experience" and survival jobs, OSP (self-referral), ConnexOntario, Good2Talk, psychiatrist + English report for the GP.
-- Vancouver: BC permanent daylight time since Mar 2026 (10.5 h all year, clock uses Etc/GMT+7), North Shore, friends leaving for Alberta
+- Vancouver: North Shore (a therapist outside your circle), friends leaving for Alberta
   (37,650 vs 22,400 in 2023), MSP wait, 310-6789, Here2Talk, rent and couples.
 - Montreal: three-language fatigue, Bill 96 six-month rule (health exception), RAMQ wait, two-stage immigration wait, 811 option 2, PQPTM,
   children as interpreters, 1-866-APPELLE.
 - Ottawa: Ottawa/Gatineau split (two provinces), no Iranian embassy since 2012, recent immigrants 3.1%→4.4%, quiet government town,
   Counselling Connect, OSP via The Royal, Distress Centre 613-238-3311.
 - Calgary: second migration (record 55,107 in 2023), the partner who didn't want to move, kids changing schools, energy-sector layoffs,
-  Alberta Time since 1 Nov 2026 (9.5 h all year, Etc/GMT+6), Distress Centre 403-266-4357.
+  Distress Centre 403-266-4357.
 - Edmonton: ~10 am winter sunrise after Alberta Time, graduate students, the accompanying partner, Access 24/7, newcomer counselling (EMCN).
-- Auckland: evening sessions (only place with after-work slots), news from Iran arriving at night, 3,984 Iranian/Persian (2023), AEWV tied to
+- Auckland: home a full day away, news from Iran arriving at night, 3,984 Iranian/Persian (2023), AEWV tied to
   employer, Access and Choice at the GP, 1737.
-- Canada page: 213,160 Iran-born, Iran 9th birthplace of recent immigrants (4th in 2016), province-by-province summary, 2026 clock changes.
+- Canada page: 213,160 Iran-born, Iran 9th birthplace of recent immigrants (4th in 2016), province-by-province summary.
 - New Zealand page: city counts (Auckland, Christchurch, Wellington, Hamilton), Access and Choice, 1737, payment line.
 
-Similarity after the rewrite (local test, Persian / English): template share 32–40% / 32–41%; closest page 37–43% / 38–45%.
+Similarity after the rewrite (local test, Persian / English): template share 34–41% / 35–42%; closest page 40–46% / 41–48%.
 
 ## Open item
 

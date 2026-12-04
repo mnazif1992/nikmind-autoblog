@@ -42,11 +42,6 @@ fa_sections = (
                 f"خط سلامت روان آلبرتا رایگان و شبانه‌روزی است: {num('1-877-303-2642')}. در ادمونتون Access 24/7 ({num('780-424-2424')}) درِ ورود خدمات بزرگسالان است."],
                 n=4, sources=[(AB_HELP, "دولت آلبرتا"), (AHS_ACCESS, "Alberta Health Services")]),
         ])
-        + cards([card("ساعت شهرها با تهران، از امسال", [
-            "در ۲۰۲۶ دو استان غربی تغییر ساعت را کنار گذاشتند. ونکوور از مارس تمام سال <b>۱۰ ساعت و نیم</b> و کلگری و ادمونتون از نوامبر تمام سال <b>۹ ساعت و نیم</b> از تهران عقب‌ترند. "
-            "تورنتو، اتاوا و مونترال هنوز ساعت را عوض می‌کنند: زمستان ۸ ساعت و نیم و تابستان ۷ ساعت و نیم. "
-            "ساعت کاری ما ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران است؛ یعنی در همه‌ی شهرهای کانادا جلسه‌ها صبح و ظهرِ محلی برگزار می‌شود."],
-            icon="i-clock", sources=[(BC_DST, "دولت بریتیش کلمبیا"), (AB_TIME, "دولت آلبرتا")])])
         + cards([ours_card("جلسه با نیک‌مایند از کانادا", [
             "درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند؛ برای همین بیمه‌ی استان هزینه را نمی‌دهد، "
             "ولی جلسه معمولاً از جلسه‌ی خصوصی در کانادا کمتر هزینه دارد. اگر بیمه‌ی کارفرما نامه یا گواهی جلسه بخواهد، می‌نویسیم.",
@@ -70,7 +65,7 @@ fa = {
     "path": "countries/canada/index.html",
     "description": "روانشناس ایرانی در کانادا: بیمه‌ی استان‌ها، راه‌های رایگان انتاریو، کبک، بریتیش کلمبیا و آلبرتا، و جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی با نیک‌مایند. صفحه‌ی تورنتو، ونکوور، مونترال، اتاوا، کلگری و ادمونتون.",
     "h1_sub": "جلسه‌ی آنلاین به فارسی، از هر شهر کانادا",
-    "tagline": "شش شهر، سه منطقه‌ی زمانی، یک زبان.",
+    "tagline": "شش شهر، چهار استان، یک زبان.",
     "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ارجاع پزشک لازم ندارد. ساعت را با شهر خودت هماهنگ می‌کنیم و گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
     "sections_html": fa_sections,
     "therapists": {"eyebrow": "درمانگرها", "h2": "چند درمانگر از تیم ما",
@@ -82,7 +77,7 @@ fa = {
         {"q": "بیمه‌ی استان (OHIP، MSP، RAMQ) هزینه‌ی جلسه را می‌دهد؟",
          "a": "نه. بیمه‌ی استان‌ها هزینه‌ی درمانگر خصوصی را نمی‌دهد و درمانگرهای نیک‌مایند پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند. برای بیمه‌ی کارفرما، اگر بخواهند، نامه و گواهی جلسه می‌نویسیم."},
         {"q": "از کانادا چه ساعتی جلسه برگزار می‌شود؟",
-         "a": "ساعت کاری ما ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران است؛ در همه‌ی شهرهای کانادا این یعنی صبح و ظهر محلی. اختلاف دقیق هر شهر در صفحه‌ی همان شهر هست."},
+         "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت شهر خودت هماهنگ می‌کنیم؛ لازم نیست اختلاف ساعت را خودت حساب کنی."},
         {"q": "هزینه را چطور از کانادا پرداخت کنم؟",
          "a": "چند راه داریم: پرداخت دلاری، یورویی، با ارز دیجیتال یا واریز ریالی از حساب ایران. هنگام رزرو، پشتیبانی راهی را که برایت ساده‌تر است هماهنگ می‌کند."},
         {"q": "برای دانشجوها تخفیف دارید؟",
@@ -91,7 +86,7 @@ fa = {
          "a": "درمانگر را بدون هزینه عوض می‌کنیم و بازپرداخت، اگر بخواهی، ظرف ۷۲ ساعت انجام می‌شود."},
     ],
     "cta": {"eb": "از کانادا", "h2": "از گفت‌وگوی رایگان شروع کن",
-            "p": "در ۲۰ دقیقه بگو چه چیزی سنگین است و از کدام شهری. درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که با صبح یا ظهرِ شهرت جور است."},
+            "p": "در ۲۰ دقیقه بگو چه چیزی سنگین است و از کدام شهری. درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که برایت راحت است."},
 }
 
 # ---------------------------------------------------------------- English
@@ -126,10 +121,6 @@ en_sections = (
                 f"Alberta's Mental Health Help Line is free and 24/7: {num('1-877-303-2642')}. In Edmonton, Access 24/7 ({num('780-424-2424')}) is the way into adult services."],
                 n=4, lang="en", sources=[(AB_HELP, "Government of Alberta"), (AHS_ACCESS, "Alberta Health Services")]),
         ])
-        + cards([card("City clocks against Tehran, as of this year", [
-            "Two western provinces dropped clock changes in 2026. Vancouver has been <b>10.5 hours</b> behind Tehran all year since March, and Calgary and Edmonton <b>9.5 hours</b> all year since November. "
-            "Toronto, Ottawa and Montreal still change: 8.5 hours behind in winter, 7.5 in summer. Our hours are 9:30 am to 10:30 pm Tehran time, so across Canada sessions fall in your local morning and around midday."],
-            icon="i-clock", lang="en", sources=[(BC_DST, "BC Government"), (AB_TIME, "Government of Alberta")])])
         + cards([ours_card("Therapy with NikMind from Canada", [
             "Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council, so provincial plans won't pay; "
             "a session usually costs less than an uncovered private session in Canada, though. If your workplace plan asks for a letter or session certificates, we'll write them.",
@@ -153,7 +144,7 @@ en = {
     "path": "en/countries/canada/index.html",
     "description": "Farsi-speaking therapists for Iranians in Canada: provincial health plans, free routes in Ontario, Quebec, BC and Alberta, and 45-minute online sessions with NikMind. Pages for Toronto, Vancouver, Montreal, Ottawa, Calgary and Edmonton.",
     "h1_sub": "Online sessions in Farsi, from anywhere in Canada",
-    "tagline": "Six cities, three time zones, one language.",
+    "tagline": "Six cities, four provinces, one language.",
     "subtitle": "Sessions are by video, last 45 minutes and need no referral. We match the time to your city, and the first 20-minute conversation is free.",
     "sections_html": en_sections,
     "therapists": {"eyebrow": "Therapists", "h2": "A few of our therapists",
@@ -165,7 +156,7 @@ en = {
         {"q": "Will my provincial plan (OHIP, MSP, RAMQ) pay for sessions?",
          "a": "No. Provincial plans don't cover private therapy, and NikMind's therapists are licensed by Iran's Psychology and Counselling Organization or Medical Council. For workplace plans, we can write a letter and session certificates if asked."},
         {"q": "What time are sessions from Canada?",
-         "a": "Our hours are 9:30 am to 10:30 pm Tehran time, which is your local morning and midday anywhere in Canada. Each city page gives the exact gap."},
+         "a": "Whenever suits you. When you book, we set the session in your local time, so you don't have to work out the time difference yourself."},
         {"q": "How do I pay from Canada?",
          "a": "There are several ways: US dollars, euros, cryptocurrency or a rial transfer from an Iranian account. When you book, our team will arrange whichever is easiest for you."},
         {"q": "Do you have a student discount?",
@@ -174,7 +165,7 @@ en = {
          "a": "We'll change your therapist at no cost, and refunds, if you ask for one, are processed within 72 hours."},
     ],
     "cta": {"eb": "From Canada", "h2": "Start with a free conversation",
-            "p": "Tell us in 20 minutes what's weighing on you and which city you're in. We'll suggest a therapist who has worked with the same thing, at a time that fits your local morning or midday."},
+            "p": "Tell us in 20 minutes what's weighing on you and which city you're in. We'll suggest a therapist who has worked with the same thing, at a time that suits you."},
 }
 
 PAGES = [fa, en]

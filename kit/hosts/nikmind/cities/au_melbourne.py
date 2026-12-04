@@ -12,7 +12,7 @@ fa_sections = (
         "ملبورن · ویکتوریا",
         "روانشناس ایرانی در ملبورن: رایگان، محلی، یا آنلاین به فارسی",
         "ویکتوریا چند خدمت رایگان و بی‌ارجاع دارد که بعضی‌شان حتی کارت مدیکر نمی‌خواهند. اگر جلسه را به فارسی می‌خواهی، "
-        "نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای دارد که از عصر به وقت ملبورن شروع می‌شود. پایین‌تر هر دو راه را کنار هم گذاشته‌ایم.",
+        "نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای دارد، در هر ساعتی که برایت راحت باشد. پایین‌تر هر دو راه را کنار هم گذاشته‌ایم.",
         eyebrow_icon="i-map-pin")
         + cards([
             card("بیشترِ ایرانی‌های ملبورن هنوز در راه‌اند", [
@@ -23,9 +23,8 @@ fa_sections = (
                 n=1, sources=[(ABS, "ABS، سرشماری ۲۰۲۱"), (VIC, "پروفایل جامعه‌ی ایرانی ویکتوریا")]),
             card("بیشترشان در شمال‌شرق شهر", [
                 "طبق پروفایل دولت ویکتوریا، بیشترِ جامعه‌ی ایرانی در حومه‌های شمال‌شرقی ملبورن زندگی می‌کنند؛ مانینگهام و ویتلسی بیشترین جمعیت با تبار ایرانی را دارند. "
-                "اگر آنجا زندگی می‌کنی، احتمال اینکه درمانگر فارسی‌زبانِ محلی‌ات را در مهمانی ببینی کم نیست.",
-                "ملبورن از آوریل تا اکتبر <b>۶ ساعت و ۳۰ دقیقه</b> و بقیه‌ی سال <b>۷ ساعت و ۳۰ دقیقه</b> از تهران جلوتر است؛ ساعت کاری ما به وقت ملبورن از ۴ یا ۵ عصر شروع می‌شود."],
-                n=2, sources=[(VIC, "پروفایل جامعه‌ی ایرانی ویکتوریا")], extra=clock("Australia/Melbourne", "الان در ملبورن", "الان در تهران")),
+                "اگر آنجا زندگی می‌کنی، احتمال اینکه درمانگر فارسی‌زبانِ محلی‌ات را در مهمانی ببینی کم نیست."],
+                n=2, sources=[(VIC, "پروفایل جامعه‌ی ایرانی ویکتوریا")]),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-free", head(
@@ -87,7 +86,7 @@ fa = {
         {"q": "مدیکر ندارم و ویزایم موقت است؛ می‌توانم جلسه بگیرم؟",
          "a": "بله. جلسه‌ی آنلاین نیک‌مایند به مدیکر، ارجاع یا نوع ویزا بستگی ندارد. در ویکتوریا Partners in Wellbeing هم برای کسانی که مدیکر یا اقامت دائم ندارند رایگان است."},
         {"q": "از ملبورن چه ساعتی می‌شود جلسه داشت؟",
-         "a": "ساعت کاری ما ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران است؛ یعنی از آوریل تا اکتبر ۴ عصر تا ۵ صبح ملبورن، و در ماه‌های ساعت تابستانی ۵ عصر تا ۶ صبح."},
+         "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت ملبورن هماهنگ می‌کنیم؛ لازم نیست اختلاف ساعت را خودت حساب کنی."},
         {"q": "برای دانشجوها تخفیف دارید؟",
          "a": "بله. جزئیاتش را در واتس‌اپ پذیرش بپرس."},
         {"q": "مرکزهای Wellbeing Local فارسی حرف می‌زنند؟",
@@ -96,7 +95,7 @@ fa = {
          "a": "بدون هزینه عوضش می‌کنیم. اگر بازپرداخت بخواهی، ظرف ۷۲ ساعت انجام می‌شود."},
     ],
     "cta": {"eb": "از ملبورن", "h2": "قبل از انتخاب، بیست دقیقه حرف بزنیم",
-            "p": "گفت‌وگوی اول رایگان است. می‌گویی چه چیزی این روزها سخت است و درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که با عصرهای ملبورن جور باشد."},
+            "p": "گفت‌وگوی اول رایگان است. می‌گویی چه چیزی این روزها سخت است و درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که برایت راحت است."},
 }
 
 E = "City page Melbourne (EN)"
@@ -105,7 +104,7 @@ en_sections = (
         "Melbourne · Victoria",
         "Iranian therapist in Melbourne: free and local, or online in Farsi",
         "Victoria has several free, no-referral services, and some don't even need a Medicare card. If you'd rather have therapy in Farsi, "
-        "NikMind runs 45-minute online sessions starting in the late afternoon Melbourne time. Both routes are set out below.",
+        "NikMind runs 45-minute online sessions at a time that suits you. Both routes are set out below.",
         eyebrow_icon="i-map-pin")
         + cards([
             card("Many Iranians in Melbourne are still in transition", [
@@ -116,9 +115,8 @@ en_sections = (
                 n=1, lang="en", sources=[(ABS, "ABS 2021 Census"), (VIC, "Victorian Government: Iranian community profile")]),
             card("Mostly in the north-east", [
                 "According to the Victorian Government profile, most of the Iranian community lives in Melbourne's north-eastern suburbs, with Manningham and Whittlesea having the largest numbers of people of Iranian ancestry. "
-                "If that's your area, there's a fair chance you'd run into a local Farsi-speaking therapist socially.",
-                "Melbourne is <b>6.5 hours ahead</b> of Tehran from April to October and <b>7.5 hours</b> for the rest of the year, so our hours start at 4 or 5 pm Melbourne time."],
-                n=2, lang="en", sources=[(VIC, "Victorian Government: Iranian community profile")], extra=clock("Australia/Melbourne", "Now in Melbourne", "Now in Tehran", "en")),
+                "If that's your area, there's a fair chance you'd run into a local Farsi-speaking therapist socially."],
+                n=2, lang="en", sources=[(VIC, "Victorian Government: Iranian community profile")]),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-free", head(
@@ -178,7 +176,7 @@ en = {
         {"q": "I don't have Medicare and I'm on a temporary visa. Can I book?",
          "a": "Yes. NikMind's online sessions don't depend on Medicare, a referral or your visa. In Victoria, Partners in Wellbeing is also free for people without Medicare or permanent residency."},
         {"q": "What times work from Melbourne?",
-         "a": "Our hours are 9:30 am to 10:30 pm Tehran time: 4 pm to 5 am in Melbourne from April to October, and 5 pm to 6 am during daylight saving."},
+         "a": "Whenever suits you. When you book, we set the session in Melbourne time, so you don't have to work out the time difference yourself."},
         {"q": "Do you have a student discount?",
          "a": "Yes. Ask our reception team on WhatsApp for the details."},
         {"q": "Do Wellbeing Locals offer sessions in Farsi?",
@@ -187,7 +185,7 @@ en = {
          "a": "We'll change them at no cost. If you ask for a refund, it is processed within 72 hours."},
     ],
     "cta": {"eb": "From Melbourne", "h2": "Before you choose, let's talk for twenty minutes",
-            "p": "The first conversation is free. Tell us what's been hard and we'll suggest a therapist who knows that issue, at a time that suits a Melbourne evening."},
+            "p": "The first conversation is free. Tell us what's been hard and we'll suggest a therapist who knows that issue, at a time that suits you."},
 }
 
 PAGES = [fa, en]

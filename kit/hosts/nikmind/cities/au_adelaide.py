@@ -13,7 +13,7 @@ fa_sections = (
     section("city", head(
         "آدلاید · استرالیای جنوبی",
         "روانشناس ایرانی در آدلاید",
-        "اگر جلسه را به فارسی می‌خواهی، نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای دارد که بسته به فصل از ساعت ۳:۳۰ یا ۴:۳۰ عصرِ آدلاید شروع می‌شود و ارجاع یا مدیکر نمی‌خواهد. "
+        "اگر جلسه را به فارسی می‌خواهی، نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای دارد، در هر ساعتی که برایت راحت باشد، و ارجاع یا مدیکر نمی‌خواهد. "
         "برای کمک فوری و حضوری، آدلاید مرکزی دارد که شبانه‌روز باز است؛ پایین‌تر آمده.",
         eyebrow_icon="i-map-pin")
         + P("در سرشماری ۲۰۲۱، <b>۵٬۱۴۴ نفر</b> در آدلاید بزرگ متولد ایران بوده‌اند. جامعه‌ی کوچکی است ولی تازه نیست: انجمن ایرانیان استرالیای جنوبی از ۱۹۸۷ کار می‌کند "
@@ -30,9 +30,6 @@ fa_sections = (
                 "این رقم برای کسانی که کارفرما حمایتشان کرده بود ۱۳٪ بود.",
                 "مهندسی که انبار می‌چیند یا پزشکی که هنوز امتحان می‌دهد، فقط درآمد از دست نداده؛ تصویرش از خودش هم ترک خورده. این ترک را می‌شود ترمیم کرد، ولی معمولاً تنهایی نه."],
                 n=2, sources=[(FLINDERS, "دانشگاه فلیندرز، ۲۰۲۲")]),
-            card("ساعت آدلاید و تهران", [
-                "آدلاید از آوریل تا اکتبر <b>۶ ساعت</b> و بقیه‌ی سال <b>۷ ساعت</b> از تهران جلوتر است. یعنی ساعت کاری ما به وقت آدلاید از ۳:۳۰ یا ۴:۳۰ عصر شروع می‌شود."],
-                n=3, extra=clock("Australia/Adelaide", "الان در آدلاید", "الان در تهران")),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-options", head("در آدلاید", "کمک فوری، کمک محلی، کمک به فارسی", None)
@@ -62,8 +59,8 @@ fa_sections = (
 
 fa = {
     "path": "cities/adelaide/index.html",
-    "description": "روانشناس ایرانی برای ساکنان آدلاید: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، بسته به فصل از ۳:۳۰ یا ۴:۳۰ عصر آدلاید، بدون ارجاع و مدیکر. گفت‌وگوی اول رایگان است.",
-    "h1_sub": "جلسه‌ی آنلاین به فارسی، از عصرِ آدلاید",
+    "description": "روانشناس ایرانی برای ساکنان آدلاید: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، در هر ساعتی که راحتی، بدون ارجاع و مدیکر. گفت‌وگوی اول رایگان است.",
+    "h1_sub": "جلسه‌ی آنلاین به فارسی، از آدلاید",
     "tagline": "شهر آرام است؛ ذهن همیشه نه.",
     "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ویزا، مدیکر یا ارجاع نمی‌خواهد. اگر نمی‌دانی از کدام درمانگر شروع کنی، گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
     "sections_html": fa_sections,
@@ -74,7 +71,7 @@ fa = {
     "faq_h2": "پرسش‌هایی درباره‌ی جلسه از آدلاید",
     "faqs": [
         {"q": "از آدلاید چه ساعتی می‌شود جلسه گرفت؟",
-         "a": "ساعت کاری ما ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران است؛ از آوریل تا اکتبر می‌شود ۳:۳۰ عصر تا ۴:۳۰ صبح آدلاید و در ماه‌های ساعت تابستانی ۴:۳۰ عصر تا ۵:۳۰ صبح."},
+         "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت آدلاید هماهنگ می‌کنیم؛ لازم نیست اختلاف ساعت را خودت حساب کنی."},
         {"q": "با ویزای ۴۹۱ می‌توانم جلسه‌ی آنلاین بگیرم؟",
          "a": "بله. جلسه‌ی آنلاین به نوع ویزا یا مدیکر بستگی ندارد."},
         {"q": "مدیکر یا بیمه هزینه را می‌دهد؟",
@@ -83,7 +80,7 @@ fa = {
          "a": "بدون هزینه عوضش می‌کنیم. بازپرداخت هم، اگر بخواهی، ظرف ۷۲ ساعت انجام می‌شود."},
     ],
     "cta": {"eb": "از آدلاید", "h2": "بیست دقیقه برای اینکه بدانی از کجا شروع کنی",
-            "p": "گفت‌وگوی اول رایگان است. می‌گویی چه چیزی سنگین است و درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که با عصرهای آدلاید جور است."},
+            "p": "گفت‌وگوی اول رایگان است. می‌گویی چه چیزی سنگین است و درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که برایت راحت است."},
 }
 
 E = "City page Adelaide (EN)"
@@ -92,7 +89,7 @@ en_sections = (
     section("city", head(
         "Adelaide · South Australia",
         "Iranian therapist in Adelaide",
-        "If you want therapy in Farsi, NikMind runs 45-minute online sessions starting at 3:30 or 4:30 pm Adelaide time depending on the season, with no referral or Medicare needed. "
+        "If you want therapy in Farsi, NikMind runs 45-minute online sessions at a time that suits you, with no referral or Medicare needed. "
         "For urgent, in-person help, Adelaide has a centre that is open around the clock; it's listed below.",
         eyebrow_icon="i-map-pin")
         + PE("The 2021 Census counted <b>5,144 people</b> in Greater Adelaide born in Iran. It's a small community but not a new one: the Iranian Association of South Australia has been running since 1987 "
@@ -109,9 +106,6 @@ en_sections = (
                 "A Flinders University study of government data found that <b>32%</b> of migrants sponsored by South Australia were working in jobs below their skill level, compared with 13% of employer-sponsored migrants.",
                 "An engineer stacking shelves or a doctor still sitting exams hasn't only lost income; their picture of themselves has cracked too. That can be repaired, but rarely alone."],
                 n=2, lang="en", sources=[(FLINDERS, "Flinders University, 2022")]),
-            card("Adelaide and Tehran time", [
-                "Adelaide is <b>6 hours ahead</b> of Tehran from April to October and <b>7 hours</b> for the rest of the year, so our hours start at 3:30 or 4:30 pm Adelaide time."],
-                n=3, lang="en", extra=clock("Australia/Adelaide", "Now in Adelaide", "Now in Tehran", "en")),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-options", head("In Adelaide", "Urgent help, local help, help in Farsi", None)
@@ -141,8 +135,8 @@ en_sections = (
 
 en = {
     "path": "en/cities/adelaide/index.html",
-    "description": "Farsi-speaking therapist for Iranians in Adelaide: 45-minute online sessions from 3:30 or 4:30 pm Adelaide time, no referral or Medicare needed. The first conversation is free.",
-    "h1_sub": "Online sessions in Farsi, from late afternoon Adelaide time",
+    "description": "Farsi-speaking therapist for Iranians in Adelaide: 45-minute online sessions at a time that suits you, no referral or Medicare needed. The first conversation is free.",
+    "h1_sub": "Online sessions in Farsi, from Adelaide",
     "tagline": "A quiet city doesn't always mean a quiet mind.",
     "subtitle": "Sessions are by video, last 45 minutes and need no visa check, Medicare or referral. If you're not sure where to start, the first 20-minute conversation is free.",
     "sections_html": en_sections,
@@ -153,7 +147,7 @@ en = {
     "faq_h2": "Questions about therapy from Adelaide",
     "faqs": [
         {"q": "What times can I book from Adelaide?",
-         "a": "We work 9:30 am to 10:30 pm Tehran time: 3:30 pm to 4:30 am in Adelaide from April to October, and 4:30 pm to 5:30 am during daylight saving."},
+         "a": "Whenever suits you. When you book, we set the session in Adelaide time, so you don't have to work out the time difference yourself."},
         {"q": "Can I book online sessions on a 491 visa?",
          "a": "Yes. Online sessions don't depend on your visa or Medicare."},
         {"q": "Will Medicare or my insurer pay?",
@@ -162,7 +156,7 @@ en = {
          "a": "We'll change them at no cost. A refund, if you ask for one, is processed within 72 hours."},
     ],
     "cta": {"eb": "From Adelaide", "h2": "Twenty minutes to work out where to start",
-            "p": "The first conversation is free. Tell us what's been heavy and we'll suggest a therapist who works with that, at a time that suits an Adelaide evening."},
+            "p": "The first conversation is free. Tell us what's been heavy and we'll suggest a therapist who works with that, at a time that suits you."},
 }
 
 PAGES = [fa, en]

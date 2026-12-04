@@ -4,16 +4,10 @@ S = "صفحه شهر ونکوور"
 fa_sections = (
     section("city", head(
         "ونکوور · بریتیش کلمبیا",
-        "روانشناس ایرانی در ونکوور: صبح‌ها، با فاصله‌ای که دیگر عوض نمی‌شود",
+        "روانشناس ایرانی در ونکوور: بیرون از جمع آشناها، به زبان خودت",
         "در بریتیش کلمبیا هزینه‌ی روانشناس خصوصی را MSP نمی‌دهد و جلسه‌های رایگان استانی بیشتر کوتاه و انگلیسی‌اند. "
-        "نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی دارد که به وقت ونکوور از صبح زود تا ظهر برگزار می‌شود، بدون ارجاع.",
+        "نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی دارد، بدون ارجاع و در ساعتی که برای خودت راحت است.",
         eyebrow_icon="i-map-pin")
-        + prose([
-            "از مارس ۲۰۲۶ بریتیش کلمبیا دیگر ساعتش را عقب و جلو نمی‌کشد و تمام سال روی ساعت تابستانی (UTC-7) مانده است. "
-            "ایران هم ساعت را جابه‌جا نمی‌کند، پس ونکوور حالا <b>تمام سال ۱۰ ساعت و نیم</b> از تهران عقب‌تر است. "
-            "ساعت کاری ما، ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران، در ونکوور می‌شود ۱۱ شب تا ظهر روز بعد. جلسه‌ی ۷:۳۰ صبح ونکوور، ۶ عصر تهران است."])
-        + f'    <div class="reveal" style="margin-top:1rem">{clock("Etc/GMT+7", "الان در ونکوور", "الان در تهران")}</div>\n'
-        + f'    {src([(BC_DST, "دولت بریتیش کلمبیا، ساعت دائمی")])}\n'
         + cards([
             card("نورث‌شور، جایی که همسایه هم فارسی حرف می‌زند", [
                 "طبق سرشماری ۲۰۲۱، در نورث ونکوور و وست ونکوور ایران در کنار چین و بریتانیا جزو کشورهای اصلی تولد مهاجران است؛ "
@@ -74,9 +68,9 @@ fa_sections = (
 
 fa = {
     "path": "cities/vancouver/index.html",
-    "description": "روانشناس ایرانی در ونکوور و نورث‌شور: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، صبح‌ها به وقت ونکوور، بدون ارجاع و بدون نیاز به MSP. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
-    "h1_sub": "جلسه‌ی آنلاین به فارسی، صبح‌ها به وقت ونکوور",
-    "tagline": "ونکوور حالا تمام سال ده ساعت و نیم با تهران فاصله دارد.",
+    "description": "روانشناس ایرانی در ونکوور و نورث‌شور: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، در هر ساعتی که راحتی، بدون ارجاع و بدون نیاز به MSP. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
+    "h1_sub": "جلسه‌ی آنلاین به فارسی، از ونکوور و نورث‌شور",
+    "tagline": "درمانگرت می‌تواند بیرون از جمع آشناها باشد.",
     "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و نه ارجاع می‌خواهد نه کارت MSP. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
     "sections_html": fa_sections,
     "therapists": {"eyebrow": "درمانگرها", "h2": "پنج درمانگر برای این صفحه",
@@ -86,17 +80,17 @@ fa = {
     "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از ونکوور",
     "faqs": [
         {"q": "از ونکوور چه ساعتی می‌توانم جلسه بگیرم؟",
-         "a": "از مارس ۲۰۲۶ ونکوور تمام سال ۱۰ ساعت و نیم از تهران عقب‌تر است. ساعت کاری ما در ونکوور از ۱۱ شب تا ظهر روز بعد است؛ بیشتر مراجعان صبح زود جلسه می‌گیرند."},
+         "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت ونکوور هماهنگ می‌کنیم؛ لازم نیست اختلاف ساعت را خودت حساب کنی."},
         {"q": "هنوز کارت MSP ندارم؛ می‌توانم شروع کنم؟",
          "a": "بله. جلسه‌ی آنلاین به MSP، ارجاع یا نوع ویزا بستگی ندارد و از روزهای اول ورود می‌شود شروع کرد."},
         {"q": "بیمه‌ی محل کارم هزینه را برمی‌گرداند؟",
          "a": "به بیمه‌ات بستگی دارد. اگر نامه یا گواهی جلسه بخواهند برایت می‌نویسیم؛ قبول یا رد آن با بیمه است."},
         {"q": "در نورث ونکوور درمانگر فارسی‌زبان هست؛ چرا آنلاین؟",
-         "a": "اگر حضوری راحت‌تری، رفتن پیش درمانگر محلی انتخاب خوبی است. بعضی‌ها ترجیح می‌دهند درمانگرشان بیرون از جمع آشنایان باشد یا ساعت صبحِ قبل از کار برایشان مهم است."},
+         "a": "اگر حضوری راحت‌تری، رفتن پیش درمانگر محلی انتخاب خوبی است. بعضی‌ها ترجیح می‌دهند درمانگرشان بیرون از جمع آشنایان باشد یا جلسه را بدون رفت‌وآمد، از خانه، داشته باشند."},
         {"q": "اگر از جلسه راضی نبودم؟",
          "a": "درمانگر را بدون هزینه عوض می‌کنیم و اگر بازپرداخت بخواهی، ظرف ۷۲ ساعت انجام می‌شود."},
     ],
-    "cta": {"eb": "از ونکوور", "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، پیش از ظهر",
+    "cta": {"eb": "از ونکوور", "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، رایگان",
             "p": "بگو این روزها چه چیزی سنگین است: هزینه‌ها، رابطه، رفتن دوست‌ها یا خستگی‌ای که اسم ندارد. درمانگری پیشنهاد می‌شود که با همین کار کرده."},
 }
 
@@ -105,15 +99,10 @@ E = "City page Vancouver (EN)"
 en_sections = (
     section("city", head(
         "Vancouver · British Columbia",
-        "A Farsi-speaking therapist in Vancouver, on a clock that no longer shifts",
+        "A Farsi-speaking therapist in Vancouver, outside your social circle",
         "In BC, MSP doesn't pay for a private psychologist, and the free provincial options are mostly short and in English. "
-        "NikMind offers 45-minute online sessions in Farsi, from early morning to noon Vancouver time, with no referral.",
+        "NikMind offers 45-minute online sessions in Farsi, with no referral, at a time that suits you.",
         eyebrow_icon="i-map-pin")
-        + prose([
-            "Since March 2026 British Columbia has stayed on daylight time all year (UTC-7). Iran doesn't change its clocks either, so Vancouver is now <b>10.5 hours behind Tehran all year</b>. "
-            "Our hours, 9:30 am to 10:30 pm in Tehran, run from 11 pm to noon in Vancouver. A 7:30 am session is 6 pm in Tehran."])
-        + f'    <div class="reveal" style="margin-top:1rem">{clock("Etc/GMT+7", "Now in Vancouver", "Now in Tehran", "en", "en-CA")}</div>\n'
-        + f'    {src([(BC_DST, "BC Government: permanent daylight time")])}\n'
         + cards([
             card("The North Shore, where Farsi is spoken next door", [
                 "In the 2021 Census, Iran sat alongside China and the UK among the top birthplaces of immigrants in North and West Vancouver. In these neighbourhoods your neighbour, your colleague and your kid's classmate may well be Iranian too.",
@@ -174,9 +163,9 @@ en_sections = (
 
 en = {
     "path": "en/cities/vancouver/index.html",
-    "description": "Farsi-speaking therapist for Iranians in Vancouver and the North Shore: 45-minute online sessions in the morning, no referral and no MSP needed. The first 20-minute conversation is free.",
-    "h1_sub": "Online sessions in Farsi, Vancouver mornings",
-    "tagline": "Vancouver is now 10.5 hours from Tehran, all year.",
+    "description": "Farsi-speaking therapist for Iranians in Vancouver and the North Shore: 45-minute online sessions at a time that suits you, no referral and no MSP needed. The first 20-minute conversation is free.",
+    "h1_sub": "Online sessions in Farsi, from Vancouver and the North Shore",
+    "tagline": "Your therapist can sit outside your social circle.",
     "subtitle": "Sessions are by video, last 45 minutes and need neither a referral nor an MSP card. The first 20-minute conversation is free.",
     "sections_html": en_sections,
     "therapists": {"eyebrow": "Therapists", "h2": "Five therapists for this page",
@@ -186,7 +175,7 @@ en = {
     "faq_h2": "Common questions about therapy from Vancouver",
     "faqs": [
         {"q": "What times can I book from Vancouver?",
-         "a": "Since March 2026 Vancouver is 10.5 hours behind Tehran all year. Our hours run from 11 pm to noon Vancouver time; most clients book early mornings."},
+         "a": "Whenever suits you. When you book, we set the session in Vancouver time, so you don't have to work out the time difference yourself."},
         {"q": "I don't have MSP yet. Can I start?",
          "a": "Yes. Online sessions don't depend on MSP, a referral or your visa type, so you can start in your first days here."},
         {"q": "Will my extended health benefits cover it?",
@@ -196,7 +185,7 @@ en = {
         {"q": "What if I'm not happy with a session?",
          "a": "We'll change your therapist at no cost, and refunds, if you ask for one, are processed within 72 hours."},
     ],
-    "cta": {"eb": "From Vancouver", "h2": "A 20-minute conversation, before noon",
+    "cta": {"eb": "From Vancouver", "h2": "A free 20-minute conversation",
             "p": "Tell us what's heavy right now: costs, your relationship, friends leaving, or a tiredness you can't name. We'll suggest a therapist who has worked with just that."},
 }
 

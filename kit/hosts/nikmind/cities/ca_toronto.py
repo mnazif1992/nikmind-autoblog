@@ -4,27 +4,22 @@ S = "صفحه شهر تورنتو"
 fa_sections = (
     section("city", head(
         "تورنتو · انتاریو",
-        "روانشناس ایرانی در تورنتو: پیش از شروع کار، به فارسی",
+        "روانشناس ایرانی در تورنتو: به فارسی، بدون صف و ارجاع",
         "انتاریو برای اضطراب و افسردگی برنامه‌ی رایگانی به اسم OSP دارد که درمان شناختی-رفتاری می‌دهد و بیشتر شبکه‌هایش درخواست مستقیم خودت را هم می‌پذیرند؛ زبانش معمولاً انگلیسی است. "
-        "اگر می‌خواهی به فارسی حرف بزنی، جلسه‌ی آنلاین ۴۵ دقیقه‌ای نیک‌مایند به وقت تورنتو از صبح زود تا اوایل بعدازظهر برگزار می‌شود.",
+        "اگر می‌خواهی به فارسی حرف بزنی، نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای دارد، در ساعتی که برای خودت راحت است.",
         eyebrow_icon="i-map-pin")
         + cards([
-            card("جلسه‌ات صبح تورنتوست، نه شب", [
-                "تورنتو در زمستان <b>۸ ساعت و نیم</b> و در تابستان <b>۷ ساعت و نیم</b> از تهران عقب‌تر است. ساعت کاری ما، ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران، "
-                "در زمستان تورنتو می‌شود ۱ بامداد تا ۲ بعدازظهر. پس جلسه‌ی شبِ بعد از کار نداریم؛ ولی جلسه‌ی ۷ صبح، پیش از رفتن سر کار، در زمستان ۳:۳۰ بعدازظهر تهران است و راحت جا می‌شود.",
-                "خیلی‌ها هم وقت ناهار، از ماشین یا یک اتاق خالی در محل کار، وصل می‌شوند. فقط جایی را انتخاب کن که کسی صدایت را نشنود."],
-                n=1, extra=clock("America/Toronto", "الان در تورنتو", "الان در تهران")),
             card("جمع بزرگ ایرانی، و هنوز تازه‌وارد", [
                 "در سرشماری ۲۰۲۱، در منطقه‌ی یورک (ریچموندهیل، تورنهیل، مارکام و…) ایران بعد از چین <b>دومین کشور تولد مهاجران تازه</b> بوده است: "
                 "۵٬۲۹۰ نفر که بین ۲۰۱۶ و ۲۰۲۱ اقامت گرفته‌اند.",
                 "یعنی در تورنتو همه‌چیز فارسی پیدا می‌شود، از نانوایی تا دندانپزشک. ولی جمع بزرگ یک روی دیگر هم دارد: مقایسه. "
                 "اینکه کی زودتر خانه خرید، کی کار تخصصی گرفت، بچه‌ی کی وارد کدام مدرسه شد. در جلسه‌ها این مقایسه‌ی بی‌صدا را زیاد می‌بینیم؛ آدمی که در مهمانی می‌خندد و در خانه حس عقب‌افتادن دارد."],
-                n=2, sources=[(YORK, "York Region، سرشماری ۲۰۲۱")]),
+                n=1, sources=[(YORK, "York Region، سرشماری ۲۰۲۱")]),
             card("رزومه‌ای که جواب نمی‌گیرد", [
                 "مهندس، پزشک یا مدیری که در ایران سال‌ها کار کرده، اینجا اول می‌شنود «تجربه‌ی کانادایی نداری». بعد کاری موقت می‌گیرد که قرار بود چند ماه باشد و گاهی سال‌ها طول می‌کشد.",
                 "از نگاه یک روان‌درمانگر، سخت‌ترین بخش این دوره درآمد نیست؛ این است که آدم هویتش را با شغلش یکی کرده و حالا نمی‌داند «کی هستم اگر آن شغل نیستم». "
                 '<a href="/blog/job-search-stress-toronto/">بخوان: استرس کاریابی در تورنتو</a>'],
-                n=3),
+                n=2),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-routes", head(
@@ -82,9 +77,9 @@ fa_sections = (
 
 fa = {
     "path": "cities/toronto/index.html",
-    "description": "روانشناس ایرانی در تورنتو: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، صبح‌ها پیش از کار، بدون ارجاع. راه‌های رایگان انتاریو (OSP) و روانپزشک فارسی‌زبان. گفت‌وگوی اول رایگان.",
-    "h1_sub": "جلسه‌ی آنلاین به فارسی، صبح‌ها به وقت تورنتو",
-    "tagline": "قهوه‌ی صبحِ تورنتو، عصرِ تهران.",
+    "description": "روانشناس ایرانی در تورنتو: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، در هر ساعتی که راحتی، بدون ارجاع. راه‌های رایگان انتاریو (OSP) و روانپزشک فارسی‌زبان. گفت‌وگوی اول رایگان.",
+    "h1_sub": "جلسه‌ی آنلاین به فارسی، از تورنتو",
+    "tagline": "در تورنتو همه‌چیز فارسی پیدا می‌شود؛ جای حرف‌زدن واقعی هم باید پیدا شود.",
     "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ارجاع پزشک خانواده لازم ندارد. اگر نمی‌دانی با کدام درمانگر شروع کنی، گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
     "sections_html": fa_sections,
     "therapists": {"eyebrow": "درمانگرها", "h2": "شش درمانگر برای موضوع‌های این صفحه",
@@ -94,7 +89,7 @@ fa = {
     "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از تورنتو",
     "faqs": [
         {"q": "از تورنتو چه ساعتی می‌توانم جلسه بگیرم؟",
-         "a": "ساعت کاری ما ۹:۳۰ صبح تا ۱۰:۳۰ شب به وقت تهران است؛ در زمستان تورنتو یعنی ۱ بامداد تا ۲ بعدازظهر و در تابستان ۲ بامداد تا ۳ بعدازظهر. بیشتر مراجعان تورنتو صبح زود یا وقت ناهار جلسه می‌گیرند."},
+         "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت تورنتو هماهنگ می‌کنیم؛ لازم نیست اختلاف ساعت را خودت حساب کنی."},
         {"q": "OHIP یا بیمه‌ی محل کارم هزینه را می‌دهد؟",
          "a": "OHIP هزینه‌ی جلسه با درمانگر خصوصی را نمی‌دهد. درباره‌ی بیمه‌ی کارفرما، اگر بخواهند، برایت نامه و گواهی جلسه می‌نویسیم؛ قبول کردن یا نکردنش با خود بیمه است."},
         {"q": "روانپزشک شما می‌تواند برایم دارو بنویسد؟",
@@ -104,8 +99,8 @@ fa = {
         {"q": "اگر با درمانگرم راحت نبودم چه؟",
          "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر از جلسه ناراضی بودی و بازپرداخت خواستی، ظرف ۷۲ ساعت انجام می‌شود."},
     ],
-    "cta": {"eb": "از تورنتو", "h2": "پیش از شروع روزت، ۲۰ دقیقه حرف بزن",
-            "p": "در گفت‌وگوی رایگان اول بگو این روزها چه چیزی سنگین است. درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که با صبح یا ظهرِ تورنتو جور است."},
+    "cta": {"eb": "از تورنتو", "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، رایگان",
+            "p": "در گفت‌وگوی رایگان اول بگو این روزها چه چیزی سنگین است. درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که برای تو راحت است."},
 }
 
 # ---------------------------------------------------------------- English
@@ -113,26 +108,21 @@ E = "City page Toronto (EN)"
 en_sections = (
     section("city", head(
         "Toronto · Ontario",
-        "A Farsi-speaking therapist in Toronto, before your workday starts",
+        "A Farsi-speaking therapist in Toronto, without a waitlist or referral",
         "Ontario runs a free program for anxiety and depression, OSP, based on cognitive behavioural therapy, and most of its networks accept self-referrals. It is usually in English. "
-        "If you, or the parent or partner you are booking for, would rather talk in Farsi, NikMind's 45-minute online sessions run from early morning to early afternoon Toronto time.",
+        "If you, or the parent or partner you are booking for, would rather talk in Farsi, NikMind offers 45-minute online sessions at a time that suits you.",
         eyebrow_icon="i-map-pin")
         + cards([
-            card("Your session is a Toronto morning, not an evening", [
-                "Toronto is <b>8.5 hours behind</b> Tehran in winter and <b>7.5 hours</b> in summer. Our hours, 9:30 am to 10:30 pm in Tehran, are 1 am to 2 pm in a Toronto winter, "
-                "so there are no after-work evening slots. A 7 am session before you head out is 3:30 pm in Tehran and fits easily.",
-                "Plenty of people join on a lunch break, from the car or an empty meeting room. Just pick somewhere nobody can overhear you."],
-                n=1, lang="en", extra=clock("America/Toronto", "Now in Toronto", "Now in Tehran", "en", "en-CA")),
             card("A big community that keeps getting newer", [
                 "In the 2021 Census, Iran was the <b>second most common birthplace of recent immigrants</b> to York Region (Richmond Hill, Thornhill, Markham and beyond), after China: "
                 f"{num('5,290')} people who landed between 2016 and 2021.",
                 "So almost everything comes in Farsi here, from the bakery to the dentist. The flip side of a big community is comparison: who bought first, who landed a job in their field, whose kid got into which school. "
                 "We often meet people who laugh at the party and go home feeling behind."],
-                n=2, lang="en", sources=[(YORK, "York Region, 2021 Census")]),
+                n=1, lang="en", sources=[(YORK, "York Region, 2021 Census")]),
             card("For the second generation", [
                 "If you grew up in the GTA, therapy in English is easy to find. Some people still want a therapist who knows what a Persian family dinner feels like, "
                 "or one who can see their parents, who think in Farsi, in the same room."],
-                n=3, lang="en"),
+                n=2, lang="en"),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-routes", head(
@@ -187,9 +177,9 @@ en_sections = (
 
 en = {
     "path": "en/cities/toronto/index.html",
-    "description": "Farsi-speaking therapist for Iranians in Toronto: 45-minute online sessions in the morning before work, no referral needed. Ontario's free OSP and a Farsi-speaking psychiatrist. First conversation free.",
-    "h1_sub": "Online sessions in Farsi, Toronto mornings",
-    "tagline": "Morning coffee in Toronto, late afternoon in Tehran.",
+    "description": "Farsi-speaking therapist for Iranians in Toronto: 45-minute online sessions at a time that suits you, no referral needed. Ontario's free OSP and a Farsi-speaking psychiatrist. First conversation free.",
+    "h1_sub": "Online sessions in Farsi, from Toronto",
+    "tagline": "Everything in Toronto comes in Farsi. A real conversation should too.",
     "subtitle": "Sessions are by video, last 45 minutes and need no referral. If you're not sure which therapist to start with, the first 20-minute conversation is free.",
     "sections_html": en_sections,
     "therapists": {"eyebrow": "Therapists", "h2": "Six therapists for what this page covers",
@@ -199,7 +189,7 @@ en = {
     "faq_h2": "Common questions about therapy from Toronto",
     "faqs": [
         {"q": "What times can I book from Toronto?",
-         "a": "Our hours are 9:30 am to 10:30 pm Tehran time: 1 am to 2 pm in a Toronto winter and 2 am to 3 pm in summer. Most clients in Toronto book early mornings or lunch breaks."},
+         "a": "Whenever suits you. When you book, we set the session in Toronto time, so you don't have to work out the time difference yourself."},
         {"q": "Will OHIP or my workplace benefits cover it?",
          "a": "OHIP doesn't cover private therapy. For workplace benefits, we can write a letter and session certificates if your insurer asks; whether they accept them is up to them."},
         {"q": "Can your psychiatrist prescribe for me?",
@@ -209,8 +199,8 @@ en = {
         {"q": "What if my therapist isn't the right fit?",
          "a": "We'll change your therapist at no cost. If you're unhappy with a session and ask for a refund, it is processed within 72 hours."},
     ],
-    "cta": {"eb": "From Toronto", "h2": "Twenty minutes before your day starts",
-            "p": "Tell us what has been weighing on you in the free first conversation. We suggest a therapist who has worked with the same issue, at a time that fits a Toronto morning or lunch break."},
+    "cta": {"eb": "From Toronto", "h2": "A free 20-minute conversation",
+            "p": "Tell us what has been weighing on you in the free first conversation. We suggest a therapist who has worked with the same issue, at a time that suits you."},
 }
 
 PAGES = [fa, en]

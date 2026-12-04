@@ -56,10 +56,6 @@ fa_sections = (
                 icon="i-video", ours=True,
                 extra='<div style="margin-top:.9rem">' + booking("رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای", f"{S} · قاعده‌ها", kind="precounsel", cls="btn btn-primary", icon="i-compass") + '</div>'),
         ])
-        + cards([card("اختلاف ساعت شهرها با تهران", [
-            "ایران ساعت تابستانی ندارد ولی بیشتر ایالت‌های استرالیا دارند. پرت استرالیا تمام سال ۴:۳۰ و بریزبن تمام سال ۶:۳۰ ساعت از تهران جلوترند. "
-            "آدلاید ۶ یا ۷ ساعت، و سیدنی و ملبورن ۶:۳۰ یا ۷:۳۰ ساعت جلوترند، بسته به اینکه ساعت تابستانی (اکتبر تا آوریل) باشد یا نه. ساعت کاری ما ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران است."],
-            icon="i-clock")])
         + crisis("اگر در خطری",
                  f"در هر شهری از استرالیا {num('000')} شماره‌ی اورژانس است و لایف‌لاین شبانه‌روز با {num('13 11 14')} جواب می‌دهد. خط ایالتی هر شهر را در صفحه‌ی همان شهر آورده‌ایم.")
         + reading("درباره‌ی استرالیا", [("/blog/persian-psychologist-australia/", "روانشناس ایرانی در استرالیا: از GP و مدیکر تا جلسه‌ی آنلاین فارسی"),
@@ -72,7 +68,7 @@ fa = {
     "path": "countries/australia/index.html",
     "description": "روانشناس ایرانی در استرالیا: مدیکر و Better Access، مرکزهای رایگان، و جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی با نیک‌مایند، بدون ارجاع. صفحه‌ی سیدنی، ملبورن، بریزبن، پرت و آدلاید.",
     "h1_sub": "جلسه‌ی آنلاین به فارسی، از هر شهر استرالیا",
-    "tagline": "پنج شهر، پنج ساعتِ متفاوت، یک زبان.",
+    "tagline": "پنج شهر، پنج حال‌وهوای متفاوت، یک زبان.",
     "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ارجاع GP لازم ندارد. ساعت را با شهر خودت هماهنگ می‌کنیم و گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
     "sections_html": fa_sections,
     "therapists": {"eyebrow": "درمانگرها", "h2": "چند درمانگر از تیم ما",
@@ -132,10 +128,6 @@ en_sections = (
                 icon="i-video", ours=True, lang="en",
                 extra='<div style="margin-top:.9rem">' + booking("Book the free 20-minute conversation", f"{E} · rules", kind="precounsel", cls="btn btn-primary", icon="i-compass") + '</div>'),
         ])
-        + cards([card("Time differences with Tehran", [
-            "Iran has no daylight saving; most Australian states do. Perth is 4.5 hours and Brisbane 6.5 hours ahead of Tehran all year. "
-            "Adelaide is 6 or 7 hours ahead, and Sydney and Melbourne 6.5 or 7.5 hours, depending on daylight saving (October to April). We work 9:30 am to 10:30 pm Tehran time."],
-            icon="i-clock", lang="en")])
         + crisis("If you're in danger",
                  f"Anywhere in Australia, {num('000')} is the emergency number and Lifeline answers 24/7 on {num('13 11 14')}. Each state's own line is on its city page.")
         + reading("About Australia", [("/en/blog/persian-psychologist-australia/", "Persian Psychologist in Australia: Local Care or Online in Farsi?"),
@@ -148,7 +140,7 @@ en = {
     "path": "en/countries/australia/index.html",
     "description": "Farsi-speaking therapist in Australia: Medicare and Better Access, free centres, and 45-minute online therapy in Farsi with NikMind, no referral. Pages for Sydney, Melbourne, Brisbane, Perth and Adelaide.",
     "h1_sub": "Online sessions in Farsi, from anywhere in Australia",
-    "tagline": "Five cities, five time zones, one language.",
+    "tagline": "Five cities, five different lives, one language.",
     "subtitle": "Sessions are by video, last 45 minutes and need no GP referral. We match the time to your city, and the first 20-minute conversation is free.",
     "sections_html": en_sections,
     "therapists": {"eyebrow": "Therapists", "h2": "A few of our therapists",

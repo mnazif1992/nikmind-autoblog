@@ -6,7 +6,7 @@ fa_sections = (
         "اتاوا · انتاریو",
         "روانشناس ایرانی در اتاوا: شهر آرام، و گاهی زیادی آرام",
         "در اتاوا Counselling Connect جلسه‌ی مشاوره‌ی رایگانِ تلفنی یا تصویری را همان روز یا روز بعد می‌دهد، بدون لیست انتظار، به انگلیسی یا فرانسه. "
-        "برای درمانِ ادامه‌دار به فارسی، نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای دارد، صبح‌ها و ظهرها به وقت اتاوا.",
+        "برای درمانِ ادامه‌دار به فارسی، نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای دارد، در ساعتی که برای خودت راحت است.",
         eyebrow_icon="i-map-pin")
         + cards([
             card("رودخانه‌ای که دو استان را جدا می‌کند", [
@@ -21,17 +21,15 @@ fa_sections = (
                 n=2, sources=[(CANENC, "The Canadian Encyclopedia")]),
             card("تازه‌واردهای بیشتر، در شهری که دیر گرم می‌شود", [
                 "سهم مهاجران تازه از جمعیت اتاوا-گاتینو بین سرشماری ۲۰۱۶ و ۲۰۲۱ از <b>۳٫۱٪ به ۴٫۴٪</b> رسید.",
-                "اتاوا شهر کارمندی است: ساعت پنج عصر خیابان‌ها خالی می‌شود و زمستان‌ها طولانی است. جمع ایرانی‌اش از تورنتو و ونکوور خیلی کوچک‌تر است. "
+                "اتاوا شهر کارمندی و آرامی است و زمستان‌هایش طولانی. جمع ایرانی‌اش از تورنتو و ونکوور خیلی کوچک‌تر است. "
                 "برای تازه‌وارد، به‌خصوص کسی که تنها آمده، این آرامی می‌تواند زود به تنهایی تبدیل شود."],
                 n=3, sources=[(CBC_OTT, "CBC به نقل از Statistics Canada")]),
         ]),
         comment="CITY: LOCAL CONTEXT")
-    + section("city-time", head(
-        "ساعت جلسه",
-        "صبح اتاوا، عصر تهران",
-        "اتاوا در زمستان ۸ ساعت و نیم و در تابستان ۷ ساعت و نیم از تهران عقب‌تر است. ساعت کاری ما در زمستان اتاوا از ۱ بامداد تا ۲ بعدازظهر است. "
-        "اگر کارمند دولتی هستی، جلسه‌ی ۷ صبح (۳:۳۰ بعدازظهر تهران) یا وقت ناهار معمولاً بهترین زمان است.", small=True)
-        + f'    <div class="reveal">{clock("America/Toronto", "الان در اتاوا", "الان در تهران")}</div>\n'
+    + section("city-life", head(
+        "زندگی در اتاوا",
+        "سه موقعیتی که در اتاوا زیاد پیش می‌آید",
+        None, small=True)
         + topics([
             topic("i-user", "tone-mint", "تنها آمده‌ای",
                   "شهر امن و تمیز است ولی کسی در نمی‌زند. اگر هفته‌ها گذشته و جز همکار با کسی حرف نزده‌ای، این را جدی بگیر.",
@@ -74,7 +72,7 @@ fa_sections = (
 
 fa = {
     "path": "cities/ottawa/index.html",
-    "description": "روانشناس ایرانی در اتاوا و گاتینو: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، صبح‌ها به وقت اتاوا، بدون ارجاع. Counselling Connect و OSP، و تنهایی در شهر آرام. گفت‌وگوی اول رایگان.",
+    "description": "روانشناس ایرانی در اتاوا و گاتینو: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، در هر ساعتی که راحتی، بدون ارجاع. Counselling Connect و OSP، و تنهایی در شهر آرام. گفت‌وگوی اول رایگان.",
     "h1_sub": "جلسه‌ی آنلاین به فارسی، از اتاوا و گاتینو",
     "tagline": "این طرف رودخانه انتاریو، آن طرف کبک؛ جلسه‌ات به هیچ‌کدام وابسته نیست.",
     "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ارجاع پزشک خانواده لازم ندارد. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
@@ -86,7 +84,7 @@ fa = {
     "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از اتاوا",
     "faqs": [
         {"q": "از اتاوا چه ساعتی می‌توانم جلسه بگیرم؟",
-         "a": "ساعت کاری ما ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران است؛ در زمستان اتاوا ۱ بامداد تا ۲ بعدازظهر و در تابستان ۲ بامداد تا ۳ بعدازظهر. صبح زود و وقت ناهار پرطرفدارترند."},
+         "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت اتاوا هماهنگ می‌کنیم؛ لازم نیست اختلاف ساعت را خودت حساب کنی."},
         {"q": "در گاتینو زندگی می‌کنم؛ فرقی دارد؟",
          "a": "برای جلسه با ما نه. بیمه و خدمات عمومی‌ات طبق قواعد کبک است، ولی جلسه‌ی آنلاین به RAMQ یا OHIP وابسته نیست."},
         {"q": "بیمه‌ی کارمندی (مثلاً بیمه‌ی دولت فدرال) هزینه را برمی‌گرداند؟",
@@ -96,8 +94,8 @@ fa = {
         {"q": "اگر با درمانگرم جور نشدم؟",
          "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر از جلسه ناراضی بودی، بازپرداخت ظرف ۷۲ ساعت انجام می‌شود."},
     ],
-    "cta": {"eb": "از اتاوا", "h2": "پیش از شروع روز کاری، یک گفت‌وگوی رایگان",
-            "p": "۲۰ دقیقه حرف بزن تا ببینیم با کدام درمانگر شروع کنی، در ساعتی که با صبح یا ظهرِ اتاوا جور است."},
+    "cta": {"eb": "از اتاوا", "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، رایگان",
+            "p": "۲۰ دقیقه حرف بزن تا ببینیم با کدام درمانگر شروع کنی، در ساعتی که برای تو راحت است."},
 }
 
 # ---------------------------------------------------------------- English
@@ -107,7 +105,7 @@ en_sections = (
         "Ottawa · Ontario",
         "A Farsi-speaking therapist in Ottawa: a quiet city, sometimes too quiet",
         "In Ottawa, Counselling Connect offers a free phone or video counselling session the same or next day, with no waiting list, in English or French. "
-        "For ongoing therapy in Farsi, NikMind runs 45-minute online sessions in the morning and around midday, Ottawa time.",
+        "For ongoing therapy in Farsi, NikMind offers 45-minute online sessions at a time that suits you.",
         eyebrow_icon="i-map-pin")
         + cards([
             card("One river, two provinces", [
@@ -120,17 +118,15 @@ en_sections = (
                 n=2, lang="en", sources=[(CANENC, "The Canadian Encyclopedia")]),
             card("More newcomers, in a city that's slow to warm up", [
                 "Recent immigrants rose from <b>3.1% to 4.4%</b> of Ottawa-Gatineau's population between the 2016 and 2021 censuses.",
-                "Ottawa is a government town: streets empty out at five and winters are long. Its Iranian community is far smaller than Toronto's or Vancouver's. "
+                "Ottawa is a quiet government town with long winters. Its Iranian community is far smaller than Toronto's or Vancouver's. "
                 "For someone new, especially someone who came alone, the calm can turn into isolation quickly."],
                 n=3, lang="en", sources=[(CBC_OTT, "CBC, from Statistics Canada")]),
         ]),
         comment="CITY: LOCAL CONTEXT")
-    + section("city-time", head(
-        "Session times",
-        "An Ottawa morning is a Tehran afternoon",
-        "Ottawa is 8.5 hours behind Tehran in winter and 7.5 in summer. Our hours run from 1 am to 2 pm in an Ottawa winter. "
-        "If you work for the government, a 7 am session (3:30 pm in Tehran) or a lunch break usually works best.", small=True)
-        + f'    <div class="reveal">{clock("America/Toronto", "Now in Ottawa", "Now in Tehran", "en", "en-CA")}</div>\n'
+    + section("city-life", head(
+        "Life in Ottawa",
+        "Three situations we often hear about from Ottawa",
+        None, small=True)
         + topics([
             topic("i-user", "tone-mint", "You came on your own",
                   "The city is safe and tidy, but nobody knocks on your door. If weeks have passed and you've only spoken to colleagues, take it seriously.",
@@ -173,7 +169,7 @@ en_sections = (
 
 en = {
     "path": "en/cities/ottawa/index.html",
-    "description": "Farsi-speaking therapist for Iranians in Ottawa and Gatineau: 45-minute online sessions in the morning, no referral. Counselling Connect, OSP and loneliness in a quiet city. First conversation free.",
+    "description": "Farsi-speaking therapist for Iranians in Ottawa and Gatineau: 45-minute online sessions at a time that suits you, no referral. Counselling Connect, OSP and loneliness in a quiet city. First conversation free.",
     "h1_sub": "Online sessions in Farsi, from Ottawa and Gatineau",
     "tagline": "Ontario on one bank, Quebec on the other. Your session depends on neither.",
     "subtitle": "Sessions are by video, last 45 minutes and need no referral. The first 20-minute conversation is free.",
@@ -185,7 +181,7 @@ en = {
     "faq_h2": "Common questions about therapy from Ottawa",
     "faqs": [
         {"q": "What times can I book from Ottawa?",
-         "a": "Our hours are 9:30 am to 10:30 pm Tehran time: 1 am to 2 pm in an Ottawa winter and 2 am to 3 pm in summer. Early mornings and lunch breaks are the most popular."},
+         "a": "Whenever suits you. When you book, we set the session in Ottawa time, so you don't have to work out the time difference yourself."},
         {"q": "I live in Gatineau. Does that change anything?",
          "a": "Not for sessions with us. Your public coverage follows Quebec's rules, but online sessions don't depend on RAMQ or OHIP."},
         {"q": "Will my federal public service benefits reimburse it?",
@@ -195,8 +191,8 @@ en = {
         {"q": "What if my therapist isn't the right fit?",
          "a": "We'll change your therapist at no cost. If you're unhappy with a session, refunds are processed within 72 hours."},
     ],
-    "cta": {"eb": "From Ottawa", "h2": "A free conversation before your workday",
-            "p": "Twenty minutes to work out which therapist to start with, at a time that fits an Ottawa morning or lunch break."},
+    "cta": {"eb": "From Ottawa", "h2": "A free 20-minute conversation",
+            "p": "Twenty minutes to work out which therapist to start with, at a time that suits you."},
 }
 
 PAGES = [fa, en]

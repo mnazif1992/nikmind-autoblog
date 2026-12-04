@@ -6,7 +6,7 @@ fa_sections = (
         "مونترال · کبک",
         "روانشناس ایرانی در مونترال: وقتی روزت به فرانسه و انگلیسی می‌گذرد",
         "در کبک برای مشکلات رایج روانی برنامه‌ی رایگان PQPTM هست که از راه CLSC محله‌ات و با خط ۸۱۱ شروع می‌شود؛ زبانش بیشتر فرانسه است و برای انگلیسی هم راه دارد. "
-        "اگر می‌خواهی دست‌کم یک ساعت در هفته به زبان خودت حرف بزنی، نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی دارد، صبح‌ها و ظهرها به وقت مونترال.",
+        "اگر می‌خواهی دست‌کم یک ساعت در هفته به زبان خودت حرف بزنی، نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی دارد، در ساعتی که برای خودت راحت است.",
         eyebrow_icon="i-map-pin")
         + prose([
             "در مونترال خیلی از ایرانی‌ها روز را با سه زبان می‌گذرانند: فرانسه سر کار و اداره، انگلیسی با بعضی همکارها، و فارسی فقط در خانه. "
@@ -30,10 +30,7 @@ fa_sections = (
                 "این انتظار طولانی معمولاً خودش را به شکل بی‌خوابی، چک کردن مدام ایمیل و دعوای بی‌دلیل در خانه نشان می‌دهد. "
                 '<a href="/blog/waiting-for-canadian-pr-anxiety/">بخوان: استرس انتظار اقامت دائم کانادا</a>'],
                 n=3),
-        ])
-        + f'    <div class="reveal" style="margin-top:1.25rem">{clock("America/Toronto", "الان در مونترال", "الان در تهران")}</div>\n'
-        + prose(["مونترال در زمستان ۸ ساعت و نیم و در تابستان ۷ ساعت و نیم از تهران عقب‌تر است. ساعت کاری ما در زمستان مونترال از ۱ بامداد تا ۲ بعدازظهر است؛ "
-                 "جلسه‌ی ۷ صبح، پیش از رفتن سر کار یا کلاس فرانسه، ۳:۳۰ بعدازظهر تهران است."]),
+        ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-steps", head(
         "مسیر کمک در کبک",
@@ -88,7 +85,7 @@ fa = {
     "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از مونترال",
     "faqs": [
         {"q": "از مونترال چه ساعتی می‌توانم جلسه بگیرم؟",
-         "a": "ساعت کاری ما ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران است؛ در زمستان مونترال یعنی ۱ بامداد تا ۲ بعدازظهر و در تابستان ۲ بامداد تا ۳ بعدازظهر. بیشتر مراجعان صبح زود جلسه می‌گیرند."},
+         "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت مونترال هماهنگ می‌کنیم؛ لازم نیست اختلاف ساعت را خودت حساب کنی."},
         {"q": "هنوز RAMQ ندارم؛ می‌توانم شروع کنم؟",
          "a": "بله. جلسه‌ی آنلاین به RAMQ، ارجاع یا نوع اقامت بستگی ندارد."},
         {"q": "جلسه به فرانسه هم دارید؟",
@@ -99,7 +96,7 @@ fa = {
          "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر بازپرداخت بخواهی، ظرف ۷۲ ساعت انجام می‌شود."},
     ],
     "cta": {"eb": "از مونترال", "h2": "یک ساعت در هفته، به زبان خودت",
-            "p": "در گفت‌وگوی رایگان ۲۰ دقیقه‌ای بگو چه چیزی سنگین است؛ درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که با صبح مونترال جور است."},
+            "p": "در گفت‌وگوی رایگان ۲۰ دقیقه‌ای بگو چه چیزی سنگین است؛ درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که برای تو راحت است."},
 }
 
 # ---------------------------------------------------------------- English
@@ -109,7 +106,7 @@ en_sections = (
         "Montreal · Quebec",
         "A Farsi-speaking therapist in Montreal, when your day runs in French and English",
         "Quebec's free stepped-care program for common mental health problems, PQPTM, starts through your local CLSC or a call to 811; it runs mostly in French, with options in English. "
-        "If you or your parents want at least one hour a week in your own language, NikMind's 45-minute online sessions in Farsi run mornings and midday Montreal time.",
+        "If you or your parents want at least one hour a week in your own language, NikMind offers 45-minute online sessions in Farsi at a time that suits you.",
         eyebrow_icon="i-map-pin")
         + prose([
             "Many Iranians in Montreal live in three languages: French at work and with the government, English with some colleagues, Farsi at home. "
@@ -130,9 +127,7 @@ en_sections = (
                 "Long waits tend to show up as insomnia, compulsive inbox checking and arguments that seem to come from nowhere. "
                 '<a href="/en/blog/waiting-for-canadian-pr-anxiety/">Read: Waiting for Canadian PR</a>'],
                 n=3, lang="en"),
-        ])
-        + f'    <div class="reveal" style="margin-top:1.25rem">{clock("America/Toronto", "Now in Montreal", "Now in Tehran", "en", "en-CA")}</div>\n'
-        + prose(["Montreal is 8.5 hours behind Tehran in winter and 7.5 in summer. Our hours are 1 am to 2 pm in a Montreal winter; a 7 am session before work or French class is 3:30 pm in Tehran."]),
+        ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-steps", head(
         "Getting help in Quebec",
@@ -185,7 +180,7 @@ en = {
     "faq_h2": "Common questions about therapy from Montreal",
     "faqs": [
         {"q": "What times can I book from Montreal?",
-         "a": "Our hours are 9:30 am to 10:30 pm Tehran time: 1 am to 2 pm in a Montreal winter and 2 am to 3 pm in summer. Most clients book early mornings."},
+         "a": "Whenever suits you. When you book, we set the session in Montreal time, so you don't have to work out the time difference yourself."},
         {"q": "I don't have RAMQ yet. Can I start?",
          "a": "Yes. Online sessions don't depend on RAMQ, a referral or your immigration status."},
         {"q": "Do you offer sessions in French?",
@@ -196,7 +191,7 @@ en = {
          "a": "We'll change your therapist at no cost. Refunds, if you ask for one, are processed within 72 hours."},
     ],
     "cta": {"eb": "From Montreal", "h2": "One hour a week in your own language",
-            "p": "Tell us what's weighing on you in a free 20-minute conversation. We'll suggest a therapist who has worked with the same thing, at a time that fits a Montreal morning."},
+            "p": "Tell us what's weighing on you in a free 20-minute conversation. We'll suggest a therapist who has worked with the same thing, at a time that suits you."},
 }
 
 PAGES = [fa, en]

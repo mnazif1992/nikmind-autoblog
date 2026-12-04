@@ -4,9 +4,9 @@ S = "صفحه شهر ادمونتون"
 fa_sections = (
     section("city", head(
         "ادمونتون · آلبرتا",
-        "روانشناس ایرانی در ادمونتون: برای صبح‌هایی که هنوز تاریک است",
+        "روانشناس ایرانی در ادمونتون: برای زمستان‌های طولانی و تاریک",
         "در ادمونتون، Access 24/7 درِ ورود رایگان و شبانه‌روزی به خدمات سلامت روان بزرگسالان است و یک مرکز تازه‌واردها هم مشاوره‌ی مخصوص مهاجران دارد؛ هر دو انگلیسی. "
-        "نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی دارد که به وقت ادمونتون از نیمه‌شب تا ۱ بعدازظهر برگزار می‌شود.",
+        "نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی دارد، در ساعتی که برای خودت راحت است.",
         eyebrow_icon="i-map-pin")
         + prose([
             "از نوامبر ۲۰۲۶ آلبرتا ساعتش را دیگر عقب نمی‌کشد. نتیجه در ادمونتون، که شمالی‌ترین شهر بزرگ کاناداست، این است که اواخر دسامبر آفتاب نزدیک <b>۱۰ صبح</b> طلوع می‌کند "
@@ -14,19 +14,15 @@ fa_sections = (
             "کم‌شدن نور برای خیلی‌ها فقط یک ناراحتی فصلی نیست؛ خواب و اشتها و انرژی را عوض می‌کند و حس دلتنگی را بیشتر. اگر هر زمستان همین الگو تکرار می‌شود، بهتر است از پاییز درباره‌اش حرف بزنی، نه وسط بهمن."])
         + f'    {src([(AB_SUN, "Daily Hive: طلوع ۱۰ صبح در زمستان آلبرتا"), (AB_TIME, "دولت آلبرتا، ساعت آلبرتا")])}\n'
         + cards([
-            card("ساعت جلسه: ۹ ساعت و نیم، تمام سال", [
-                "ادمونتون حالا تمام سال ۹ ساعت و نیم از تهران عقب‌تر است. جلسه‌ی ۷ صبح ادمونتون، ۴:۳۰ بعدازظهر تهران است. "
-                "کسانی که شب‌کارند یا دیر می‌خوابند، گاهی جلسه‌ی نیمه‌شب را ترجیح می‌دهند که ۹:۳۰ صبح تهران است."],
-                n=1, extra=clock("Etc/GMT+6", "الان در ادمونتون", "الان در تهران")),
             card("دانشجوی ارشد و دکترا", [
                 "ادمونتون برای خیلی‌ها با پذیرش ارشد یا دکترا شروع می‌شود. سال‌های تحصیلات تکمیلی دور از خانه فشار خاص خودش را دارد: "
                 "رابطه با استاد راهنما، بودجه‌ای که به پروژه بسته است، مقاله‌ای که رد می‌شود و حس اینکه همه از تو جلوترند.",
                 "این‌ها را در جلسه زیاد می‌شنویم و می‌دانیم که «فقط درس است» نیست؛ کل زندگی‌ات به آن بسته شده. برای دانشجوها تخفیف داریم."],
-                n=2),
+                n=1),
             card("همسری که همراه آمد", [
                 "وقتی یکی برای درس یا کار آمده و دیگری همراهش، معمولاً دومی است که روزهای طولانی و تاریک را در خانه می‌گذراند، دنبال کار است و دوستی ندارد. "
                 "گاهی حال بدِ همسر همراه دیده نمی‌شود، چون «او که درگیر درس نیست». جلسه‌ی فردی برای همسر همراه هم به همان اندازه مهم است."],
-                n=3),
+                n=2),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-help", head(
@@ -64,9 +60,9 @@ fa_sections = (
 
 fa = {
     "path": "cities/edmonton/index.html",
-    "description": "روانشناس ایرانی در ادمونتون: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، از نیمه‌شب تا ظهر به وقت ادمونتون، بدون ارجاع. زمستان تاریک، دانشجوهای تحصیلات تکمیلی و همسر همراه.",
+    "description": "روانشناس ایرانی در ادمونتون: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، در هر ساعتی که راحتی، بدون ارجاع. زمستان تاریک، دانشجوهای تحصیلات تکمیلی و همسر همراه.",
     "h1_sub": "جلسه‌ی آنلاین به فارسی، از ادمونتون",
-    "tagline": "آفتاب ساعت ده طلوع می‌کند؛ جلسه‌ات می‌تواند زودتر باشد.",
+    "tagline": "زمستان طولانی را لازم نیست تنها و ساکت گذراند.",
     "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ارجاع پزشک لازم ندارد. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
     "sections_html": fa_sections,
     "therapists": {"eyebrow": "درمانگرها", "h2": "شش درمانگر برای این صفحه",
@@ -76,7 +72,7 @@ fa = {
     "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از ادمونتون",
     "faqs": [
         {"q": "از ادمونتون چه ساعتی می‌توانم جلسه بگیرم؟",
-         "a": "از نوامبر ۲۰۲۶ ادمونتون تمام سال ۹ ساعت و نیم از تهران عقب‌تر است. ساعت کاری ما به وقت ادمونتون از نیمه‌شب تا ۱ بعدازظهر است."},
+         "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت ادمونتون هماهنگ می‌کنیم؛ لازم نیست اختلاف ساعت را خودت حساب کنی."},
         {"q": "دانشجوی دکترا هستم؛ تخفیف دارید؟",
          "a": "بله، برای دانشجوها تخفیف داریم. جزئیاتش را در واتس‌اپ پذیرش بپرس."},
         {"q": "هر زمستان حالم بد می‌شود؛ از کی شروع کنم؟",
@@ -87,7 +83,7 @@ fa = {
          "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر بازپرداخت بخواهی، ظرف ۷۲ ساعت انجام می‌شود."},
     ],
     "cta": {"eb": "از ادمونتون", "h2": "پیش از تاریک‌ترین ماه‌ها",
-            "p": "در گفت‌وگوی رایگان ۲۰ دقیقه‌ای بگو چه چیزی سنگین شده؛ درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که با روزِ ادمونتون جور است."},
+            "p": "در گفت‌وگوی رایگان ۲۰ دقیقه‌ای بگو چه چیزی سنگین شده؛ درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که برای تو راحت است."},
 }
 
 # ---------------------------------------------------------------- English
@@ -95,9 +91,9 @@ E = "City page Edmonton (EN)"
 en_sections = (
     section("city", head(
         "Edmonton · Alberta",
-        "A Farsi-speaking therapist in Edmonton, for mornings that are still dark",
+        "A Farsi-speaking therapist in Edmonton, for long, dark winters",
         "In Edmonton, Access 24/7 is the free, round-the-clock front door to adult mental health services, and a newcomer centre offers counselling for immigrants; both work in English. "
-        "NikMind's 45-minute online sessions in Farsi run from midnight to 1 pm Edmonton time.",
+        "NikMind offers 45-minute online sessions in Farsi at a time that suits you.",
         eyebrow_icon="i-map-pin")
         + prose([
             "Alberta stopped turning its clocks back in November 2026. In Edmonton, Canada's most northerly big city, that means the sun rises close to <b>10 am</b> in late December "
@@ -105,17 +101,14 @@ en_sections = (
             "Less light isn't just a seasonal grumble for many people; it changes sleep, appetite and energy, and it sharpens homesickness. If the same pattern returns every winter, start talking about it in the autumn, not in February."])
         + f'    {src([(AB_SUN, "Daily Hive: 10 am winter sunrises in Alberta"), (AB_TIME, "Government of Alberta: Alberta Time")])}\n'
         + cards([
-            card("9.5 hours from Tehran, all year", [
-                "Edmonton is now 9.5 hours behind Tehran all year. A 7 am session in Edmonton is 4:30 pm in Tehran. Night-shift workers and night owls sometimes prefer a midnight session, which is 9:30 am in Tehran."],
-                n=1, lang="en", extra=clock("Etc/GMT+6", "Now in Edmonton", "Now in Tehran", "en", "en-CA")),
             card("Graduate students", [
                 "For many people, Edmonton starts with a master's or PhD offer. Graduate school far from home has its own pressures: the relationship with your supervisor, funding tied to a project, rejected papers and the sense that everyone else is ahead.",
                 "We hear this often, and we know it isn't \"just school\": your whole life hangs on it. Students get a discount."],
-                n=2, lang="en"),
+                n=1, lang="en"),
             card("The partner who came along", [
                 "When one of you came for study or work and the other followed, it's usually the second who spends the long dark days at home, job hunting, without friends. "
                 "Their low mood often goes unnoticed because \"they're not the one under pressure\". Individual sessions for the accompanying partner matter just as much."],
-                n=3, lang="en"),
+                n=2, lang="en"),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-help", head(
@@ -152,9 +145,9 @@ en_sections = (
 
 en = {
     "path": "en/cities/edmonton/index.html",
-    "description": "Farsi-speaking therapist for Iranians in Edmonton: 45-minute online sessions from midnight to noon Edmonton time, no referral. Dark winters, graduate students and accompanying partners.",
+    "description": "Farsi-speaking therapist for Iranians in Edmonton: 45-minute online sessions at a time that suits you, no referral. Dark winters, graduate students and accompanying partners.",
     "h1_sub": "Online sessions in Farsi, from Edmonton",
-    "tagline": "The sun rises at ten. Your session can start earlier.",
+    "tagline": "You don't have to get through a long winter alone and silent.",
     "subtitle": "Sessions are by video, last 45 minutes and need no referral. The first 20-minute conversation is free.",
     "sections_html": en_sections,
     "therapists": {"eyebrow": "Therapists", "h2": "Six therapists for this page",
@@ -164,7 +157,7 @@ en = {
     "faq_h2": "Common questions about therapy from Edmonton",
     "faqs": [
         {"q": "What times can I book from Edmonton?",
-         "a": "Since November 2026 Edmonton is 9.5 hours behind Tehran all year. Our hours run from midnight to 1 pm Edmonton time."},
+         "a": "Whenever suits you. When you book, we set the session in Edmonton time, so you don't have to work out the time difference yourself."},
         {"q": "I'm a PhD student. Is there a discount?",
          "a": "Yes, we offer a student discount. Ask on WhatsApp for details."},
         {"q": "I feel low every winter. When should I start?",
@@ -175,7 +168,7 @@ en = {
          "a": "We'll change your therapist at no cost. Refunds, if you ask for one, are processed within 72 hours."},
     ],
     "cta": {"eb": "From Edmonton", "h2": "Before the darkest months",
-            "p": "Tell us what has got heavier in a free 20-minute conversation. We'll suggest a therapist who has worked with the same thing, at a time that fits your Edmonton day."},
+            "p": "Tell us what has got heavier in a free 20-minute conversation. We'll suggest a therapist who has worked with the same thing, at a time that suits you."},
 }
 
 PAGES = [fa, en]

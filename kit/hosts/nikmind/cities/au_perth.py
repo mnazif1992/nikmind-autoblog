@@ -15,25 +15,20 @@ fa_sections = (
         "پرت استرالیا · استرالیای غربی",
         "روانشناس ایرانی در پرت استرالیا: دو راهی که پیش رو داری",
         "یا از پزشک عمومی‌ات برنامه‌ی درمان سلامت روان می‌گیری و با بازپرداخت مدیکر پیش روانشناس محلی می‌روی، که جلسه‌اش معمولاً انگلیسی است. "
-        "یا جلسه‌ی آنلاین فارسی می‌گیری با درمانگری که پروانه‌ی نظام روانشناسی ایران را دارد. جلسه‌های نیک‌مایند ۴۵ دقیقه است و به وقت پرت استرالیا از ۲ بعدازظهر شروع می‌شود.",
+        "یا جلسه‌ی آنلاین فارسی می‌گیری با درمانگری که پروانه‌ی نظام روانشناسی ایران را دارد. جلسه‌های نیک‌مایند ۴۵ دقیقه است و ساعتش را هر وقت که برایت راحت باشد می‌گذاریم.",
         eyebrow_icon="i-map-pin")
         + cards([
-            card("ساعت پرت استرالیا با تهران جور است", [
-                "استرالیای غربی ساعت تابستانی ندارد و ایران هم دیگر ساعت را جابه‌جا نمی‌کند. پس پرت استرالیا تمام سال <b>۴ ساعت و ۳۰ دقیقه</b> از تهران جلوتر است. "
-                "ساعت کاری ما، ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران، به وقت پرت استرالیا می‌شود ۲ بعدازظهر تا ۳ بامداد؛ جلسه‌ی ۶ عصر، بعد از کار، راحت جا می‌شود.",
-                "تماس با خانواده هم همین‌طور است. عصرِ تو بعدازظهرِ آن‌هاست، نه نیمه‌شب."],
-                n=1, extra=clock("Australia/Perth", "الان در پرت استرالیا", "الان در تهران")),
             card("جامعه‌ای کوچک که همه هم را می‌شناسند", [
                 "در سرشماری ۲۰۲۱، <b>۶٬۲۲۴ نفر</b> از ساکنان پرت بزرگ متولد ایران بوده‌اند و <b>۵۴٫۵٪</b>شان لیسانس یا مدرک بالاتر دارند؛ این رقم در کل جمعیت پرت ۲۶٫۵٪ است.",
                 "در جمعی به این کوچکی خبرها زود می‌چرخد. کسی که در ایران مهندس یا مدیر بوده و اینجا هنوز کار هم‌سطح خودش را پیدا نکرده، یا زوجی که رابطه‌شان لنگ می‌زند، "
                 "معمولاً همه‌چیز را پشت لبخندِ مهمانی نوروز پنهان می‌کند. حرف‌زدن با درمانگری که بیرون از این حلقه است، این پنهان‌کاری را لازم نمی‌کند."],
-                n=2, sources=[(ABS, "ABS، سرشماری ۲۰۲۱: متولدان ایران در پرت بزرگ")]),
+                n=1, sources=[(ABS, "ABS، سرشماری ۲۰۲۱: متولدان ایران در پرت بزرگ")]),
             card("وقتی خبر بد از ایران می‌رسد", [
                 "از پرت استرالیا به تهران پرواز مستقیم نیست. وقتی پدر یا مادری در ایران بیمار می‌شود، فاصله فقط ساعت پرواز نیست؛ مرخصی، هزینه و گاهی ویزا هم هست. "
                 "خیلی‌ها مراسم عزیزشان را از پشت گوشی می‌بینند و فردا صبح سر کار می‌روند، انگار اتفاقی نیفتاده.",
                 "این سوگی است که دوروبری‌هایت نمی‌بینند و برای همین بیشتر می‌ماند. حرف‌زدن درباره‌اش کمک می‌کند، حتی اگر ماه‌ها گذشته باشد. "
                 '<a href="/blog/living-far-from-family-perth/">بخوان: دوری از خانواده در پرت استرالیا</a>'],
-                n=3),
+                n=2),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-fifo", head(
@@ -98,8 +93,8 @@ fa_sections = (
 
 fa = {
     "path": "cities/perth/index.html",
-    "description": "روانشناس ایرانی برای ساکنان پرت استرالیا: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، بدون ارجاع GP، از ۲ بعدازظهر به وقت پرت. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
-    "h1_sub": "جلسه‌ی آنلاین به فارسی، از ۲ بعدازظهر به وقت پرت",
+    "description": "روانشناس ایرانی برای ساکنان پرت استرالیا: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، بدون ارجاع GP، در هر ساعتی که راحتی. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
+    "h1_sub": "جلسه‌ی آنلاین به فارسی، از پرت استرالیا",
     "tagline": "تا تهران پرواز مستقیم نیست؛ تا جلسه، یک لینک.",
     "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ارجاع GP لازم ندارد. اگر نمی‌دانی با کدام درمانگر شروع کنی، گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
     "sections_html": fa_sections,
@@ -110,7 +105,7 @@ fa = {
     "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از پرت استرالیا",
     "faqs": [
         {"q": "از پرت استرالیا چه ساعتی می‌توانم جلسه بگیرم؟",
-         "a": "ساعت کاری ما ۹:۳۰ صبح تا ۱۰:۳۰ شب به وقت تهران است که در پرت استرالیا می‌شود ۲ بعدازظهر تا ۳ بامداد. چون استرالیای غربی ساعت تابستانی ندارد، این فاصله تمام سال ثابت است."},
+         "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت پرت استرالیا هماهنگ می‌کنیم؛ لازم نیست اختلاف ساعت را خودت حساب کنی."},
         {"q": "مدیکر یا بیمه هزینه‌ی جلسه‌ی نیک‌مایند را برمی‌گرداند؟",
          "a": "نه. درمانگرهای نیک‌مایند پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند و مدیکر فقط جلسه با روانشناس ثبت‌شده در استرالیا را پوشش می‌دهد. اگر بیمه‌ات بخواهد، برایت نامه و گواهی جلسه می‌نویسیم؛ قبول یا رد آن با بیمه است."},
         {"q": "با ویزای دانشجویی یا ۴۹۱ هم می‌توانم جلسه بگیرم؟",
@@ -121,7 +116,7 @@ fa = {
          "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر از جلسه ناراضی بودی و بازپرداخت خواستی، ظرف ۷۲ ساعت انجام می‌شود."},
     ],
     "cta": {"eb": "از پرت استرالیا", "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، رایگان",
-            "p": "بگو این روزها چه چیزی سنگین است. در همین گفت‌وگو درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که با وقت پرت استرالیا جور است."},
+            "p": "بگو این روزها چه چیزی سنگین است. در همین گفت‌وگو درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که برایت راحت است."},
 }
 
 # ---------------------------------------------------------------- English
@@ -131,25 +126,20 @@ en_sections = (
         "Perth · Western Australia",
         "Seeing a Farsi-speaking therapist from Perth: your two routes",
         "You can ask your GP for a Mental Health Treatment Plan and see a local psychologist with a Medicare rebate, usually in English. "
-        "Or you can have online sessions in Farsi with a therapist licensed in Iran. NikMind sessions run for 45 minutes and start from 2 pm Perth time.",
+        "Or you can have online sessions in Farsi with a therapist licensed in Iran. NikMind sessions run for 45 minutes, at a time that suits you.",
         eyebrow_icon="i-map-pin")
         + cards([
-            card("Perth and Tehran keep the same gap all year", [
-                "Western Australia has no daylight saving and Iran stopped changing its clocks, so Perth is always <b>4.5 hours ahead</b> of Tehran. "
-                "Our hours, 9:30 am to 10:30 pm in Tehran, become 2 pm to 3 am in Perth. A 6 pm session after work fits easily.",
-                "It also makes calls home easier than on the east coast: your evening is their afternoon, not their midnight."],
-                n=1, lang="en", extra=clock("Australia/Perth", "Now in Perth", "Now in Tehran", "en")),
             card("A small community where people know each other", [
                 "The 2021 Census counted <b>6,224 people</b> in Greater Perth who were born in Iran, and <b>54.5%</b> of them hold a bachelor's degree or higher, against 26.5% of Perth overall.",
                 "In a community this size news travels fast. An engineer still waiting for a job at their level, or a couple quietly struggling, tends to keep it behind a smile at the Nowruz party. "
                 "Talking to someone outside that circle means you don't have to."],
-                n=2, lang="en", sources=[(ABS, "ABS 2021 Census: people in Greater Perth born in Iran")]),
+                n=1, lang="en", sources=[(ABS, "ABS 2021 Census: people in Greater Perth born in Iran")]),
             card("When the bad news comes from Iran", [
                 "There are no direct flights from Perth to Tehran. When a parent falls ill, the distance is leave, cost and sometimes a visa, not just hours in the air. "
                 "Plenty of people watch a funeral on a phone screen and go to work the next morning as if nothing happened.",
                 "Grief that nobody around you sees tends to stay longer. It helps to talk about it, even months later. "
                 '<a href="/en/blog/living-far-from-family-perth/">Read: Living in Perth far from family</a>'],
-                n=3, lang="en"),
+                n=2, lang="en"),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-fifo", head(
@@ -214,8 +204,8 @@ en_sections = (
 
 en = {
     "path": "en/cities/perth/index.html",
-    "description": "Farsi-speaking therapist for Iranians in Perth: 45-minute online sessions, no GP referral, from 2 pm Perth time. The first 20-minute conversation is free.",
-    "h1_sub": "Online sessions in Farsi, from 2 pm Perth time",
+    "description": "Farsi-speaking therapist for Iranians in Perth: 45-minute online sessions, no GP referral, at a time that suits you. The first 20-minute conversation is free.",
+    "h1_sub": "Online sessions in Farsi, from Perth",
     "tagline": "No direct flight to Tehran. One link to your session.",
     "subtitle": "Sessions are by video, last 45 minutes and need no GP referral. If you're not sure which therapist to start with, the first 20-minute conversation is free.",
     "sections_html": en_sections,
@@ -226,7 +216,7 @@ en = {
     "faq_h2": "Common questions about therapy from Perth",
     "faqs": [
         {"q": "What times can I book from Perth?",
-         "a": "Our hours are 9:30 am to 10:30 pm Tehran time, which is 2 pm to 3 am in Perth. Western Australia has no daylight saving, so the gap stays the same all year."},
+         "a": "Whenever suits you. When you book, we set the session in Perth time, so you don't have to work out the time difference yourself."},
         {"q": "Will Medicare or my insurer cover NikMind sessions?",
          "a": "No. Our therapists are licensed by Iran's Psychology and Counselling Organization or Medical Council, and Medicare only covers psychologists registered in Australia. If your insurer asks, we can write a letter and session certificates; whether they accept them is up to them."},
         {"q": "Can I book on a student or 491 visa?",
@@ -237,7 +227,7 @@ en = {
          "a": "We'll change your therapist at no cost. If you're unhappy with a session and ask for a refund, it is processed within 72 hours."},
     ],
     "cta": {"eb": "From Perth", "h2": "A free 20-minute conversation",
-            "p": "Tell us what has been weighing on you. In that conversation we suggest a therapist who has worked with the same issue, at a time that suits Perth."},
+            "p": "Tell us what has been weighing on you. In that conversation we suggest a therapist who has worked with the same issue, at a time that suits you."},
 }
 
 PAGES = [fa, en]

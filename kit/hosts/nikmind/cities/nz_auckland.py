@@ -4,27 +4,21 @@ S = "صفحه شهر اوکلند"
 fa_sections = (
     section("city", head(
         "اوکلند · نیوزیلند",
-        "روانشناس ایرانی در اوکلند: جلسه‌ی عصر، بعد از کار",
+        "روانشناس ایرانی در اوکلند: وقتی تا خانه یک روز راه است",
         "در نیوزیلند بسیاری از مطب‌های پزشک عمومی (GP) متخصص سلامت روان دارند که جلسه‌ی کوتاه رایگان می‌دهد، معمولاً همان روز، به انگلیسی؛ خط ۱۷۳۷ هم شبانه‌روزی و رایگان است. "
-        "برای درمان ادامه‌دار به فارسی، جلسه‌ی آنلاین ۴۵ دقیقه‌ای نیک‌مایند به وقت اوکلند از ۶ یا ۷ عصر شروع می‌شود.",
+        "برای درمان ادامه‌دار به فارسی، نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای دارد، در ساعتی که برای خودت راحت است.",
         eyebrow_icon="i-map-pin")
         + cards([
-            card("عصرِ اوکلند، صبحِ تهران", [
-                "اوکلند در زمستان خودش (آوریل تا سپتامبر) <b>۸ ساعت و نیم</b> و در تابستان <b>۹ ساعت و نیم</b> از تهران جلوتر است. "
-                "ساعت کاری ما، ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران، در اوکلند می‌شود ۶ عصر تا ۷ صبح (در تابستان ۷ عصر تا ۸ صبح).",
-                "یعنی برخلاف کانادا و آمریکا، اینجا جلسه‌ی بعد از کار جا دارد: ساعت ۷ عصر اوکلند در زمستان ۱۰:۳۰ صبح تهران است. "
-                "ولی همین اختلاف ساعت یک روی دیگر هم دارد: خبرهای ایران معمولاً نیمه‌شب و سحر می‌رسد، وقتی همه خوابند و نمی‌شود به کسی زنگ زد."],
-                n=1, extra=clock("Pacific/Auckland", "الان در اوکلند", "الان در تهران", locale="fa-IR")),
             card("بیشتر ایرانی‌های نیوزیلند همین‌جا هستند", [
                 "در سرشماری ۲۰۲۳، <b>۳٬۹۸۴ نفر</b> در اوکلند قومیت خود را ایرانی یا پارسی گفته‌اند؛ بیش از دوسوم ایرانی‌های کل نیوزیلند. "
                 "سهم متولدان ایران از جمعیت اوکلند (۰٫۲۳٪) بیش از دو برابر ولینگتون است.",
                 "با این حال جمع کوچک است و پراکنده در شهری بزرگ و پهن. خیلی‌ها می‌گویند در اوکلند «دوست ایرانی دارند ولی خانواده ندارند»؛ "
                 "روزِ بد، کسی نیست که بی‌خبر در بزند."],
-                n=2, sources=[(NZ_ETH, "Stats NZ از طریق Figure.NZ، سرشماری ۲۰۲۳"), (NZ_BORN, "Figure.NZ، متولدان ایران")]),
+                n=1, sources=[(NZ_ETH, "Stats NZ از طریق Figure.NZ، سرشماری ۲۰۲۳"), (NZ_BORN, "Figure.NZ، متولدان ایران")]),
             card("ویزایی که به کارفرما بسته است", [
                 "بسیاری از مهاجرهای کاری با ویزای AEWV آمده‌اند. برای عوض کردن کارفرما، شغل یا محل کار با این ویزا، باید درخواست تغییر شرایط یا ویزای تازه داد.",
                 "از نگاه درمانگر این یعنی گاهی آدم در کاری که اذیتش می‌کند می‌ماند، چون رفتن هزینه‌ی اقامتی دارد. این حس گیر افتادن، اگر حرفش زده نشود، به خانه و رابطه هم می‌رسد."],
-                n=3, sources=[(NZ_AEWV, "Immigration New Zealand، AEWV")]),
+                n=2, sources=[(NZ_AEWV, "Immigration New Zealand، AEWV")]),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-far", head(
@@ -74,9 +68,9 @@ fa_sections = (
 
 fa = {
     "path": "cities/auckland/index.html",
-    "description": "روانشناس ایرانی در اوکلند: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، عصرها بعد از کار به وقت اوکلند، بدون ارجاع GP. خدمات رایگان نیوزیلند و خط ۱۷۳۷. گفت‌وگوی اول رایگان.",
-    "h1_sub": "جلسه‌ی آنلاین به فارسی، عصرها به وقت اوکلند",
-    "tagline": "شبِ اوکلند، صبحِ تهران.",
+    "description": "روانشناس ایرانی در اوکلند: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، در هر ساعتی که راحتی، بدون ارجاع GP. خدمات رایگان نیوزیلند و خط ۱۷۳۷. گفت‌وگوی اول رایگان.",
+    "h1_sub": "جلسه‌ی آنلاین به فارسی، از اوکلند",
+    "tagline": "دورترین نقطه از خانه، نزدیک به زبان خودت.",
     "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ارجاع GP لازم ندارد. اگر نمی‌دانی با کدام درمانگر شروع کنی، گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
     "sections_html": fa_sections,
     "therapists": {"eyebrow": "درمانگرها", "h2": "شش درمانگر برای این صفحه",
@@ -86,7 +80,7 @@ fa = {
     "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از اوکلند",
     "faqs": [
         {"q": "از اوکلند چه ساعتی می‌توانم جلسه بگیرم؟",
-         "a": "ساعت کاری ما ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران است؛ در اوکلند یعنی ۶ عصر تا ۷ صبح در زمستان نیوزیلند و ۷ عصر تا ۸ صبح در تابستانش. بیشتر مراجعان اوکلند جلسه‌ی عصر بعد از کار می‌گیرند."},
+         "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت اوکلند هماهنگ می‌کنیم؛ لازم نیست اختلاف ساعت را خودت حساب کنی."},
         {"q": "برای جلسه با شما ارجاع GP لازم است؟",
          "a": "نه. جلسه آنلاین است و ارجاع، نوع ویزا یا ثبت‌نام در مطب خاصی نمی‌خواهد."},
         {"q": "بیمه‌ی خصوصی‌ام هزینه را برمی‌گرداند؟",
@@ -96,8 +90,8 @@ fa = {
         {"q": "اگر با درمانگرم راحت نبودم چه؟",
          "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر بازپرداخت بخواهی، ظرف ۷۲ ساعت انجام می‌شود."},
     ],
-    "cta": {"eb": "از اوکلند", "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، امشب",
-            "p": "بگو این روزها چه چیزی سنگین است. درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی از عصرِ اوکلند که برایت راحت است."},
+    "cta": {"eb": "از اوکلند", "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، رایگان",
+            "p": "بگو این روزها چه چیزی سنگین است. درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که برایت راحت است."},
 }
 
 # ---------------------------------------------------------------- English
@@ -105,26 +99,20 @@ E = "City page Auckland (EN)"
 en_sections = (
     section("city", head(
         "Auckland · New Zealand",
-        "A Farsi-speaking therapist in Auckland, in the evening after work",
+        "A Farsi-speaking therapist in Auckland, when home is a full day away",
         "Many New Zealand GP practices have a mental health practitioner who offers short free sessions, often the same day and in English, and 1737 is free around the clock. "
-        "For ongoing therapy in Farsi, NikMind's 45-minute online sessions start from 6 or 7 pm Auckland time.",
+        "For ongoing therapy in Farsi, NikMind offers 45-minute online sessions at a time that suits you.",
         eyebrow_icon="i-map-pin")
         + cards([
-            card("An Auckland evening is a Tehran morning", [
-                "Auckland is <b>8.5 hours ahead</b> of Tehran in the New Zealand winter (April to September) and <b>9.5 hours</b> in summer. "
-                "Our hours, 9:30 am to 10:30 pm in Tehran, become 6 pm to 7 am in Auckland (7 pm to 8 am in summer).",
-                "So unlike Canada or the US, there's room for a session after work: 7 pm in Auckland is 10:30 am in Tehran in winter. "
-                "The same gap has a downside: news from Iran tends to land in the middle of the night, when everyone you'd call is asleep."],
-                n=1, lang="en", extra=clock("Pacific/Auckland", "Now in Auckland", "Now in Tehran", "en", "en-NZ")),
             card("Most of New Zealand's Iranians live here", [
                 "In the 2023 Census, <b>3,984 people</b> in Auckland gave their ethnicity as Iranian or Persian, more than two thirds of all Iranians in New Zealand. "
                 "The Iran-born share of Auckland's population (0.23%) is more than double Wellington's.",
                 "Still, the community is small and spread across a big, sprawling city. People often say they have Iranian friends here but no family; on a bad day, nobody drops by unannounced."],
-                n=2, lang="en", sources=[(NZ_ETH, "Stats NZ via Figure.NZ, 2023 Census"), (NZ_BORN, "Figure.NZ: born in Iran")]),
+                n=1, lang="en", sources=[(NZ_ETH, "Stats NZ via Figure.NZ, 2023 Census"), (NZ_BORN, "Figure.NZ: born in Iran")]),
             card("A visa tied to your employer", [
                 "Many work migrants hold an Accredited Employer Work Visa. Changing employer, job or location on it means applying for a job change or a new visa.",
                 "Clinically, that sometimes means staying in a job that is wearing you down because leaving carries a residency cost. That feeling of being stuck, left unspoken, spills over into home and relationships."],
-                n=3, lang="en", sources=[(NZ_AEWV, "Immigration New Zealand: AEWV")]),
+                n=2, lang="en", sources=[(NZ_AEWV, "Immigration New Zealand: AEWV")]),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-far", head(
@@ -174,9 +162,9 @@ en_sections = (
 
 en = {
     "path": "en/cities/auckland/index.html",
-    "description": "Farsi-speaking therapist for Iranians in Auckland: 45-minute online sessions in the evening after work, no GP referral. New Zealand's free services and 1737. First conversation free.",
-    "h1_sub": "Online sessions in Farsi, Auckland evenings",
-    "tagline": "Night in Auckland, morning in Tehran.",
+    "description": "Farsi-speaking therapist for Iranians in Auckland: 45-minute online sessions at a time that suits you, no GP referral. New Zealand's free services and 1737. First conversation free.",
+    "h1_sub": "Online sessions in Farsi, from Auckland",
+    "tagline": "The far end of the map, close to your own language.",
     "subtitle": "Sessions are by video, last 45 minutes and need no GP referral. If you're not sure which therapist to start with, the first 20-minute conversation is free.",
     "sections_html": en_sections,
     "therapists": {"eyebrow": "Therapists", "h2": "Six therapists for this page",
@@ -186,7 +174,7 @@ en = {
     "faq_h2": "Common questions about therapy from Auckland",
     "faqs": [
         {"q": "What times can I book from Auckland?",
-         "a": "Our hours are 9:30 am to 10:30 pm Tehran time: 6 pm to 7 am in the New Zealand winter and 7 pm to 8 am in summer. Most Auckland clients book an evening after work."},
+         "a": "Whenever suits you. When you book, we set the session in Auckland time, so you don't have to work out the time difference yourself."},
         {"q": "Do I need a GP referral?",
          "a": "No. Sessions are online and don't need a referral, a particular visa or enrolment with a practice."},
         {"q": "Will my private health insurance pay?",
@@ -196,8 +184,8 @@ en = {
         {"q": "What if my therapist isn't the right fit?",
          "a": "We'll change your therapist at no cost. Refunds, if you ask for one, are processed within 72 hours."},
     ],
-    "cta": {"eb": "From Auckland", "h2": "A 20-minute conversation, tonight",
-            "p": "Tell us what's weighing on you. We'll suggest a therapist who has worked with the same issue, at a time in your Auckland evening that suits you."},
+    "cta": {"eb": "From Auckland", "h2": "A free 20-minute conversation",
+            "p": "Tell us what's weighing on you. We'll suggest a therapist who has worked with the same issue, at a time that suits you."},
 }
 
 PAGES = [fa, en]

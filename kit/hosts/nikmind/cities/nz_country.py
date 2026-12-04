@@ -18,7 +18,7 @@ fa_sections = (
         "نیوزیلند",
         "روانشناس ایرانی در نیوزیلند: کمک رایگان کوتاه، یا درمان ادامه‌دار به فارسی",
         "در نیوزیلند جلسه‌های کوتاه رایگان سلامت روان در بسیاری از مطب‌های پزشک عمومی هست و خط ۱۷۳۷ شبانه‌روز جواب می‌دهد؛ هر دو انگلیسی. "
-        "نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی دارد که به وقت نیوزیلند عصرها، بعد از کار، برگزار می‌شود.",
+        "نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی دارد، در ساعتی که برای خودت راحت است.",
         eyebrow_icon="i-globe")
         + prose(["در سرشماری ۲۰۲۳، این تعداد در شهرهای اصلی قومیت خود را ایرانی یا پارسی گفته‌اند. بیشتر ایرانی‌های نیوزیلند در اوکلندند و برای اوکلند صفحه‌ی جدا داریم."])
         + city_nums("fa")
@@ -34,10 +34,6 @@ fa_sections = (
             card("خط ۱۷۳۷", [
                 f"تماس یا پیامک به {num('1737')}، شبانه‌روز و رایگان، با مشاور آموزش‌دیده یا همیاری که خودش تجربه‌ی مشابه داشته."],
                 n=2, sources=[(NZ_1737, "1737")]),
-            card("اختلاف ساعت با تهران", [
-                "نیوزیلند در زمستان خودش (آوریل تا سپتامبر) ۸ ساعت و نیم و در تابستان ۹ ساعت و نیم از تهران جلوتر است. "
-                "ساعت کاری ما در نیوزیلند از ۶ یا ۷ عصر تا صبح روز بعد است؛ جلسه‌ی بعد از کار راحت جا می‌شود."],
-                n=3, extra=clock("Pacific/Auckland", "الان در نیوزیلند", "الان در تهران")),
             ours_card("جلسه با نیک‌مایند از نیوزیلند", [
                 "درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند. ارجاع GP لازم نیست و یارانه‌ی دولتی شامل جلسه نمی‌شود، "
                 "ولی جلسه معمولاً از جلسه‌ی خصوصی در نیوزیلند کمتر هزینه دارد. اگر بیمه‌ات نامه یا گواهی جلسه بخواهد، می‌نویسیم.",
@@ -57,9 +53,9 @@ fa_sections = (
 
 fa = {
     "path": "countries/new-zealand/index.html",
-    "description": "روانشناس ایرانی در نیوزیلند: خدمات رایگان Access and Choice و خط ۱۷۳۷، و جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی با نیک‌مایند، عصرها به وقت نیوزیلند. صفحه‌ی اوکلند.",
+    "description": "روانشناس ایرانی در نیوزیلند: خدمات رایگان Access and Choice و خط ۱۷۳۷، و جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی با نیک‌مایند، بدون ارجاع GP. صفحه‌ی اوکلند.",
     "h1_sub": "جلسه‌ی آنلاین به فارسی، از هر جای نیوزیلند",
-    "tagline": "دورترین کشور از ایران، با جلسه‌ای که سر شب شروع می‌شود.",
+    "tagline": "دورترین کشور از ایران، با درمانگری که زبانت را می‌فهمد.",
     "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ارجاع GP لازم ندارد. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
     "sections_html": fa_sections,
     "therapists": {"eyebrow": "درمانگرها", "h2": "چند درمانگر از تیم ما",
@@ -69,7 +65,7 @@ fa = {
     "faq_h2": "پرسش‌های ایرانی‌های نیوزیلند",
     "faqs": [
         {"q": "از نیوزیلند چه ساعتی جلسه برگزار می‌شود؟",
-         "a": "ساعت کاری ما ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران است؛ در نیوزیلند یعنی از ۶ عصر (در تابستان نیوزیلند ۷ عصر) تا صبح روز بعد."},
+         "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت نیوزیلند هماهنگ می‌کنیم."},
         {"q": "هزینه را چطور از نیوزیلند پرداخت کنم؟",
          "a": "چند راه داریم: پرداخت دلاری، یورویی، با ارز دیجیتال یا واریز ریالی از حساب ایران. هنگام رزرو، پشتیبانی راهی را که برایت ساده‌تر است هماهنگ می‌کند."},
         {"q": "در ولینگتون یا کرایست‌چرچ هستم؛ می‌توانم جلسه بگیرم؟",
@@ -80,7 +76,7 @@ fa = {
          "a": "درمانگر را بدون هزینه عوض می‌کنیم و بازپرداخت، اگر بخواهی، ظرف ۷۲ ساعت انجام می‌شود."},
     ],
     "cta": {"eb": "از نیوزیلند", "h2": "از گفت‌وگوی رایگان شروع کن",
-            "p": "در ۲۰ دقیقه بگو چه چیزی سنگین است. درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی از عصرِ نیوزیلند که برایت راحت است."},
+            "p": "در ۲۰ دقیقه بگو چه چیزی سنگین است. درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده، در ساعتی که برایت راحت است."},
 }
 
 # ---------------------------------------------------------------- English
@@ -90,7 +86,7 @@ en_sections = (
         "New Zealand",
         "Farsi-speaking therapists in New Zealand: short free help, or ongoing therapy in Farsi",
         "In New Zealand many GP practices offer short free mental health sessions, and 1737 answers around the clock; both are in English. "
-        "NikMind's 45-minute online sessions in Farsi take place in the New Zealand evening, after work.",
+        "NikMind offers 45-minute online sessions in Farsi at a time that suits you.",
         eyebrow_icon="i-globe")
         + prose(["In the 2023 Census, these numbers of people in the main cities gave their ethnicity as Iranian or Persian. Most of New Zealand's Iranians live in Auckland, which has its own page."])
         + city_nums("en")
@@ -105,10 +101,6 @@ en_sections = (
             card("1737", [
                 f"Call or text {num('1737')} any time, free, to reach a trained counsellor or a peer supporter with lived experience."],
                 n=2, lang="en", sources=[(NZ_1737, "1737")]),
-            card("The gap with Tehran", [
-                "New Zealand is 8.5 hours ahead of Tehran in its winter (April to September) and 9.5 hours in summer. "
-                "Our hours run from 6 or 7 pm New Zealand time until the next morning, so an after-work session fits easily."],
-                n=3, lang="en", extra=clock("Pacific/Auckland", "Now in New Zealand", "Now in Tehran", "en", "en-NZ")),
             ours_card("Therapy with NikMind from New Zealand", [
                 "Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council. No GP referral is needed and public funding doesn't apply, "
                 "but a session usually costs less than an uncovered private session in New Zealand. If your insurer asks for a letter or session certificates, we'll write them.",
@@ -128,9 +120,9 @@ en_sections = (
 
 en = {
     "path": "en/countries/new-zealand/index.html",
-    "description": "Farsi-speaking therapists for Iranians in New Zealand: free Access and Choice services and 1737, plus 45-minute online sessions with NikMind in the New Zealand evening. Auckland page.",
+    "description": "Farsi-speaking therapists for Iranians in New Zealand: free Access and Choice services and 1737, plus 45-minute online sessions with NikMind, no GP referral. Auckland page.",
     "h1_sub": "Online sessions in Farsi, from anywhere in New Zealand",
-    "tagline": "The furthest country from Iran, with sessions that start in the evening.",
+    "tagline": "The furthest country from Iran, with a therapist who speaks your language.",
     "subtitle": "Sessions are by video, last 45 minutes and need no GP referral. The first 20-minute conversation is free.",
     "sections_html": en_sections,
     "therapists": {"eyebrow": "Therapists", "h2": "A few of our therapists",
@@ -140,18 +132,18 @@ en = {
     "faq_h2": "Questions from Iranians in New Zealand",
     "faqs": [
         {"q": "What time are sessions from New Zealand?",
-         "a": "Our hours are 9:30 am to 10:30 pm Tehran time: from 6 pm (7 pm in the New Zealand summer) until the next morning, New Zealand time."},
+         "a": "Whenever suits you. When you book, we set the session in New Zealand time."},
         {"q": "How do I pay from New Zealand?",
          "a": "There are several ways: US dollars, euros, cryptocurrency or a rial transfer from an Iranian account. When you book, our team will arrange whichever is easiest for you."},
         {"q": "I'm in Wellington or Christchurch. Can I book?",
-         "a": "Yes, from anywhere. Sessions are online and New Zealand has a single time zone."},
+         "a": "Yes, from anywhere in New Zealand. Sessions are online."},
         {"q": "Do you have a student discount?",
          "a": "Yes. Ask on WhatsApp for details."},
         {"q": "What if I'm not happy with a session?",
          "a": "We'll change your therapist at no cost, and refunds, if you ask for one, are processed within 72 hours."},
     ],
     "cta": {"eb": "From New Zealand", "h2": "Start with a free conversation",
-            "p": "Tell us in 20 minutes what's weighing on you. We'll suggest a therapist who has worked with the same thing, at a time in your New Zealand evening that suits you."},
+            "p": "Tell us in 20 minutes what's weighing on you. We'll suggest a therapist who has worked with the same thing, at a time that suits you."},
 }
 
 PAGES = [fa, en]

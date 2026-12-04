@@ -14,7 +14,7 @@ fa_sections = (
         "بریزبن · کوئینزلند",
         "روانشناس ایرانی در بریزبن",
         "دو راه داری: مرکزهای رایگان Medicare Mental Health و خط ۱۳۰۰ MH CALL برای شروع محلی و انگلیسی، یا جلسه‌ی آنلاین فارسی با نیک‌مایند که مدیکر و ارجاع نمی‌خواهد. "
-        "کوئینزلند ساعت تابستانی ندارد، پس ساعت جلسه‌ات تمام سال ثابت می‌ماند: از ۴ عصر به وقت بریزبن.",
+        "ساعت جلسه را هر وقت که برایت راحت باشد می‌گذاریم.",
         eyebrow_icon="i-map-pin")
         + cards([
             card("جامعه‌ای تازه‌تر و پرمدرک", [
@@ -23,10 +23,6 @@ fa_sections = (
                 "مدرک بالا کنار وضعیتی که هنوز قطعی نشده، سال‌های اول را اغلب به یک سؤال گره می‌زند: «اگر نشد چه؟» "
                 "این سؤال وقتی بی‌جواب بماند، کم‌کم خودش را در بی‌خوابی، زودرنجی و دعوای خانگی نشان می‌دهد."],
                 n=1, sources=[(ABS, "ABS، سرشماری ۲۰۲۱: متولدان ایران در بریزبن بزرگ")]),
-            card("ساعتی که هیچ‌وقت جابه‌جا نمی‌شود", [
-                "بریزبن تمام سال <b>۶ ساعت و ۳۰ دقیقه</b> از تهران جلوتر است. ساعت کاری ما، ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران، می‌شود ۴ عصر تا ۵ صبح بریزبن. "
-                "جلسه‌ی ۶ یا ۷ عصر برای بیشتر آدم‌ها بعد از کار جا می‌شود."],
-                n=2, extra=clock("Australia/Brisbane", "الان در بریزبن", "الان در تهران")),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-options", head(
@@ -73,8 +69,8 @@ fa_sections = (
 
 fa = {
     "path": "cities/brisbane/index.html",
-    "description": "روانشناس ایرانی برای ساکنان بریزبن: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، از ۴ عصر به وقت بریزبن و تمام سال ثابت. بدون ارجاع و مدیکر؛ گفت‌وگوی اول رایگان است.",
-    "h1_sub": "جلسه‌ی آنلاین فارسی، از ۴ عصر به وقت بریزبن",
+    "description": "روانشناس ایرانی برای ساکنان بریزبن: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، در هر ساعتی که راحتی. بدون ارجاع و مدیکر؛ گفت‌وگوی اول رایگان است.",
+    "h1_sub": "جلسه‌ی آنلاین فارسی، از بریزبن",
     "tagline": "ویزا منتظرت گذاشته؛ حالت را منتظر نگذار.",
     "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و به ویزا، مدیکر یا ارجاع بستگی ندارد. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
     "sections_html": fa_sections,
@@ -85,7 +81,7 @@ fa = {
     "faq_h2": "پرسش‌های ایرانی‌های بریزبن",
     "faqs": [
         {"q": "از بریزبن چه ساعتی جلسه بگیرم؟",
-         "a": "کوئینزلند ساعت تابستانی ندارد، پس ساعت کاری ما تمام سال به وقت بریزبن ۴ عصر تا ۵ صبح است. ساعت جلسه را موقع رزرو با تو هماهنگ می‌کنیم."},
+         "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت بریزبن هماهنگ می‌کنیم؛ لازم نیست اختلاف ساعت را خودت حساب کنی."},
         {"q": "ویزای بریجینگ دارم و مدیکر ندارم؛ مشکلی هست؟",
          "a": "نه. جلسه‌ی آنلاین نیک‌مایند به ویزا یا مدیکر ربطی ندارد. مرکزهای Medicare Mental Health هم کارت مدیکر نمی‌خواهند."},
         {"q": "همسرم هنوز در ایران است؛ می‌توانیم با هم جلسه داشته باشیم؟",
@@ -96,7 +92,7 @@ fa = {
          "a": "درمانگر را بدون هزینه عوض می‌کنیم و بازپرداخت، اگر بخواهی، ظرف ۷۲ ساعت انجام می‌شود."},
     ],
     "cta": {"eb": "از بریزبن", "h2": "اولین گفت‌وگو رایگان است",
-            "p": "بیست دقیقه وقت بگذار و بگو چه چیزی منتظرت گذاشته. درمانگری پیشنهاد می‌شود که با همین موضوع کار کرده، در ساعتی که با بریزبن جور است."},
+            "p": "بیست دقیقه وقت بگذار و بگو چه چیزی منتظرت گذاشته. درمانگری پیشنهاد می‌شود که با همین موضوع کار کرده، در ساعتی که برایت راحت است."},
 }
 
 E = "City page Brisbane (EN)"
@@ -105,7 +101,7 @@ en_sections = (
         "Brisbane · Queensland",
         "Iranian therapist in Brisbane",
         "You have two routes: free Medicare Mental Health Centres and 1300 MH CALL to start locally in English, or online sessions in Farsi with NikMind, which need no Medicare or referral. "
-        "Queensland has no daylight saving, so your session time stays the same all year: from 4 pm Brisbane time.",
+        "We set the session at whatever time suits you.",
         eyebrow_icon="i-map-pin")
         + cards([
             card("A newer, highly educated community", [
@@ -114,10 +110,6 @@ en_sections = (
                 "That mix, high qualifications and an unfinished status, often means the first years run on one question: what if it doesn't work out? "
                 "Left unanswered, it tends to show up as poor sleep, irritability and arguments at home."],
                 n=1, lang="en", sources=[(ABS, "ABS 2021 Census: people in Greater Brisbane born in Iran")]),
-            card("A time difference that never moves", [
-                "Brisbane is <b>6.5 hours ahead</b> of Tehran all year. Our hours, 9:30 am to 10:30 pm Tehran, become 4 pm to 5 am in Brisbane, "
-                "so a 6 or 7 pm session fits after work for most people."],
-                n=2, lang="en", extra=clock("Australia/Brisbane", "Now in Brisbane", "Now in Tehran", "en")),
         ]),
         comment="CITY: LOCAL CONTEXT")
     + section("city-options", head("In Brisbane", "Where to start", "If you're not sure which route suits you, start at the top of this list.")
@@ -161,8 +153,8 @@ en_sections = (
 
 en = {
     "path": "en/cities/brisbane/index.html",
-    "description": "Farsi-speaking therapist for Iranians in Brisbane: 45-minute online sessions from 4 pm Brisbane time, the same all year. No referral or Medicare needed; the first conversation is free.",
-    "h1_sub": "Online sessions in Farsi, from 4 pm Brisbane time",
+    "description": "Farsi-speaking therapist for Iranians in Brisbane: 45-minute online sessions at a time that suits you. No referral or Medicare needed; the first conversation is free.",
+    "h1_sub": "Online sessions in Farsi, from Brisbane",
     "tagline": "Your visa may be on hold. You don't have to be.",
     "subtitle": "Sessions are by video, last 45 minutes and don't depend on your visa, Medicare or a referral. The first 20-minute conversation is free.",
     "sections_html": en_sections,
@@ -173,7 +165,7 @@ en = {
     "faq_h2": "Questions from Iranians in Brisbane",
     "faqs": [
         {"q": "What times can I book from Brisbane?",
-         "a": "Queensland has no daylight saving, so our hours are 4 pm to 5 am Brisbane time all year. We agree the session time with you when you book."},
+         "a": "Whenever suits you. When you book, we set the session in Brisbane time, so you don't have to work out the time difference yourself."},
         {"q": "I'm on a bridging visa without Medicare. Is that a problem?",
          "a": "No. NikMind's online sessions don't depend on your visa or Medicare. Medicare Mental Health Centres don't need a Medicare card either."},
         {"q": "My partner is still in Iran. Can we have sessions together?",
@@ -184,7 +176,7 @@ en = {
          "a": "We'll change your therapist at no cost, and a refund, if you ask for one, is processed within 72 hours."},
     ],
     "cta": {"eb": "From Brisbane", "h2": "The first conversation is free",
-            "p": "Give it twenty minutes and tell us what's been on hold. We'll suggest a therapist who works with that, at a time that suits Brisbane."},
+            "p": "Give it twenty minutes and tell us what's been on hold. We'll suggest a therapist who works with that, at a time that suits you."},
 }
 
 PAGES = [fa, en]

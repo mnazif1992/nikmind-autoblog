@@ -14,17 +14,13 @@ fa_sections = (
         "سیدنی · نیو ساوت ولز",
         "روانشناس ایرانی در سیدنی: حضوری هم پیدا می‌شود، پس چرا آنلاین؟",
         "در سیدنی روانشناس فارسی‌زبانِ حضوری کم نیست و اگر وقتش را داری، گزینه‌ی خوبی است. جلسه‌ی آنلاین نیک‌مایند برای وقتی است که رفت‌وآمد جا نمی‌شود، "
-        "می‌خواهی بین بیش از ۴۰ درمانگر انتخاب کنی، یا ترجیح می‌دهی درمانگرت در شهر خودت نباشد. جلسه ۴۵ دقیقه است و از عصر به وقت سیدنی شروع می‌شود.",
+        "می‌خواهی بین بیش از ۴۰ درمانگر انتخاب کنی، یا ترجیح می‌دهی درمانگرت در شهر خودت نباشد. جلسه ۴۵ دقیقه است و ساعتش را هر وقت که برایت راحت باشد می‌گذاریم.",
         eyebrow_icon="i-map-pin")
         + P("سیدنی بزرگ‌ترین جمع ایرانی استرالیا را دارد: در سرشماری ۲۰۲۱، <b>۲۶٬۰۴۴ نفر</b> از ساکنان سیدنی بزرگ متولد ایران بوده‌اند، بیش از یک‌سوم همه‌ی متولدان ایران در کل استرالیا. "
             "از هر ده نفرشان حدود هفت نفر شهروند استرالیا شده‌اند. یعنی بیشترشان دیگر تازه‌وارد نیستند؛ مسئله‌ها هم از جنس سال اول نیست.")
         + P("آنچه در سیدنی زیاد به اتاق درمان می‌آید، بیشتر از دلتنگی، فرسودگی است: اجاره‌ای که هر سال بالا می‌رود، رفت‌وآمد یک‌ساعته، کار دوم برای اینکه قسط‌ها برسد، "
             "و رابطه‌ای که دیگر وقتی برای خودش ندارد. جمعِ ایرانیِ بزرگ هم همیشه کمک نیست؛ گاهی فقط جای بیشتری برای مقایسه‌شدن است.")
-        + f'    {src([(ABS, "ABS، سرشماری ۲۰۲۱: متولدان ایران در سیدنی بزرگ")])}\n'
-        + cards([card("ساعت جلسه در سیدنی با فصل عوض می‌شود", [
-            "سیدنی ساعت تابستانی دارد و ایران ندارد. از اوایل آوریل تا اوایل اکتبر سیدنی <b>۶ ساعت و ۳۰ دقیقه</b> از تهران جلوتر است و بقیه‌ی سال <b>۷ ساعت و ۳۰ دقیقه</b>. "
-            "ساعت کاری ما، ۹:۳۰ صبح تا ۱۰:۳۰ شب تهران، به وقت سیدنی از ۴ یا ۵ عصر شروع می‌شود. جلسه‌ی ۷ شب، بعد از رسیدن به خانه، معمولاً بهترین وقت است."],
-            icon="i-clock", extra=clock("Australia/Sydney", "الان در سیدنی", "الان در تهران"))]),
+        + f'    {src([(ABS, "ABS، سرشماری ۲۰۲۱: متولدان ایران در سیدنی بزرگ")])}\n',
         comment="CITY: LOCAL CONTEXT")
     + section("city-pressure", head(
         "زندگی در سیدنی",
@@ -73,8 +69,8 @@ fa_sections = (
 
 fa = {
     "path": "cities/sydney/index.html",
-    "description": "در سیدنی روانشناس فارسی‌زبان حضوری هم هست؛ نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای با بیش از ۴۰ درمانگر ایرانی دارد، از عصر به وقت سیدنی و بدون ارجاع GP.",
-    "h1_sub": "جلسه‌ی آنلاین فارسی، بی‌رفت‌وآمد، از عصر به وقت سیدنی",
+    "description": "در سیدنی روانشناس فارسی‌زبان حضوری هم هست؛ نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای با بیش از ۴۰ درمانگر ایرانی دارد، در هر ساعتی که راحتی و بدون ارجاع GP.",
+    "h1_sub": "جلسه‌ی آنلاین فارسی، بی‌رفت‌وآمد، از سیدنی",
     "tagline": "شهر بزرگ، روزهای پر، و یک ساعت برای خودت.",
     "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ارجاع GP لازم ندارد. ساعت را با وقت سیدنی هماهنگ می‌کنیم و گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
     "sections_html": fa_sections,
@@ -85,7 +81,7 @@ fa = {
     "faq_h2": "پرسش‌های ایرانی‌های سیدنی",
     "faqs": [
         {"q": "از سیدنی چه ساعتی می‌شود جلسه گرفت؟",
-         "a": "ساعت کاری ما ۹:۳۰ صبح تا ۱۰:۳۰ شب به وقت تهران است. از آوریل تا اکتبر این یعنی ۴ عصر تا ۵ صبح سیدنی، و در ماه‌های ساعت تابستانی ۵ عصر تا ۶ صبح."},
+         "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت سیدنی هماهنگ می‌کنیم؛ لازم نیست اختلاف ساعت را خودت حساب کنی."},
         {"q": "در سیدنی روانشناس فارسی‌زبان حضوری هست؛ آنلاین چه فرقی دارد؟",
          "a": "اگر وقت رفت‌وآمد داری و درمانگر حضوری مناسبی پیدا کرده‌ای، همان خوب است. جلسه‌ی آنلاین رفت‌وآمد ندارد، انتخاب بین بیش از ۴۰ درمانگر را ممکن می‌کند و درمانگر بیرون از جمع ایرانی شهرت است."},
         {"q": "مدیکر هزینه‌ی جلسه را برمی‌گرداند؟",
@@ -96,7 +92,7 @@ fa = {
          "a": "درمانگر را بدون هزینه عوض می‌کنیم، و اگر بازپرداخت بخواهی ظرف ۷۲ ساعت انجام می‌شود."},
     ],
     "cta": {"eb": "از سیدنی", "h2": "بیست دقیقه، بی‌هزینه، از خانه",
-            "p": "قبل از هر تصمیمی، کوتاه حرف بزنیم. می‌گویی چه چیزی این روزها سنگین است و درمانگری پیشنهاد می‌شود که با همین موضوع کار کرده، در ساعتی که بعد از کارت جا شود."},
+            "p": "قبل از هر تصمیمی، کوتاه حرف بزنیم. می‌گویی چه چیزی این روزها سنگین است و درمانگری پیشنهاد می‌شود که با همین موضوع کار کرده، در ساعتی که برایت راحت است."},
 }
 
 E = "City page Sydney (EN)"
@@ -106,17 +102,13 @@ en_sections = (
         "Sydney · New South Wales",
         "Iranian therapist in Sydney: there are local ones, so why online?",
         "Sydney does have Farsi-speaking psychologists you can see in person, and if you have the time, that is a good option. NikMind's online sessions are for when the commute won't fit, "
-        "when you want a choice of 40+ therapists, or when you'd rather your therapist wasn't part of your own city's community. Sessions last 45 minutes and start in the late afternoon Sydney time.",
+        "when you want a choice of 40+ therapists, or when you'd rather your therapist wasn't part of your own city's community. Sessions last 45 minutes, at a time that suits you.",
         eyebrow_icon="i-map-pin")
         + PE("Sydney has Australia's largest Iranian community. The 2021 Census counted <b>26,044 people</b> in Greater Sydney born in Iran, more than a third of all Iran-born people in Australia, "
              "and around seven in ten of them are Australian citizens. Most are well past their first year, and so are their problems.")
         + PE("What Sydney brings into the therapy room is more often exhaustion than homesickness: rent that climbs every year, an hour's commute each way, a second job to keep up with repayments, "
              "and a relationship with no time left for itself. A big Iranian network isn't always a comfort either; sometimes it is just more people to be compared with.")
-        + f'    {src([(ABS, "ABS 2021 Census: people in Greater Sydney born in Iran")])}\n'
-        + cards([card("Session times shift with daylight saving", [
-            "Sydney has daylight saving and Iran doesn't. From early April to early October Sydney is <b>6.5 hours ahead</b> of Tehran, and <b>7.5 hours</b> for the rest of the year. "
-            "Our hours, 9:30 am to 10:30 pm Tehran, start at 4 or 5 pm in Sydney. A 7 pm session, once you're home, usually works best."],
-            icon="i-clock", lang="en", extra=clock("Australia/Sydney", "Now in Sydney", "Now in Tehran", "en"))]),
+        + f'    {src([(ABS, "ABS 2021 Census: people in Greater Sydney born in Iran")])}\n',
         comment="CITY: LOCAL CONTEXT")
     + section("city-pressure", head(
         "Life in Sydney", "Three pressures Sydney people rarely talk about", None, eyebrow_icon="i-briefcase")
@@ -160,8 +152,8 @@ en_sections = (
 
 en = {
     "path": "en/cities/sydney/index.html",
-    "description": "Sydney has local Farsi-speaking psychologists; NikMind offers 45-minute online sessions with 40+ Iranian therapists, from late afternoon Sydney time, no GP referral needed.",
-    "h1_sub": "Online sessions in Farsi, no commute, from late afternoon Sydney time",
+    "description": "Sydney has local Farsi-speaking psychologists; NikMind offers 45-minute online sessions with 40+ Iranian therapists, at a time that suits you, no GP referral needed.",
+    "h1_sub": "Online sessions in Farsi, no commute, from Sydney",
     "tagline": "A big city, full days, and one hour for yourself.",
     "subtitle": "Sessions are by video, last 45 minutes and need no GP referral. We match the time to Sydney, and the first 20-minute conversation is free.",
     "sections_html": en_sections,
@@ -172,7 +164,7 @@ en = {
     "faq_h2": "Questions from Iranians in Sydney",
     "faqs": [
         {"q": "What times can I book from Sydney?",
-         "a": "We work 9:30 am to 10:30 pm Tehran time. From April to October that is 4 pm to 5 am in Sydney, and during daylight saving 5 pm to 6 am."},
+         "a": "Whenever suits you. When you book, we set the session in Sydney time, so you don't have to work out the time difference yourself."},
         {"q": "There are Farsi-speaking psychologists in Sydney. Why online?",
          "a": "If you have time to travel and you've found a good local therapist, that works. Online means no commute, a choice of 40+ therapists, and a therapist outside your city's Iranian circle."},
         {"q": "Can I claim sessions on Medicare?",
@@ -183,7 +175,7 @@ en = {
          "a": "We'll change your therapist at no cost, and if you ask for a refund it is processed within 72 hours."},
     ],
     "cta": {"eb": "From Sydney", "h2": "Twenty minutes, free, from home",
-            "p": "Before you decide anything, let's talk briefly. Tell us what has been heavy lately, and we'll suggest a therapist who knows that issue, at a time that fits after work."},
+            "p": "Before you decide anything, let's talk briefly. Tell us what has been heavy lately, and we'll suggest a therapist who knows that issue, at a time that suits you."},
 }
 
 PAGES = [fa, en]
