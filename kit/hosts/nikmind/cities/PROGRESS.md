@@ -271,3 +271,17 @@ and the count reaches 40 within a few weeks. Keep the wording; do not re-run the
 3. In 3–4 weeks: compare impressions and clicks of the city and country pages in Search Console with the weeks before the rewrite.
 4. Refresh the `snapshot-iranian` branch from live (it is from 18 Nov and lacks newer therapists), so later local tests match the site.
 5. Keep city pages in step when facts change: new therapists who see clients in English, new local crisis lines, rule changes cited on a page (each page lists its sources).
+6. SSL: the certificate does not cover `www.iranian.nikmindclinic.com` (Apache error log: AH01909). Anyone typing the www address gets a browser warning. Issue a certificate that includes www, or redirect www to the bare domain.
+7. Optional: a mobile test with PageSpeed Insights for a city page (90%+ of visitors are on mobile; the speed check above was on desktop Chrome).
+
+## Speed check (15 Azar 1405)
+
+The user felt city pages had become slow. Measured on the live site from the user's Chrome (Iran): server TTFB about 0.2 s for every page, city pages no different
+from home or therapists; Istanbul FCP 0.70 s, full load 1.95 s; cities hub FCP 0.52 s; longest main-thread task about 0.12 s; HTML gzipped (Istanbul 90 KB on the wire);
+images lazy-load (hub: 10 of 137 on load). On the server: load average 0.02, 1.4 GB memory available, disk 42%, self-response 0.05 s. Conclusion: no speed problem;
+the first visit from Iran spends about 1 s on DNS + connection to the German server (network, not the site).
+
+Fixed the same day: static files had no Cache-Control. Added a marked block `# BEGIN nikmind-cache` ... `# END nikmind-cache` to
+`/home/mrnazif/domains/iranian.nikmindclinic.com/public_html/.htaccess` (backup `/home/mrnazif/htaccess-backup-<date>`): uuid-named files in /assets/ and all .woff2
+cached 1 year (immutable), other images, js and css 1 day, no gzip on webp/woff2/jpg/png, woff2 served as font/woff2. HTML stays `no-cache`. Verified live:
+moving from Istanbul to Dubai, 4 of 6 site files came from the browser cache, FCP 0.54 s, load 0.68 s. Re-running the block replaces the marked section, so it is safe to repeat.
