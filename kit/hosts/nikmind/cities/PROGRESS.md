@@ -289,6 +289,10 @@ and the count reaches 40 within a few weeks. Keep the wording; do not re-run the
    - Dates to re-check: Sweden border checks end 11 May 2027; NL 27% starts 1 Jan 2027; UK B2 starts 26 March 2027; Sweden citizenship language test by Oct 2027.
 6. ~~SSL for www~~ **Dropped (14 Azar 1405):** `www.iranian.nikmindclinic.com` has no DNS record (NXDOMAIN at Cloudflare), so no visitor sees a certificate warning; AH01909 is server-side log noise. Cloudflare's free certificate would not cover a two-level subdomain anyway.
 7. Optional: a mobile test with PageSpeed Insights for a city page (90%+ of visitors are on mobile; the speed check above was on desktop Chrome).
+   **Done 14 Azar 1405 (Istanbul FA, mobile, Lighthouse 13.6):** Performance 93, Accessibility 96, Best Practices 100; FCP 1.2 s, LCP 1.2 s, TBT 90 ms,
+   CLS 0.006, Speed Index 1.6 s (all in the green). The first run returned NO_LCP; the second run was clean. No real-user field data yet (too little traffic).
+   Possible improvements: hero image is 1408x768 but shown at 662x361 on mobile (~81 KB to save with a smaller srcset version); logo webp 256x256 is 37 KB
+   (~36 KB to save); hero cached 1 day only (not uuid-named); low contrast on the primary "رزرو جلسه" buttons; review carousel dots too small to tap.
 
 ## Speed check (15 Azar 1405)
 
