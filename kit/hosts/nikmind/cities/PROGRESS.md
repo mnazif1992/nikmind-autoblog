@@ -266,12 +266,28 @@ and the count reaches 40 within a few weeks. Keep the wording; do not re-run the
 
 ## Remaining work (after group 8)
 
-1. Add the cards of therapists who work at the clinic but have no card yet, on both sites (iranian.nikmindclinic.com and nikmindclinic.com), until the list reaches 40+.
+1. ~~Add the missing therapist cards~~ **Cancelled (user, 14 Azar 1405):** no new therapists have been added for now.
 2. Search Console (iranian.nikmindclinic.com, account nikmind.ai@gmail.com): resubmit the sitemap and request indexing for the rewritten city and country pages.
+   **14 Azar 1405:** `/sitemap.xml` resubmitted (accepted; 236 URLs). In Chrome the account is `/u/1` (the default `/u/0` is mnikdaneshpsy@gmail.com, which has no access).
+   All 138 city/country URLs checked live: canonical = self, no noindex. Every page inspected was last crawled 20 Nov–3 Dec, i.e. Google still has the
+   pre-rewrite version; `/en/cities/sydney/` is "Discovered – currently not indexed". The "Request indexing" daily quota was already used up that day,
+   so requests start 15 Azar after the quota resets (around noon Tehran time), about 10 a day, highest-value pages first:
+   day 1 usa, los-angeles, toronto, canada, london, germany, istanbul, turkey, dubai, vancouver (FA);
+   day 2 australia, sydney, berlin, hamburg, uk, new-york, san-francisco, orange-county, uae, sweden (FA) + /en/cities/sydney/.
+   The rest is left to the sitemap. Pages report showed "Processing data" on 14 Azar.
 3. In 3–4 weeks: compare impressions and clicks of the city and country pages in Search Console with the weeks before the rewrite.
 4. Refresh the `snapshot-iranian` branch from live (it is from 18 Nov and lacks newer therapists), so later local tests match the site.
+   **14 Azar 1405:** not done. The workspace cannot reach the live site (proxy 403) and this session had no push access to the repo, so a fresh copy can't get from the server into the branch. Not urgent: the Malmö fix below was tested on the old snapshot and matched byte for byte.
 5. Keep city pages in step when facts change: new therapists who see clients in English, new local crisis lines, rule changes cited on a page (each page lists its sources).
-6. SSL: the certificate does not cover `www.iranian.nikmindclinic.com` (Apache error log: AH01909). Anyone typing the www address gets a browser warning. Issue a certificate that includes www, or redirect www to the bare domain.
+   **Audit 14 Azar 1405:** every dated claim on the 69 FA/EN page pairs was extracted from the sources and the time-bound ones re-checked:
+   - Stale, fixed: Malmö FA said Sweden's last border-control extension ran to 20 Aban 1405 (11 Nov 2026). The government's November 2026 decision keeps
+     checks to 11 May 2027 (21 Ordibehesht 1406). New sentence + source `regeringen.se/pressmeddelanden/2026/11/aterinford-granskontroll-vid-inre-grans/`
+     (SE_BORDER in `nord_common.py`). Source change is local commit "cities: Malmö FA border sentence" (patch file sent to the user; **not pushed**: push was
+     refused in that session). Live pages patched by a direct server command, run by the user 14 Azar 1405 (backup /home/mrnazif/backup-malmo-20261205-131340/); only Malmö FA/EN changed. Checked live: new sentence and link present, old ones gone, 5 FAQs, page renders.
+   - Still correct: Alberta Time since 1 Nov 2026 (Edmonton); NL 30%→27% from 1 Jan 2027; UK ILR B2 from 26 March 2027; Sweden work-permit renewals at
+     90% of the median from 2 Dec 2026; US travel ban unchanged as of late Nov 2026 (Proclamation 10998); USCIS hold vacated June 2026, appeal pending.
+   - Dates to re-check: Sweden border checks end 11 May 2027; NL 27% starts 1 Jan 2027; UK B2 starts 26 March 2027; Sweden citizenship language test by Oct 2027.
+6. ~~SSL for www~~ **Dropped (14 Azar 1405):** `www.iranian.nikmindclinic.com` has no DNS record (NXDOMAIN at Cloudflare), so no visitor sees a certificate warning; AH01909 is server-side log noise. Cloudflare's free certificate would not cover a two-level subdomain anyway.
 7. Optional: a mobile test with PageSpeed Insights for a city page (90%+ of visitors are on mobile; the speed check above was on desktop Chrome).
 
 ## Speed check (15 Azar 1405)
