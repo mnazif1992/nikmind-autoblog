@@ -1,0 +1,840 @@
+[
+ {
+  "path": "cities/istanbul/index.html",
+  "description": "روانشناس ایرانی در استانبول: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی، بدون نوبت بیمارستان. برای اضطراب بعد از زلزله، دیدارها و خداحافظی‌های خانوادگی و فشار زندگی در شهر بزرگ. خط 112 و ALO 183، گفت‌وگوی اول رایگان.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از استانبول",
+  "tagline": "شهری که هم خانه است هم ایستگاه؛ حرفش را به فارسی بزن.",
+  "subtitle": "جلسه‌ها تصویری و ۴۵ دقیقه‌ای‌اند و نوبت بیمارستان لازم ندارند. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>استانبول · ترکیه</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در استانبول، برای شهری که هم خانه است هم محل دیدار</h2>\n      <p class=\"reveal\">از استانبول، چه این‌طرف بسفر باشی چه آن‌طرف، می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ بدون نوبت بیمارستان و بدون مترجم. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است و بعد از آن درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده است.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">طبق آمار اداره‌ی مهاجرت ترکیه، تا ۲۱ آبان ۱۴۰۵ نزدیک به نیمی از خارجی‌هایی که با اجازه‌ی اقامت در ترکیه زندگی می‌کنند در استانبول بودند: ۶۳۱٬۰۰۲ نفر. ایرانی‌ها با ۷۶٬۸۷۶ اقامت در کل ترکیه پنجمین گروه‌اند. این عددها کسانی را که با ورود بدون ویزا آمده‌اند یا شهروند ترکیه شده‌اند نمی‌شمارند.</p>\n    <p class=\"city-src\"><a href=\"https://www.yenibakishaber.com/yabancilarin-en-cok-yasadigi-iller-belli-oldu-izmir-kacinci-sirada\" target=\"_blank\" rel=\"noopener noreferrer\">اداره‌ی مهاجرت ترکیه، ۲۱ آبان ۱۴۰۵</a></p>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Europe/Istanbul\" data-tz-b=\"Asia/Tehran\" data-locale=\"fa-IR\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">الان در استانبول</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">الان در تهران</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">وقت جلسه را هر ساعتی که برایت راحت باشد می‌گذاریم.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-quake\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">۳ اردیبهشت ۱۴۰۴</span>\n      <h2 class=\"reveal\">زلزله‌ای که خرابی زیادی به بار نیاورد، ولی خواب خیلی‌ها را برد</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-alert\"></use></svg>یک ظهر تعطیل، ۶٫۲ ریشتر</h3>\n        <p>زمین‌لرزه‌ی ۶٫۲ ریشتری کنار سیلیوری تا شب ۱۸۴ پس‌لرزه داشت. وزیر کشور گفت بیش از ۱۰۰ هزار نفر شب را در مسجد، مدرسه و خوابگاه گذراندند. دست‌کم ۲۳۶ نفر درمان شدند؛ بیشترشان به خاطر پریدن از ساختمان یا حمله‌ی پانیک، نه به خاطر آوار.</p>\n        <p class=\"city-src\"><a href=\"https://nsnews.com/weather-news/istanbul-residents-spend-the-night-outdoors-after-a-strong-earthquake-and-aftershocks-10563528\" target=\"_blank\" rel=\"noopener noreferrer\">AP، ۴ اردیبهشت ۱۴۰۴</a></p>\n      </article>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">در کار بالینی، این شکل ترس را «اضطراب انتظار» می‌نامیم: آنچه آدم را خسته می‌کند خود زلزله نیست، انتظارش است. چک کردن سال ساخت ساختمان پیش از امضای قرارداد اجاره، کیف آماده کنار در، از خواب پریدن با عبور هر کامیون. برای ایرانی‌ای که خاطره‌ی بم یا کرمانشاه را هم با خودش آورده، این صداها آشناتر است.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">مراقب بودن بخشی از زندگی در این شهر است. ولی وقتی فکر زلزله هر شب خواب را می‌برد یا بچه‌ها دیگر تنها نمی‌خوابند، ترس از حدی که به آدم کمک می‌کند گذشته و ارزش دارد درباره‌اش حرف بزنی.</p>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-powder\"><svg class=\"ic\"><use href=\"#i-moon\"></use></svg></span>خوابی که با هر لرزش می‌پرد</h3>\n        <p>برای اضطراب، بی‌خوابی و حمله‌ی پانیک، روش‌هایی داریم که در همین چند جلسه‌ی اول یاد می‌گیری.</p>\n        <div class=\"acts\"><a href=\"/blog/earthquake-anxiety-istanbul/\">اضطراب زلزله در استانبول: وقتی ترس از «زلزله‌ی بزرگ» رهایت نمی‌کند</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"درمان فردی\" data-source=\"صفحه شهر استانبول · زلزله\">رزرو در این موضوع</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-sand\"><svg class=\"ic\"><use href=\"#i-baby\"></use></svg></span>بچه‌ای که دیگر نمی‌خواهد تنها بخوابد</h3>\n        <p>درمانگرهای کودک ما به پدر و مادر کمک می‌کنند ترس بچه را جدی بگیرند، بدون اینکه بزرگ‌ترش کنند.</p>\n        <div class=\"acts\"><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"کودک و نوجوان\" data-source=\"صفحه شهر استانبول · کودک\">رزرو در این موضوع</button></div>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-family\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">دیدار در استانبول</span>\n      <h2 class=\"reveal\">شهری که خانواده‌ها در آن همدیگر را می‌بینند و دوباره خداحافظی می‌کنند</h2>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">ایرانی‌ها بدون ویزا به ترکیه سفر می‌کنند و طبق آمار وزارت فرهنگ و گردشگری ترکیه، در ۲۰۲۵ سه میلیون و ۵۰ هزار بار آمدند. برای خیلی از خانواده‌هایی که نیمی‌شان در ایران مانده‌اند و نیمی در اروپا یا آمریکا، ترکیه سال‌هاست جای دیدار است. اگر تو در استانبول زندگی می‌کنی، احتمالاً میزبان این دیدارها هم هستی.</p>\n    <p class=\"city-src\"><a href=\"https://www.alomaliye.com/2026/01/30/2025-yilinda-ulkemize-gelen-yerli-yabanci-ziyaretci-istatistikleri/\" target=\"_blank\" rel=\"noopener noreferrer\">وزارت فرهنگ و گردشگری ترکیه، ۲۰۲۵</a>، <a href=\"https://www.newarab.com/news/iran-pushes-apolitical-citizens-self-exile\" target=\"_blank\" rel=\"noopener noreferrer\">The New Arab</a></p>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>دو هفته نقش بازی کردن</h3>\n        <p>پدر و مادر می‌آیند و تو دو هفته همان بچه‌ی همیشگی می‌شوی: خانه مرتب، از خستگی کار حرفی نمی‌زنی، از اختلاف‌ها هم نه. بعد که می‌روند، خستگی‌ای سراغت می‌آید که اسمی برایش نداری.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>خداحافظی‌ای که تکرار می‌شود</h3>\n        <p>هر دیدار به یک خداحافظی ختم می‌شود. اگر هر بار بعد از رفتن آن‌ها چند روز حالت پایین است، این هم نوعی سوگ است که می‌شود درباره‌اش حرف زد.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">۰۳</span>میزبان بقیه</h3>\n        <p>برادری که از آلمان می‌آید، دوستی که منتظر ویزاست. استانبول خانه‌ی تو است، ولی برای بقیه ایستگاه. گاهی میزبان همه بودن جایی برای زندگی خودت نمی‌گذارد.</p>\n      </article>\n    </div>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-heart-handshake\"></use></svg></span>جلسه‌ی خانوادگی، وقتی همه کنار هم هستید</h3>\n        <p>اگر پدر و مادرت چند هفته پیش تو هستند، می‌توانید با هم یک جلسه‌ی آنلاین خانوادگی داشته باشید.</p>\n        <div class=\"acts\"><a href=\"/blog/homesickness-family-after-immigration/\">دلتنگی خانواده بعد از مهاجرت: چرا گاهی شدیدتر می‌شود و چه کمکی می‌کند</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"مشاوره خانواده\" data-source=\"صفحه شهر استانبول · خانواده\">رزرو در این موضوع</button></div>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">کمک در استانبول</span>\n      <h2 class=\"reveal\">کجا می‌شود کمک گرفت</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-stethoscope\"></use></svg>روانپزشک و روانشناس محلی</h3>\n        <p>روانپزشکی بیمارستان‌های دولتی را از سامانه‌ی نوبت‌دهی وزارت بهداشت (<bdi class=\"num\" dir=\"ltr\">182</bdi>) می‌شود گرفت. روانشناس‌ها بیشتر خصوصی کار می‌کنند و به ترکی یا انگلیسی. برای سؤال‌های اقامت و ویزا، YİMER با شماره‌ی <bdi class=\"num\" dir=\"ltr\">157</bdi> همکار فارسی‌زبان دارد؛ این خط برای کارهای اداری است، نه مشاوره‌ی روانی.</p>\n        <p class=\"city-src\"><a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-turkey-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute، خط‌های ترکیه</a>، <a href=\"https://www.ntv.com.tr/turkiye/yimer-15-binden-fazla-kisinin-kurtarilmasini-sagladi-1738151\" target=\"_blank\" rel=\"noopener noreferrer\">NTV، مرداد ۱۴۰۵</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه‌ی فارسی با نیک‌مایند</h3>\n        <p>درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند؛ بیمه‌ی ترکیه هزینه را نمی‌دهد. ولی نوبت لازم نیست، از همان جلسه‌ی اول به فارسی حرف می‌زنی و لازم نیست مسئله‌ات را برای مترجم توضیح بدهی.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه شهر استانبول · راه‌ها\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>اگر همین حالا حالت خوب نیست</h3>\n      <p>نیک‌مایند خدمات اورژانسی ندارد. ترکیه خط ملی پیشگیری از خودکشی ندارد؛ در خطر فوری <bdi class=\"num\" dir=\"ltr\">112</bdi> را بگیر یا به اورژانس نزدیک‌ترین بیمارستان برو. ALO <bdi class=\"num\" dir=\"ltr\">183</bdi> وزارت خانواده شبانه‌روز جواب می‌دهد، به ترکی و با همکارانی که کردی و عربی می‌دانند.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.aile.gov.tr/alo-183/alo183pages/hakkinda/\" target=\"_blank\" rel=\"noopener noreferrer\">وزارت خانواده‌ی ترکیه</a>، <a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-turkey-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">برای خواندن</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/earthquake-anxiety-istanbul/\"><span>اضطراب زلزله در استانبول: وقتی ترس از «زلزله‌ی بزرگ» رهایت نمی‌کند</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/iranian-psychologist-istanbul/\"><span>روانشناس ایرانی در استانبول: گزینه‌های محلی، زبان و جلسه‌ی آنلاین فارسی</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/homesickness-family-after-immigration/\"><span>دلتنگی خانواده بعد از مهاجرت: چرا گاهی شدیدتر می‌شود و چه کمکی می‌کند</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">شهرهای دیگر ترکیه و کشورهای نزدیک</p></div><div class=\"city-others reveal\"><a href=\"/cities/ankara/\">آنکارا</a><a href=\"/countries/turkey/\">روانشناس ایرانی در ترکیه</a><a href=\"/cities/yerevan/\">ایروان</a><a href=\"/countries/armenia/\">روانشناس ایرانی در ارمنستان</a><a href=\"/cities/dubai/\">دبی</a><a href=\"/cities/abu-dhabi/\">ابوظبی</a><a href=\"/countries/uae/\">روانشناس ایرانی در امارات</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "پنج درمانگر برای اضطراب، خانواده و ترس بچه‌ها",
+   "p": "روان‌درمانگر EFT و ACT، روانشناس بالینی، مشاور خانواده و درمانگر کودک. فهرست کامل بیش از ۴۰ درمانگر در صفحه‌ی درمانگرهاست.",
+   "pick": [
+    "meysam-nikdanesh",
+    "fatemeh-abazari",
+    "farimah-zare",
+    "azin-fathi",
+    "mohammadhossein-farvardin"
+   ]
+  },
+  "reviews": [
+   0,
+   2,
+   3
+  ],
+  "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از استانبول",
+  "faqs": [
+   {
+    "q": "از استانبول چه ساعتی می‌توانم جلسه بگیرم؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت استانبول هماهنگ می‌کنیم."
+   },
+   {
+    "q": "از زلزله‌ی پارسال هنوز شب‌ها می‌ترسم. این طبیعی است یا باید کمک بگیرم؟",
+    "a": "مقداری ترس در شهری که زلزله‌خیز است طبیعی است. اگر خواب، کار یا رابطه‌ات را گرفته، یا با هر لرزش کوچک قلبت تند می‌زند، چند جلسه کمک می‌کند ترس به اندازه‌ی واقعی‌اش برگردد."
+   },
+   {
+    "q": "پدر و مادرم چند هفته پیش من هستند؛ می‌شود با هم جلسه داشته باشیم؟",
+    "a": "بله. جلسه‌ی خانوادگی آنلاین است و می‌توانید کنار هم جلوی یک صفحه بنشینید. وقتش را موقع رزرو هماهنگ کن تا با سفرشان جور شود."
+   },
+   {
+    "q": "بیمه‌ی ترکیه هزینه را می‌دهد؟",
+    "a": "معمولاً نه، چون درمانگرهای ما پروانه‌ی ایران را دارند. اگر برای بیمه یا کارفرما نامه یا گواهی جلسه لازم داشتی، می‌نویسیم؛ پذیرفتنش با خود آن‌هاست."
+   },
+   {
+    "q": "اگر با درمانگرم جور نشدم چه؟",
+    "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر از جلسه ناراضی بودی و بازپرداخت خواستی، ظرف ۷۲ ساعت انجام می‌شود."
+   }
+  ],
+  "cta": {
+   "eb": "از استانبول",
+   "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، رایگان",
+   "p": "بگو در استانبول چه چیزی سنگین شده؛ درمانگری پیشنهاد می‌شود که با همین موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/cities/istanbul/index.html",
+  "description": "Farsi-speaking therapist in Istanbul: 45-minute online sessions in Farsi or English, no hospital appointment. For earthquake anxiety, family visits and goodbyes, and big-city pressure. 112, ALO 183, first conversation free.",
+  "h1_sub": "Online sessions in Farsi, from Istanbul",
+  "tagline": "Home for you, a meeting point for everyone else.",
+  "subtitle": "Video sessions of 45 minutes, no appointment system to wait for. The first 20-minute conversation is free.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>Istanbul · Türkiye</span>\n      <h2 class=\"reveal\">A Farsi-speaking therapist in Istanbul, for a city that is both home and a meeting point</h2>\n      <p class=\"reveal\">Wherever you are in Istanbul, NikMind offers 45-minute online sessions in Farsi or English, with no hospital appointment and no interpreter. The first 20-minute conversation is free.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">Turkey's migration authority counted 631,002 foreign residence permit holders in Istanbul in November 2026, close to half of the national total. Iranians hold 76,876 permits across Turkey, the fifth-largest group, and Iranian visitors made just over three million trips to Turkey in 2025, visa-free.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">That second number matters if you grew up in an Iranian family abroad. For relatives who can't easily get a European or American visa, Turkey has long been the place to meet. If you live in Istanbul, you're often the one hosting.</p>\n    <p class=\"city-src\"><a href=\"https://www.yenibakishaber.com/yabancilarin-en-cok-yasadigi-iller-belli-oldu-izmir-kacinci-sirada\" target=\"_blank\" rel=\"noopener noreferrer\">Turkish migration authority, Nov 2026</a>، <a href=\"https://www.alomaliye.com/2026/01/30/2025-yilinda-ulkemize-gelen-yerli-yabanci-ziyaretci-istatistikleri/\" target=\"_blank\" rel=\"noopener noreferrer\">Culture and Tourism Ministry, 2025</a>، <a href=\"https://www.newarab.com/news/iran-pushes-apolitical-citizens-self-exile\" target=\"_blank\" rel=\"noopener noreferrer\">The New Arab</a></p>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Europe/Istanbul\" data-tz-b=\"Asia/Tehran\" data-locale=\"en-GB\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">Now in Istanbul</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">Now in Tehran</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">We'll book your session for whatever time suits you.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">What comes up in Istanbul</span>\n      <h2 class=\"reveal\">Two things we hear about</h2>\n    </div>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-coral\"><svg class=\"ic\"><use href=\"#i-alert\"></use></svg></span>Waiting for the next quake</h3>\n        <p>The 6.2 quake of 23 April 2025 caused little damage, but more than 100,000 people spent that night in mosques, schools and dorms. If the fear hasn't settled since, it's worth talking about.</p>\n        <div class=\"acts\"><a href=\"/en/blog/earthquake-anxiety-istanbul/\">Earthquake Anxiety Istanbul: Living With Constant Talk of \"The Big One\"</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Individual Therapy\" data-source=\"City page Istanbul (EN) · earthquake\">Book for this</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-heart-handshake\"></use></svg></span>Visits and goodbyes</h3>\n        <p>Two weeks of being the perfect host, then the airport again. Family sessions work online, with everyone on the same screen.</p>\n        <div class=\"acts\"><a href=\"/en/blog/homesickness-family-after-immigration/\">How to Deal With Homesickness Abroad When You Miss Your Family</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Family Counseling\" data-source=\"City page Istanbul (EN) · family\">Book for this</button></div>\n      </article>\n    </div>\n    <p class=\"city-src\"><a href=\"https://nsnews.com/weather-news/istanbul-residents-spend-the-night-outdoors-after-a-strong-earthquake-and-aftershocks-10563528\" target=\"_blank\" rel=\"noopener noreferrer\">AP, 24 April 2025</a></p>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-stethoscope\"></use></svg>Local options</h3>\n        <p>State hospital psychiatry is booked through the Health Ministry's appointment line (<bdi class=\"num\" dir=\"ltr\">182</bdi>). Most psychologists work privately, in Turkish or English. For residence and visa questions, YİMER (<bdi class=\"num\" dir=\"ltr\">157</bdi>) has Farsi-speaking staff; it's an admin line, not counselling.</p>\n        <p class=\"city-src\"><a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-turkey-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a>، <a href=\"https://www.ntv.com.tr/turkiye/yimer-15-binden-fazla-kisinin-kurtarilmasini-sagladi-1738151\" target=\"_blank\" rel=\"noopener noreferrer\">NTV, Aug 2026</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>Sessions with NikMind</h3>\n        <p>Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council, so Turkish insurance won't pay. But there's no waiting list, and you can switch between Farsi and English in the same session.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"City page Istanbul (EN) · options\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>Book the free 20-minute conversation</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>If you're not safe right now</h3>\n      <p>NikMind is not an emergency service. Turkey has no national suicide line: in immediate danger call <bdi class=\"num\" dir=\"ltr\">112</bdi> or go to the nearest hospital emergency department. ALO <bdi class=\"num\" dir=\"ltr\">183</bdi>, run by the Family Ministry, answers 24/7 in Turkish, with Kurdish- and Arabic-speaking staff.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.aile.gov.tr/alo-183/alo183pages/hakkinda/\" target=\"_blank\" rel=\"noopener noreferrer\">Turkish Family Ministry</a>، <a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-turkey-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">More to read</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/earthquake-anxiety-istanbul/\"><span>Earthquake Anxiety Istanbul: Living With Constant Talk of \"The Big One\"</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/iranian-psychologist-istanbul/\"><span>Iranian Therapist Istanbul: Local Options, Language and Online Therapy in Farsi</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">Türkiye and nearby</p></div><div class=\"city-others reveal\"><a href=\"/en/cities/ankara/\">Ankara</a><a href=\"/en/countries/turkey/\">Farsi-speaking therapists in Turkey</a><a href=\"/en/cities/yerevan/\">Yerevan</a><a href=\"/en/countries/armenia/\">Farsi-speaking therapists in Armenia</a><a href=\"/en/cities/dubai/\">Dubai</a><a href=\"/en/cities/abu-dhabi/\">Abu Dhabi</a><a href=\"/en/countries/uae/\">Farsi-speaking therapists in the UAE</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "Five therapists for anxiety, families and children's fears",
+   "p": "An EFT and ACT therapist, a clinical psychologist, a family counsellor and a child therapist. The full list of 40+ therapists is on the therapists page.",
+   "pick": [
+    "meysam-nikdanesh",
+    "fatemeh-abazari",
+    "farimah-zare",
+    "azin-fathi",
+    "mohammadhossein-farvardin"
+   ]
+  },
+  "reviews": [
+   0,
+   2,
+   3
+  ],
+  "faq_h2": "Common questions from Istanbul",
+  "faqs": [
+   {
+    "q": "What times can I book from Istanbul?",
+    "a": "Whenever suits you. When you book, we set the session in Istanbul time."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "My parents are visiting for a few weeks. Can we have a session together?",
+    "a": "Yes. Family sessions are online, so you can sit in front of the same screen. Book a time that fits around their trip."
+   },
+   {
+    "q": "I'm still jumpy after the last quake. Is that normal?",
+    "a": "Some caution is normal in a city like Istanbul. If it's costing you sleep or your days, a few sessions can bring the fear back to its real size."
+   },
+   {
+    "q": "What if the therapist isn't the right fit?",
+    "a": "Tell us and we'll switch you to someone else, free. A refund for a session you weren't happy with goes through within 72 hours."
+   }
+  ],
+  "cta": {
+   "eb": "From Istanbul",
+   "h2": "A free 20-minute conversation",
+   "p": "Tell us what has become heavy in Istanbul. We'll suggest a therapist who has worked with the same thing."
+  }
+ },
+ {
+  "path": "cities/ankara/index.html",
+  "description": "روانشناس ایرانی در آنکارا: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی برای کسانی که منتظر جواب پرونده‌ی ویزا هستند، دانشجوها و زوج‌هایی که سر برنامه‌ی بعد اختلاف دارند. مشاوره‌ی شهرداری، خط 112 و ALO 183، گفت‌وگوی اول رایگان.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از آنکارا",
+  "tagline": "منتظر ماندن هم بخشی از زندگی است؛ لازم نیست تنهایی تحملش کنی.",
+  "subtitle": "جلسه‌ها تصویری و ۴۵ دقیقه‌ای‌اند. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است و دانشجوها تخفیف دارند.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>آنکارا · ترکیه</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در آنکارا، برای کسانی که پرونده‌شان اینجاست</h2>\n      <p class=\"reveal\">از آنکارا می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ چه برای درس آمده باشی، چه برای کار، چه برای پرونده‌ای که سفارت‌ها باید درباره‌اش تصمیم بگیرند. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-clipboard\"></use></svg>پرونده‌ای که از تهران به آنکارا آمد</h3>\n        <p>از ۱۰ اردیبهشت ۱۳۹۱ که بخش ویزای سفارت کانادا در تهران بسته شد، دفتر ویزای آنکارا مسئول همه‌ی پرونده‌های ایران است. سفارت آمریکا در آنکارا هم، کنار ابوظبی و ایروان، یکی از سه جایی است که وزارت خارجه‌ی آمریکا برای مصاحبه‌ی ویزای مهاجرتی ساکنان ایران تعیین کرده است.</p>\n        <p>نتیجه این است که برای خیلی‌ها آنکارا اول اسم یک دفتر است و بعد اسم یک شهر.</p>\n        <p class=\"city-src\"><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/closure-visa-office-tehran.html\" target=\"_blank\" rel=\"noopener noreferrer\">IRCC، ۱۳۹۱</a>، <a href=\"https://travel.state.gov/en/newsroom/visas/2025/adjudicating-iv-applicants-in-their-country-of-residence.html\" target=\"_blank\" rel=\"noopener noreferrer\">وزارت خارجه‌ی آمریکا</a></p>\n      </article>\n    </div>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Europe/Istanbul\" data-tz-b=\"Asia/Tehran\" data-locale=\"fa-IR\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">الان در آنکارا</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">الان در تهران</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">وقت جلسه را هر ساعتی که برایت راحت باشد می‌گذاریم.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-wait\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">زندگی بین دو ایمیل</span>\n      <h2 class=\"reveal\">وقتی تصمیم مهم زندگی‌ات دست کس دیگری است</h2>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">کسانی که در آنکارا منتظر جواب پرونده‌اند معمولاً از «کار نکردن» حرف نمی‌زنند؛ از کار نکردنِ زندگی حرف می‌زنند. خانه را با قرارداد کوتاه اجاره کرده‌اند چون «فعلاً موقتی است»، زبان ترکی را جدی نمی‌گیرند چون «شاید ماه بعد برویم»، و روزی چند بار صندوق ایمیل را باز می‌کنند. ماه‌ها که بگذرد، این حالت موقت خودش تبدیل به زندگی می‌شود، فقط بی‌آنکه کسی اسمش را زندگی بگذارد.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">در جلسه روی همین کار می‌کنیم: اینکه بشود منتظر ماند و هم‌زمان زندگی کرد. برنامه‌ی «ب» را بی‌ترس بررسی کرد، و اگر زوج هستید، درباره‌ی اینکه تا کی منتظر بمانید دعوا نکنید.</p>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-sand\"><svg class=\"ic\"><use href=\"#i-clock\"></use></svg></span>انتظار طولانی و اضطراب</h3>\n        <p>وقتی هر روز با یک ایمیل شروع می‌شود و تمرکز برای هیچ کار دیگری نمی‌ماند.</p>\n        <div class=\"acts\"><a href=\"/blog/anxiety-before-immigration/\">اضطراب قبل از مهاجرت: وقتی هنوز نرفته‌ای ولی دلت آرام نمی‌گیرد</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"روان‌شناسی مهاجرت\" data-source=\"صفحه شهر آنکارا · انتظار\">رزرو در این موضوع</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-users\"></use></svg></span>زوج‌هایی که سر برنامه‌ی «ب» اختلاف دارند</h3>\n        <p>یکی می‌خواهد صبر کند، دیگری می‌خواهد بماند یا برگردد. زوج‌درمانی کمک می‌کند تصمیم را با هم بگیرید.</p>\n        <div class=\"acts\"><a href=\"/blog/marriage-counseling-iranians-abroad/\">مشاوره ازدواج برای ایرانیان خارج از کشور: زوج‌درمانی آنلاین به فارسی</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"زوج‌درمانی\" data-source=\"صفحه شهر آنکارا · زوج\">رزرو در این موضوع</button></div>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-quiet\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">شهر آرام‌تر</span>\n      <h2 class=\"reveal\">آنکارا استانبول نیست</h2>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">طبق آمار اداره‌ی مهاجرت ترکیه، آبان ۱۴۰۵ در آنکارا ۸۲٬۲۸۱ خارجی با اجازه‌ی اقامت زندگی می‌کردند؛ در استانبول ۶۳۱٬۰۰۲ نفر. جمع ایرانی کوچک‌تر است و شهر دانشگاهی و اداری، آرام‌تر. برای دانشجویی که از ODTÜ یا بیلکنت برمی‌گردد و کسی را ندارد که با او فارسی حرف بزند، این آرامی گاهی شکل تنهایی پیدا می‌کند؛ مخصوصاً در زمستان‌هایی که زود تاریک می‌شود.</p>\n    <p class=\"city-src\"><a href=\"https://www.yenibakishaber.com/yabancilarin-en-cok-yasadigi-iller-belli-oldu-izmir-kacinci-sirada\" target=\"_blank\" rel=\"noopener noreferrer\">اداره‌ی مهاجرت ترکیه، ۲۱ آبان ۱۴۰۵</a></p>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-heart\"></use></svg>مشاوره‌ی رایگان شهرداری</h3>\n        <p>شهرداری کلان‌شهر آنکارا مرکزهای مشاوره‌ی روانی رایگان دارد و با شماره‌ی <bdi class=\"num\" dir=\"ltr\">0312 666 60 06</bdi> نوبت می‌دهد. جلسه‌ها به ترکی است و تلفن برای راهنمایی و ارجاع است، نه درمان پشت تلفن.</p>\n        <p class=\"city-src\"><a href=\"https://www.yeniankara.com.tr/kalecik/kalecik-belediyesinden-ucretsiz-psikolojik-danismanlik-hizmeti-basliyor-120561\" target=\"_blank\" rel=\"noopener noreferrer\">Yeni Ankara، ۱۴۰۵</a>، <a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-turkey-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه‌ی فارسی با نیک‌مایند</h3>\n        <p>درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند. اگر ترجیح می‌دهی درباره‌ی پرونده، رابطه یا تنهایی‌ات به زبان خودت حرف بزنی، همین هفته می‌توانی شروع کنی.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه شهر آنکارا · راه‌ها\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>اگر همین حالا حالت خوب نیست</h3>\n      <p>نیک‌مایند خدمات اورژانسی ندارد. در خطر فوری <bdi class=\"num\" dir=\"ltr\">112</bdi> را بگیر یا به اورژانس بیمارستان برو. ALO <bdi class=\"num\" dir=\"ltr\">183</bdi> شبانه‌روز به ترکی جواب می‌دهد. برای سؤال‌های اقامت، YİMER (<bdi class=\"num\" dir=\"ltr\">157</bdi>) همکار فارسی‌زبان دارد.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.aile.gov.tr/alo-183/alo183pages/hakkinda/\" target=\"_blank\" rel=\"noopener noreferrer\">وزارت خانواده‌ی ترکیه</a>، <a href=\"https://www.ntv.com.tr/turkiye/yimer-15-binden-fazla-kisinin-kurtarilmasini-sagladi-1738151\" target=\"_blank\" rel=\"noopener noreferrer\">NTV، مرداد ۱۴۰۵</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">برای خواندن</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/turkey-residence-permit-stress/\"><span>استرس اقامت در ترکیه: وقتی زندگی‌ات به تاریخ انقضای یک کارت بسته است</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/loneliness-after-immigration/\"><span>تنهایی بعد از مهاجرت: چرا سراغت می‌آید و چه کمکی می‌کند</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">شهرهای دیگر ترکیه و کشورهای نزدیک</p></div><div class=\"city-others reveal\"><a href=\"/cities/istanbul/\">استانبول</a><a href=\"/countries/turkey/\">روانشناس ایرانی در ترکیه</a><a href=\"/cities/yerevan/\">ایروان</a><a href=\"/countries/armenia/\">روانشناس ایرانی در ارمنستان</a><a href=\"/cities/dubai/\">دبی</a><a href=\"/cities/abu-dhabi/\">ابوظبی</a><a href=\"/countries/uae/\">روانشناس ایرانی در امارات</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "پنج درمانگر برای انتظار، رابطه و تنهایی",
+   "p": "زوج‌درمانگر، روان‌درمانگر، روانشناس بالینی و دکترای روانشناسی بالینی. فهرست کامل بیش از ۴۰ درمانگر در صفحه‌ی درمانگرهاست.",
+   "pick": [
+    "meysam-nikdanesh",
+    "mohammadreza-mohseni",
+    "nima-khazri",
+    "negin-milani",
+    "yousef-asmari"
+   ]
+  },
+  "reviews": [
+   1,
+   3,
+   4
+  ],
+  "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از آنکارا",
+  "faqs": [
+   {
+    "q": "از آنکارا چه ساعتی می‌توانم جلسه بگیرم؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت آنکارا هماهنگ می‌کنیم."
+   },
+   {
+    "q": "مشکل خاصی ندارم، فقط منتظر جواب ویزا هستم. جلسه به دردم می‌خورد؟",
+    "a": "خیلی‌ها با همین حال می‌آیند: بی‌خوابی، تمرکز پایین، دعواهای کوچک در خانه. لازم نیست اول حالت خیلی بد شود؛ چند جلسه کمک می‌کند انتظار کمتر زندگی‌ات را بگیرد."
+   },
+   {
+    "q": "من و همسرم سر ماندن یا رفتن اختلاف داریم؛ می‌توانیم با هم جلسه داشته باشیم؟",
+    "a": "بله. زوج‌درمانی آنلاین است و می‌توانید کنار هم یا هر کدام از جای خودتان وصل شوید."
+   },
+   {
+    "q": "تخفیف دانشجویی چطور است؟",
+    "a": "دانشجوها تخفیف دارند. در واتس‌اپ بپرس تا با کارت دانشجویی هماهنگ شود."
+   },
+   {
+    "q": "اگر با درمانگرم جور نشدم چه؟",
+    "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر از جلسه ناراضی بودی و بازپرداخت خواستی، ظرف ۷۲ ساعت انجام می‌شود."
+   }
+  ],
+  "cta": {
+   "eb": "از آنکارا",
+   "h2": "از گفت‌وگوی رایگان شروع کن",
+   "p": "در ۲۰ دقیقه بگو منتظر چه هستی و چه چیزی سنگین شده؛ درمانگری پیشنهاد می‌شود که با همین موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/cities/ankara/index.html",
+  "description": "Farsi-speaking therapist in Ankara: 45-minute online sessions in Farsi or English for people waiting on visa decisions, students and couples weighing plan B. Free municipal counselling, 112, ALO 183, first conversation free.",
+  "h1_sub": "Online sessions in Farsi, from Ankara",
+  "tagline": "Waiting is part of life too. You don't have to do it alone.",
+  "subtitle": "Video sessions of 45 minutes. The first 20-minute conversation is free and students get a discount.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>Ankara · Türkiye</span>\n      <h2 class=\"reveal\">A Farsi-speaking therapist in Ankara, while the file is open</h2>\n      <p class=\"reveal\">From Ankara, NikMind offers 45-minute online sessions in Farsi or English, whether you came to study, to work, or to wait for a decision. The first 20-minute conversation is free and students get a discount.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">Since Canada closed its visa section in Tehran in April 2012, its visa office in Ankara has handled every application from Iran. The US Embassy in Ankara is also one of three posts, with Abu Dhabi and Yerevan, designated for immigrant visa interviews of people living in Iran.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">So for a lot of Iranian families, Ankara is first the name of an office. If you're the one living here while the file moves, or doesn't, you know how a temporary flat and a half-learned language can turn into two or three years.</p>\n    <p class=\"city-src\"><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/closure-visa-office-tehran.html\" target=\"_blank\" rel=\"noopener noreferrer\">IRCC, 2012</a>، <a href=\"https://travel.state.gov/en/newsroom/visas/2025/adjudicating-iv-applicants-in-their-country-of-residence.html\" target=\"_blank\" rel=\"noopener noreferrer\">US State Department</a></p>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Europe/Istanbul\" data-tz-b=\"Asia/Tehran\" data-locale=\"en-GB\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">Now in Ankara</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">Now in Tehran</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">We'll book your session for whatever time suits you.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">Help in Ankara</span>\n      <h2 class=\"reveal\">Free in Turkish, or with us in Farsi or English</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">01</span>Ankara municipality</h3>\n        <p>The metropolitan municipality runs free counselling centres; book on <bdi class=\"num\" dir=\"ltr\">0312 666 60 06</bdi>. Sessions are in Turkish.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">02</span>NikMind</h3>\n        <p>Our therapists work in Tehran and are licensed in Iran. Sessions are online, in Farsi or English, and we can start this week.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">03</span>When it's urgent</h3>\n        <p>NikMind is not an emergency service. Call <bdi class=\"num\" dir=\"ltr\">112</bdi> or go to a hospital emergency department. ALO <bdi class=\"num\" dir=\"ltr\">183</bdi> answers 24/7 in Turkish.</p>\n      </article>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.yeniankara.com.tr/kalecik/kalecik-belediyesinden-ucretsiz-psikolojik-danismanlik-hizmeti-basliyor-120561\" target=\"_blank\" rel=\"noopener noreferrer\">Yeni Ankara, 2026</a>، <a href=\"https://www.aile.gov.tr/alo-183/alo183pages/hakkinda/\" target=\"_blank\" rel=\"noopener noreferrer\">Turkish Family Ministry</a></p>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-users\"></use></svg></span>Couples and plan B</h3>\n        <p>One of you wants to keep waiting, the other wants to stop. Couples sessions help you decide together.</p>\n        <div class=\"acts\"><a href=\"/en/blog/marriage-counseling-iranians-abroad/\">Farsi Speaking Marriage Counselor: Online Couples Therapy for Iranians Abroad</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Couples Therapy\" data-source=\"City page Ankara (EN) · couples\">Book for this</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-sand\"><svg class=\"ic\"><use href=\"#i-graduation\"></use></svg></span>Students in a quiet city</h3>\n        <p>Ankara had 82,281 foreign residents in November 2026, against 631,002 in Istanbul. Fewer people to speak Farsi with can feel like more distance.</p>\n        <div class=\"acts\"><a href=\"/en/blog/loneliness-after-immigration/\">Loneliness After Moving Abroad: Why It Happens and What Helps</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Individual Therapy\" data-source=\"City page Ankara (EN) · students\">Book for this</button></div>\n      </article>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.yenibakishaber.com/yabancilarin-en-cok-yasadigi-iller-belli-oldu-izmir-kacinci-sirada\" target=\"_blank\" rel=\"noopener noreferrer\">Turkish migration authority, Nov 2026</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">More to read</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/turkey-residence-permit-stress/\"><span>Turkey Residence Permit Stress: Living Between One Renewal and the Next</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/anxiety-before-immigration/\"><span>Anxiety Before Moving Abroad: When You Haven't Left Yet but Can't Settle</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">Türkiye and nearby</p></div><div class=\"city-others reveal\"><a href=\"/en/cities/istanbul/\">Istanbul</a><a href=\"/en/countries/turkey/\">Farsi-speaking therapists in Turkey</a><a href=\"/en/cities/yerevan/\">Yerevan</a><a href=\"/en/countries/armenia/\">Farsi-speaking therapists in Armenia</a><a href=\"/en/cities/dubai/\">Dubai</a><a href=\"/en/cities/abu-dhabi/\">Abu Dhabi</a><a href=\"/en/countries/uae/\">Farsi-speaking therapists in the UAE</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "Five therapists for waiting, couples and loneliness",
+   "p": "A couples therapist, a psychotherapist, a clinical psychologist and a PhD clinical psychologist. The full list of 40+ therapists is on the therapists page.",
+   "pick": [
+    "meysam-nikdanesh",
+    "mohammadreza-mohseni",
+    "nima-khazri",
+    "negin-milani",
+    "yousef-asmari"
+   ]
+  },
+  "reviews": [
+   1,
+   3,
+   4
+  ],
+  "faq_h2": "Common questions from Ankara",
+  "faqs": [
+   {
+    "q": "What times can I book from Ankara?",
+    "a": "Whenever suits you. When you book, we set the session in Ankara time."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "Nothing is wrong exactly, I'm just waiting on a visa. Is therapy for me?",
+    "a": "Many people come in exactly that state: poor sleep, poor focus, small fights at home. You don't need to wait until it gets bad."
+   },
+   {
+    "q": "How does the student discount work?",
+    "a": "Ask on WhatsApp and we'll confirm it with your student card."
+   },
+   {
+    "q": "What if the therapist isn't the right fit?",
+    "a": "Tell us and we'll switch you to someone else, free. A refund for a session you weren't happy with goes through within 72 hours."
+   }
+  ],
+  "cta": {
+   "eb": "From Ankara",
+   "h2": "Start with a free conversation",
+   "p": "Tell us in 20 minutes what you're waiting for and what has become heavy. We'll suggest a therapist who has worked with the same thing."
+  }
+ },
+ {
+  "path": "countries/turkey/index.html",
+  "description": "روانشناس ایرانی در ترکیه: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی یا انگلیسی از هر شهر، بدون نوبت بیمارستان. استرس تمدید اقامت، خط‌های 112، ALO 183 و YİMER 157، و صفحه‌های استانبول و آنکارا. گفت‌وگوی اول رایگان.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از هر جای ترکیه",
+  "tagline": "اقامت را هر سال تمدید می‌کنی؛ آرامشت را لازم نیست.",
+  "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و نوبت لازم ندارد. وقت جلسه را با ساعت شهر خودت هماهنگ می‌کنیم و گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
+  "sections_html": "<!-- ===================== COUNTRY: TURKEY ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-globe\"></use></svg>ترکیه</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در ترکیه، از ازمیر تا وان</h2>\n      <p class=\"reveal\">از هر شهر ترکیه می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ بدون نوبت بیمارستان، به فارسی یا انگلیسی، در هر ساعتی که برایت راحت است.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>۷۶٬۸۷۶ اقامت</h3>\n        <p>آمار اداره‌ی مهاجرت ترکیه تا ۲۱ آبان ۱۴۰۵: ایرانی‌ها پنجمین گروه دارنده‌ی اجازه‌ی اقامت‌اند. به گفته‌ی مؤسسه‌ی آمار ترکیه (به نقل از AP)، نزدیک به ۱۰۰ هزار ایرانی در ۲۰۲۵ در ترکیه زندگی می‌کردند.</p>\n        <p class=\"city-src\"><a href=\"https://www.yenibakishaber.com/yabancilarin-en-cok-yasadigi-iller-belli-oldu-izmir-kacinci-sirada\" target=\"_blank\" rel=\"noopener noreferrer\">اداره‌ی مهاجرت ترکیه</a>، <a href=\"https://www.arabnews.com/node/2640860/amp\" target=\"_blank\" rel=\"noopener noreferrer\">AP، اردیبهشت ۱۴۰۵</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>۲۸٬۹۲۴ دانشجو</h3>\n        <p>طبق داده‌های شورای آموزش عالی ترکیه (YÖK)، دانشجوهای ایرانی چهارمین گروه دانشجوهای خارجی‌اند، بعد از سوری‌ها، آذربایجانی‌ها و ترکمن‌ها.</p>\n        <p class=\"city-src\"><a href=\"https://www.ekonomigazetesi.com/ekonomi/336-bin-yabanci-uyruklu-ogrenci-3-milyar-dolar-doviz-birakti-47826\" target=\"_blank\" rel=\"noopener noreferrer\">Ekonomi Gazetesi، از YÖK</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">۰۳</span>۱٬۸۷۸ خانه</h3>\n        <p>در ۲۰۲۵ ایرانی‌ها بعد از روس‌ها بیشترین خانه را میان خارجی‌ها در ترکیه خریدند. برای خیلی‌ها ماندن در ترکیه دیگر فقط یک ایستگاه نیست.</p>\n        <p class=\"city-src\"><a href=\"https://www.cnnturk.com/ekonomi/yabanciya-konut-satisinda-son-9-yilin-dususu-2025-rakamlari-aciklandi-2387891\" target=\"_blank\" rel=\"noopener noreferrer\">TÜİK، از CNN Türk</a></p>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-rules\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">اقامت کوتاه‌مدت</span>\n      <h2 class=\"reveal\">زندگی‌ای که هر یک یا دو سال تمدید می‌شود</h2>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">AP در گزارش اردیبهشت ۱۴۰۵ از خانواده‌هایی نوشت که سال‌ها با اقامت کوتاه‌مدت در ترکیه زندگی کرده‌اند؛ اقامتی که هر شش ماه تا دو سال باید تمدید شود. بعضی بیش از ده سال همین‌طور مانده‌اند. یک مهلت از دست رفته یا یک مدرک جامانده کافی است تا همه‌چیز به هم بریزد.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">قاعده‌ها هم گاهی بی‌صدا عوض می‌شوند. به گفته‌ی یک دفتر حقوقی استانبول، محدودیت «محله‌های بسته» که سال‌ها ثبت آدرس خارجی‌ها را در بخش‌هایی از استانبول سخت کرده بود، از ۱۵ خرداد ۱۴۰۵ در عمل برداشته شد، بی‌آنکه اطلاعیه‌ی جداگانه‌ای روی سایت اداره‌ی مهاجرت منتشر شود.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">از نگاه درمانی، این یعنی زندگی با قاعده‌هایی که پیش‌بینی‌پذیر نیستند. اضطرابِ «نکند این بار تمدید نشود» معمولاً از چند هفته پیش از نوبت شروع می‌شود و تا رسیدن کارت ادامه دارد.</p>\n    <p class=\"city-src\"><a href=\"https://www.arabnews.com/node/2640860/amp\" target=\"_blank\" rel=\"noopener noreferrer\">AP، ۲ اردیبهشت ۱۴۰۵</a>، <a href=\"https://canaydin.av.tr/can-foreigners-with-a-residence-permit-move-from-one-closed-neighborhood-to-another-and-still-renew-their-permit-in-turkey/\" target=\"_blank\" rel=\"noopener noreferrer\">Can Aydın Law Office، مرداد ۱۴۰۵</a></p>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-sand\"><svg class=\"ic\"><use href=\"#i-clipboard\"></use></svg></span>استرس تمدید اقامت</h3>\n        <p>وقتی زندگی‌ات به تاریخ انقضای یک کارت بسته است، می‌شود یاد گرفت که این اضطراب همه‌ی سال را نگیرد.</p>\n        <div class=\"acts\"><a href=\"/blog/turkey-residence-permit-stress/\">استرس اقامت در ترکیه: وقتی زندگی‌ات به تاریخ انقضای یک کارت بسته است</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"روان‌شناسی مهاجرت\" data-source=\"صفحه کشور ترکیه · اقامت\">رزرو در این موضوع</button></div>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-help\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">کمک در ترکیه</span>\n      <h2 class=\"reveal\">خط‌هایی که بهتر است داشته باشی</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>ترکیه خط ملی پیشگیری از خودکشی ندارد</h3>\n        <p>در خطر فوری، <bdi class=\"num\" dir=\"ltr\">112</bdi> را بگیر یا به اورژانس نزدیک‌ترین بیمارستان برو.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>ALO 183</h3>\n        <p>خط وزارت خانواده (<bdi class=\"num\" dir=\"ltr\">183</bdi>) شبانه‌روز جواب می‌دهد، به ترکی، با همکارانی که کردی و عربی می‌دانند.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">۰۳</span>YİMER 157</h3>\n        <p>برای سؤال‌های اقامت و ویزا، خط <bdi class=\"num\" dir=\"ltr\">157</bdi> اداره‌ی مهاجرت به فارسی هم جواب می‌دهد. این خط اداری است و مشاوره‌ی روانی نمی‌دهد.</p>\n      </article>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-turkey-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a>، <a href=\"https://www.aile.gov.tr/alo-183/alo183pages/hakkinda/\" target=\"_blank\" rel=\"noopener noreferrer\">وزارت خانواده‌ی ترکیه</a>، <a href=\"https://www.ntv.com.tr/turkiye/yimer-15-binden-fazla-kisinin-kurtarilmasini-sagladi-1738151\" target=\"_blank\" rel=\"noopener noreferrer\">NTV، مرداد ۱۴۰۵</a>، <a href=\"https://help.unhcr.org/turkey/fa/%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%D9%88-%D9%85%D9%86%D8%A7%D8%A8%D8%B9-%D8%AF%D8%B1-%D9%85%D9%88%D8%B1%D8%AF-%D8%AD%D9%81%D8%A7%D8%B8%D8%AA-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%AE/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D9%88-%D9%86%D8%AD%D9%88%D9%87-%DB%8C-%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA-%DA%A9%D9%85%DA%A9\" target=\"_blank\" rel=\"noopener noreferrer\">UNHCR ترکیه</a></p>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه با نیک‌مایند از ترکیه</h3>\n        <p>درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند؛ بیمه‌ی ترکیه هزینه را نمی‌دهد. ولی به فارسی حرف می‌زنی، نوبت لازم نیست و جلسه معمولاً از جلسه‌ی خصوصی بی‌پوشش در ترکیه ارزان‌تر است.</p>\n        <p>از ترکیه چند راه برای پرداخت داریم؛ <a href=\"/#faq\">روش‌های پرداخت را اینجا ببین</a>.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه کشور ترکیه · راه‌ها\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">برای <a href=\"/cities/istanbul/\">استانبول</a> و <a href=\"/cities/ankara/\">آنکارا</a> صفحه‌ی جدا داریم. آنتالیا با ۱۳۱٬۴۰۶، بورسا با ۵۰٬۲۷۰ و ازمیر با ۳۳٬۸۹۳ دارنده‌ی اقامت خارجی، شهرهای بعدی‌اند؛ اگر آنجا یا در شهر کوچک‌تری هستی، همین صفحه برای توست.</p>\n    <p class=\"city-src\"><a href=\"https://www.yenibakishaber.com/yabancilarin-en-cok-yasadigi-iller-belli-oldu-izmir-kacinci-sirada\" target=\"_blank\" rel=\"noopener noreferrer\">اداره‌ی مهاجرت ترکیه</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">درباره‌ی زندگی در ترکیه</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/turkey-residence-permit-stress/\"><span>استرس اقامت در ترکیه: وقتی زندگی‌ات به تاریخ انقضای یک کارت بسته است</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/iranian-psychologist-istanbul/\"><span>روانشناس ایرانی در استانبول: گزینه‌های محلی، زبان و جلسه‌ی آنلاین فارسی</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/news-anxiety-iran-abroad/\"><span>اضطراب اخبار ایران از دور: باخبر بمان، غرق نشو</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">شهرها و کشورهای نزدیک</p></div><div class=\"city-others reveal\"><a href=\"/cities/istanbul/\">استانبول</a><a href=\"/cities/ankara/\">آنکارا</a><a href=\"/countries/armenia/\">ارمنستان</a><a href=\"/countries/uae/\">امارات</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "چند درمانگر از تیم ما",
+   "p": "روان‌درمانگر، روانپزشک و روان‌درمانگر کودک و نوجوان. دکتر نیک‌دانش، دکتر رضازاده و دکتر غضنفری جلسه به انگلیسی هم دارند.",
+   "pick": [
+    "meysam-nikdanesh",
+    "zahra-rezazadeh",
+    "mohammad-ghazanfari",
+    "nazanin-mirzakhani",
+    "atefeh-mohammadi",
+    "sareh-askari"
+   ]
+  },
+  "reviews": [
+   0,
+   1,
+   2
+  ],
+  "faq_h2": "پرسش‌های ایرانی‌های ترکیه",
+  "faqs": [
+   {
+    "q": "از ترکیه چه ساعتی جلسه برگزار می‌شود؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت ترکیه هماهنگ می‌کنیم."
+   },
+   {
+    "q": "هزینه را چطور از ترکیه پرداخت کنم؟",
+    "a": "چند راه داریم: پرداخت ارزی، با ارز دیجیتال یا واریز ریالی از حساب ایران. هنگام رزرو، پشتیبانی راهی را که برایت ساده‌تر است هماهنگ می‌کند."
+   },
+   {
+    "q": "بیمه‌ام در ترکیه هزینه را می‌دهد؟",
+    "a": "معمولاً نه، چون درمانگرهای ما پروانه‌ی ایران را دارند. اگر بیمه‌ات نامه یا گواهی جلسه بخواهد، می‌نویسیم؛ پذیرفتنش با خود بیمه است."
+   },
+   {
+    "q": "روانپزشک شما می‌تواند برایم دارو بنویسد؟",
+    "a": "نسخه‌ای که داروخانه‌ی ترکیه قبول کند باید از پزشک دارای مجوز در ترکیه باشد. روانپزشک ما ارزیابی می‌کند و در صورت نیاز برای پزشک محلی‌ات گزارش کتبی انگلیسی می‌نویسد."
+   },
+   {
+    "q": "اگر با درمانگرم جور نشدم چه؟",
+    "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر از جلسه ناراضی بودی و بازپرداخت خواستی، ظرف ۷۲ ساعت انجام می‌شود."
+   }
+  ],
+  "cta": {
+   "eb": "از ترکیه",
+   "h2": "از گفت‌وگوی رایگان شروع کن",
+   "p": "در ۲۰ دقیقه بگو چه چیزی سنگین است و کجای ترکیه‌ای؛ درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/countries/turkey/index.html",
+  "description": "Farsi-speaking therapists for Iranians across Türkiye: 45-minute online sessions in Farsi or English from any city, no hospital appointment. Permit renewal stress, 112, ALO 183, YİMER 157, and pages for Istanbul and Ankara.",
+  "h1_sub": "Online sessions in Farsi, from anywhere in Türkiye",
+  "tagline": "You renew your permit every year. Your peace of mind shouldn't need renewing.",
+  "subtitle": "Video sessions of 45 minutes, no appointment needed. We match the time to your city, and the first 20-minute conversation is free.",
+  "sections_html": "<!-- ===================== COUNTRY: TURKEY ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-globe\"></use></svg>Türkiye</span>\n      <h2 class=\"reveal\">Farsi-speaking therapists across Türkiye</h2>\n      <p class=\"reveal\">From İzmir, Antalya, Bursa or anywhere else in Türkiye, NikMind offers 45-minute online sessions in Farsi or English, with no hospital appointment, at a time that suits you.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">Iranians held 76,876 residence permits in Türkiye in November 2026, the fifth-largest group. They are also the fourth-largest group of international students (28,924, per YÖK data) and in 2025 bought more homes than any other foreign nationality except Russians.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">Many still live on short-term permits that need renewing every six months to two years. AP spoke to families who have done this for more than a decade. That rhythm, with a deadline always somewhere ahead, is something we hear about a lot.</p>\n    <p class=\"city-src\"><a href=\"https://www.yenibakishaber.com/yabancilarin-en-cok-yasadigi-iller-belli-oldu-izmir-kacinci-sirada\" target=\"_blank\" rel=\"noopener noreferrer\">Turkish migration authority</a>، <a href=\"https://www.ekonomigazetesi.com/ekonomi/336-bin-yabanci-uyruklu-ogrenci-3-milyar-dolar-doviz-birakti-47826\" target=\"_blank\" rel=\"noopener noreferrer\">YÖK via Ekonomi Gazetesi</a>، <a href=\"https://www.cnnturk.com/ekonomi/yabanciya-konut-satisinda-son-9-yilin-dususu-2025-rakamlari-aciklandi-2387891\" target=\"_blank\" rel=\"noopener noreferrer\">TÜİK via CNN Türk</a>، <a href=\"https://www.arabnews.com/node/2640860/amp\" target=\"_blank\" rel=\"noopener noreferrer\">AP, April 2026</a></p>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-rules\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">Help in Türkiye</span>\n      <h2 class=\"reveal\">Numbers worth saving</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-alert\"></use></svg>No national suicide line</h3>\n        <p>In immediate danger, call <bdi class=\"num\" dir=\"ltr\">112</bdi> or go to a hospital emergency department. ALO <bdi class=\"num\" dir=\"ltr\">183</bdi> answers 24/7 in Turkish. For residence questions, the migration authority's YİMER line (<bdi class=\"num\" dir=\"ltr\">157</bdi>) also answers in Farsi; it's an admin line, not counselling.</p>\n        <p class=\"city-src\"><a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-turkey-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a>، <a href=\"https://www.aile.gov.tr/alo-183/alo183pages/hakkinda/\" target=\"_blank\" rel=\"noopener noreferrer\">Family Ministry</a>، <a href=\"https://www.ntv.com.tr/turkiye/yimer-15-binden-fazla-kisinin-kurtarilmasini-sagladi-1738151\" target=\"_blank\" rel=\"noopener noreferrer\">NTV, Aug 2026</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>Therapy with NikMind from Türkiye</h3>\n        <p>Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council, so Turkish insurance won't pay. A session usually costs less than an uncovered private one in Türkiye, and our psychiatrists can write an English report for your local doctor.</p>\n        <p>There are several ways to pay from Türkiye; <a href=\"/en/#faq\">see the payment options here</a>.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"Country page Turkey (EN) · rules\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>Book the free 20-minute conversation</button></div>\n      </article>\n    </div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">About life in Türkiye</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/turkey-residence-permit-stress/\"><span>Turkey Residence Permit Stress: Living Between One Renewal and the Next</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/news-anxiety-iran-abroad/\"><span>News Anxiety in the Iranian Diaspora: Staying Informed Without Drowning</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">Nearby</p></div><div class=\"city-others reveal\"><a href=\"/en/cities/istanbul/\">Istanbul</a><a href=\"/en/cities/ankara/\">Ankara</a><a href=\"/en/countries/armenia/\">Armenia</a><a href=\"/en/countries/uae/\">UAE</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "A few of our therapists",
+   "p": "Psychotherapists, a psychiatrist and a child and adolescent therapist. Dr. Nikdanesh, Dr. Rezazadeh and Dr. Ghazanfari also hold sessions in English.",
+   "pick": [
+    "meysam-nikdanesh",
+    "zahra-rezazadeh",
+    "mohammad-ghazanfari",
+    "nazanin-mirzakhani",
+    "atefeh-mohammadi",
+    "sareh-askari"
+   ]
+  },
+  "reviews": [
+   0,
+   1,
+   2
+  ],
+  "faq_h2": "Questions from Iranians in Türkiye",
+  "faqs": [
+   {
+    "q": "What time are sessions from Türkiye?",
+    "a": "Whenever suits you. When you book, we set the session in Turkish time."
+   },
+   {
+    "q": "How do I pay from Türkiye?",
+    "a": "There are several ways: foreign currency, cryptocurrency or a rial transfer from an Iranian account. When you book, our team will arrange whichever is easiest for you."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "Can your psychiatrist prescribe for me?",
+    "a": "A prescription a Turkish pharmacy will accept has to come from a doctor licensed in Türkiye. Our psychiatrist can assess you and write an English report for your local doctor."
+   }
+  ],
+  "cta": {
+   "eb": "From Türkiye",
+   "h2": "Start with a free conversation",
+   "p": "Tell us in 20 minutes what's weighing on you and where in Türkiye you are. We'll suggest a therapist who has worked with the same thing."
+  }
+ },
+ {
+  "path": "cities/dubai/index.html",
+  "description": "روانشناس ایرانی در دبی: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی با درمانگری بیرون از جمع ایرانی دبی. برای اختلاف زوج‌ها، بچه‌های میان دو فرهنگ و فرسودگی کاری وقتی اقامت به کار بسته است. خط 800506، گفت‌وگوی اول رایگان.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از دبی",
+  "tagline": "در شهری که همه همدیگر را می‌شناسند، جایی برای حرف زدن بیرون از جمع.",
+  "subtitle": "جلسه‌ها تصویری و ۴۵ دقیقه‌ای‌اند و ضبط نمی‌شوند. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>دبی · امارات</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در دبی، بیرون از حلقه‌ای که همه همدیگر را می‌شناسند</h2>\n      <p class=\"reveal\">از دبی می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ با درمانگری که در تهران کار می‌کند و در جمع ایرانی دبی نیست. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-users\"></use></svg>از بستکیه تا امروز</h3>\n        <p>محله‌ی قدیمی بستکیه (الفهیدی امروز) را اوایل قرن بیستم تاجرهایی از بستک ساختند. پژوهشی در International Migration Review جمعیت ایرانی‌های امارات را حدود ۵۰۰ هزار نفر برآورد کرده، پنجمین گروه بزرگ خارجی‌ها، که بیشترشان در دبی‌اند. آمار رسمی تازه‌ای به تفکیک ملیت منتشر نمی‌شود.</p>\n        <p class=\"city-src\"><a href=\"https://www.lonelyplanet.com/points-of-interest/al-fahidi-historical-neighbourhood/1307135\" target=\"_blank\" rel=\"noopener noreferrer\">Lonely Planet</a>، <a href=\"https://eprints.whiterose.ac.uk/id/eprint/147988/1/Persian%20Pride%20and%20Prejudice%20-%20International%20Migration%20Review%20-%20James%20Worrall%20and%20Alam%20Saleh.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Worrall و Saleh، International Migration Review</a></p>\n      </article>\n    </div>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Asia/Dubai\" data-tz-b=\"Asia/Tehran\" data-locale=\"fa-IR\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">الان در دبی</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">الان در تهران</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">وقت جلسه را هر ساعتی که برایت راحت باشد می‌گذاریم.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-privacy\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">جامعه‌ی نزدیک</span>\n      <h2 class=\"reveal\">وقتی حسابدارت، مدرسه‌ی بچه‌ها و صاحبخانه همه خانواده‌ات را می‌شناسند</h2>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">جمع ایرانی دبی قدیمی و به هم پیوسته است. همین نزدیکی کمک می‌کند کار پیدا کنی و بچه‌ها دوست داشته باشند، ولی وقتی پای اختلاف زناشویی، افسردگی یا مشکل یکی از بچه‌ها وسط باشد، همین نزدیکی سنگین می‌شود. خیلی‌ها کمک نمی‌گیرند چون نمی‌خواهند در جمع کسی بپرسد «تو را آنجا دیدم».</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">جلسه‌ی آنلاین با درمانگری که بیرون از این حلقه است این نگرانی را کم می‌کند. پرونده و یادداشت‌ها فقط پیش درمانگر است و جلسه‌ها ضبط نمی‌شوند.</p>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-users\"></use></svg></span>اختلافی که نمی‌خواهی کسی بفهمد</h3>\n        <p>زوج‌درمانی آنلاین، بدون اینکه کسی از جمع دوستان در جریان باشد.</p>\n        <div class=\"acts\"><a href=\"/blog/marriage-counseling-iranians-abroad/\">مشاوره ازدواج برای ایرانیان خارج از کشور: زوج‌درمانی آنلاین به فارسی</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"زوج‌درمانی\" data-source=\"صفحه شهر دبی · زوج\">رزرو در این موضوع</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-sand\"><svg class=\"ic\"><use href=\"#i-baby\"></use></svg></span>بچه‌ای که میان دو فرهنگ بزرگ می‌شود</h3>\n        <p>مدرسه‌ی بین‌المللی، خانه‌ی ایرانی و شهری که هیچ‌کدام را کامل نمی‌پذیرد. درمانگرهای کودک ما با پدر و مادر هم کار می‌کنند.</p>\n        <div class=\"acts\"><a href=\"/blog/bilingual-children/\">کودک دوزبانه در خانواده‌ی ایرانی مهاجر: زبان، هویت و نگرانی‌های پدر و مادر</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"کودک و نوجوان\" data-source=\"صفحه شهر دبی · کودک\">رزرو در این موضوع</button></div>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-work\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">اقامتی که به کار بسته است</span>\n      <h2 class=\"reveal\">اگر کار برود، اقامت هم می‌رود</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>مهلت بعد از لغو ویزا</h3>\n        <p>وقتی ویزای کاری لغو می‌شود، بسته به نوع اقامت بین ۳۰ روز تا شش ماه فرصت داری کار تازه پیدا کنی یا از امارات بروی. بیمه‌ای که کارفرما داده در دبی فقط تا ۳۰ روز بعد از لغو یا تا وقت خروجت فعال می‌ماند.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>کاری که نمی‌شود ولش کرد</h3>\n        <p>برای خیلی‌ها همین قاعده یعنی ساعت‌های طولانی، تعطیلات نرفته و کوتاه نیامدن در برابر مدیری که آزارت می‌دهد. خستگی‌ای که سال‌ها جمع شده گاهی خودش را با بی‌خوابی و زودرنجی نشان می‌دهد.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">۰۳</span>خبری که به خانواده نمی‌دهی</h3>\n        <p>از دست دادن کار در دبی فقط یک مسئله‌ی مالی نیست؛ پای اقامت بچه‌ها و قسط خانه هم وسط است. خیلی‌ها هفته‌ها به کسی نمی‌گویند. لازم نیست این را هم تنها نگه داری.</p>\n      </article>\n    </div>\n    <p class=\"city-src\"><a href=\"https://gulfnews.com/amp/story/living-in-uae%2Fvisa-immigration%2Fhow-to-check-your-grace-period-after-uae-residence-visa-cancellation-1.1712320106389\" target=\"_blank\" rel=\"noopener noreferrer\">Gulf News، مهلت بعد از لغو اقامت</a>، <a href=\"https://gulfnews.com/living-in-uae/visa-immigration/uae-visa-cancellation-health-insurance-grace-period-1.500682203\" target=\"_blank\" rel=\"noopener noreferrer\">Gulf News، بیمه در مهلت</a></p>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-coral\"><svg class=\"ic\"><use href=\"#i-briefcase\"></use></svg></span>فرسودگی کاری</h3>\n        <p>وقتی کار، اقامت و زندگی به هم گره خورده‌اند و استراحت حس عقب افتادن می‌دهد.</p>\n        <div class=\"acts\"><a href=\"/blog/work-stress-in-dubai/\">فشار کاری ایرانیان در دبی: وقتی کار، اقامت و زندگی به هم گره خورده‌اند</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"درمان فردی\" data-source=\"صفحه شهر دبی · کار\">رزرو در این موضوع</button></div>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">کمک در دبی</span>\n      <h2 class=\"reveal\">راه‌های محلی و جلسه‌ی فارسی</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-stethoscope\"></use></svg>بیمه و خط اطمینان</h3>\n        <p>از ۱۴۰۰ بیمه‌ی پایه‌ی دبی هم روانپزشکی و سلامت روان را تا سقف مشخصی پوشش می‌دهد. خط رایگان اطمئن (<bdi class=\"num\" dir=\"ltr\">800506</bdi>) که از اسفند ۱۴۰۴ راه افتاده، هر روز از ۹ صبح تا نیمه‌شب به عربی و انگلیسی جواب می‌دهد.</p>\n        <p class=\"city-src\"><a href=\"https://www.khaleejtimes.com/life-and-living/mental-health-ayurveda-and-homeopathy-now-part-of-basic-insurance-plan-says-dha\" target=\"_blank\" rel=\"noopener noreferrer\">Khaleej Times، ۱۴۰۰</a>، <a href=\"https://mediaoffice.ae/en/news/2026/march/13-03/dubai-health\" target=\"_blank\" rel=\"noopener noreferrer\">دفتر رسانه‌ای دبی، اسفند ۱۴۰۴</a>، <a href=\"https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-united-arab-emirates\" target=\"_blank\" rel=\"noopener noreferrer\">GOV.UK</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه‌ی فارسی با نیک‌مایند</h3>\n        <p>درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند؛ بیمه‌ی امارات هزینه را نمی‌دهد. ولی به فارسی حرف می‌زنی، کسی از جمع ایرانی دبی درمانگرت نیست و جلسه معمولاً از جلسه‌ی خصوصی بی‌پوشش در دبی ارزان‌تر است.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه شهر دبی · راه‌ها\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>اگر همین حالا حالت خوب نیست</h3>\n      <p>نیک‌مایند خدمات اورژانسی ندارد. در خطر فوری با آمبولانس (<bdi class=\"num\" dir=\"ltr\">998</bdi>) یا پلیس (<bdi class=\"num\" dir=\"ltr\">999</bdi>) تماس بگیر یا به اورژانس بیمارستان برو. خط ملی (<bdi class=\"num\" dir=\"ltr\">800 4673</bdi>) را هم می‌شود تماس گرفت یا در واتس‌اپ پیام داد.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-united-arab-emirates-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute، شماره‌های امارات</a>، <a href=\"https://www.emirates247.com/uae-guide/uae-mental-health-helplines-2026-numbers-to-call-in-dubai-abu-dhabi-and-across-the-emirates/6178\" target=\"_blank\" rel=\"noopener noreferrer\">Emirates 24|7، مهر ۱۴۰۵</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">برای خواندن</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/iranian-therapist-dubai/\"><span>روانشناس ایرانی در دبی: حضوری، آنلاین و دغدغه‌ی محرمانگی</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/work-stress-in-dubai/\"><span>فشار کاری ایرانیان در دبی: وقتی کار، اقامت و زندگی به هم گره خورده‌اند</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/family-counseling-iranians-abroad/\"><span>مشاوره خانواده برای ایرانیان خارج از کشور: وقتی نقش‌ها در خانه جابه‌جا می‌شوند</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">شهرهای دیگر امارات و کشورهای نزدیک</p></div><div class=\"city-others reveal\"><a href=\"/cities/abu-dhabi/\">ابوظبی</a><a href=\"/countries/uae/\">روانشناس ایرانی در امارات</a><a href=\"/cities/istanbul/\">استانبول</a><a href=\"/cities/ankara/\">آنکارا</a><a href=\"/countries/turkey/\">روانشناس ایرانی در ترکیه</a><a href=\"/cities/yerevan/\">ایروان</a><a href=\"/countries/armenia/\">روانشناس ایرانی در ارمنستان</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "پنج درمانگر برای رابطه، فرسودگی و بچه‌ها",
+   "p": "زوج‌درمانگر، درمانگر تحلیلی، روان‌درمانگر کودک و دکترای روانشناسی بالینی. فهرست کامل بیش از ۴۰ درمانگر در صفحه‌ی درمانگرهاست.",
+   "pick": [
+    "meysam-nikdanesh",
+    "mohammadreza-mohseni",
+    "fariba-kamali",
+    "elham-shariati",
+    "hani-rahimi"
+   ]
+  },
+  "reviews": [
+   0,
+   1,
+   3
+  ],
+  "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از دبی",
+  "faqs": [
+   {
+    "q": "از دبی چه ساعتی می‌توانم جلسه بگیرم؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت دبی هماهنگ می‌کنیم."
+   },
+   {
+    "q": "کسی از جلسه‌ی من باخبر می‌شود؟",
+    "a": "نه. جلسه‌ها ضبط نمی‌شوند و پرونده و یادداشت‌ها فقط پیش درمانگر است. درمانگر در دبی زندگی نمی‌کند و از جمع ایرانی آنجا نیست."
+   },
+   {
+    "q": "بیمه‌ی من در دبی هزینه را می‌دهد؟",
+    "a": "معمولاً نه، چون درمانگرهای ما پروانه‌ی ایران را دارند. اگر بیمه یا کارفرما نامه یا گواهی جلسه خواست، می‌نویسیم؛ پذیرفتنش با خود آن‌هاست."
+   },
+   {
+    "q": "من و همسرم ساعت کاری متفاوتی داریم؛ زوج‌درمانی چطور برگزار می‌شود؟",
+    "a": "آنلاین. می‌توانید کنار هم بنشینید یا هر کدام از جای خودتان وصل شوید؛ وقت جلسه را با برنامه‌ی هر دو هماهنگ می‌کنیم."
+   },
+   {
+    "q": "اگر با درمانگرم جور نشدم چه؟",
+    "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر از جلسه ناراضی بودی و بازپرداخت خواستی، ظرف ۷۲ ساعت انجام می‌شود."
+   }
+  ],
+  "cta": {
+   "eb": "از دبی",
+   "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، رایگان",
+   "p": "بگو در دبی چه چیزی سنگین شده؛ درمانگری پیشنهاد می‌شود که با همین موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/cities/dubai/index.html",
+  "description": "Farsi-speaking therapist in Dubai: 45-minute online sessions in Farsi or English with a therapist outside your community. For burnout when the job holds the visa, couples and growing up Iranian in Dubai. Itma'en 800506, first conversation free.",
+  "h1_sub": "Online sessions in Farsi, from Dubai",
+  "tagline": "In a city where everyone knows your family, a place to talk outside it.",
+  "subtitle": "Video sessions of 45 minutes, never recorded. The first 20-minute conversation is free.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>Dubai · UAE</span>\n      <h2 class=\"reveal\">A Farsi-speaking therapist in Dubai, outside the circle</h2>\n      <p class=\"reveal\">From anywhere in Dubai, NikMind offers 45-minute online sessions in Farsi or English with a therapist who lives in Tehran, not in your community. The first 20-minute conversation is free.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">Iranian merchants from Bastak built the old Bastakiya quarter in the early 1900s, and a study in the International Migration Review put the Iranian community in the UAE at around 500,000, most of them in Dubai. Plenty of people reading this were born here, went to international schools here, and still hold a residence visa rather than a passport.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">Growing up Iranian in Dubai can mean speaking English at work, Farsi at home and Arabic at the bank, and not being fully 'from' anywhere. It can also mean a community where everyone knows your parents. That's often exactly why people look for a therapist outside it.</p>\n    <p class=\"city-src\"><a href=\"https://www.lonelyplanet.com/points-of-interest/al-fahidi-historical-neighbourhood/1307135\" target=\"_blank\" rel=\"noopener noreferrer\">Lonely Planet</a>، <a href=\"https://eprints.whiterose.ac.uk/id/eprint/147988/1/Persian%20Pride%20and%20Prejudice%20-%20International%20Migration%20Review%20-%20James%20Worrall%20and%20Alam%20Saleh.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Worrall and Saleh, International Migration Review</a></p>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Asia/Dubai\" data-tz-b=\"Asia/Tehran\" data-locale=\"en-GB\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">Now in Dubai</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">Now in Tehran</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">We'll book your session for whatever time suits you.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">What comes up in Dubai</span>\n      <h2 class=\"reveal\">Work, visas and family</h2>\n    </div>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-coral\"><svg class=\"ic\"><use href=\"#i-briefcase\"></use></svg></span>When the job holds the visa</h3>\n        <p>If a work visa is cancelled you have between 30 days and six months, depending on the visa type, to find new work or leave. That rule shapes how hard people push themselves.</p>\n        <div class=\"acts\"><a href=\"/en/blog/work-stress-in-dubai/\">Work Stress in Dubai: When Your Job, Visa and Life Are All Tied Together</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Individual Therapy\" data-source=\"City page Dubai (EN) · work\">Book for this</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-users\"></use></svg></span>Couples and two cultures</h3>\n        <p>Mixed couples, or two Iranians raised in different places. Online couples sessions in Farsi or English.</p>\n        <div class=\"acts\"><a href=\"/en/blog/marriage-counseling-iranians-abroad/\">Farsi Speaking Marriage Counselor: Online Couples Therapy for Iranians Abroad</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Couples Therapy\" data-source=\"City page Dubai (EN) · couples\">Book for this</button></div>\n      </article>\n    </div>\n    <p class=\"city-src\"><a href=\"https://gulfnews.com/amp/story/living-in-uae%2Fvisa-immigration%2Fhow-to-check-your-grace-period-after-uae-residence-visa-cancellation-1.1712320106389\" target=\"_blank\" rel=\"noopener noreferrer\">Gulf News</a></p>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-stethoscope\"></use></svg>Local options</h3>\n        <p>Dubai's basic insurance plan has included mental health and psychiatry, up to a set limit, since 2021. Itma'en (<bdi class=\"num\" dir=\"ltr\">800506</bdi>), launched in March 2026, is free and answers daily from 9 am to midnight in Arabic and English.</p>\n        <p class=\"city-src\"><a href=\"https://www.khaleejtimes.com/life-and-living/mental-health-ayurveda-and-homeopathy-now-part-of-basic-insurance-plan-says-dha\" target=\"_blank\" rel=\"noopener noreferrer\">Khaleej Times</a>، <a href=\"https://mediaoffice.ae/en/news/2026/march/13-03/dubai-health\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai Media Office</a>، <a href=\"https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-united-arab-emirates\" target=\"_blank\" rel=\"noopener noreferrer\">GOV.UK</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>Sessions with NikMind</h3>\n        <p>Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council, so UAE insurance won't pay. Sessions aren't recorded, notes stay with your therapist, and nobody in your Dubai circle is on the other end.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"City page Dubai (EN) · options\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>Book the free 20-minute conversation</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>If you're not safe right now</h3>\n      <p>NikMind is not an emergency service. In immediate danger call <bdi class=\"num\" dir=\"ltr\">998</bdi> (ambulance) or <bdi class=\"num\" dir=\"ltr\">999</bdi> (police), or go to a hospital emergency department. The national line <bdi class=\"num\" dir=\"ltr\">800 4673</bdi> takes calls and WhatsApp messages.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-united-arab-emirates-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a>، <a href=\"https://www.emirates247.com/uae-guide/uae-mental-health-helplines-2026-numbers-to-call-in-dubai-abu-dhabi-and-across-the-emirates/6178\" target=\"_blank\" rel=\"noopener noreferrer\">Emirates 24|7</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">More to read</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/iranian-therapist-dubai/\"><span>Iranian Therapist in Dubai: Local Options, Privacy and Therapy in Farsi</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/bilingual-children/\"><span>Raising Bilingual Children in an Iranian Family Abroad: Language, Identity and Common Worries</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">UAE and nearby</p></div><div class=\"city-others reveal\"><a href=\"/en/cities/abu-dhabi/\">Abu Dhabi</a><a href=\"/en/countries/uae/\">Farsi-speaking therapists in the UAE</a><a href=\"/en/cities/istanbul/\">Istanbul</a><a href=\"/en/cities/ankara/\">Ankara</a><a href=\"/en/countries/turkey/\">Farsi-speaking therapists in Turkey</a><a href=\"/en/cities/yerevan/\">Yerevan</a><a href=\"/en/countries/armenia/\">Farsi-speaking therapists in Armenia</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "Five therapists for couples, burnout and families",
+   "p": "A couples therapist, an analytic therapist, a child therapist and a PhD clinical psychologist. The full list of 40+ therapists is on the therapists page.",
+   "pick": [
+    "meysam-nikdanesh",
+    "mohammadreza-mohseni",
+    "fariba-kamali",
+    "elham-shariati",
+    "hani-rahimi"
+   ]
+  },
+  "reviews": [
+   0,
+   1,
+   3
+  ],
+  "faq_h2": "Common questions from Dubai",
+  "faqs": [
+   {
+    "q": "What times can I book from Dubai?",
+    "a": "Whenever suits you. When you book, we set the session in Dubai time."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "Will anyone find out I'm in therapy?",
+    "a": "No. Sessions aren't recorded and your file and notes stay with your therapist, who doesn't live in Dubai."
+   },
+   {
+    "q": "Will my insurance pay?",
+    "a": "Usually not, because NikMind's therapists are licensed in Iran. If your insurer or employer asks, we can write a letter and session certificates; whether they accept them is up to them."
+   },
+   {
+    "q": "What if the therapist isn't the right fit?",
+    "a": "Tell us and we'll switch you to someone else, free. A refund for a session you weren't happy with goes through within 72 hours."
+   }
+  ],
+  "cta": {
+   "eb": "From Dubai",
+   "h2": "A free 20-minute conversation",
+   "p": "Tell us what has become heavy in Dubai. We'll suggest a therapist who has worked with the same thing."
+  }
+ },
+ {
+  "path": "cities/abu-dhabi/index.html",
+  "description": "روانشناس ایرانی در ابوظبی: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی برای خانواده‌هایی که پرونده‌ی مهاجرتشان متوقف شده، زوج‌هایی با دو برنامه‌ی متفاوت و بچه‌هایی که منتظر بودند. خط شبانه‌روزی 800-SAKINA، گفت‌وگوی اول رایگان.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از ابوظبی",
+  "tagline": "اینجا اتاق انتظار نیست؛ زندگی‌ات همین حالا جریان دارد.",
+  "subtitle": "جلسه‌ها تصویری و ۴۵ دقیقه‌ای‌اند. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>ابوظبی · امارات</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در ابوظبی، وقتی برنامه‌ی زندگی نیمه‌کاره مانده</h2>\n      <p class=\"reveal\">از ابوظبی، العین یا هر جای این امارت می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ به فارسی یا انگلیسی، در هر ساعتی که برایت راحت است. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>سفارتی که مصاحبه‌ها در آن بود</h3>\n        <p>وزارت خارجه‌ی آمریکا سفارتش در ابوظبی را، کنار آنکارا و ایروان، برای مصاحبه‌ی ویزای مهاجرتی ساکنان ایران تعیین کرده است. سال‌ها خانواده‌هایی برای همین مصاحبه به ابوظبی آمدند و بعضی ماندند تا جواب برسد.</p>\n        <p class=\"city-src\"><a href=\"https://travel.state.gov/content/travel/en/us-visas/Supplements/Supplements_by_Post/ABD-Abu-Dhabi.html\" target=\"_blank\" rel=\"noopener noreferrer\">وزارت خارجه‌ی آمریکا، صفحه‌ی ابوظبی</a>، <a href=\"https://travel.state.gov/en/newsroom/visas/2025/adjudicating-iv-applicants-in-their-country-of-residence.html\" target=\"_blank\" rel=\"noopener noreferrer\">فهرست سفارت‌ها</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>۱۹ خرداد ۱۴۰۴</h3>\n        <p>از این روز صدور ویزای تازه‌ی مهاجرتی آمریکا برای اتباع ایران متوقف شد و از ۱۱ دی ۱۴۰۴ استثنای بستگان درجه‌یک هم برداشته شد. برای خانواده‌هایی که مصاحبه‌شان را در ابوظبی داده بودند یا منتظر نوبتش بودند، مسیر یک‌باره بسته شد؛ بی‌آنکه کسی بگوید تا کی.</p>\n        <p class=\"city-src\"><a href=\"https://niacouncil.org/faq-president-trumps-2025-travel-ban/\" target=\"_blank\" rel=\"noopener noreferrer\">NIAC، پرسش و پاسخ ممنوعیت ورود ۲۰۲۵</a></p>\n      </article>\n    </div>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Asia/Dubai\" data-tz-b=\"Asia/Tehran\" data-locale=\"fa-IR\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">الان در ابوظبی</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">الان در تهران</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">وقت جلسه را هر ساعتی که برایت راحت باشد می‌گذاریم.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-plan\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">سوگ یک برنامه</span>\n      <h2 class=\"reveal\">وقتی چیزی را از دست داده‌ای که هنوز اتفاق نیفتاده بود</h2>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">در روان‌درمانی به این حالت «فقدان مبهم» می‌گوییم: نه چیزی کاملاً تمام شده و نه می‌شود منتظرش ماند. خانه‌ی تهران فروخته شده، به بچه‌ها گفته‌اید «سال بعد»، پدر یا مادر آن طرف منتظرند و برنامه‌ای که سال‌ها رویش کار کرده‌اید حالا روی میز یک اداره مانده است.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">این سوگ معمولاً دیده نمی‌شود، چون کسی نمرده و چیزی خراب نشده. ولی خشم، بی‌حوصلگی، دعوا سر «حالا چه کنیم» و حس شکست جلوی بچه‌ها واقعی‌اند. در جلسه کمک می‌کنیم این ابهام را تحمل کنی، با شریک زندگی‌ات درباره‌ی برنامه‌ی بعد حرف بزنی و زندگی در ابوظبی را دوباره «زندگی» حساب کنی، نه اتاق انتظار.</p>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-powder\"><svg class=\"ic\"><use href=\"#i-heart\"></use></svg></span>سوگ و ناامیدی بعد از توقف پرونده</h3>\n        <p>وقتی برنامه‌ی مهاجرت متوقف شده و نمی‌دانی تا کی.</p>\n        <div class=\"acts\"><a href=\"/blog/regret-after-immigration/\">پشیمانی از مهاجرت: حس طبیعی یا زنگ خطر؟</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"روان‌شناسی مهاجرت\" data-source=\"صفحه شهر ابوظبی · پرونده\">رزرو در این موضوع</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-users\"></use></svg></span>زوج‌هایی که دو برنامه‌ی متفاوت دارند</h3>\n        <p>یکی می‌خواهد صبر کند، دیگری می‌خواهد مسیر را عوض کند. زوج‌درمانی کمک می‌کند تصمیم را با هم بگیرید.</p>\n        <div class=\"acts\"><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"زوج‌درمانی\" data-source=\"صفحه شهر ابوظبی · زوج\">رزرو در این موضوع</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-sand\"><svg class=\"ic\"><use href=\"#i-baby\"></use></svg></span>بچه‌هایی که «سال بعد» را باور کرده بودند</h3>\n        <p>درمانگرهای کودک ما کمک می‌کنند با بچه‌ها درباره‌ی برنامه‌ای که عوض شده صادقانه حرف بزنید.</p>\n        <div class=\"acts\"><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"کودک و نوجوان\" data-source=\"صفحه شهر ابوظبی · کودک\">رزرو در این موضوع</button></div>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">کمک در ابوظبی</span>\n      <h2 class=\"reveal\">یک خط شبانه‌روزی و جلسه‌ی فارسی</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-phone\"></use></svg>800-SAKINA</h3>\n        <p>اداره‌ی بهداشت ابوظبی ۱۲ اسفند ۱۴۰۴ خط شبانه‌روزی <bdi class=\"num\" dir=\"ltr\">800 725462</bdi> را راه انداخت؛ رایگان، به عربی و انگلیسی، با متخصص‌های سلامت روان. خط استجابه‌ی صحه (<bdi class=\"num\" dir=\"ltr\">800 1717</bdi>) هم پشتیبانی روانی می‌دهد.</p>\n        <p class=\"city-src\"><a href=\"https://www.doh.gov.ae/en/news/doh-activates-247-mental-health-support-hotline-800-sakina-(725462)\" target=\"_blank\" rel=\"noopener noreferrer\">اداره‌ی بهداشت ابوظبی، ۱۲ اسفند ۱۴۰۴</a>، <a href=\"https://gulfnews.com/lifestyle/you-do-not-have-to-cope-alone-10-free-uae-mental-health-services-1.500462890\" target=\"_blank\" rel=\"noopener noreferrer\">Gulf News</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه‌ی فارسی با نیک‌مایند</h3>\n        <p>درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند؛ بیمه‌ی امارات هزینه را نمی‌دهد. ولی لازم نیست ماجرای پرونده و خانواده را برای کسی ترجمه کنی؛ به زبان خودت از همان جلسه‌ی اول شروع می‌کنی.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه شهر ابوظبی · راه‌ها\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>اگر همین حالا حالت خوب نیست</h3>\n      <p>نیک‌مایند خدمات اورژانسی ندارد. در خطر فوری با آمبولانس (<bdi class=\"num\" dir=\"ltr\">998</bdi>) یا پلیس (<bdi class=\"num\" dir=\"ltr\">999</bdi>) تماس بگیر یا به اورژانس بیمارستان برو. خط سکینه (<bdi class=\"num\" dir=\"ltr\">800 725462</bdi>) شبانه‌روز جواب می‌دهد.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-united-arab-emirates-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a>، <a href=\"https://www.doh.gov.ae/en/news/doh-activates-247-mental-health-support-hotline-800-sakina-(725462)\" target=\"_blank\" rel=\"noopener noreferrer\">اداره‌ی بهداشت ابوظبی</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">برای خواندن</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/anxiety-before-immigration/\"><span>اضطراب قبل از مهاجرت: وقتی هنوز نرفته‌ای ولی دلت آرام نمی‌گیرد</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/news-anxiety-iran-abroad/\"><span>اضطراب اخبار ایران از دور: باخبر بمان، غرق نشو</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">شهرهای دیگر امارات و کشورهای نزدیک</p></div><div class=\"city-others reveal\"><a href=\"/cities/dubai/\">دبی</a><a href=\"/countries/uae/\">روانشناس ایرانی در امارات</a><a href=\"/cities/istanbul/\">استانبول</a><a href=\"/cities/ankara/\">آنکارا</a><a href=\"/countries/turkey/\">روانشناس ایرانی در ترکیه</a><a href=\"/cities/yerevan/\">ایروان</a><a href=\"/countries/armenia/\">روانشناس ایرانی در ارمنستان</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "پنج درمانگر برای سوگ، رابطه و بچه‌ها",
+   "p": "روانشناس سلامت، درمانگر تحلیلی، روان‌درمانگر کودک و نوجوان و روان‌درمانگر. فهرست کامل بیش از ۴۰ درمانگر در صفحه‌ی درمانگرهاست.",
+   "pick": [
+    "meysam-nikdanesh",
+    "sadaf-mafhoom",
+    "mohammadreza-daroonparvar",
+    "farimah-farhangi",
+    "zahra-rezazadeh"
+   ]
+  },
+  "reviews": [
+   1,
+   2,
+   3
+  ],
+  "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از ابوظبی",
+  "faqs": [
+   {
+    "q": "از ابوظبی چه ساعتی می‌توانم جلسه بگیرم؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت ابوظبی هماهنگ می‌کنیم."
+   },
+   {
+    "q": "پرونده‌ی ما متوقف شده و نمی‌دانیم چه کنیم. درمانگر می‌تواند تصمیم را بگیرد؟",
+    "a": "تصمیم با خودتان است و درباره‌ی پرونده‌ی حقوقی هم نظر نمی‌دهیم. کاری که در جلسه می‌شود کرد این است که با فشار کمتری فکر کنید و با هم حرف بزنید، نه علیه هم."
+   },
+   {
+    "q": "یکی از ما در ایران است؛ زوج‌درمانی ممکن است؟",
+    "a": "بله. جلسه آنلاین است و هر کدام از جای خودتان وصل می‌شوید."
+   },
+   {
+    "q": "بیمه‌ی ابوظبی هزینه را می‌دهد؟",
+    "a": "معمولاً نه، چون درمانگرهای ما پروانه‌ی ایران را دارند. اگر بیمه نامه یا گواهی جلسه خواست، می‌نویسیم؛ پذیرفتنش با خود بیمه است."
+   },
+   {
+    "q": "اگر با درمانگرم جور نشدم چه؟",
+    "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر از جلسه ناراضی بودی و بازپرداخت خواستی، ظرف ۷۲ ساعت انجام می‌شود."
+   }
+  ],
+  "cta": {
+   "eb": "از ابوظبی",
+   "h2": "از گفت‌وگوی رایگان شروع کن",
+   "p": "در ۲۰ دقیقه بگو چه چیزی نیمه‌کاره مانده و چه چیزی سنگین شده؛ درمانگری پیشنهاد می‌شود که با همین موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/cities/abu-dhabi/index.html",
+  "description": "Farsi-speaking therapist in Abu Dhabi: 45-minute online sessions in Farsi or English for families whose immigration plans are on hold, couples with two different plans, and anyone waiting. 800-SAKINA 24/7, first conversation free.",
+  "h1_sub": "Online sessions in Farsi, from Abu Dhabi",
+  "tagline": "This isn't a waiting room. Your life is happening now.",
+  "subtitle": "Video sessions of 45 minutes. The first 20-minute conversation is free.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>Abu Dhabi · UAE</span>\n      <h2 class=\"reveal\">A Farsi-speaking therapist in Abu Dhabi, when the plan is on hold</h2>\n      <p class=\"reveal\">From Abu Dhabi, Al Ain or anywhere in the emirate, NikMind offers 45-minute online sessions in Farsi or English at a time that suits you. The first 20-minute conversation is free.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">The US Embassy in Abu Dhabi is one of three posts, with Ankara and Yerevan, designated for immigrant visa interviews of people living in Iran. Since 9 June 2025, new US immigrant visas for Iranian nationals have been suspended, and on 1 January 2026 the exception for immediate relatives was removed too. For families who had interviewed here or were waiting for a date, the road closed with no end date given.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">If your partner, a parent or your own green card was part of that pipeline, you may be living with something therapists call ambiguous loss: nothing has ended, but you can't plan around it either.</p>\n    <p class=\"city-src\"><a href=\"https://travel.state.gov/content/travel/en/us-visas/Supplements/Supplements_by_Post/ABD-Abu-Dhabi.html\" target=\"_blank\" rel=\"noopener noreferrer\">US State Department</a>، <a href=\"https://niacouncil.org/faq-president-trumps-2025-travel-ban/\" target=\"_blank\" rel=\"noopener noreferrer\">NIAC: 2025 travel ban FAQ</a></p>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Asia/Dubai\" data-tz-b=\"Asia/Tehran\" data-locale=\"en-GB\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">Now in Abu Dhabi</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">Now in Tehran</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">We'll book your session for whatever time suits you.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">Help in Abu Dhabi</span>\n      <h2 class=\"reveal\">A 24/7 line, and sessions in Farsi or English</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">01</span>800-SAKINA</h3>\n        <p>Abu Dhabi's Department of Health opened <bdi class=\"num\" dir=\"ltr\">800 725462</bdi> on 3 March 2026: free, 24/7, Arabic and English, staffed by mental health professionals. SEHA's Estijaba line (<bdi class=\"num\" dir=\"ltr\">800 1717</bdi>) also offers support.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">02</span>NikMind</h3>\n        <p>Our therapists work in Tehran and are licensed in Iran, so local insurance won't pay. You can start this week, and couples sessions work even if one of you is still in Iran.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">03</span>When it's urgent</h3>\n        <p>NikMind is not an emergency service. Call <bdi class=\"num\" dir=\"ltr\">998</bdi> (ambulance) or <bdi class=\"num\" dir=\"ltr\">999</bdi> (police), or go to a hospital emergency department.</p>\n      </article>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.doh.gov.ae/en/news/doh-activates-247-mental-health-support-hotline-800-sakina-(725462)\" target=\"_blank\" rel=\"noopener noreferrer\">Department of Health Abu Dhabi</a>، <a href=\"https://gulfnews.com/lifestyle/you-do-not-have-to-cope-alone-10-free-uae-mental-health-services-1.500462890\" target=\"_blank\" rel=\"noopener noreferrer\">Gulf News</a>، <a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-united-arab-emirates-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a></p>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-users\"></use></svg></span>Two people, two plans</h3>\n        <p>One of you wants to wait, the other wants to change course. Couples sessions help you decide together.</p>\n        <div class=\"acts\"><a href=\"/en/blog/long-distance-relationship-immigration/\">Long Distance Relationship After Moving Abroad: What Helps and What to Watch For</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Couples Therapy\" data-source=\"City page Abu Dhabi (EN) · couples\">Book for this</button></div>\n      </article>\n    </div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">More to read</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/anxiety-before-immigration/\"><span>Anxiety Before Moving Abroad: When You Haven't Left Yet but Can't Settle</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/news-anxiety-iran-abroad/\"><span>News Anxiety in the Iranian Diaspora: Staying Informed Without Drowning</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">UAE and nearby</p></div><div class=\"city-others reveal\"><a href=\"/en/cities/dubai/\">Dubai</a><a href=\"/en/countries/uae/\">Farsi-speaking therapists in the UAE</a><a href=\"/en/cities/istanbul/\">Istanbul</a><a href=\"/en/cities/ankara/\">Ankara</a><a href=\"/en/countries/turkey/\">Farsi-speaking therapists in Turkey</a><a href=\"/en/cities/yerevan/\">Yerevan</a><a href=\"/en/countries/armenia/\">Farsi-speaking therapists in Armenia</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "Five therapists for loss, couples and children",
+   "p": "A health psychologist, an analytic therapist, a child and adolescent therapist and a psychotherapist. The full list of 40+ therapists is on the therapists page.",
+   "pick": [
+    "meysam-nikdanesh",
+    "sadaf-mafhoom",
+    "mohammadreza-daroonparvar",
+    "farimah-farhangi",
+    "zahra-rezazadeh"
+   ]
+  },
+  "reviews": [
+   1,
+   2,
+   3
+  ],
+  "faq_h2": "Common questions from Abu Dhabi",
+  "faqs": [
+   {
+    "q": "What times can I book from Abu Dhabi?",
+    "a": "Whenever suits you. When you book, we set the session in UAE time."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "Can a therapist tell us what to do about our visa case?",
+    "a": "No, and we don't give legal advice. What sessions can do is lower the pressure so you can think, and talk to each other rather than past each other."
+   },
+   {
+    "q": "What if the therapist isn't the right fit?",
+    "a": "Tell us and we'll switch you to someone else, free. A refund for a session you weren't happy with goes through within 72 hours."
+   }
+  ],
+  "cta": {
+   "eb": "From Abu Dhabi",
+   "h2": "Start with a free conversation",
+   "p": "Tell us in 20 minutes what's on hold and what has become heavy. We'll suggest a therapist who has worked with the same thing."
+  }
+ },
+ {
+  "path": "countries/uae/index.html",
+  "description": "روانشناس ایرانی در امارات: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی یا انگلیسی از هر امارت، با درمانگری بیرون از جمع ایرانی. بیمه‌ی اجباری، قانون محرمانگی، خط‌های 800 4673، 800506 و 800-SAKINA، و صفحه‌های دبی و ابوظبی.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از هر جای امارات",
+  "tagline": "نزدیک به خانه، ولی بیرون از جمعی که همه همدیگر را می‌شناسند.",
+  "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است و ضبط نمی‌شود. وقت جلسه را با ساعت شهر خودت هماهنگ می‌کنیم و گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
+  "sections_html": "<!-- ===================== COUNTRY: UAE ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-globe\"></use></svg>امارات</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در امارات، از شارجه تا العین</h2>\n      <p class=\"reveal\">از هر امارت می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ به فارسی یا انگلیسی، با درمانگری که در جمع ایرانی امارات نیست، در هر ساعتی که برایت راحت است.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">امارات آمار رسمی جمعیت را به تفکیک ملیت منتشر نمی‌کند. پژوهشی در International Migration Review ایرانی‌های امارات را حدود ۵۰۰ هزار نفر برآورد کرده، پنجمین گروه بزرگ خارجی‌ها؛ سرکنسول ایران در دبی شهریور ۱۴۰۴ عدد تازه را حدود ۸۰۰ هزار نفر گفت. بیشتر این جمعیت در دبی زندگی می‌کند.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">برای <a href=\"/cities/dubai/\">دبی</a> و <a href=\"/cities/abu-dhabi/\">ابوظبی</a> صفحه‌ی جدا داریم. اگر در شارجه، عجمان، رأس‌الخیمه یا فجیره‌ای، همین صفحه برای توست.</p>\n    <p class=\"city-src\"><a href=\"https://eprints.whiterose.ac.uk/id/eprint/147988/1/Persian%20Pride%20and%20Prejudice%20-%20International%20Migration%20Review%20-%20James%20Worrall%20and%20Alam%20Saleh.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Worrall و Saleh، International Migration Review</a>، <a href=\"https://gulfnews.com/amp/story/uae%2Fthousands-of-iranian-expats-join-mega-dubai-celebration-of-uaeiran-friendship-1.500268337\" target=\"_blank\" rel=\"noopener noreferrer\">Gulf News، شهریور ۱۴۰۴</a></p>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-rules\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">قانون‌هایی که در همه‌ی امارات یکی است</span>\n      <h2 class=\"reveal\">سه چیز که بهتر است بدانی</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>بیمه‌ی اجباری، با یک استثنا</h3>\n        <p>از ۱۲ دی ۱۴۰۳ بیمه‌ی درمانی برای همه‌ی کارکنان بخش خصوصی و کارگران خانگی در هر هفت امارت اجباری است. ولی طبق راهنمای Gulf News، بسته‌ی پایه‌ی کارکنان در امارت‌های شمالی بیماری‌های روان را جز در موارد اورژانسی پوشش نمی‌دهد؛ پیش از هر چیز جدول مزایای بیمه‌ی خودت را ببین.</p>\n        <p class=\"city-src\"><a href=\"https://mohre.gov.ae/en/media-center/awareness-and-guidance/health-insurance-scheme.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">وزارت منابع انسانی امارات</a>، <a href=\"https://gulfnews.com/living-in-uae/health/uae-workers-a-guide-to-the-new-basic-health-insurance-benefits-and-exclusions-1.500009947\" target=\"_blank\" rel=\"noopener noreferrer\">Gulf News</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>محرمانگی، به حکم قانون</h3>\n        <p>قانون فدرال سلامت روان که آذر ۱۴۰۲ صادر شد، محرمانه ماندن همه‌ی اطلاعات بیمار را تضمین می‌کند و حق شکایت و توضیح کامل حقوق را به رسمیت می‌شناسد.</p>\n        <p class=\"city-src\"><a href=\"https://www.wam.ae/en/article/aq8dqhz-uae-government-issues-federal-decree-mental\" target=\"_blank\" rel=\"noopener noreferrer\">خبرگزاری WAM، آذر ۱۴۰۲</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">۰۳</span>خودکشی دیگر جرم نیست</h3>\n        <p>با اصلاح قانون جرایم و مجازات‌ها در ۱۶ مهر ۱۴۰۵، اقدام به خودکشی در امارات دیگر جرم نیست و تشویق یا کمک به آن مجازات سنگین‌تری دارد. متخصص‌های امارات می‌گویند تا پیش از این، ترس از پرونده‌ی کیفری خیلی‌ها را از گفتن افکار خودکشی بازمی‌داشت.</p>\n        <p class=\"city-src\"><a href=\"https://uaelegislation.gov.ae/en/news/uae-government-issues-a-federal-decree-law-amending-certain-provisions-of-the-crimes-and-penalties-law\" target=\"_blank\" rel=\"noopener noreferrer\">پورتال قوانین امارات، مهر ۱۴۰۵</a>، <a href=\"https://gulfnews.com/uae/uae-decriminalises-attempted-suicide-under-new-law-1.500703379\" target=\"_blank\" rel=\"noopener noreferrer\">Gulf News</a></p>\n      </article>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">فروردین ۱۴۰۵ خبرهای زیادی درباره‌ی وضعیت اقامت ایرانی‌ها در امارات دست‌به‌دست شد و وزارت خارجه‌ی امارات در بیانیه‌ای این ادعاها را نادرست خواند و جامعه‌ی ایرانی را «بخشی جدایی‌ناپذیر» از جامعه‌ی امارات نامید. از نگاه درمانی، اضطرابی که از شایعه می‌آید شکل خاصی دارد: هر پیام تازه در گروه خانوادگی دوباره ذهن را به حالت آماده‌باش می‌برد. یاد گرفتن اینکه کِی خبر را چک کنی و کِی گوشی را کنار بگذاری، بخشی از کاری است که در جلسه می‌کنیم.</p>\n    <p class=\"city-src\"><a href=\"https://www.mofa.gov.ae/en/mediahub/news/2026/4/2/uae-iran\" target=\"_blank\" rel=\"noopener noreferrer\">وزارت خارجه‌ی امارات، ۱۳ فروردین ۱۴۰۵</a></p>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-powder\"><svg class=\"ic\"><use href=\"#i-message\"></use></svg></span>اضطراب خبر و شایعه</h3>\n        <p>وقتی هر پیام گروه خانوادگی خواب را می‌برد و تصمیم‌ها را عقب می‌اندازد.</p>\n        <div class=\"acts\"><a href=\"/blog/news-anxiety-iran-abroad/\">اضطراب اخبار ایران از دور: باخبر بمان، غرق نشو</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"درمان فردی\" data-source=\"صفحه کشور امارات · خبر\">رزرو در این موضوع</button></div>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-help\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">کمک در امارات</span>\n      <h2 class=\"reveal\">خط‌ها و جلسه‌ی فارسی</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه با نیک‌مایند از امارات</h3>\n        <p>درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند؛ بیمه‌ی امارات هزینه را نمی‌دهد. ولی به فارسی حرف می‌زنی، جلسه‌ها ضبط نمی‌شوند و جلسه معمولاً از جلسه‌ی خصوصی بی‌پوشش در امارات ارزان‌تر است.</p>\n        <p>از امارات چند راه برای پرداخت داریم؛ <a href=\"/#faq\">روش‌های پرداخت را اینجا ببین</a>.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه کشور امارات · راه‌ها\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>اگر در خطری</h3>\n      <p>نیک‌مایند خدمات اورژانسی ندارد. در خطر فوری با آمبولانس (<bdi class=\"num\" dir=\"ltr\">998</bdi>) یا پلیس (<bdi class=\"num\" dir=\"ltr\">999</bdi>) تماس بگیر. خط ملی <bdi class=\"num\" dir=\"ltr\">800 4673</bdi> تلفن و واتس‌اپ جواب می‌دهد. در دبی خط اطمئن (<bdi class=\"num\" dir=\"ltr\">800506</bdi>) و در ابوظبی خط شبانه‌روزی سکینه (<bdi class=\"num\" dir=\"ltr\">800 725462</bdi>) هم هست.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-united-arab-emirates-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a>، <a href=\"https://www.emirates247.com/uae-guide/uae-mental-health-helplines-2026-numbers-to-call-in-dubai-abu-dhabi-and-across-the-emirates/6178\" target=\"_blank\" rel=\"noopener noreferrer\">Emirates 24|7، مهر ۱۴۰۵</a>، <a href=\"https://mediaoffice.ae/en/news/2026/march/13-03/dubai-health\" target=\"_blank\" rel=\"noopener noreferrer\">دفتر رسانه‌ای دبی</a>، <a href=\"https://www.doh.gov.ae/en/news/doh-activates-247-mental-health-support-hotline-800-sakina-(725462)\" target=\"_blank\" rel=\"noopener noreferrer\">اداره‌ی بهداشت ابوظبی</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">درباره‌ی زندگی در امارات</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/iranian-therapist-dubai/\"><span>روانشناس ایرانی در دبی: حضوری، آنلاین و دغدغه‌ی محرمانگی</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/work-stress-in-dubai/\"><span>فشار کاری ایرانیان در دبی: وقتی کار، اقامت و زندگی به هم گره خورده‌اند</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/news-anxiety-iran-abroad/\"><span>اضطراب اخبار ایران از دور: باخبر بمان، غرق نشو</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">شهرها و کشورهای نزدیک</p></div><div class=\"city-others reveal\"><a href=\"/cities/dubai/\">دبی</a><a href=\"/cities/abu-dhabi/\">ابوظبی</a><a href=\"/countries/turkey/\">ترکیه</a><a href=\"/countries/armenia/\">ارمنستان</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "چند درمانگر از تیم ما",
+   "p": "روان‌درمانگر، زوج‌درمانگر و روانشناس بالینی. دکتر نیک‌دانش، دکتر رضازاده و دکتر غضنفری جلسه به انگلیسی هم دارند.",
+   "pick": [
+    "meysam-nikdanesh",
+    "mohammad-ghazanfari",
+    "zahra-rezazadeh",
+    "mohammadreza-mohseni",
+    "fatemeh-shabani"
+   ]
+  },
+  "reviews": [
+   0,
+   2,
+   3
+  ],
+  "faq_h2": "پرسش‌های ایرانی‌های امارات",
+  "faqs": [
+   {
+    "q": "از امارات چه ساعتی جلسه برگزار می‌شود؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت امارات هماهنگ می‌کنیم."
+   },
+   {
+    "q": "هزینه را چطور از امارات پرداخت کنم؟",
+    "a": "چند راه داریم: پرداخت ارزی، با ارز دیجیتال یا واریز ریالی از حساب ایران. هنگام رزرو، پشتیبانی راهی را که برایت ساده‌تر است هماهنگ می‌کند."
+   },
+   {
+    "q": "اطلاعات جلسه‌ام کجا می‌ماند؟",
+    "a": "جلسه‌ها روی Google Meet برگزار می‌شوند و ضبط نمی‌شوند. پرونده و یادداشت‌ها فقط پیش درمانگر است و اطلاعات کارت پرداخت جایی نگه داشته نمی‌شود."
+   },
+   {
+    "q": "روانپزشک شما می‌تواند برایم دارو بنویسد؟",
+    "a": "نسخه‌ای که داروخانه‌ی امارات قبول کند باید از پزشک دارای مجوز در امارات باشد. روانپزشک ما ارزیابی می‌کند و در صورت نیاز برای پزشک محلی‌ات گزارش کتبی انگلیسی می‌نویسد."
+   },
+   {
+    "q": "اگر با درمانگرم جور نشدم چه؟",
+    "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر از جلسه ناراضی بودی و بازپرداخت خواستی، ظرف ۷۲ ساعت انجام می‌شود."
+   }
+  ],
+  "cta": {
+   "eb": "از امارات",
+   "h2": "از گفت‌وگوی رایگان شروع کن",
+   "p": "در ۲۰ دقیقه بگو چه چیزی سنگین است و کجای امارات هستی؛ درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/countries/uae/index.html",
+  "description": "Farsi-speaking therapists for Iranians across the UAE: 45-minute online sessions in Farsi or English from any emirate, with a therapist outside your community. Mandatory insurance, confidentiality law, 800 4673, 800506 and 800-SAKINA, plus pages for Dubai and Abu Dhabi.",
+  "h1_sub": "Online sessions in Farsi, from anywhere in the UAE",
+  "tagline": "Close to home, but outside the circle.",
+  "subtitle": "Video sessions of 45 minutes, never recorded. We match the time to your city, and the first 20-minute conversation is free.",
+  "sections_html": "<!-- ===================== COUNTRY: UAE ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-globe\"></use></svg>UAE</span>\n      <h2 class=\"reveal\">Farsi-speaking therapists across the UAE</h2>\n      <p class=\"reveal\">From Sharjah, Ajman, Ras Al Khaimah or anywhere in the Emirates, NikMind offers 45-minute online sessions in Farsi or English, with a therapist outside your community, at a time that suits you.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">01</span>Mandatory insurance, with a gap</h3>\n        <p>Since 1 January 2025, health insurance has been mandatory for private-sector employees and domestic workers in all seven emirates. According to Gulf News, though, the basic workers' package in the northern emirates excludes mental health except in emergencies, so check your own policy's table of benefits.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">02</span>Confidentiality in law</h3>\n        <p>The federal mental health law issued in December 2023 guarantees the confidentiality of all patient information and the right to complain.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">03</span>Attempted suicide decriminalised</h3>\n        <p>An amendment on 8 October 2026 means attempted suicide is no longer a crime in the UAE; encouraging or assisting it carries heavier penalties. UAE clinicians say fear of a criminal case used to stop people from talking about suicidal thoughts.</p>\n      </article>\n    </div>\n    <p class=\"city-src\"><a href=\"https://mohre.gov.ae/en/media-center/awareness-and-guidance/health-insurance-scheme.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">MOHRE</a>، <a href=\"https://gulfnews.com/living-in-uae/health/uae-workers-a-guide-to-the-new-basic-health-insurance-benefits-and-exclusions-1.500009947\" target=\"_blank\" rel=\"noopener noreferrer\">Gulf News</a>، <a href=\"https://www.wam.ae/en/article/aq8dqhz-uae-government-issues-federal-decree-mental\" target=\"_blank\" rel=\"noopener noreferrer\">WAM, Dec 2023</a>، <a href=\"https://uaelegislation.gov.ae/en/news/uae-government-issues-a-federal-decree-law-amending-certain-provisions-of-the-crimes-and-penalties-law\" target=\"_blank\" rel=\"noopener noreferrer\">UAE Legislation, Oct 2026</a>، <a href=\"https://gulfnews.com/uae/uae-decriminalises-attempted-suicide-under-new-law-1.500703379\" target=\"_blank\" rel=\"noopener noreferrer\">Gulf News</a></p>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-rules\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">Help in the UAE</span>\n      <h2 class=\"reveal\">Lines to save, and sessions in Farsi or English</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-phone\"></use></svg>Free lines</h3>\n        <p>National line <bdi class=\"num\" dir=\"ltr\">800 4673</bdi> (calls and WhatsApp). In Dubai, Itma'en <bdi class=\"num\" dir=\"ltr\">800506</bdi>; in Abu Dhabi, 800-SAKINA <bdi class=\"num\" dir=\"ltr\">800 725462</bdi>, 24/7.</p>\n        <p class=\"city-src\"><a href=\"https://www.emirates247.com/uae-guide/uae-mental-health-helplines-2026-numbers-to-call-in-dubai-abu-dhabi-and-across-the-emirates/6178\" target=\"_blank\" rel=\"noopener noreferrer\">Emirates 24|7</a>، <a href=\"https://mediaoffice.ae/en/news/2026/march/13-03/dubai-health\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai Media Office</a>، <a href=\"https://www.doh.gov.ae/en/news/doh-activates-247-mental-health-support-hotline-800-sakina-(725462)\" target=\"_blank\" rel=\"noopener noreferrer\">DoH Abu Dhabi</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>Therapy with NikMind from the UAE</h3>\n        <p>Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council, so UAE insurance won't pay. Sessions aren't recorded, and they usually cost less than an uncovered private session in the UAE.</p>\n        <p>There are several ways to pay from the UAE; <a href=\"/en/#faq\">see the payment options here</a>.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"Country page UAE (EN) · rules\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>Book the free 20-minute conversation</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>If you're in danger</h3>\n      <p>NikMind is not an emergency service. Call <bdi class=\"num\" dir=\"ltr\">998</bdi> (ambulance) or <bdi class=\"num\" dir=\"ltr\">999</bdi> (police), or go to a hospital emergency department.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-united-arab-emirates-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">About life in the UAE</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/iranian-therapist-dubai/\"><span>Iranian Therapist in Dubai: Local Options, Privacy and Therapy in Farsi</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/work-stress-in-dubai/\"><span>Work Stress in Dubai: When Your Job, Visa and Life Are All Tied Together</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">Nearby</p></div><div class=\"city-others reveal\"><a href=\"/en/cities/dubai/\">Dubai</a><a href=\"/en/cities/abu-dhabi/\">Abu Dhabi</a><a href=\"/en/countries/turkey/\">Türkiye</a><a href=\"/en/countries/armenia/\">Armenia</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "A few of our therapists",
+   "p": "Psychotherapists, a couples therapist and a clinical psychologist. Dr. Nikdanesh, Dr. Rezazadeh and Dr. Ghazanfari also hold sessions in English.",
+   "pick": [
+    "meysam-nikdanesh",
+    "mohammad-ghazanfari",
+    "zahra-rezazadeh",
+    "mohammadreza-mohseni",
+    "fatemeh-shabani"
+   ]
+  },
+  "reviews": [
+   0,
+   2,
+   3
+  ],
+  "faq_h2": "Questions from Iranians in the UAE",
+  "faqs": [
+   {
+    "q": "What time are sessions from the UAE?",
+    "a": "Whenever suits you. When you book, we set the session in UAE time."
+   },
+   {
+    "q": "How do I pay from the UAE?",
+    "a": "There are several ways: foreign currency, cryptocurrency or a rial transfer from an Iranian account. When you book, our team will arrange whichever is easiest for you."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "Where does my information go?",
+    "a": "Sessions run on Google Meet and aren't recorded. Your file and notes stay with your therapist, and card details aren't stored anywhere."
+   },
+   {
+    "q": "Can your psychiatrist prescribe for me?",
+    "a": "A prescription a UAE pharmacy will accept has to come from a doctor licensed in the UAE. Our psychiatrist can assess you and write an English report for your local doctor."
+   }
+  ],
+  "cta": {
+   "eb": "From the UAE",
+   "h2": "Start with a free conversation",
+   "p": "Tell us in 20 minutes what's weighing on you and where in the UAE you are. We'll suggest a therapist who has worked with the same thing."
+  }
+ },
+ {
+  "path": "cities/yerevan/index.html",
+  "description": "روانشناس ایرانی در ایروان: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی برای فریلنسرها و کارکنانی که کارشان را به ایروان آورده‌اند، دانشجوهای پزشکی و کسانی که منتظر قدم بعدی‌اند. خط 0800 00 900 و 112، گفت‌وگوی اول رایگان.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از ایروان",
+  "tagline": "یک ساعت پرواز تا خانه، ولی گاهی فرسنگ‌ها دور.",
+  "subtitle": "جلسه‌ها تصویری و ۴۵ دقیقه‌ای‌اند. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است و دانشجوها تخفیف دارند.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>ایروان · ارمنستان</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در ایروان، برای کسانی که کارشان را با خودشان آورده‌اند</h2>\n      <p class=\"reveal\">از ایروان می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ همان‌قدر نزدیک به خانه که با یک ساعت پرواز، و با اینترنتی که وسط جلسه قطع نمی‌شود. گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">فروردین ۱۴۰۵ آگوس، به نقل از گزارشی در CivilNet، از «تبعیدی‌های دیجیتال» ایرانی در ایروان نوشت: برنامه‌نویس‌ها، طراح‌ها، فریلنسرها و شرکت‌هایی که دفترشان را از تهران به ایروان آوردند تا کارشان با مشتری خارجی قطع نشود. به گفته‌ی NetBlocks که در همان گزارش آمده، ایران تا آن زمان تقریباً یک‌سوم روزهای ۲۰۲۶ را بی‌اینترنت گذرانده بود. یکی از شرکت‌ها ده نفر از کارمندانش را با خانواده‌هایشان به ایروان آورده بود.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">همان گزارش می‌گوید برای خیلی‌ها ایروان «اتاق انتظار» است: جایی برای کار کردن تا ویزای اروپا برسد. برای بعضی دیگر، نزدیکی فرهنگی ارمنستان به ایران فکر ماندن را جدی کرده است.</p>\n    <p class=\"city-src\"><a href=\"https://www.agos.com.tr/tr/haber/digital-exiles-from-iran-to-armenia-39926\" target=\"_blank\" rel=\"noopener noreferrer\">Agos، از گزارش CivilNet، فروردین ۱۴۰۵</a></p>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Asia/Yerevan\" data-tz-b=\"Asia/Tehran\" data-locale=\"fa-IR\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">الان در ایروان</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">الان در تهران</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">وقت جلسه را هر ساعتی که برایت راحت باشد می‌گذاریم.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-digital\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">اینترنت این‌طرف، خانواده آن‌طرف</span>\n      <h2 class=\"reveal\">آنچه در جلسه‌ها از ایروان می‌شنویم</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>حس گناه کسی که وصل است</h3>\n        <p>تو کار می‌کنی، پیام می‌دهی، قرارداد می‌بندی؛ پدر و مادر و دوستانت گاهی هفته‌ها در دسترس نیستند. این فاصله‌ی ناعادلانه، حتی وقتی تقصیر تو نیست، روی دوش آدم می‌ماند.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>زندگی با چمدان نیمه‌باز</h3>\n        <p>اجاره‌ی کوتاه، ارمنی‌ای که یاد نمی‌گیری چون «شاید رفتیم»، و برنامه‌ای که هر ماه یک ماه عقب می‌افتد. انتظار وقتی طولانی شود، خودش تبدیل به سبک زندگی می‌شود.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">۰۳</span>کار بی‌مرز، روز بی‌مرز</h3>\n        <p>وقتی دفتر همان آپارتمان است و مشتری در منطقه‌ی زمانی دیگری، روز کاری تمامی ندارد. فرسودگی معمولاً آرام می‌آید و دیر دیده می‌شود.</p>\n      </article>\n    </div>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-sand\"><svg class=\"ic\"><use href=\"#i-clock\"></use></svg></span>انتظار و نامعلومی</h3>\n        <p>اگر ایروان برایت ایستگاه است، می‌شود یاد گرفت در همین ایستگاه هم زندگی کرد.</p>\n        <div class=\"acts\"><a href=\"/blog/living-in-limbo-armenia/\">زندگی موقت در ارمنستان: وقتی با چمدان نیمه‌باز منتظر قدم بعدی هستی</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"روان‌شناسی مهاجرت\" data-source=\"صفحه شهر ایروان · انتظار\">رزرو در این موضوع</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-powder\"><svg class=\"ic\"><use href=\"#i-message\"></use></svg></span>اضطراب خبر و بی‌خبری</h3>\n        <p>وقتی از خانواده خبر نداری و هر خبر تازه خواب را می‌برد.</p>\n        <div class=\"acts\"><a href=\"/blog/news-anxiety-iran-abroad/\">اضطراب اخبار ایران از دور: باخبر بمان، غرق نشو</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"درمان فردی\" data-source=\"صفحه شهر ایروان · خبر\">رزرو در این موضوع</button></div>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-students\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">دانشجوهای پزشکی</span>\n      <h2 class=\"reveal\">شش سال درس در زبانی دیگر</h2>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">دانشگاه علوم پزشکی دولتی ایروان در سال تحصیلی ۱۴۰۳–۱۴۰۴، ۱٬۱۰۶ دانشجوی خارجی داشت و ایرانی‌ها، بعد از هندی‌ها و اردنی‌ها، از گروه‌های اصلی‌شان‌اند. فشار امتحان، دوری از خانواده و نگرانی برای کار بعد از فارغ‌التحصیلی، برای دانشجوی پزشکی‌ای که زبان کلاس زبان خودش نیست، سنگین‌تر است.</p>\n    <p class=\"city-src\"><a href=\"https://ysmu.am/en/?p=181214\" target=\"_blank\" rel=\"noopener noreferrer\">دانشگاه علوم پزشکی ایروان</a>، <a href=\"https://armenpress.am/en/article/1081491\" target=\"_blank\" rel=\"noopener noreferrer\">Armenpress</a></p>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-graduation\"></use></svg></span>فشار درس و امتحان</h3>\n        <p>اگر خوابت به هم ریخته یا قبل از امتحان‌ها دچار حمله‌ی اضطراب می‌شوی، زودتر حرف بزن. دانشجوها تخفیف دارند.</p>\n        <div class=\"acts\"><a href=\"/blog/moving-abroad-alone/\">مهاجرت به تنهایی: بین آزادی و تنهایی، چطور آدم‌هایت را پیدا کنی</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"درمان فردی\" data-source=\"صفحه شهر ایروان · دانشجو\">رزرو در این موضوع</button></div>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">کمک در ایروان</span>\n      <h2 class=\"reveal\">خط‌های محلی به ارمنی است</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-phone\"></use></svg>خط حمایت عاطفی</h3>\n        <p>شهرداری ایروان و یک سازمان مردم‌نهاد خط رایگان <bdi class=\"num\" dir=\"ltr\">0800 00 900</bdi> را راه انداخته‌اند؛ دوشنبه تا جمعه، ۹ صبح تا ۶ عصر، به ارمنی. این خط اورژانسی نیست و شبانه‌روزی هم نیست.</p>\n        <p class=\"city-src\"><a href=\"https://www.yerevan.am/en/news/erewani-k-aghak-apetarane-hogekan-arhoghjowt-yan-irazekman-nakhadzerhnowt-yown-hk-i-het-miasin-iraka/\" target=\"_blank\" rel=\"noopener noreferrer\">شهرداری ایروان</a>، <a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-armenia-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه‌ی فارسی با نیک‌مایند</h3>\n        <p>درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند. از ایروان، به فارسی و بدون واسطه، از همین هفته می‌توانی شروع کنی.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه شهر ایروان · راه‌ها\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>اگر همین حالا حالت خوب نیست</h3>\n      <p>نیک‌مایند خدمات اورژانسی ندارد. در خطر فوری <bdi class=\"num\" dir=\"ltr\">112</bdi> را بگیر؛ شماره‌ی واحد اورژانس ارمنستان از ۲۶ بهمن ۱۴۰۴ فعال است. اورژانس بیمارستان هم بدون نوبت پذیرش می‌کند.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://armenpress.am/en/article/1239641/amp\" target=\"_blank\" rel=\"noopener noreferrer\">Armenpress</a>، <a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-armenia-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">برای خواندن</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/living-in-limbo-armenia/\"><span>زندگی موقت در ارمنستان: وقتی با چمدان نیمه‌باز منتظر قدم بعدی هستی</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/news-anxiety-iran-abroad/\"><span>اضطراب اخبار ایران از دور: باخبر بمان، غرق نشو</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/homesickness-family-after-immigration/\"><span>دلتنگی خانواده بعد از مهاجرت: چرا گاهی شدیدتر می‌شود و چه کمکی می‌کند</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">ارمنستان و کشورهای نزدیک</p></div><div class=\"city-others reveal\"><a href=\"/countries/armenia/\">روانشناس ایرانی در ارمنستان</a><a href=\"/cities/istanbul/\">استانبول</a><a href=\"/cities/ankara/\">آنکارا</a><a href=\"/countries/turkey/\">روانشناس ایرانی در ترکیه</a><a href=\"/cities/dubai/\">دبی</a><a href=\"/cities/abu-dhabi/\">ابوظبی</a><a href=\"/countries/uae/\">روانشناس ایرانی در امارات</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "پنج درمانگر برای انتظار، فرسودگی و فشار درس",
+   "p": "روان‌درمانگر، روان‌درمانگر EFT و ACT، روانشناس بالینی و دکترای روانشناسی بالینی. فهرست کامل بیش از ۴۰ درمانگر در صفحه‌ی درمانگرهاست.",
+   "pick": [
+    "meysam-nikdanesh",
+    "nima-khazri",
+    "mohammadhossein-farvardin",
+    "farimah-zare",
+    "zahra-asl-soleimani"
+   ]
+  },
+  "reviews": [
+   2,
+   3,
+   1
+  ],
+  "faq_h2": "پرسش‌های رایج درباره‌ی جلسه از ایروان",
+  "faqs": [
+   {
+    "q": "از ایروان چه ساعتی می‌توانم جلسه بگیرم؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت ایروان هماهنگ می‌کنیم."
+   },
+   {
+    "q": "فقط چند ماه اینجا هستم؛ شروع درمان منطقی است؟",
+    "a": "بله. جلسه آنلاین است و اگر به شهر یا کشور دیگری رفتی، با همان درمانگر ادامه می‌دهی."
+   },
+   {
+    "q": "خانواده‌ام در ایران است و گاهی اینترنت ندارند؛ جلسه‌ی خانوادگی ممکن است؟",
+    "a": "اگر وصل باشند، بله؛ هر کدام از جای خودتان. اگر نه، می‌شود جلسه‌ها را با خودت شروع کرد و بعد آن‌ها را اضافه کرد."
+   },
+   {
+    "q": "تخفیف دانشجویی چطور است؟",
+    "a": "دانشجوها تخفیف دارند. در واتس‌اپ بپرس تا با کارت دانشجویی هماهنگ شود."
+   },
+   {
+    "q": "اگر با درمانگرم جور نشدم چه؟",
+    "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر از جلسه ناراضی بودی و بازپرداخت خواستی، ظرف ۷۲ ساعت انجام می‌شود."
+   }
+  ],
+  "cta": {
+   "eb": "از ایروان",
+   "h2": "یک گفت‌وگوی ۲۰ دقیقه‌ای، رایگان",
+   "p": "بگو در ایروان چه چیزی سنگین شده؛ درمانگری پیشنهاد می‌شود که با همین موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/cities/yerevan/index.html",
+  "description": "Farsi-speaking therapist in Yerevan: 45-minute online sessions in Farsi or English for remote workers and freelancers who moved their work to Yerevan, medical students and anyone waiting for the next step. 0800 00 900, 112, first conversation free.",
+  "h1_sub": "Online sessions in Farsi, from Yerevan",
+  "tagline": "An hour's flight from home, and sometimes a world away.",
+  "subtitle": "Video sessions of 45 minutes. The first 20-minute conversation is free and students get a discount.",
+  "sections_html": "<!-- ===================== CITY: LOCAL CONTEXT ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-map-pin\"></use></svg>Yerevan · Armenia</span>\n      <h2 class=\"reveal\">A Farsi-speaking therapist in Yerevan, for work that moved with you</h2>\n      <p class=\"reveal\">From Yerevan, NikMind offers 45-minute online sessions in Farsi or English at a time that suits you. The first 20-minute conversation is free and students get a discount.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">In March 2026 Agos, drawing on reporting by CivilNet, wrote about Iranian 'digital exiles' in Yerevan: developers, designers, freelancers and whole small companies that moved here to keep working for clients abroad. By then, NetBlocks said, Iran had spent nearly a third of 2026 without internet. For many, the report says, Yerevan is a waiting room before a European visa; for others, a place that feels close enough to stay.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">If you're Iranian-born but grew up elsewhere and came to Yerevan for work or with a partner, the mix can be odd: familiar food and music an hour's flight from Tehran, and a family that sometimes can't be reached at all.</p>\n    <p class=\"city-src\"><a href=\"https://www.agos.com.tr/tr/haber/digital-exiles-from-iran-to-armenia-39926\" target=\"_blank\" rel=\"noopener noreferrer\">Agos via CivilNet, March 2026</a></p>\n    <div class=\"reveal\" style=\"margin-top:1.75rem\"><div class=\"city-clock\" data-city-clock data-tz-a=\"Asia/Yerevan\" data-tz-b=\"Asia/Tehran\" data-locale=\"en-GB\"><div><p class=\"t\" data-a>--:--</p><p class=\"l\">Now in Yerevan</p></div><div><p class=\"t\" data-b>--:--</p><p class=\"l\">Now in Tehran</p></div></div><p style=\"text-align:center;font-size:.85rem;color:var(--muted-foreground);margin-top:.6rem\">We'll book your session for whatever time suits you.</p></div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"city-help\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">Help in Yerevan</span>\n      <h2 class=\"reveal\">Local lines are in Armenian</h2>\n    </div>\n    <div class=\"city-topics\">\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-coral\"><svg class=\"ic\"><use href=\"#i-briefcase\"></use></svg></span>Burnout without walls</h3>\n        <p>When the office is the flat and your clients are in another time zone, the working day never quite ends.</p>\n        <div class=\"acts\"><a href=\"/en/blog/living-in-limbo-armenia/\">Living in Armenia in Limbo: How to Live While You Wait for What's Next</a><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Individual Therapy\" data-source=\"City page Yerevan (EN) · work\">Book for this</button></div>\n      </article>\n      <article class=\"city-topic reveal\">\n        <h3><span class=\"i tone-mint\"><svg class=\"ic\"><use href=\"#i-graduation\"></use></svg></span>Medical students</h3>\n        <p>Yerevan State Medical University had 1,106 international students in 2024–25, with Iran among the main source countries. Six years of exams in another language is a lot.</p>\n        <div class=\"acts\"><button class=\"btn btn-outline\" data-booking=\"\" data-topic=\"Individual Therapy\" data-source=\"City page Yerevan (EN) · students\">Book for this</button></div>\n      </article>\n    </div>\n    <p class=\"city-src\"><a href=\"https://ysmu.am/en/?p=181214\" target=\"_blank\" rel=\"noopener noreferrer\">YSMU</a>، <a href=\"https://armenpress.am/en/article/1081491\" target=\"_blank\" rel=\"noopener noreferrer\">Armenpress</a></p>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-phone\"></use></svg>Emotional Support Hotline</h3>\n        <p>Free, run by an NGO with Yerevan Municipality: <bdi class=\"num\" dir=\"ltr\">0800 00 900</bdi>, Monday to Friday, 9 am to 6 pm, in Armenian. It isn't an emergency line.</p>\n        <p class=\"city-src\"><a href=\"https://www.yerevan.am/en/news/erewani-k-aghak-apetarane-hogekan-arhoghjowt-yan-irazekman-nakhadzerhnowt-yown-hk-i-het-miasin-iraka/\" target=\"_blank\" rel=\"noopener noreferrer\">Yerevan Municipality</a>، <a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-armenia-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>Sessions with NikMind</h3>\n        <p>Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council. Sessions are in Farsi or English, and if you move on from Yerevan you keep the same therapist.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"City page Yerevan (EN) · options\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>Book the free 20-minute conversation</button></div>\n      </article>\n    </div>\n    <div class=\"city-crisis reveal\" role=\"note\">\n      <h3><svg class=\"ic\"><use href=\"#i-alert\"></use></svg>If you're not safe right now</h3>\n      <p>NikMind is not an emergency service. Call <bdi class=\"num\" dir=\"ltr\">112</bdi>, Armenia's single emergency number since 15 February 2026, or go to a hospital emergency department; no appointment is needed.</p>\n    </div>\n    <p class=\"city-src\"><a href=\"https://armenpress.am/en/article/1239641/amp\" target=\"_blank\" rel=\"noopener noreferrer\">Armenpress</a>، <a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-armenia-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a></p>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">More to read</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/living-in-limbo-armenia/\"><span>Living in Armenia in Limbo: How to Live While You Wait for What's Next</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/news-anxiety-iran-abroad/\"><span>News Anxiety in the Iranian Diaspora: Staying Informed Without Drowning</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">Armenia and nearby</p></div><div class=\"city-others reveal\"><a href=\"/en/countries/armenia/\">Farsi-speaking therapists in Armenia</a><a href=\"/en/cities/istanbul/\">Istanbul</a><a href=\"/en/cities/ankara/\">Ankara</a><a href=\"/en/countries/turkey/\">Farsi-speaking therapists in Turkey</a><a href=\"/en/cities/dubai/\">Dubai</a><a href=\"/en/cities/abu-dhabi/\">Abu Dhabi</a><a href=\"/en/countries/uae/\">Farsi-speaking therapists in the UAE</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "Five therapists for waiting, burnout and study pressure",
+   "p": "A psychotherapist, an EFT and ACT therapist, a clinical psychologist and a PhD clinical psychologist. The full list of 40+ therapists is on the therapists page.",
+   "pick": [
+    "meysam-nikdanesh",
+    "nima-khazri",
+    "mohammadhossein-farvardin",
+    "farimah-zare",
+    "zahra-asl-soleimani"
+   ]
+  },
+  "reviews": [
+   2,
+   3,
+   1
+  ],
+  "faq_h2": "Common questions from Yerevan",
+  "faqs": [
+   {
+    "q": "What times can I book from Yerevan?",
+    "a": "Whenever suits you. When you book, we set the session in Yerevan time."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "I'm only here for a few months. Is it worth starting?",
+    "a": "Yes. Sessions are online, so if you move on you carry on with the same therapist."
+   },
+   {
+    "q": "How does the student discount work?",
+    "a": "Ask on WhatsApp and we'll confirm it with your student card."
+   },
+   {
+    "q": "What if the therapist isn't the right fit?",
+    "a": "Tell us and we'll switch you to someone else, free. A refund for a session you weren't happy with goes through within 72 hours."
+   }
+  ],
+  "cta": {
+   "eb": "From Yerevan",
+   "h2": "A free 20-minute conversation",
+   "p": "Tell us what has become heavy in Yerevan. We'll suggest a therapist who has worked with the same thing."
+  }
+ },
+ {
+  "path": "countries/armenia/index.html",
+  "description": "روانشناس ایرانی در ارمنستان: جلسه‌ی آنلاین ۴۵ دقیقه‌ای به فارسی یا انگلیسی از هر شهر، وقتی کمک محلی به ارمنی است. اقامت و ۹۰ روز بدون ویزا، خط‌های 112 و 0800 00 900، و صفحه‌ی ایروان. گفت‌وگوی اول رایگان.",
+  "h1_sub": "جلسه‌ی آنلاین به فارسی، از هر جای ارمنستان",
+  "tagline": "نزدیک و بی‌ویزا؛ ولی حرف دل را بهتر است به زبان خودت بزنی.",
+  "subtitle": "جلسه تصویری و ۴۵ دقیقه‌ای است. وقت جلسه را با ساعت ارمنستان هماهنگ می‌کنیم و گفت‌وگوی ۲۰ دقیقه‌ای اول رایگان است.",
+  "sections_html": "<!-- ===================== COUNTRY: ARMENIA ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-globe\"></use></svg>ارمنستان</span>\n      <h2 class=\"reveal\">روانشناس ایرانی در ارمنستان، از ایروان تا گیومری</h2>\n      <p class=\"reveal\">از هر شهر ارمنستان می‌توانی با روانشناس فارسی‌زبان نیک‌مایند جلسه‌ی آنلاین ۴۵ دقیقه‌ای داشته باشی؛ به فارسی یا انگلیسی، در هر ساعتی که برایت راحت است.</p>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>۱۰٬۵۶۱ اقامت در شش ماه</h3>\n        <p>اداره‌ی مهاجرت و تابعیت ارمنستان در نیمه‌ی اول ۲۰۲۶ به خارجی‌ها ۱۰٬۵۶۱ اقامت داد؛ ۵۹ درصد بیشتر از همان مدت در ۲۰۲۵. ایرانی‌ها در هر سه نوع اقامت موقت، دائم و ویژه جزو سه ملیت اول بودند.</p>\n        <p class=\"city-src\"><a href=\"https://armenpress.am/en/article/1258820\" target=\"_blank\" rel=\"noopener noreferrer\">Armenpress، از وزارت کشور ارمنستان، شهریور ۱۴۰۵</a></p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>۹۰ روز بدون ویزا</h3>\n        <p>طبق تفاهم‌نامه‌ی دو کشور، ایرانی‌ها می‌توانند در هر دوره‌ی ۱۸۰ روزه تا ۹۰ روز بدون ویزا در ارمنستان بمانند. برای خیلی‌ها همین شروع ماجراست: آمدن برای چند هفته و ماندن برای چند سال.</p>\n        <p class=\"city-src\"><a href=\"https://www.arlis.am/en/acts/109433/download/act\" target=\"_blank\" rel=\"noopener noreferrer\">پایگاه قوانین ارمنستان</a></p>\n      </article>\n    </div>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-rules\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">زبان، بزرگ‌ترین مانع</span>\n      <h2 class=\"reveal\">کمک محلی هست، ولی به ارمنی</h2>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">ارمنستان خط ملی حمایت عاطفی دارد که از یک برنامه‌ی آزمایشی شهرداری ایروان شروع شد. ولی جواب‌ها به ارمنی است و ساعت کارش محدود. برای کسی که تازه آمده، حتی پیدا کردن روانشناسی که انگلیسی حرف بزند وقت می‌گیرد؛ و حرف زدن از چیزهای سخت به زبان دوم یا سوم، همیشه چیزی را جا می‌گذارد.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">ارمنستان نزدیک است و بی‌ویزا؛ ولی نزدیکی جای کمک به زبان خودت را نمی‌گیرد. جلسه‌ی آنلاین فارسی همین جای خالی را پر می‌کند.</p>\n    <p class=\"city-src\"><a href=\"https://www.yerevan.am/en/social-welfare/\" target=\"_blank\" rel=\"noopener noreferrer\">شهرداری ایروان، گزارش ۲۰۲۵</a>، <a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-armenia-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a></p>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-mint\">۰۱</span>اگر در خطری</h3>\n        <p><bdi class=\"num\" dir=\"ltr\">112</bdi> از ۲۶ بهمن ۱۴۰۴ شماره‌ی واحد پلیس و امداد ارمنستان است. اورژانس بیمارستان هم بدون نوبت پذیرش می‌کند.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-powder\">۰۲</span>اگر می‌خواهی با کسی حرف بزنی</h3>\n        <p>خط حمایت عاطفی <bdi class=\"num\" dir=\"ltr\">0800 00 900</bdi> رایگان است؛ دوشنبه تا جمعه، ۹ صبح تا ۶ عصر، به ارمنی.</p>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><span class=\"n tone-coral\">۰۳</span>اگر می‌خواهی به فارسی کار کنی</h3>\n        <p>با گفت‌وگوی رایگان ۲۰ دقیقه‌ای نیک‌مایند شروع کن؛ بعد درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده است.</p>\n      </article>\n    </div>\n    <p class=\"city-src\"><a href=\"https://armenpress.am/en/article/1239641/amp\" target=\"_blank\" rel=\"noopener noreferrer\">Armenpress</a>، <a href=\"https://www.yerevan.am/en/news/erewani-k-aghak-apetarane-hogekan-arhoghjowt-yan-irazekman-nakhadzerhnowt-yown-hk-i-het-miasin-iraka/\" target=\"_blank\" rel=\"noopener noreferrer\">شهرداری ایروان</a></p>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-help\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">جلسه با نیک‌مایند</span>\n      <h2 class=\"reveal\">از هر شهر ارمنستان</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>جلسه با نیک‌مایند از ارمنستان</h3>\n        <p>درمانگرهای ما در تهران کار می‌کنند و پروانه‌ی سازمان نظام روانشناسی یا نظام پزشکی ایران را دارند. جلسه آنلاین است و اگر از ارمنستان به کشور دیگری رفتی، با همان درمانگر ادامه می‌دهی.</p>\n        <p>از ارمنستان چند راه برای پرداخت داریم؛ <a href=\"/#faq\">روش‌های پرداخت را اینجا ببین</a>.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"صفحه کشور ارمنستان · راه‌ها\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>رزرو گفت‌وگوی رایگان ۲۰ دقیقه‌ای</button></div>\n      </article>\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-map-pin\"></use></svg>ایروان</h3>\n        <p>برای <a href=\"/cities/yerevan/\">ایروان</a> صفحه‌ی جدا داریم: از کسانی که کارشان را با خودشان آورده‌اند تا دانشجوهای پزشکی. اگر در گیومری، وانادزور یا شهر دیگری هستی، همین صفحه برای توست.</p>\n      </article>\n    </div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">درباره‌ی زندگی در ارمنستان</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/blog/living-in-limbo-armenia/\"><span>زندگی موقت در ارمنستان: وقتی با چمدان نیمه‌باز منتظر قدم بعدی هستی</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/anxiety-before-immigration/\"><span>اضطراب قبل از مهاجرت: وقتی هنوز نرفته‌ای ولی دلت آرام نمی‌گیرد</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/blog/loneliness-after-immigration/\"><span>تنهایی بعد از مهاجرت: چرا سراغت می‌آید و چه کمکی می‌کند</span><svg class=\"ic\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">شهرها و کشورهای نزدیک</p></div><div class=\"city-others reveal\"><a href=\"/cities/yerevan/\">ایروان</a><a href=\"/countries/turkey/\">ترکیه</a><a href=\"/countries/uae/\">امارات</a><a href=\"/cities/\">همه‌ی شهرها و کشورها</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "درمانگرها",
+   "h2": "چند درمانگر از تیم ما",
+   "p": "روان‌درمانگر، دکترای روانشناسی و روان‌درمانگر کودک و نوجوان. دکتر نیک‌دانش، دکتر رضازاده و دکتر غضنفری جلسه به انگلیسی هم دارند.",
+   "pick": [
+    "meysam-nikdanesh",
+    "zahra-rezazadeh",
+    "mohammad-ghazanfari",
+    "mina-ansari",
+    "fariba-kamali"
+   ]
+  },
+  "reviews": [
+   1,
+   2,
+   3
+  ],
+  "faq_h2": "پرسش‌های ایرانی‌های ارمنستان",
+  "faqs": [
+   {
+    "q": "از ارمنستان چه ساعتی جلسه برگزار می‌شود؟",
+    "a": "هر ساعتی که برایت راحت باشد. موقع رزرو، وقت جلسه را با ساعت ارمنستان هماهنگ می‌کنیم."
+   },
+   {
+    "q": "هزینه را چطور از ارمنستان پرداخت کنم؟",
+    "a": "چند راه داریم: پرداخت ارزی، با ارز دیجیتال یا واریز ریالی از حساب ایران. هنگام رزرو، پشتیبانی راهی را که برایت ساده‌تر است هماهنگ می‌کند."
+   },
+   {
+    "q": "اگر از ارمنستان به کشور دیگری بروم، درمان قطع می‌شود؟",
+    "a": "نه. جلسه آنلاین است و با همان درمانگر از هر جا ادامه می‌دهی؛ فقط وقت جلسه را با ساعت شهر تازه هماهنگ می‌کنیم."
+   },
+   {
+    "q": "روانپزشک شما می‌تواند برایم دارو بنویسد؟",
+    "a": "نسخه‌ای که داروخانه‌ی ارمنستان قبول کند باید از پزشک دارای مجوز در ارمنستان باشد. روانپزشک ما ارزیابی می‌کند و در صورت نیاز برای پزشک محلی‌ات گزارش کتبی انگلیسی می‌نویسد."
+   },
+   {
+    "q": "اگر با درمانگرم جور نشدم چه؟",
+    "a": "درمانگرت را بدون هزینه عوض می‌کنیم. اگر از جلسه ناراضی بودی و بازپرداخت خواستی، ظرف ۷۲ ساعت انجام می‌شود."
+   }
+  ],
+  "cta": {
+   "eb": "از ارمنستان",
+   "h2": "از گفت‌وگوی رایگان شروع کن",
+   "p": "در ۲۰ دقیقه بگو چه چیزی سنگین است و کجای ارمنستان هستی؛ درمانگری پیشنهاد می‌شود که با همان موضوع کار کرده است."
+  }
+ },
+ {
+  "path": "en/countries/armenia/index.html",
+  "description": "Farsi-speaking therapists for Iranians across Armenia: 45-minute online sessions in Farsi or English from any city, when local help is mostly in Armenian. Residence, 90 days visa-free, 112, 0800 00 900, and a page for Yerevan.",
+  "h1_sub": "Online sessions in Farsi, from anywhere in Armenia",
+  "tagline": "Close and visa-free, but some things are better said in your own language.",
+  "subtitle": "Video sessions of 45 minutes. We match the time to Armenian time, and the first 20-minute conversation is free.",
+  "sections_html": "<!-- ===================== COUNTRY: ARMENIA ===================== -->\n<section data-page=\"home\" id=\"city\" class=\"section\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\"><svg class=\"ic\"><use href=\"#i-globe\"></use></svg>Armenia</span>\n      <h2 class=\"reveal\">Farsi-speaking therapists across Armenia</h2>\n      <p class=\"reveal\">From Yerevan, Gyumri, Vanadzor or anywhere else in Armenia, NikMind offers 45-minute online sessions in Farsi or English at a time that suits you.</p>\n    </div>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">Armenia granted 10,561 residence statuses to foreigners in the first half of 2026, 59% more than a year earlier, and Iranians were among the top three nationalities for temporary, permanent and special residence. Iranians can stay up to 90 days in any 180 without a visa, which is often how a few weeks becomes a few years.</p>\n    <p class=\"reveal\" style=\"margin-top:1rem;font-size:.97rem;line-height:2;color:var(--muted-foreground)\">Local help exists, but mostly in Armenian. The national Emotional Support Hotline grew out of a Yerevan pilot and answers on weekdays only.</p>\n    <p class=\"city-src\"><a href=\"https://armenpress.am/en/article/1258820\" target=\"_blank\" rel=\"noopener noreferrer\">Armenpress, Interior Ministry data</a>، <a href=\"https://www.arlis.am/en/acts/109433/download/act\" target=\"_blank\" rel=\"noopener noreferrer\">Armenian legal database</a>، <a href=\"https://www.yerevan.am/en/social-welfare/\" target=\"_blank\" rel=\"noopener noreferrer\">Yerevan Municipality</a></p>\n  </div>\n</section>\n<section data-page=\"home\" id=\"country-rules\" class=\"section bg-fade-down\">\n  <div class=\"container\" style=\"max-width:52rem\">\n    <div class=\"section-head\">\n      <span class=\"eyebrow reveal\">Help in Armenia</span>\n      <h2 class=\"reveal\">Lines to save, and sessions in Farsi or English</h2>\n    </div>\n    <div class=\"city-cards\">\n      <article class=\"city-card reveal\">\n        <h3><svg class=\"ic\" style=\"color:var(--primary)\"><use href=\"#i-phone\"></use></svg>Local lines</h3>\n        <p>Emergency: <bdi class=\"num\" dir=\"ltr\">112</bdi>, the single number for police and rescue since 15 February 2026. Emotional Support Hotline: <bdi class=\"num\" dir=\"ltr\">0800 00 900</bdi>, free, Monday to Friday, 9 am to 6 pm, in Armenian.</p>\n        <p class=\"city-src\"><a href=\"https://armenpress.am/en/article/1239641/amp\" target=\"_blank\" rel=\"noopener noreferrer\">Armenpress</a>، <a href=\"https://www.yerevan.am/en/news/erewani-k-aghak-apetarane-hogekan-arhoghjowt-yan-irazekman-nakhadzerhnowt-yown-hk-i-het-miasin-iraka/\" target=\"_blank\" rel=\"noopener noreferrer\">Yerevan Municipality</a>، <a href=\"https://www.therapyroute.com/article/suicide-hotlines-and-crisis-lines-in-armenia-by-therapyroute\" target=\"_blank\" rel=\"noopener noreferrer\">TherapyRoute</a></p>\n      </article>\n      <article class=\"city-card reveal ours\">\n        <h3><svg class=\"ic\" style=\"color:var(--mint)\"><use href=\"#i-video\"></use></svg>Therapy with NikMind from Armenia</h3>\n        <p>Our therapists work in Tehran and are licensed by Iran's Psychology and Counselling Organization or Medical Council. Sessions are online, so if you move on from Armenia you keep the same therapist.</p>\n        <p>There are several ways to pay from Armenia; <a href=\"/en/#faq\">see the payment options here</a>.</p>\n        <div style=\"margin-top:.9rem\"><button class=\"btn btn-primary\" data-booking=\"\" data-type=\"precounsel\" data-source=\"Country page Armenia (EN) · rules\"><svg class=\"ic\"><use href=\"#i-compass\"></use></svg>Book the free 20-minute conversation</button></div>\n      </article>\n    </div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\">\n      <h2 class=\"reveal\" style=\"font-size:clamp(1.15rem,3vw,1.5rem)\">About life in Armenia</h2>\n    </div>\n    <div class=\"city-read reveal\"><a href=\"/en/blog/living-in-limbo-armenia/\"><span>Living in Armenia in Limbo: How to Live While You Wait for What's Next</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a><a href=\"/en/blog/loneliness-after-immigration/\"><span>Loneliness After Moving Abroad: Why It Happens and What Helps</span><svg class=\"ic\" style=\"transform:scaleX(-1)\"><use href=\"#i-arrow-left\"></use></svg></a></div>\n    <div class=\"section-head\" style=\"margin-top:2.5rem\"><p class=\"reveal\">Nearby</p></div><div class=\"city-others reveal\"><a href=\"/en/cities/yerevan/\">Yerevan</a><a href=\"/en/countries/turkey/\">Türkiye</a><a href=\"/en/countries/uae/\">UAE</a><a href=\"/en/cities/\">All cities and countries</a></div>\n  </div>\n</section>\n",
+  "therapists": {
+   "eyebrow": "Therapists",
+   "h2": "A few of our therapists",
+   "p": "Psychotherapists, a PhD psychologist and a child and adolescent therapist. Dr. Nikdanesh, Dr. Rezazadeh and Dr. Ghazanfari also hold sessions in English.",
+   "pick": [
+    "meysam-nikdanesh",
+    "zahra-rezazadeh",
+    "mohammad-ghazanfari",
+    "mina-ansari",
+    "fariba-kamali"
+   ]
+  },
+  "reviews": [
+   1,
+   2,
+   3
+  ],
+  "faq_h2": "Questions from Iranians in Armenia",
+  "faqs": [
+   {
+    "q": "What time are sessions from Armenia?",
+    "a": "Whenever suits you. When you book, we set the session in Armenian time."
+   },
+   {
+    "q": "How do I pay from Armenia?",
+    "a": "There are several ways: foreign currency, cryptocurrency or a rial transfer from an Iranian account. When you book, our team will arrange whichever is easiest for you."
+   },
+   {
+    "q": "Can I have sessions in English?",
+    "a": "Yes. Dr. Meysam Nikdanesh, Dr. Zahra Rezazadeh and Dr. Mohammad Ghazanfari see clients in English. Mention it when you book."
+   },
+   {
+    "q": "If I leave Armenia, does therapy stop?",
+    "a": "No. Sessions are online, so you carry on with the same therapist wherever you go."
+   }
+  ],
+  "cta": {
+   "eb": "From Armenia",
+   "h2": "Start with a free conversation",
+   "p": "Tell us in 20 minutes what's weighing on you and where in Armenia you are. We'll suggest a therapist who has worked with the same thing."
+  }
+ }
+]

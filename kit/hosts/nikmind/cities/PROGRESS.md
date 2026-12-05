@@ -64,7 +64,9 @@ should read this file first. Then it does the next group in the table below, the
 | 5 | Germany (7 cities), Austria (Vienna), Switzerland (Zurich) + country pages | live 14 Azar 1405 (commit ecb063a, backup /home/mrnazif/backup-cities-20261204-211816; preview https://claude.ai/artifact/HaiRcts5Lw8unprqfky4tm), 24/24 written, sitemap lastmod 24; checked live (Berlin FA, Zurich EN, Germany FA): new content, right FAQ count, picks, no review count |
 | 6 | UK (London, Manchester), Netherlands (Amsterdam, Rotterdam, The Hague), Belgium (Brussels), France (Paris), Italy (Milan) + 5 country pages | live 14 Azar 1405 (commit 90051d5, backup /home/mrnazif/backup-cities-20261204-214610; preview https://claude.ai/artifact/FzgVwLrxM6osYzGrfP6cXX), 26/26 written, sitemap lastmod 26; checked live (London FA, Rotterdam EN, Netherlands FA): new content, 5 FAQs, picks with Dr. Nikdanesh first, no review count, removed content absent |
 | 7 | Sweden (Stockholm, Gothenburg, Malmö), Norway (Oslo), Denmark (Copenhagen) + 3 country pages | written 14 Azar 1405 (build group `nord`, preview https://claude.ai/artifact/37ZjNeZ4vCecvi6VcQsFb7), local test 16/16 written, 5 FAQs, 3 reviews, no JS errors; **live 14 Azar 1405** (server: WRITTEN 16, LEFT 0, sitemap 16, backup /home/mrnazif/backup-cities-20261205-005149; Gothenburg FA and Denmark EN checked live) |
-| 8 (next) | Turkey (Istanbul, Ankara), UAE (Dubai, Abu Dhabi), Armenia (Yerevan) + country pages | |
+| 8 | Turkey (Istanbul, Ankara), UAE (Dubai, Abu Dhabi), Armenia (Yerevan) + 3 country pages | written 15 Azar 1405 (build group `me`, preview https://claude.ai/artifact/TgZSZMokBvGo6LV4K1bLq9), local test 16/16 written, FAQ = JSON-LD, 3 reviews, no JS errors; **waiting for the server run** |
+
+All 51 city pages and their country pages are covered by groups 1–8. After group 8 goes live, the rewrite is complete.
 
 ## Australia: angles used (so later groups don't repeat them)
 
@@ -229,3 +231,29 @@ On the snapshot aliakbar-askari is not pre-rendered (Amsterdam, The Hague, Nethe
 
 Similarity (local test, all seven groups applied): Persian template 21–24%, closest page 35–42%; English 26–28%, 47–51%.
 On the snapshot aliakbar-askari is not pre-rendered (Malmö shows one card fewer there).
+
+## Turkey, UAE, Armenia: angles used
+
+- Shared sources in `me_common.py`; the build group is `me`. Blog link titles are read from `site/articles.json`. `preview.py` now takes an optional 5th argument,
+  a copy of the snapshot root that no group has run on (the five untrimmed reviews come from its Istanbul page).
+- Istanbul: 631,002 foreign residence permit holders (half of Türkiye, Göç İdaresi 12 Nov 2026), the 6.2 quake of 23 April 2025 (184 aftershocks, 100,000+ slept in mosques/schools,
+  236 treated, mostly jumping/panic; AP), anticipatory anxiety; Istanbul as the family meeting point (3,050,195 Iranian visits in 2025, visa-free), hosting and repeated goodbyes;
+  MHRS 182, YİMER 157 (has Farsi, admin only); no national suicide line, 112, ALO 183.
+- Ankara: "the city of files": Canada's Ankara visa office has handled all applications from Iran since April 2012; US Embassy Ankara is one of three IV posts for residents of Iran;
+  living between two emails, plan-B fights in couples; 82,281 foreign residents vs 631,002 in Istanbul (quiet, smaller community); Ankara municipality free counselling 0312 666 60 06 (Turkish).
+- Türkiye page: 76,876 Iranian permits (5th), TÜİK ~100,000 Iranians in 2025 (via AP), 28,924 students (YÖK, 4th), 1,878 homes bought in 2025 (2nd); short-term permits renewed every
+  6 months–2 years, some for 10+ years (AP); closed-neighbourhood limits lifted in practice 5 June 2026 without an announcement (law firm); 112 / ALO 183 / YİMER 157; payment line.
+- Dubai: Bastakiya built by merchants from Bastak (early 1900s), ~500,000 Iranians in the UAE (Worrall & Saleh, IMR; 5th largest), a tight community and confidentiality;
+  residence tied to the job (30 days–6 months grace after cancellation; employer insurance 30 days in Dubai); DHA basic plan includes mental health since 2021 (no amounts);
+  Itma'en 800506 (March 2026, daily 9–24, Arabic/English); 998 / 999 / 800 4673.
+- Abu Dhabi: US Embassy Abu Dhabi as IV post for Iran residents; travel ban 9 June 2025 + immediate-relative exception removed 1 Jan 2026 (NIAC); "ambiguous loss" of a frozen plan;
+  800-SAKINA 800 725462 (DoH, 3 March 2026, 24/7), Estijaba 800 1717. (The 75-country IV pause of Jan 2026 was ended by court order on 21 Aug 2026, so it is not used.)
+- UAE page: ~500,000 (IMR) / ~800,000 (Iranian consul general, Sept 2025); mandatory insurance in all emirates since 1 Jan 2025 but the basic workers' package excludes mental health
+  except emergencies (Gulf News); federal mental health law Dec 2023 (confidentiality); attempted suicide decriminalised 8 Oct 2026; MoFA statement of 2 April 2026 on residency rumours
+  (neutral, framed as rumour-driven anxiety; flagged to the user); payment line.
+- Yerevan: "digital exiles" (Agos via CivilNet, March 2026; NetBlocks: nearly a third of 2026 offline by then), waiting room for a European visa; guilt of the one who is connected,
+  half-open suitcase, burnout without walls; YSMU 1,106 international students (2024–25), Iran a main source; Emotional Support Hotline 0800 00 900 (Mon–Fri 9–18, Armenian); 112 since 15 Feb 2026.
+- Armenia page: 10,561 residence statuses in H1 2026 (+59%), Iran in the top three for temporary, permanent and special; 90 days in 180 visa-free (MoU); language as the main barrier; payment line.
+- Not used: the 2026 war, asylum figures (Armenia ~28% of 358 asylum applications), reports of closures of Iranian institutions in the UAE (opinion piece, unnamed sources).
+
+Similarity (local test, all eight groups applied): Persian template 21–26%, closest page 34–43%; English 27–29%, 46–52%.

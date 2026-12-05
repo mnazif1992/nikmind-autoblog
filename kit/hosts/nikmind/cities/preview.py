@@ -1,4 +1,4 @@
-"""python3 preview.py <group>.json <snapshot-root> <out.html> "<title>"
+"""python3 preview.py <group>.json <snapshot-root> <out.html> "<title>" [<untouched-root>]
 
 One self-contained HTML page that previews a group's new content (hero lines, city sections, chosen therapists,
 chosen reviews, FAQ, final CTA) with the site's own CSS and icon sprite taken from a snapshot page.
@@ -8,6 +8,7 @@ The Google review count is never shown (live shows the rating only).
 import html as H, json, re, sys
 
 grp, root, out, title = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
+review_root = sys.argv[5] if len(sys.argv) > 5 else root  # a copy of the snapshot no group has run on: all 5 reviews
 pages = json.load(open(grp, encoding="utf-8"))
 SITE = "https://iranian.nikmindclinic.com"
 EXTRA_TH = {  # therapists newer than the snapshot
@@ -31,7 +32,7 @@ def team(lang):
 
 
 TEAM = {"fa": team("fa"), "en": team("en")}
-untouched = open(f"{root}/cities/istanbul/index.html", encoding="utf-8").read()  # a page no group has trimmed yet (group 8): all 5 reviews
+untouched = open(f"{review_root}/cities/istanbul/index.html", encoding="utf-8").read()  # untrimmed: all 5 reviews
 i = untouched.find("reviews:"); arr = untouched[i:untouched.find("]", i)]
 REVIEWS = [(H.unescape(a), H.unescape(t)) for a, t in re.findall(r'author:\s*"([^"]+)"[^}]*?text:\s*"((?:[^"\\]|\\.)*)"', arr)]
 
