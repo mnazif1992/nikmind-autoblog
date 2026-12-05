@@ -45,7 +45,7 @@ GBG_LINES = ("https://www4.goteborg.se/prod\\Funktionsstod\\LIS\\Verksamhetshand
 
 # Malmö
 ORESUND_2026 = "https://utveckling.skane.se/siteassets/publikationer/2026-rapport-oresundspendling.pdf"
-SE_BORDER = "https://regeringen.se/pressmeddelanden/2026/05/fortsatt-behov-av-granskontroll-vid-inre-grans/"
+SE_BORDER = "https://www.regeringen.se/pressmeddelanden/2026/11/aterinford-granskontroll-vid-inre-grans/"
 SE_BORDER_10Y = "https://data.riksdagen.se/fil/5B10BE29-050F-4BB1-A4A2-FFCE68B54C71"
 MMO_AKUT = "https://www.1177.se/Skane/hitta-vard/kontaktkort/Akutmottagning-vuxenpsykiatri-Malmo/"
 MMO_BUP = "https://www.1177.se/Skane/hitta-vard/kontaktkort/Akutmottagning-Barn-och-ungdomspsykiatri-Malmo/"
