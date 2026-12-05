@@ -257,3 +257,17 @@ On the snapshot aliakbar-askari is not pre-rendered (Malmö shows one card fewer
 - Not used: the 2026 war, asylum figures (Armenia ~28% of 358 asylum applications), reports of closures of Iranian institutions in the UAE (opinion piece, unnamed sources).
 
 Similarity (local test, all eight groups applied): Persian template 21–26%, closest page 34–43%; English 27–29%, 46–52%.
+
+## Decision: "40+ therapists" (user, 15 Azar 1405)
+
+The live sites list 37 therapist cards, while pages say «بیش از ۴۰ درمانگر» / "40+ therapists" (also in the city pages' therapist line
+«فهرست کامل بیش از ۴۰ درمانگر در صفحه‌ی درمانگرهاست»). The user confirmed 40+ is right for the clinic: some working therapists have no card yet,
+and the count reaches 40 within a few weeks. Keep the wording; do not re-run the groups for it. The fix is adding the missing cards.
+
+## Remaining work (after group 8)
+
+1. Add the cards of therapists who work at the clinic but have no card yet, on both sites (iranian.nikmindclinic.com and nikmindclinic.com), until the list reaches 40+.
+2. Search Console (iranian.nikmindclinic.com, account nikmind.ai@gmail.com): resubmit the sitemap and request indexing for the rewritten city and country pages.
+3. In 3–4 weeks: compare impressions and clicks of the city and country pages in Search Console with the weeks before the rewrite.
+4. Refresh the `snapshot-iranian` branch from live (it is from 18 Nov and lacks newer therapists), so later local tests match the site.
+5. Keep city pages in step when facts change: new therapists who see clients in English, new local crisis lines, rule changes cited on a page (each page lists its sources).
