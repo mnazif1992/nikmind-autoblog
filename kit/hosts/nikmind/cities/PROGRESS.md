@@ -275,6 +275,11 @@ and the count reaches 40 within a few weeks. Keep the wording; do not re-run the
    day 1 usa, los-angeles, toronto, canada, london, germany, istanbul, turkey, dubai, vancouver (FA);
    day 2 australia, sydney, berlin, hamburg, uk, new-york, san-francisco, orange-county, uae, sweden (FA) + /en/cities/sydney/.
    The rest is left to the sitemap. Pages report showed "Processing data" on 14 Azar.
+   **15 Azar 1405, day 1:** indexing requested for /countries/usa/, /cities/los-angeles/, /cities/toronto/, /countries/canada/, /cities/london/,
+   /countries/germany/, /cities/istanbul/ (quota ran out after 8 requests; USA was sent twice). Next queue (16 Azar, 12:00 Tehran, reminder 11:30):
+   turkey, dubai, vancouver, australia, sydney, berlin, hamburg, uk, new-york, san-francisco, orange-county, uae, sweden, /en/cities/sydney/.
+   Method that works when screenshots time out: reload the overview for each URL, focus `input[aria-label^="Inspect any URL"]` with JS, type, Return,
+   check the shown URL, click the visible "Request indexing" button with JS, read the dialog after ~30 s.
 3. In 3–4 weeks: compare impressions and clicks of the city and country pages in Search Console with the weeks before the rewrite.
 4. Refresh the `snapshot-iranian` branch from live (it is from 18 Nov and lacks newer therapists), so later local tests match the site.
    **14 Azar 1405:** not done. The workspace cannot reach the live site (proxy 403) and this session had no push access to the repo, so a fresh copy can't get from the server into the branch. Not urgent: the Malmö fix below was tested on the old snapshot and matched byte for byte.
