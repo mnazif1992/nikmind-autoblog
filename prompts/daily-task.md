@@ -30,6 +30,7 @@ Run every day. The person is not watching; do not ask questions. Decide, do it, 
 5. For each topic, write `drafts/<date>-<slug>.json`:
    - It holds both the Persian and the English version, in the format in the guide.
    - Use the topic's `slug`, `fa_keyword`, `en_keyword` and `angle`.
+   - If the topic has `"cluster": "afghan"`, follow the guide's section on articles for Afghans (address «شما», Dari words, Afghan spelling; link the `hub` and `/afghan/`, English `/en` + the same). Otherwise:
    - If the topic has a `hub`, follow the guide's section on location articles: link to that page in Persian (`hub`) and in English (`/en` + `hub`), and write about the problem *in that place*, not a second copy of the city page.
    - If the topic has `"cluster": "politics"`, add `"track": "political-psychology"` and `"byline": "zeynab"` to the top level of the draft JSON. The server publishes it under Ms. Nikdanesh's name. No other article gets a `byline`.
    - Write the full article. No placeholders, no "TODO".

@@ -314,3 +314,16 @@ Fixed the same day: static files had no Cache-Control. Added a marked block `# B
 `/home/mrnazif/domains/iranian.nikmindclinic.com/public_html/.htaccess` (backup `/home/mrnazif/htaccess-backup-<date>`): uuid-named files in /assets/ and all .woff2
 cached 1 year (immutable), other images, js and css 1 day, no gzip on webp/woff2/jpg/png, woff2 served as font/woff2. HTML stays `no-cache`. Verified live:
 moving from Istanbul to Dubai, 4 of 6 site files came from the browser cache, FCP 0.54 s, load 0.68 s. Re-running the block replaces the marked section, so it is safe to repeat.
+
+## Added outside the eight groups (16 Azar 1405, Afghan-page plan)
+
+- **Sacramento** (`/cities/sacramento/`, `/en/cities/sacramento/`) was built on the server from the live Seattle page by
+  `afghan-sacramento.py` (not by `cities-pages.py`; there is no `us_sacramento.py`). Sacramento is linked from every US city's
+  "other cities" list (live, and now in `US_FA`/`US_EN`), from the USA country page and from the city hub. If a US group is ever
+  re-run, the lists keep it; the Sacramento page itself is not touched by any group.
+- **"For Afghans in [city]" sections** (`<section id="city-afghan">`, styles in `<style id="af-city-css">`) sit right before
+  `#testimonials` on 15 city pages (Melbourne, Adelaide, Sydney, Hamburg, Frankfurt, Berlin, Vienna, Toronto, Washington DC,
+  San Francisco, Calgary, Munich, Cologne, Stockholm, London, FA + EN), and a one-line link `<p class="af-country">` closes the
+  rules/provinces section of 8 country pages (Australia, Germany, Austria, Canada, USA, UK, Sweden, Netherlands).
+  `cities-pages.py` only replaces `#city … #how`, so a re-run keeps the city sections; a country page re-run would drop the
+  `af-country` line, so re-add it afterwards (plan doc: https://claude.ai/artifact/LWCpFZeJedNYN4NKAsNVV1).

@@ -1211,6 +1211,17 @@
   "status": "queued"
  },
  {
+  "id": "T175",
+  "slug": "parent-died-in-afghanistan-couldnt-travel",
+  "fa_keyword": "فوت پدر یا مادر در افغانستان",
+  "en_keyword": "parent died in afghanistan cant travel",
+  "cluster": "afghan",
+  "angle": "وقتی پدر یا مادر در افغانستان فوت می‌کند و رفتن ممکن نیست: سوگ بدون جنازه و فاتحه، تنش با فامیلی که آن‌جا ماند، و راه‌های خداحافظی از دور.",
+  "hub": "/afghan/grief-far-from-home/",
+  "region": "other",
+  "status": "queued"
+ },
+ {
   "id": "T131",
   "slug": "nowruz-away-from-home-sydney",
   "fa_keyword": "نوروز دور از خانه در سیدنی",
@@ -1230,6 +1241,17 @@
   "angle": "ماه‌های سرد که بچه‌ها خانه‌نشین می‌شوند و پدر و مادر بی‌کمک خانواده خسته‌اند. روتین خانه، حال والدین و کی باید نگران شد.",
   "hub": "/cities/chicago/",
   "region": "usa",
+  "status": "queued"
+ },
+ {
+  "id": "T176",
+  "slug": "fikr-ziyad-thinking-too-much",
+  "fa_keyword": "فکر زیاد",
+  "en_keyword": "thinking too much afghan fikr ziyad",
+  "cluster": "afghan",
+  "angle": "«فکر زیاد» در زبان افغانستانی‌ها چه می‌گوید، کی خسته‌گی عادی است و کی نشانه‌ی تشویش یا افسرده‌گی، و چه وقت باید با داکتر یا درمانگر حرف زد.",
+  "hub": "/afghan/",
+  "region": "other",
   "status": "queued"
  },
  {
@@ -1255,6 +1277,17 @@
   "status": "queued"
  },
  {
+  "id": "T177",
+  "slug": "guilt-after-leaving-afghanistan-family-stayed",
+  "fa_keyword": "احساس گناه بعد از مهاجرت",
+  "en_keyword": "survivor guilt after leaving afghanistan",
+  "cluster": "afghan",
+  "angle": "خودم بیرون آمدم و فامیلم ماندند: عذاب وجدان، پول‌فرستادن بیش از توان، تماس تصویری که هم خوشحال می‌کند هم می‌ترساند، و پیدا کردن مرز کمک.",
+  "hub": "/afghan/survivor-guilt/",
+  "region": "other",
+  "status": "queued"
+ },
+ {
   "id": "T135",
   "slug": "online-therapy-for-iranian-couples-usa",
   "fa_keyword": "زوج درمانی آنلاین فارسی در آمریکا",
@@ -1273,6 +1306,17 @@
   "cluster": "migration",
   "angle": "ماه‌هایی که بیرون رفتن تقریباً ممکن نیست و زندگی بین خانه، ماشین و مرکز خرید می‌گذرد. اثر این خانه‌نشینی روی خلق و راه‌های زنده نگه داشتن روزها.",
   "hub": "/cities/abu-dhabi/",
+  "region": "other",
+  "status": "queued"
+ },
+ {
+  "id": "T178",
+  "slug": "nightmares-and-fear-after-war",
+  "fa_keyword": "کابوس و ترس بعد از جنگ",
+  "en_keyword": "nightmares after war afghan",
+  "cluster": "afghan",
+  "angle": "کابوس، ترس از صدای بلند، گوش‌به‌زنگ‌بودن و شکایت‌های بدنی سال‌ها بعد از جنگ؛ کی ترضیض روانی است و تداوی چه می‌کند.",
+  "hub": "/afghan/war-trauma/",
   "region": "other",
   "status": "queued"
  },
@@ -1299,6 +1343,17 @@
   "status": "queued"
  },
  {
+  "id": "T179",
+  "slug": "afghan-parents-and-teenagers-abroad",
+  "fa_keyword": "دعوای فرزند با والدین در خارج",
+  "en_keyword": "afghan parents and teenagers abroad",
+  "cluster": "afghan",
+  "angle": "والدین افغانستانی و نوجوانی که با زبان و رسم کشور تازه بزرگ شده: بحث سر دوست و موبایل و بیرون‌رفتن، احترام، و راه گفت‌وگو بدون قهر.",
+  "hub": "/afghan/family-and-generations/",
+  "region": "other",
+  "status": "queued"
+ },
+ {
   "id": "T139",
   "slug": "first-canadian-winter-edmonton",
   "fa_keyword": "اولین زمستان در ادمونتون",
@@ -1321,6 +1376,17 @@
   "status": "queued"
  },
  {
+  "id": "T180",
+  "slug": "waiting-for-family-visa-from-afghanistan",
+  "fa_keyword": "انتظار ویزه‌ی فامیل",
+  "en_keyword": "waiting for family visa afghanistan",
+  "cluster": "afghan",
+  "angle": "انتظار ماه‌ها و سال‌ها برای آمدن همسر، فرزند یا پدر و مادر از افغانستان، پاکستان یا ایران: بی‌خوابی، تشویش، زنده‌گی معلق و کارهایی که در همین دوره کمک می‌کند.",
+  "hub": "/afghan/uncertainty/",
+  "region": "other",
+  "status": "queued"
+ },
+ {
   "id": "T141",
   "slug": "startup-founder-stress-bay-area",
   "fa_keyword": "استرس بنیان‌گذاران استارتاپ ایرانی در سانفرانسیسکو",
@@ -1339,6 +1405,17 @@
   "cluster": "migration",
   "angle": "کار در NHS بعد از مهاجرت: شیفت‌های سنگین، کمبود نیرو، فرهنگ کاری تازه و فشار ویزا. نشانه‌های فرسودگی و مراقبت از خود.",
   "hub": "/countries/uk/",
+  "region": "other",
+  "status": "queued"
+ },
+ {
+  "id": "T181",
+  "slug": "kabul-evacuation-memories",
+  "fa_keyword": "آسیب روانی تخلیه‌ی کابل",
+  "en_keyword": "kabul evacuation trauma",
+  "cluster": "afghan",
+  "angle": "خاطره‌ی روزهای تخلیه‌ی کابل در اوت ۲۰۲۱ و اثرش بر خواب، تمرکز و رابطه‌ها در کشور تازه؛ چرا گاهی سال‌ها بعد بالا می‌آید.",
+  "hub": "/afghan/war-trauma/",
   "region": "other",
   "status": "queued"
  },
@@ -1365,6 +1442,17 @@
   "status": "queued"
  },
  {
+  "id": "T182",
+  "slug": "family-pressure-to-marry-afghan-youth-abroad",
+  "fa_keyword": "فشار فامیل برای ازدواج",
+  "en_keyword": "family pressure to marry afghan diaspora",
+  "cluster": "afghan",
+  "angle": "جوان افغانستانی بیرون از کشور، میان خواسته‌ی فامیل برای ازدواج و زنده‌گی خودش: گفت‌وگو با والدین، احترام و تصمیم، بدون تأیید یا رد هیچ رسم.",
+  "hub": "/afghan/family-and-generations/",
+  "region": "other",
+  "status": "queued"
+ },
+ {
   "id": "T145",
   "slug": "degree-recognition-stress-germany",
   "fa_keyword": "استرس ارزشیابی مدرک در آلمان",
@@ -1384,6 +1472,17 @@
   "angle": "زندگی در شهرهای کوچک و منطقه‌ای به خاطر شرط ویزا: دوری از جامعه‌ی ایرانی، کار محدود و حس تبعید موقت. ساختن زندگی در این سال‌ها، بدون جزئیات قانونی.",
   "hub": "/countries/australia/",
   "region": "australia",
+  "status": "queued"
+ },
+ {
+  "id": "T183",
+  "slug": "couple-conflict-after-migration-afghan",
+  "fa_keyword": "اختلاف زن و شوهر بعد از مهاجرت",
+  "en_keyword": "afghan couples conflict after migration",
+  "cluster": "afghan",
+  "angle": "زن و شوهر افغانستانی بعد از مهاجرت: جابه‌جایی نقش‌ها، کار هر دو نفر، نبودن فامیل بزرگ و دعواهایی که در اصل از خسته‌گی و نگرانی است.",
+  "hub": "/afghan/family-and-generations/",
+  "region": "other",
   "status": "queued"
  },
  {

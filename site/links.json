@@ -352,6 +352,38 @@
     {
       "url": "/cities/yerevan/",
       "title": "روانشناس ایرانی برای ساکنان ایروان"
+    },
+    {
+      "url": "/therapy-matching/",
+      "title": "مسیریابی درمان — گفت‌وگوی رایگان ۲۰ دقیقه‌ای برای انتخاب درمانگر"
+    },
+    {
+      "url": "/afghan/",
+      "title": "روانشناس دری‌زبان آنلاین برای افغانستانی‌ها (صفحه‌ی اصلی افغانستانی‌ها)"
+    },
+    {
+      "url": "/afghan/grief-far-from-home/",
+      "title": "دل‌تنگی و سوگ از راه دور (افغانستانی‌ها)"
+    },
+    {
+      "url": "/afghan/survivor-guilt/",
+      "title": "عذاب وجدانِ بیرون‌آمدن (افغانستانی‌ها)"
+    },
+    {
+      "url": "/afghan/war-trauma/",
+      "title": "ترضیض روانی جنگ و مهاجرت (افغانستانی‌ها)"
+    },
+    {
+      "url": "/afghan/uncertainty/",
+      "title": "بلاتکلیفی اقامت و آینده (افغانستانی‌ها)"
+    },
+    {
+      "url": "/afghan/family-and-generations/",
+      "title": "فامیل و فاصله‌ی نسل‌ها (افغانستانی‌ها)"
+    },
+    {
+      "url": "/cities/sacramento/",
+      "title": "روانشناس ایرانی برای ساکنان ساکرامنتو"
     }
   ],
   "en": [
@@ -670,6 +702,38 @@
     {
       "url": "/en/cities/yerevan/",
       "title": "Farsi-Speaking Therapist for Iranians in Yerevan"
+    },
+    {
+      "url": "/en/therapy-matching/",
+      "title": "NikMind Therapy Matching — free 20-minute conversation to find the right therapist"
+    },
+    {
+      "url": "/en/afghan/",
+      "title": "Afghan therapist online in Dari & Farsi (main page for Afghans)"
+    },
+    {
+      "url": "/en/afghan/grief-far-from-home/",
+      "title": "Grieving from far away (Afghans)"
+    },
+    {
+      "url": "/en/afghan/survivor-guilt/",
+      "title": "Guilt about getting out (Afghans)"
+    },
+    {
+      "url": "/en/afghan/war-trauma/",
+      "title": "War and migration trauma (Afghans)"
+    },
+    {
+      "url": "/en/afghan/uncertainty/",
+      "title": "Uncertainty about visas and the future (Afghans)"
+    },
+    {
+      "url": "/en/afghan/family-and-generations/",
+      "title": "Family and the generation gap (Afghans)"
+    },
+    {
+      "url": "/en/cities/sacramento/",
+      "title": "Farsi-Speaking Therapist for Iranians in Sacramento"
     }
   ]
 }

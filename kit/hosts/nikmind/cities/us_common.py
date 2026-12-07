@@ -89,11 +89,11 @@ NYC_CONNECT = "https://www.nyc.gov/mayors-office/news/2026/10/mayor-mamdani-laun
 US_FA = [("/cities/los-angeles/", "لس‌آنجلس"), ("/cities/orange-county/", "اورنج کانتی و ارواین"), ("/cities/san-diego/", "سن‌دیگو"),
          ("/cities/san-francisco/", "سان‌فرانسیسکو"), ("/cities/seattle/", "سیاتل"), ("/cities/houston/", "هیوستون"),
          ("/cities/dallas/", "دالاس"), ("/cities/chicago/", "شیکاگو"), ("/cities/boston/", "بوستون"), ("/cities/atlanta/", "آتلانتا"),
-         ("/cities/washington-dc/", "واشنگتن دی‌سی"), ("/cities/new-york/", "نیویورک")]
+         ("/cities/washington-dc/", "واشنگتن دی‌سی"), ("/cities/new-york/", "نیویورک"), ("/cities/sacramento/", "ساکرامنتو")]
 US_EN = [("/en/cities/los-angeles/", "Los Angeles"), ("/en/cities/orange-county/", "Orange County"), ("/en/cities/san-diego/", "San Diego"),
          ("/en/cities/san-francisco/", "San Francisco"), ("/en/cities/seattle/", "Seattle"), ("/en/cities/houston/", "Houston"),
          ("/en/cities/dallas/", "Dallas"), ("/en/cities/chicago/", "Chicago"), ("/en/cities/boston/", "Boston"), ("/en/cities/atlanta/", "Atlanta"),
-         ("/en/cities/washington-dc/", "Washington DC"), ("/en/cities/new-york/", "New York")]
+         ("/en/cities/washington-dc/", "Washington DC"), ("/en/cities/new-york/", "New York"), ("/en/cities/sacramento/", "Sacramento")]
 
 
 def us_others(skip, lang="fa"):
