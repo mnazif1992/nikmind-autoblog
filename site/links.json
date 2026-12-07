@@ -384,6 +384,38 @@
     {
       "url": "/cities/sacramento/",
       "title": "روانشناس ایرانی برای ساکنان ساکرامنتو"
+    },
+    {
+      "url": "/lgbtq/",
+      "title": "روانشناس فارسی‌زبان آنلاین برای دگرباشان (صفحه‌ی اصلی دگرباشان)"
+    },
+    {
+      "url": "/lgbtq/coming-out-to-family/",
+      "title": "کامینگ‌اوت و گفتن به خانواده در ایران (دگرباشان)"
+    },
+    {
+      "url": "/lgbtq/same-sex-couples/",
+      "title": "زوج‌درمانی آنلاین به فارسی، وقتی رابطه سخت شده (دگرباشان)"
+    },
+    {
+      "url": "/lgbtq/gender-identity/",
+      "title": "هویت جنسیتی و ترنس بودن (دگرباشان)"
+    },
+    {
+      "url": "/lgbtq/shame-and-faith/",
+      "title": "شرم، احساس گناه و تربیت مذهبی (دگرباشان)"
+    },
+    {
+      "url": "/lgbtq/mixed-orientation-marriage/",
+      "title": "دوجنس‌گرایی و ازدواج (دگرباشان)"
+    },
+    {
+      "url": "/lgbtq/loneliness-abroad/",
+      "title": "تنهایی دگرباشان ایرانی در مهاجرت"
+    },
+    {
+      "url": "/lgbtq/for-parents/",
+      "title": "فرزندم گفته دگرباش است: برای پدر و مادرها"
     }
   ],
   "en": [
@@ -734,6 +766,38 @@
     {
       "url": "/en/cities/sacramento/",
       "title": "Farsi-Speaking Therapist for Iranians in Sacramento"
+    },
+    {
+      "url": "/en/lgbtq/",
+      "title": "Therapy in Farsi for LGBTQ+ Iranians (main page for LGBTQ+ Iranians)"
+    },
+    {
+      "url": "/en/lgbtq/coming-out-to-family/",
+      "title": "Coming out to family in Iran from abroad (LGBTQ+)"
+    },
+    {
+      "url": "/en/lgbtq/same-sex-couples/",
+      "title": "Online couples therapy in Farsi or English (LGBTQ+)"
+    },
+    {
+      "url": "/en/lgbtq/gender-identity/",
+      "title": "Gender identity, trans and non-binary support (LGBTQ+)"
+    },
+    {
+      "url": "/en/lgbtq/shame-and-faith/",
+      "title": "Shame, guilt and religious upbringing (LGBTQ+)"
+    },
+    {
+      "url": "/en/lgbtq/mixed-orientation-marriage/",
+      "title": "Bisexuality and marriage (LGBTQ+)"
+    },
+    {
+      "url": "/en/lgbtq/loneliness-abroad/",
+      "title": "Loneliness abroad for LGBTQ+ Iranians"
+    },
+    {
+      "url": "/en/lgbtq/for-parents/",
+      "title": "My child came out: for Iranian parents (LGBTQ+)"
     }
   ]
 }

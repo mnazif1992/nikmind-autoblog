@@ -15,6 +15,15 @@ CTA = {"fa": "/#precounsel", "en": "/en/#precounsel"}
 IMAGE_PROMPT_BAD = ["text", "words", "letters", "sign", "signboard", "caption", "logo", "brand", "crying", "tears", "blood", "bloody", "wound",
                     "hospital", "syringe", "pills", "nude", "naked", "suicide", "self-harm", "weapon", "gun", "cartoon", "illustration", "painting", "anime"]
 
+LGBTQ_HUBS = {"/lgbtq/", "/lgbtq/coming-out-to-family/", "/lgbtq/same-sex-couples/", "/lgbtq/gender-identity/",
+              "/lgbtq/shame-and-faith/", "/lgbtq/mixed-orientation-marriage/", "/lgbtq/loneliness-abroad/", "/lgbtq/for-parents/"}
+# Words the LGBTQ+ articles must never use: slurs, pathologising terms, and endorsing language (caution line of the plan, 1405-09-16).
+LGBTQ_BANNED = {
+    "fa": ["همجنس باز", "همجنسباز", "انحراف", "اختلال هویت جنسی", "تاییدگر", "تأییدگر", "همان قدر جدی", "ازدواج همجنس", "ثبت رابطه", "بچه دار شدن"],
+    "en": ["affirming", "affirmative", "pride", "same-sex marriage", "gay marriage", "marriage equality", "conversion therapy works"],
+}
+LGBTQ_IMAGE_BAD = ["rainbow", "flag", "flags", "pride", "kiss", "kissing", "protest", "parade", "banner"]
+
 POLITICS_BYLINE = "zeynab"
 POLITICS_AUTHOR_PAGE = {"fa": "/therapists/zeinab-nikdanesh/", "en": "/en/therapists/zeinab-nikdanesh/"}
 POLITICS_IMAGE_BAD = ["flag", "flags", "protest", "protests", "protester", "rally", "march", "banner", "placard", "slogan", "map",
@@ -213,6 +222,28 @@ def main(path):
             if pol: errs.append("image_prompt: no political imagery (" + ", ".join(pol) + ")")
     elif "byline" in d:
         errs.append('only political-psychology articles carry a "byline"; remove it')
+    # LGBTQ+ articles: own track, slug prefix the home page filters on, the hub page linked, no banned wording
+    lgbtq = d.get("track") == "lgbtq" or topic.get("cluster") == "lgbtq"
+    if lgbtq:
+        d.get("track") == "lgbtq" or errs.append('lgbtq topic: add "track": "lgbtq" at the top level')
+        slug.startswith("lgbtq-") or errs.append('lgbtq topic: slug must start with "lgbtq-" (the home page hides these cards)')
+        if isinstance(ip, str):
+            bad = [w for w in LGBTQ_IMAGE_BAD if re.search(r"\b" + re.escape(w) + r"\b", ip.lower())]
+            if bad: errs.append("image_prompt: no flags, rainbows, kisses or group symbols (" + ", ".join(bad) + ")")
+        hub = topic.get("hub", "")
+        for lang in ["fa", "en"]:
+            a = d.get(lang)
+            if not isinstance(a, dict) or not isinstance(a.get("body_html"), str): continue
+            body = a["body_html"]
+            want = [hub if lang == "fa" else "/en" + hub] if hub else []
+            if hub and hub != "/lgbtq/": want.append("/lgbtq/" if lang == "fa" else "/en/lgbtq/")
+            for h in want:
+                f'href="{h}"' in body or errs.append(f"{lang.upper()}: lgbtq article must link {h}")
+            if not hub or hub not in LGBTQ_HUBS: errs.append("lgbtq topic: hub must be /lgbtq/ or one of its topic pages")
+            all_text = norm(text(body) + " " + " ".join(str(a.get(k, "")) for k in ("title", "seo_title", "meta_description", "excerpt"))
+                            + " " + " ".join(str(x.get("q", "")) + " " + str(x.get("a", "")) for x in a.get("faq", []) if isinstance(x, dict)))
+            hit = [w for w in LGBTQ_BANNED[lang] if norm(w) in all_text]
+            if hit: errs.append(f"{lang.upper()}: lgbtq article uses banned wording: " + ", ".join(hit))
     for lang in ["fa", "en"]:
         if not isinstance(d.get(lang), dict): errs.append(f"{lang} version missing"); continue
         check_lang(lang, d[lang], slug, links, arts, errs, warns)

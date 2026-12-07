@@ -26,7 +26,7 @@ $GRID_JS = <<<'JS'
       const base = (document.documentElement.lang || "").indexOf("en") === 0 ? "/en/blog/" : "/blog/";
       fetch(base, { cache: "no-cache" }).then((r) => (r.ok ? r.text() : "")).then((html) => {
         const doc = new DOMParser().parseFromString(html, "text/html");
-        const cards = [...doc.querySelectorAll(".blog-grid a.post[href]")].slice(0, 3);
+        const cards = [...doc.querySelectorAll(".blog-grid a.post[href]")].filter((a) => !/\/blog\/lgbtq-/.test(a.getAttribute("href"))).slice(0, 3);
         if (!cards.length) { const s = grid.closest("section"); if (s) s.remove(); return; }
         grid.innerHTML = cards.map((a) => {
           const img = a.querySelector("img"), h = a.querySelector("h3"), t = h ? h.textContent.trim() : "";
