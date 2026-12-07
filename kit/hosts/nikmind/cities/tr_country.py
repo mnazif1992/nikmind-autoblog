@@ -36,7 +36,7 @@ fa_sections = (
         + topics([
             topic("i-clipboard", "tone-sand", "استرس تمدید اقامت",
                   "وقتی زندگی‌ات به تاریخ انقضای یک کارت بسته است، می‌شود یاد گرفت که این اضطراب همه‌ی سال را نگیرد.",
-                  f"{S} · اقامت", "روان‌شناسی مهاجرت", read=blog("turkey-residence-permit-stress")),
+                  f"{S} · اقامت", "روانشناسی مهاجرت", read=blog("turkey-residence-permit-stress")),
         ]),
         cls="section bg-fade-down")
     + section("country-help", head(

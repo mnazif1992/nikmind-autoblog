@@ -31,7 +31,7 @@ fa_sections = (
         + topics([
             topic("i-clock", "tone-sand", "انتظار و نامعلومی",
                   "اگر ایروان برایت ایستگاه است، می‌شود یاد گرفت در همین ایستگاه هم زندگی کرد.",
-                  f"{S} · انتظار", "روان‌شناسی مهاجرت", read=blog("living-in-limbo-armenia")),
+                  f"{S} · انتظار", "روانشناسی مهاجرت", read=blog("living-in-limbo-armenia")),
             topic("i-message", "tone-powder", "اضطراب خبر و بی‌خبری",
                   "وقتی از خانواده خبر نداری و هر خبر تازه خواب را می‌برد.",
                   f"{S} · خبر", "درمان فردی", read=blog("news-anxiety-iran-abroad")),

@@ -40,7 +40,7 @@ fa_sections = (
                   f"{S} · دانشجو", "درمان فردی"),
             topic("i-heart", "tone-powder", "پدر و مادری که دورند",
                   "نگرانی برای پدر و مادرِ پیر در ایران، وقتی سفر کردن هم ساده نیست، گاهی به شکل بی‌خوابی و زودرنجی درمی‌آید.",
-                  f"{S} · خانواده در ایران", "روان‌شناسی مهاجرت", read=("/blog/homesickness-family-after-immigration/", "بخوان: دلتنگی خانواده")),
+                  f"{S} · خانواده در ایران", "روانشناسی مهاجرت", read=("/blog/homesickness-family-after-immigration/", "بخوان: دلتنگی خانواده")),
         ]),
         cls="section bg-fade-down")
     + section("city-help", head(

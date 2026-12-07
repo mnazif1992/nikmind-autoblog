@@ -31,7 +31,7 @@ fa_sections = (
         + topics([
             topic("i-clock", "tone-sand", "انتظار طولانی و اضطراب",
                   "وقتی هر روز با یک ایمیل شروع می‌شود و تمرکز برای هیچ کار دیگری نمی‌ماند.",
-                  f"{S} · انتظار", "روان‌شناسی مهاجرت", read=blog("anxiety-before-immigration")),
+                  f"{S} · انتظار", "روانشناسی مهاجرت", read=blog("anxiety-before-immigration")),
             topic("i-users", "tone-mint", "زوج‌هایی که سر برنامه‌ی «ب» اختلاف دارند",
                   "یکی می‌خواهد صبر کند، دیگری می‌خواهد بماند یا برگردد. زوج‌درمانی کمک می‌کند تصمیم را با هم بگیرید.",
                   f"{S} · زوج", "زوج‌درمانی", read=blog("marriage-counseling-iranians-abroad")),
