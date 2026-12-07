@@ -280,6 +280,10 @@ and the count reaches 40 within a few weeks. Keep the wording; do not re-run the
    turkey, dubai, vancouver, australia, sydney, berlin, hamburg, uk, new-york, san-francisco, orange-county, uae, sweden, /en/cities/sydney/.
    Method that works when screenshots time out: reload the overview for each URL, focus `input[aria-label^="Inspect any URL"]` with JS, type, Return,
    check the shown URL, click the visible "Request indexing" button with JS, read the dialog after ~30 s.
+   **16 Azar 1405, day 2:** indexing requested for /countries/turkey/, /cities/dubai/, /cities/vancouver/, /countries/australia/, /cities/sydney/,
+   /cities/berlin/, /cities/hamburg/ (quota after 7). The therapy-matching pages (/therapy-matching/, /en/therapy-matching/ and nikmindclinic.com/therapy-matching/)
+   were already indexed on 15 Azar, so no request was needed. Last queue (17 Azar, 12:00): uk, new-york, san-francisco, orange-county, uae, sweden, /en/cities/sydney/.
+   Note: some requests take ~40 s before the result dialog appears.
 3. In 3–4 weeks: compare impressions and clicks of the city and country pages in Search Console with the weeks before the rewrite.
 4. Refresh the `snapshot-iranian` branch from live (it is from 18 Nov and lacks newer therapists), so later local tests match the site.
    **14 Azar 1405:** not done. The workspace cannot reach the live site (proxy 403) and this session had no push access to the repo, so a fresh copy can't get from the server into the branch. Not urgent: the Malmö fix below was tested on the old snapshot and matched byte for byte.
