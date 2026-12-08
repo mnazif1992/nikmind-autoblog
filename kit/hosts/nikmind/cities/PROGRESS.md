@@ -284,6 +284,9 @@ and the count reaches 40 within a few weeks. Keep the wording; do not re-run the
    /cities/berlin/, /cities/hamburg/ (quota after 7). The therapy-matching pages (/therapy-matching/, /en/therapy-matching/ and nikmindclinic.com/therapy-matching/)
    were already indexed on 15 Azar, so no request was needed. Last queue (17 Azar, 12:00): uk, new-york, san-francisco, orange-county, uae, sweden, /en/cities/sydney/.
    Note: some requests take ~40 s before the result dialog appears.
+   **17 Azar 1405:** this chat's day-3 run did not happen: Chrome was not connected, and a separate daily indexing task (set up in another chat; queue kept in
+   the user's notes as "nikmind-indexing") had already used today's quota. The remaining pages (uk, new-york, san-francisco, orange-county, uae, sweden) were
+   handed to that daily task's queue (/en/cities/sydney/ it already requested on 17 Azar). This chat runs no more indexing jobs.
 3. In 3–4 weeks: compare impressions and clicks of the city and country pages in Search Console with the weeks before the rewrite.
 4. Refresh the `snapshot-iranian` branch from live (it is from 18 Nov and lacks newer therapists), so later local tests match the site.
    **14 Azar 1405:** not done. The workspace cannot reach the live site (proxy 403) and this session had no push access to the repo, so a fresh copy can't get from the server into the branch. Not urgent: the Malmö fix below was tested on the old snapshot and matched byte for byte.
