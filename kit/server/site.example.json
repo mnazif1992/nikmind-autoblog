@@ -24,7 +24,7 @@
   "fallback_image_queries": ["city street", "person laptop"],
   "bad_photo_words": [],
 
-  "kit_repo": "mnazif1992/niknegar-kit",
+  "kit_repo": "mnazif1992/nikmind-autoblog",
   "kit_path": "kit/server",
   "kit_branch": "main",
   "auto_update": true,
