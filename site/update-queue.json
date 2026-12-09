@@ -1,4 +1,6 @@
 {
+ "paused": true,
+ "paused_note": "Paused 2026-12-09 until the Nik-Negar 2 writing standard is approved; then every published article gets its own verdict (rewrite / merge / noindex) and this queue is rebuilt.",
  "note": "Order of published articles for the daily update mode (prompts/daily-task.md, «Update mode»). Sorted by Search Console impressions, 90 days to 2026-12-07 (domain property). Articles merged by 301 are not here. online-therapy-turkey (old WordPress page, not managed by Nik-Negar) is updated by hand.",
  "items": [
   {
