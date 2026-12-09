@@ -141,6 +141,17 @@ function posts_replace(string $lang, array $a): bool {
     return $hit;
 }
 
+/* ---------------- retired posts: out of Google's index, the page itself stays online ---------------- */
+/** slug => the post's row from posts-<lang>.json, kept so a retired post can come back exactly as it was. */
+function retired(string $lang): array { return json_load(AB . "/state/retired-$lang.json", []); }
+function is_retired(string $lang, string $slug): bool { return isset(retired($lang)[$slug]); }
+/** Sets the robots meta tag of a built page. Returns null when the page has no such tag (then nothing is written). */
+function page_robots(string $html, bool $index): ?string {
+    $new = preg_replace('#<meta name="robots" content="[^"]*">#',
+        '<meta name="robots" content="' . ($index ? 'index, follow, max-image-preview:large, max-snippet:-1' : 'noindex, follow') . '">', $html, 1, $n);
+    return $n === 1 ? $new : null;
+}
+
 /* ---------------- safe file writes ---------------- */
 function backup_file(string $path): void {
     if (!is_file($path)) return;
@@ -517,7 +528,7 @@ function render_article(string $lang, array $a, bool $live): string {
     $html = strtr(tpl($Lc['tpl']), common_vars($lang) + [
         '{{SEO_TITLE}}' => h($a['seo_title'] . $Lc['suffix']),
         '{{DESC}}' => h($a['meta_description']),
-        '{{ROBOTS}}' => $live ? 'index, follow, max-image-preview:large, max-snippet:-1' : 'noindex, nofollow',
+        '{{ROBOTS}}' => !$live ? 'noindex, nofollow' : (is_retired($lang, $a['slug']) ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'),
         '{{URL}}' => h($url),
         '{{OG_IMAGE}}' => h($ogimg),
         '{{ISO}}' => $iso,

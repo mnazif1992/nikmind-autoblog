@@ -4,7 +4,7 @@
 declare(strict_types=1);
 
 const AB = __DIR__;
-const KIT_VERSION = '1.4.2';
+const KIT_VERSION = '1.4.3';
 
 (function () {
     $f = AB . '/site.json';

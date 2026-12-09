@@ -182,10 +182,74 @@ function sync_schedule(array &$s): void {
 }
 
 /* ---------------- drafts from GitHub / inbox ---------------- */
+/** Picks up site/retired.json from the content repo: {"noindex": {"fa": ["slug", …], "en": […]}}.
+ *  A listed post leaves the blog index, the home block, the sitemap, the feed and the "more articles" blocks, and its page
+ *  gets "noindex, follow". The page and its address stay as they are. A slug taken off the list comes back the same way.
+ *  No file, a broken file, or a list that would leave a language with no post at all: nothing changes. */
+function sync_retired(array &$s): void {
+    $r = gh_api('GET', '/contents/site/retired.json?ref=main');
+    if ($r['code'] !== 200) return;
+    $raw = (string)base64_decode((string)($r['json']['content'] ?? ''));
+    if (($s['retired_sig'] ?? '') === md5($raw)) return;
+    $j = json_decode($raw, true);
+    if (!is_array($j) || !is_array($j['noindex'] ?? null)) { logline('site/retired.json ignored: not valid'); $s['retired_sig'] = md5($raw); return; }
+    $report = [];
+    foreach (langs() as $lang) {
+        $want = array_values(array_unique(array_filter(array_map('strval', (array)($j['noindex'][$lang] ?? [])), fn($x) => (bool)preg_match('/^[a-z0-9-]{1,120}$/', $x))));
+        $posts = posts($lang); $ret = retired($lang);
+        $out = array_values(array_filter($posts, fn($p) => in_array($p['slug'], $want, true)));
+        $back = array_diff(array_keys($ret), $want);
+        if (!$out && !$back) continue;
+        if ($out && count($out) >= count($posts) + count($back)) { logline("site/retired.json ignored for $lang: it would leave no post"); continue; }
+        $cats = []; $gone = []; $came = [];
+        foreach ($out as $p) {
+            $f = L($lang)['dir'] . '/' . $p['slug'] . '/index.html';
+            $new = page_robots((string)@file_get_contents($f), false);
+            if ($new === null) { logline("retire {$p['slug']} ($lang) skipped: page or robots tag not found"); continue; }
+            write_file($f, $new);
+            $ret[$p['slug']] = $p; $gone[] = $p['slug']; $cats[(string)($p['cat'] ?? '')] = 1;
+        }
+        foreach ($back as $slug) {
+            $p = $ret[$slug];
+            $f = L($lang)['dir'] . '/' . $slug . '/index.html';
+            $new = page_robots((string)@file_get_contents($f), true);
+            if ($new === null) { logline("restore $slug ($lang) skipped: page or robots tag not found"); continue; }
+            write_file($f, $new);
+            unset($ret[$slug]); $posts[] = $p; $came[] = $slug; $cats[(string)($p['cat'] ?? '')] = 1;
+        }
+        if (!$gone && !$came) continue;
+        $posts = array_values(array_filter($posts, fn($p) => !in_array($p['slug'], $gone, true)));
+        usort($posts, fn($x, $y) => strcmp((string)$y['date'], (string)$x['date']));      // newest first, as posts_add keeps it (stable sort)
+        json_save(AB . "/state/retired-$lang.json", $ret);
+        json_save(AB . "/state/posts-$lang.json", $posts);
+        update_index($lang);
+        try { update_home($lang); } catch (Throwable $e) { logline('home update failed: ' . $e->getMessage()); }
+        write_sitemap($lang);
+        write_file(L($lang)['dir'] . '/feed.xml', build_feed($lang));
+        foreach (array_keys($cats) as $c) if ($c !== '') update_category($lang, $c);
+        $changed = array_merge($gone, $came); $n = 0;
+        foreach (array_merge($posts, array_values($ret)) as $p) {       // "more articles" blocks that showed a card that just left (or may now show one that came back)
+            $f = L($lang)['dir'] . '/' . $p['slug'] . '/index.html';
+            $html = (string)@file_get_contents($f);
+            if (!preg_match('#<!--nn:related-->(.*?)<!--/nn:related-->#s', $html, $m)) continue;
+            $hit = false;
+            foreach ($gone as $g) if (str_contains($m[1], "/$g/")) { $hit = true; break; }
+            if (!$hit && !($came && in_array($p['slug'], array_column($posts, 'slug'), true))) continue;
+            $new = replace_region($html, 'related', related_cards($lang, $p['slug'], (string)($p['cat'] ?? '')));
+            if ($new !== $html) { write_file($f, $new); $n++; }
+        }
+        logline("retired $lang: out " . (implode(',', $gone) ?: '-') . ' | back ' . (implode(',', $came) ?: '-') . " | related blocks rebuilt: $n");
+        $report[] = h(L($lang)['name'] ?? $lang) . ': ' . num('fa', count($gone)) . ' بیرون، ' . num('fa', count($came)) . ' برگشت';
+    }
+    $s['retired_sig'] = md5($raw);
+    if ($report) tg_all($s, "🧹 <b>فهرست مقاله‌های بیرون از ایندکس گوگل به‌روز شد</b>\n" . implode("\n", $report)
+        . "\nصفحه‌ها سر جایشان باز می‌مانند؛ فقط از فهرست بلاگ، صفحه‌ی اصلی و نقشه‌ی سایت برداشته شده‌اند.");
+}
 function check_drafts(array &$s): void {
     $files = [];
     if (GITHUB_REPO !== '') {
         sync_schedule($s);
+        try { sync_retired($s); } catch (Throwable $e) { logline('retired sync failed: ' . $e->getMessage()); }
         $r = gh_api('GET', '/contents/drafts?ref=main');      // uses GH_TOKEN when set, so the content repo may be private
         if ($r['code'] === 200) $files = array_values(array_filter((array)$r['json'], fn($x) => ($x['type'] ?? '') === 'file'));
         elseif ($r['code'] !== 404) logline('github list failed ' . $r['code']);
