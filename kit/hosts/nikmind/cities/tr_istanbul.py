@@ -84,7 +84,7 @@ fa_sections = (
         + f'    {src([(TR_ALO183, "وزارت خانواده‌ی ترکیه"), (TR_LINES, "TherapyRoute")])}\n'
         + reading("برای خواندن", [
             blog("earthquake-anxiety-istanbul"),
-            blog("iranian-psychologist-istanbul"),
+            blog("turkey-residence-permit-stress"),
             blog("homesickness-family-after-immigration"),
         ])
         + near("istanbul", ["tr", "am", "ae"], "شهرهای دیگر ترکیه و کشورهای نزدیک"),
@@ -167,7 +167,7 @@ en_sections = (
                  f"NikMind is not an emergency service. Turkey has no national suicide line: in immediate danger call {num('112')} or go to the nearest hospital emergency department. "
                  f"ALO {num('183')}, run by the Family Ministry, answers 24/7 in Turkish, with Kurdish- and Arabic-speaking staff.")
         + f'    {src([(TR_ALO183, "Turkish Family Ministry"), (TR_LINES, "TherapyRoute")])}\n'
-        + reading("More to read", [blog("earthquake-anxiety-istanbul", "en"), blog("iranian-psychologist-istanbul", "en")], lang="en")
+        + reading("More to read", [blog("earthquake-anxiety-istanbul", "en"), blog("turkey-residence-permit-stress", "en")], lang="en")
         + near("istanbul", ["tr", "am", "ae"], "Türkiye and nearby", "en"),
         cls="section bg-fade-down")
 )

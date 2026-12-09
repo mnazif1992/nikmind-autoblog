@@ -38,7 +38,7 @@ fa_sections = (
         + reading("برای خواندن", [
             ("/blog/stress-learning-german/", "فشار یادگیری زبان آلمانی: وقتی در زبان تازه حس می‌کنی دوباره بچه شده‌ای"),
             ("/blog/loneliness-after-immigration/", "تنهایی بعد از مهاجرت: چرا سراغت می‌آید و چه کمکی می‌کند"),
-            ("/blog/online-therapy-europe/", "مشاوره آنلاین روانشناسی در اروپا"),
+            ("/blog/online-therapy-session-how-it-works/", "مشاوره آنلاین برای ایرانیان خارج از کشور: جلسه دقیقاً چطور برگزار می‌شود؟"),
         ])
         + others("کشورهای نزدیک", [("/countries/germany/", "آلمان"), ("/countries/switzerland/", "سوئیس"), ("/countries/italy/", "ایتالیا"), ("/cities/", "همه‌ی شهرها و کشورها")]),
         cls="section bg-fade-down")

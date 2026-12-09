@@ -34,7 +34,7 @@ fa_sections = (
             topic("i-heart-handshake", "tone-coral", "همسری که با پیوستن خانواده آمده",
                   "یکی با قرارداد کار آمده و هر روز سر کار است؛ دیگری با شغلی در ایران آمده که اینجا هنوز به رسمیت شناخته نشده. نابرابری‌ای که کسی انتخابش نکرده، ولی رابطه را عوض می‌کند.",
                   f"{S} · زوج", "زوج‌درمانی",
-                  read=("/blog/marriage-counseling-germany/", "بخوان: مشاوره ازدواج در آلمان")),
+                  read=("/blog/marriage-counseling-iranians-abroad/", "بخوان: زوج‌درمانی آنلاین به فارسی")),
         ])
         + f'    {src([(MUC_STUD, "اداره‌ی آمار مونیخ، دانشجویان خارجی ۲۰۲۴/۲۵")])}\n',
         cls="section bg-fade-down")
@@ -55,7 +55,7 @@ fa_sections = (
         + crisis("اگر همین حالا حالت خوب نیست",
                  f"نیک‌مایند خدمات اورژانسی ندارد. در خطر فوری با {num('112')} تماس بگیر. Krisendienste Bayern ({num('0800 655 3000')}) شبانه‌روز جواب می‌دهد و می‌شود مترجم فارسی خواست.")
         + reading("برای خواندن", [
-            ("/blog/iranian-psychiatrist-germany/", "روانپزشک ایرانی در آلمان: کی لازم است و چه راه‌هایی داری"),
+            ("/services/psychiatry/", "روانپزشک فارسی‌زبان آنلاین"),
             ("/blog/regret-immigration-germany/", "پشیمانی از مهاجرت به آلمان: از کجا می‌آید و با آن چه کنی"),
             ("/blog/stress-learning-german/", "فشار یادگیری زبان آلمانی: وقتی در زبان تازه حس می‌کنی دوباره بچه شده‌ای"),
         ])
@@ -131,7 +131,7 @@ en_sections = (
         + crisis("If you're not safe right now",
                  f"NikMind is not an emergency service. In immediate danger, call {num('112')}. Krisendienste Bayern ({num('0800 655 3000')}) answers 24/7, with interpreters.")
         + reading("More to read", [
-            ("/en/blog/iranian-psychiatrist-germany/", "Iranian Psychiatrist in Germany: When You Need One and How to Find Care"),
+            ("/en/services/psychiatry/", "Online Farsi-speaking psychiatrist"),
             ("/en/blog/regret-immigration-germany/", "Regret Moving to Germany? Where It Comes From and What Helps"),
         ], lang="en")
         + de_others("munich", "en"),

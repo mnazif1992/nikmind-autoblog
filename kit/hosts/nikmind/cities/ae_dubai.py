@@ -74,8 +74,8 @@ fa_sections = (
                  f"خط ملی ({num('800 4673')}) را هم می‌شود تماس گرفت یا در واتس‌اپ پیام داد.")
         + f'    {src([(AE_EMERGENCY, "TherapyRoute، شماره‌های امارات"), (AE_HOPE, "Emirates 24|7، مهر ۱۴۰۵")])}\n'
         + reading("برای خواندن", [
-            blog("iranian-therapist-dubai"),
             blog("work-stress-in-dubai"),
+            blog("marriage-counseling-iranians-abroad"),
             blog("family-counseling-iranians-abroad"),
         ])
         + near("dubai", ["ae", "tr", "am"], "شهرهای دیگر امارات و کشورهای نزدیک"),
@@ -157,7 +157,7 @@ en_sections = (
                  f"NikMind is not an emergency service. In immediate danger call {num('998')} (ambulance) or {num('999')} (police), or go to a hospital emergency department. "
                  f"The national line {num('800 4673')} takes calls and WhatsApp messages.")
         + f'    {src([(AE_EMERGENCY, "TherapyRoute"), (AE_HOPE, "Emirates 24|7")])}\n'
-        + reading("More to read", [blog("iranian-therapist-dubai", "en"), blog("bilingual-children", "en")], lang="en")
+        + reading("More to read", [blog("work-stress-in-dubai", "en"), blog("bilingual-children", "en")], lang="en")
         + near("dubai", ["ae", "tr", "am"], "UAE and nearby", "en"),
         cls="section bg-fade-down")
 )

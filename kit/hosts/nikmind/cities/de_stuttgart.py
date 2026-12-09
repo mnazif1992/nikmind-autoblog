@@ -30,11 +30,11 @@ fa_sections = (
             topic("i-briefcase", "tone-sand", "تعدیل، یا ترس از آن",
                   "وقتی هنوز اخراج نشده‌ای ولی هر ایمیل مدیر دلت را می‌لرزاند. اضطراب انتظار گاهی از خود اتفاق سنگین‌تر است.",
                   f"{S} · کار", "درمان فردی",
-                  read=("/blog/immigration-stress/", "بخوان: استرس مهاجرت")),
+                  read=("/blog/mental-health-after-immigration/", "بخوان: سلامت روان بعد از مهاجرت")),
             topic("i-heart-handshake", "tone-coral", "زوج‌ها زیر فشار پول",
                   "یکی می‌خواهد بماند و صبر کند، دیگری به شهر یا کشور دیگری فکر می‌کند. تصمیم بزرگ با ذهن خسته، دعوا می‌سازد.",
                   f"{S} · زوج", "زوج‌درمانی",
-                  read=("/blog/marriage-counseling-germany/", "بخوان: مشاوره ازدواج در آلمان")),
+                  read=("/blog/marriage-counseling-iranians-abroad/", "بخوان: زوج‌درمانی آنلاین به فارسی")),
         ]),
         cls="section bg-fade-down")
     + section("city-help", head(
@@ -54,9 +54,9 @@ fa_sections = (
                  f"نیک‌مایند خدمات اورژانسی ندارد. در خطر فوری با {num('112')} تماس بگیر. Telefonseelsorge ({num('0800 111 0 111')}) شبانه‌روزی است.")
         + f'    {src([(TS_DE, "Hamburg.de، خطوط سراسری")])}\n'
         + reading("برای خواندن", [
-            ("/blog/immigration-stress/", "استرس مهاجرت: از کجا می‌آید و چطور مدیریتش کنی"),
+            ("/blog/mental-health-after-immigration/", "سلامت روان بعد از مهاجرت: راهنمای ایرانیان خارج از کشور"),
             ("/blog/regret-immigration-germany/", "پشیمانی از مهاجرت به آلمان: از کجا می‌آید و با آن چه کنی"),
-            ("/blog/marriage-counseling-germany/", "مشاوره ازدواج در آلمان: وقتی مهاجرت تعادل رابطه را به هم می‌زند"),
+            ("/blog/marriage-counseling-iranians-abroad/", "مشاوره ازدواج برای ایرانیان خارج از کشور: زوج‌درمانی آنلاین به فارسی"),
         ])
         + de_others("stuttgart"),
         cls="section bg-fade-down")
@@ -127,13 +127,13 @@ en_sections = (
             topic("i-heart-handshake", "tone-coral", "Couples under money pressure",
                   "One wants to wait it out, the other is looking at other cities or countries. Big decisions made tired turn into fights.",
                   f"{E} · couples", "Couples Therapy",
-                  read=("/en/blog/marriage-counseling-germany/", "Read: Marriage Counseling in Germany in Farsi"), lang="en"),
+                  read=("/en/blog/marriage-counseling-iranians-abroad/", "Read: online couples therapy in Farsi"), lang="en"),
         ])
         + crisis("If you're not safe right now",
                  f"NikMind is not an emergency service. In immediate danger, call {num('112')}. Telefonseelsorge answers 24/7 on {num('0800 111 0 111')}.")
         + f'    {src([(TS_DE, "Hamburg.de: national crisis lines")])}\n'
         + reading("More to read", [
-            ("/en/blog/immigration-stress/", "Immigration Stress: Where It Comes From and How to Manage It"),
+            ("/en/blog/mental-health-after-immigration/", "Mental Health After Immigration: A Guide for Iranians Abroad"),
             ("/en/blog/regret-immigration-germany/", "Regret Moving to Germany? Where It Comes From and What Helps"),
         ], lang="en")
         + de_others("stuttgart", "en"),

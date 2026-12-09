@@ -64,7 +64,7 @@ fa_sections = (
         + f'    {src([(TR_PERMITS, "اداره‌ی مهاجرت ترکیه")])}\n'
         + reading("درباره‌ی زندگی در ترکیه", [
             blog("turkey-residence-permit-stress"),
-            blog("iranian-psychologist-istanbul"),
+            blog("earthquake-anxiety-istanbul"),
             blog("news-anxiety-iran-abroad"),
         ])
         + others("شهرها و کشورهای نزدیک", [("/cities/istanbul/", "استانبول"), ("/cities/ankara/", "آنکارا"), ("/countries/armenia/", "ارمنستان"), ("/countries/uae/", "امارات"), ("/cities/", "همه‌ی شهرها و کشورها")]))

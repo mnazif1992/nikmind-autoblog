@@ -60,8 +60,8 @@ fa_sections = (
                  f"خط ملی {num('800 4673')} تلفن و واتس‌اپ جواب می‌دهد. در دبی خط اطمئن ({num('800506')}) و در ابوظبی خط شبانه‌روزی سکینه ({num('800 725462')}) هم هست.")
         + f'    {src([(AE_EMERGENCY, "TherapyRoute"), (AE_HOPE, "Emirates 24|7، مهر ۱۴۰۵"), (DXB_ITMAEN, "دفتر رسانه‌ای دبی"), (AUH_SAKINA, "اداره‌ی بهداشت ابوظبی")])}\n'
         + reading("درباره‌ی زندگی در امارات", [
-            blog("iranian-therapist-dubai"),
             blog("work-stress-in-dubai"),
+            blog("marriage-counseling-iranians-abroad"),
             blog("news-anxiety-iran-abroad"),
         ])
         + others("شهرها و کشورهای نزدیک", [("/cities/dubai/", "دبی"), ("/cities/abu-dhabi/", "ابوظبی"), ("/countries/turkey/", "ترکیه"), ("/countries/armenia/", "ارمنستان"), ("/cities/", "همه‌ی شهرها و کشورها")]))
@@ -132,7 +132,7 @@ en_sections = (
         + crisis("If you're in danger",
                  f"NikMind is not an emergency service. Call {num('998')} (ambulance) or {num('999')} (police), or go to a hospital emergency department.")
         + f'    {src([(AE_EMERGENCY, "TherapyRoute")])}\n'
-        + reading("About life in the UAE", [blog("iranian-therapist-dubai", "en"), blog("work-stress-in-dubai", "en")], lang="en")
+        + reading("About life in the UAE", [blog("work-stress-in-dubai", "en"), blog("marriage-counseling-iranians-abroad", "en")], lang="en")
         + others("Nearby", [("/en/cities/dubai/", "Dubai"), ("/en/cities/abu-dhabi/", "Abu Dhabi"), ("/en/countries/turkey/", "Türkiye"), ("/en/countries/armenia/", "Armenia"), ("/en/cities/", "All cities and countries")]),
         cls="section bg-fade-down")
 )

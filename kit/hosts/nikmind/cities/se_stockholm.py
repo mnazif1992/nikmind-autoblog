@@ -56,7 +56,7 @@ fa_sections = (
         + f'    {src([(STH_AKUT, "1177، اورژانس روانپزشکی S:t Göran"), (SE_MIND, "Mind")])}\n'
         + reading("برای خواندن", [
             ("/blog/family-counseling-iranians-abroad/", "مشاوره خانواده برای ایرانیان خارج از کشور: وقتی نقش‌ها در خانه جابه‌جا می‌شوند"),
-            ("/blog/immigration-stress/", "استرس مهاجرت: از کجا می‌آید و چطور مدیریتش کنی"),
+            ("/blog/mental-health-after-immigration/", "سلامت روان بعد از مهاجرت: راهنمای ایرانیان خارج از کشور"),
             ("/blog/dark-winter-sweden/", "زمستان تاریک سوئد و حال روحی: وقتی ساعت سه بعدازظهر شب می‌شود"),
         ])
         + near("stockholm", ["se", "no"], "شهرهای دیگر سوئد و نزدیک‌ها"))

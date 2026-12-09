@@ -50,7 +50,7 @@ fa_sections = (
                 "با بیمه‌ی دولتی می‌شود بدون ارجاع وقت Sprechstunde گرفت، و شماره‌ی {116117} در پیدا کردن وقت کمک می‌کند. ولی طبق برآورد اتاق روان‌درمانگران آلمان (BPtK)، "
                 "از گفت‌وگوی اول تا شروع درمان به‌طور متوسط حدود ۱۴۲ روز، یعنی نزدیک پنج ماه، می‌گذرد.".replace("{116117}", num("116117")),
                 "این ماه‌ها برای کسی که حالش خوب نیست طولانی است. جلسه‌ی فارسی می‌تواند تا آن موقع کنارت باشد. "
-                '<a href="/blog/iranian-psychiatrist-germany/">بخوان: روانپزشک ایرانی در آلمان</a>'],
+                '<a href="/services/psychiatry/">بخوان: روانپزشک فارسی‌زبان آنلاین</a>'],
                 n=1, sources=[(BMG_SPRECH, "وزارت بهداشت آلمان"), (BPTK_WAIT, "Apotheken Umschau، به نقل از BPtK")]),
             card("فقط یک نمایندگی ایران مانده", [
                 "از آبان ۱۴۰۳ آلمان هر سه سرکنسولگری ایران در فرانکفورت، هامبورگ و مونیخ را بست و فقط سفارت برلین باز ماند. "
@@ -73,8 +73,8 @@ fa_sections = (
         + reading("درباره‌ی آلمان", [
             ("/blog/regret-immigration-germany/", "پشیمانی از مهاجرت به آلمان: از کجا می‌آید و با آن چه کنی"),
             ("/blog/culture-shock-germany/", "شوک فرهنگی در آلمان: چیزهایی که ایرانی‌ها را غافلگیر می‌کند و اثرش روی روان"),
-            ("/blog/iranian-psychiatrist-germany/", "روانپزشک ایرانی در آلمان: کی لازم است و چه راه‌هایی داری"),
-            ("/blog/marriage-counseling-germany/", "مشاوره ازدواج در آلمان: وقتی مهاجرت تعادل رابطه را به هم می‌زند"),
+            ("/services/psychiatry/", "روانپزشک فارسی‌زبان آنلاین"),
+            ("/blog/marriage-counseling-iranians-abroad/", "مشاوره ازدواج برای ایرانیان خارج از کشور: زوج‌درمانی آنلاین به فارسی"),
         ])
         + others("کشورهای نزدیک", [("/countries/austria/", "اتریش"), ("/countries/switzerland/", "سوئیس"), ("/countries/netherlands/", "هلند"), ("/cities/", "همه‌ی شهرها و کشورها")]),
         cls="section bg-fade-down")
@@ -150,7 +150,7 @@ en_sections = (
         + reading("About Germany", [
             ("/en/blog/regret-immigration-germany/", "Regret Moving to Germany? Where It Comes From and What Helps"),
             ("/en/blog/culture-shock-germany/", "Culture Shock in Germany: What Surprises Iranians and How It Affects You"),
-            ("/en/blog/iranian-psychiatrist-germany/", "Iranian Psychiatrist in Germany: When You Need One and How to Find Care"),
+            ("/en/services/psychiatry/", "Online Farsi-speaking psychiatrist"),
         ], lang="en")
         + others("Nearby countries", [("/en/countries/austria/", "Austria"), ("/en/countries/switzerland/", "Switzerland"), ("/en/countries/netherlands/", "Netherlands"), ("/en/cities/", "All cities and countries")]),
         cls="section bg-fade-down")

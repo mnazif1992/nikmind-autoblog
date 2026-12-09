@@ -46,7 +46,7 @@ fa_sections = (
         + f'    {src([(IT_AMICO, "TherapyRoute، خطوط بحران ایتالیا")])}\n'
         + reading("درباره‌ی ایتالیا", [
             ("/blog/iranian-students-in-italy-stress/", "استرس دانشجویان ایرانی در ایتالیا: بورسیه، اقامت و زبانی که هنوز جا نیفتاده"),
-            ("/blog/farsi-speaking-psychiatrist-online/", "روانپزشک آنلاین فارسی‌زبان: کی لازم است و دارو از راه دور چطور پیش می‌رود"),
+            ("/services/psychiatry/", "روانپزشک فارسی‌زبان آنلاین"),
             ("/blog/online-therapy-session-how-it-works/", "مشاوره آنلاین برای ایرانیان خارج از کشور: جلسه دقیقاً چطور برگزار می‌شود"),
         ])
         + others("کشورهای نزدیک", [("/countries/switzerland/", "سوئیس"), ("/countries/austria/", "اتریش"), ("/countries/france/", "فرانسه"), ("/cities/", "همه‌ی شهرها و کشورها")]),

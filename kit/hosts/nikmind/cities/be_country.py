@@ -43,7 +43,7 @@ fa_sections = (
         + reading("درباره‌ی زندگی در بلژیک", [
             ("/blog/loneliness-after-immigration/", "تنهایی بعد از مهاجرت: چرا سراغت می‌آید و چه کمکی می‌کند"),
             ("/blog/regret-after-immigration/", "پشیمانی از مهاجرت: حس طبیعی یا زنگ خطر؟"),
-            ("/blog/immigration-stress/", "استرس مهاجرت: از کجا می‌آید و چطور مدیریتش کنی"),
+            ("/blog/mental-health-after-immigration/", "سلامت روان بعد از مهاجرت: راهنمای ایرانیان خارج از کشور"),
         ])
         + others("کشورهای نزدیک", [("/cities/brussels/", "بروکسل"), ("/countries/netherlands/", "هلند"), ("/countries/france/", "فرانسه"), ("/countries/germany/", "آلمان"), ("/cities/", "همه‌ی شهرها و کشورها")]),
         cls="section bg-fade-down")

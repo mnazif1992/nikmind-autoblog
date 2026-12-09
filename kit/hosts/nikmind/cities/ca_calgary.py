@@ -61,7 +61,7 @@ fa_sections = (
         + reading("برای خواندن", [
             ("/blog/regret-immigration-canada/", "پشیمانی از مهاجرت به کانادا: قبل از تصمیم به برگشت به این‌ها فکر کن"),
             ("/blog/family-counseling-iranians-abroad/", "مشاوره خانواده برای ایرانیان خارج از کشور"),
-            ("/blog/immigration-stress/", "استرس مهاجرت: از کجا می‌آید و چطور مدیریتش کنی"),
+            ("/blog/mental-health-after-immigration/", "سلامت روان بعد از مهاجرت: راهنمای ایرانیان خارج از کشور"),
         ])
         + ca_others("calgary"))
 )
@@ -155,7 +155,7 @@ en_sections = (
         + reading("Further reading", [
             ("/en/blog/regret-immigration-canada/", "Regret Moving to Canada? What to Think About Before You Go Back"),
             ("/en/blog/family-counseling-iranians-abroad/", "Family Therapy in Farsi"),
-            ("/en/blog/immigration-stress/", "Immigration Stress: Where It Comes From and How to Manage It"),
+            ("/en/blog/mental-health-after-immigration/", "Mental Health After Immigration: A Guide for Iranians Abroad"),
         ], lang="en")
         + ca_others("calgary", "en"))
 )

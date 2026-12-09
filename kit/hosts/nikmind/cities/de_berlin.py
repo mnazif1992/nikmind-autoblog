@@ -41,7 +41,7 @@ fa_sections = (
             topic("i-users", "tone-mint", "زوج‌ها در آپارتمان کوچک",
                   "یکی زودتر آلمانی یاد گرفته و جمع خودش را پیدا کرده، دیگری هنوز در خانه است. در برلین هر کدام می‌توانند زندگی جدایی بسازند؛ سؤال این است که هنوز با هم هستید یا فقط کنار هم.",
                   f"{S} · زوج", "زوج‌درمانی",
-                  read=("/blog/marriage-counseling-germany/", "بخوان: مشاوره ازدواج در آلمان")),
+                  read=("/blog/marriage-counseling-iranians-abroad/", "بخوان: زوج‌درمانی آنلاین به فارسی")),
         ]),
         cls="section bg-fade-down")
     + section("city-help", head(
@@ -144,7 +144,7 @@ en_sections = (
             topic("i-users", "tone-mint", "Mixed couples and second generation",
                   "One partner grew up in Germany, the other in Iran, and the same evening can mean two different things. A session in English or Farsi, whichever suits you both.",
                   f"{E} · couples", "Couples Therapy",
-                  read=("/en/blog/marriage-counseling-germany/", "Read: Marriage Counseling in Germany in Farsi"), lang="en"),
+                  read=("/en/blog/marriage-counseling-iranians-abroad/", "Read: online couples therapy in Farsi"), lang="en"),
             topic("i-briefcase", "tone-sand", "Work and permits",
                   "Short contracts, a residence permit tied to your job and letters from the immigration office that need answering on time.",
                   f"{E} · work", "Individual Therapy",

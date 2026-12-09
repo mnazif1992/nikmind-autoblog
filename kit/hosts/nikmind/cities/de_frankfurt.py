@@ -50,7 +50,7 @@ fa_sections = (
         + reading("برای خواندن", [
             ("/blog/homesickness-family-after-immigration/", "دلتنگی خانواده بعد از مهاجرت: چرا گاهی شدیدتر می‌شود و چه کمکی می‌کند"),
             ("/blog/culture-shock-germany/", "شوک فرهنگی در آلمان: چیزهایی که ایرانی‌ها را غافلگیر می‌کند و اثرش روی روان"),
-            ("/blog/iranian-psychiatrist-germany/", "روانپزشک ایرانی در آلمان: کی لازم است و چه راه‌هایی داری"),
+            ("/services/psychiatry/", "روانپزشک فارسی‌زبان آنلاین"),
         ])
         + de_others("frankfurt"),
         cls="section bg-fade-down")

@@ -33,7 +33,7 @@ fa_sections = (
                 n=2),
             card("همسری که با برنامه‌ی دیگری آمده بود", [
                 "یکی برای کار آمده و هر روز در محیط آلمانی است؛ دیگری در خانه منتظر کلاس زبان یا تأیید مدرکش. این عدم تقارن، اگر درباره‌اش حرف زده نشود، رابطه را فرسوده می‌کند. "
-                '<a href="/blog/marriage-counseling-germany/">بخوان: مشاوره ازدواج در آلمان</a>'],
+                '<a href="/blog/marriage-counseling-iranians-abroad/">بخوان: زوج‌درمانی آنلاین به فارسی</a>'],
                 n=3),
         ]),
         cls="section bg-fade-down")
@@ -57,7 +57,7 @@ fa_sections = (
                  f"نیک‌مایند خدمات اورژانسی ندارد. در خطر فوری با {num('112')} تماس بگیر یا به اورژانس LVR-Klinikum برو.")
         + reading("برای خواندن", [
             ("/blog/stress-learning-german/", "فشار یادگیری زبان آلمانی: وقتی در زبان تازه حس می‌کنی دوباره بچه شده‌ای"),
-            ("/blog/marriage-counseling-germany/", "مشاوره ازدواج در آلمان: وقتی مهاجرت تعادل رابطه را به هم می‌زند"),
+            ("/blog/marriage-counseling-iranians-abroad/", "مشاوره ازدواج برای ایرانیان خارج از کشور: زوج‌درمانی آنلاین به فارسی"),
             ("/blog/culture-shock-germany/", "شوک فرهنگی در آلمان: چیزهایی که ایرانی‌ها را غافلگیر می‌کند و اثرش روی روان"),
         ])
         + de_others("dusseldorf"))
@@ -129,14 +129,14 @@ en_sections = (
             topic("i-heart-handshake", "tone-coral", "The partner who came along",
                   "One of you works in German every day; the other is at home waiting for a language course or a recognised degree. Unspoken, that imbalance wears a relationship down.",
                   f"{E} · couples", "Couples Therapy",
-                  read=("/en/blog/marriage-counseling-germany/", "Read: Marriage Counseling in Germany in Farsi"), lang="en"),
+                  read=("/en/blog/marriage-counseling-iranians-abroad/", "Read: online couples therapy in Farsi"), lang="en"),
         ])
         + crisis("If you're not safe right now",
                  f"NikMind is not an emergency service. In immediate danger, call {num('112')}. Telefonseelsorge answers 24/7 on {num('0800 111 0 111')}.")
         + f'    {src([(TS_DE, "Hamburg.de: national crisis lines")])}\n'
         + reading("More to read", [
             ("/en/blog/stress-learning-german/", "Stress Learning German? Why It Wears You Out and How to Keep Going"),
-            ("/en/blog/marriage-counseling-germany/", "Marriage Counseling in Germany in Farsi: When the Move Upsets the Balance"),
+            ("/en/blog/marriage-counseling-iranians-abroad/", "Farsi Speaking Marriage Counselor: Online Couples Therapy for Iranians Abroad"),
         ], lang="en")
         + de_others("dusseldorf", "en"),
         cls="section bg-fade-down")

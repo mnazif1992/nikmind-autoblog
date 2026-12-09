@@ -165,7 +165,7 @@ en_sections = (
         + f'    {src([(L988, "988 Lifeline: languages"), (LA_HELP, "LACDMH")])}\n'
         + reading("More from Los Angeles", [
             ("/en/blog/community-pressure-los-angeles-iranians/", "Pressure in the Persian Community Los Angeles: Comparison, Gossip and Your Peace"),
-            ("/en/blog/farsi-therapist-los-angeles-usa/", "Farsi Speaking Therapist Los Angeles and Across the US: Your Options"),
+            ("/en/blog/persian-couples-therapy-los-angeles/", "Persian Couples Therapy Los Angeles: When Family and Gossip Get Into Your Relationship"),
         ], lang="en")
         + us_others("los-angeles", "en"))
 )

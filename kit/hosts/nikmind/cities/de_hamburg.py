@@ -41,7 +41,7 @@ fa_sections = (
             topic("i-heart-handshake", "tone-coral", "زوج‌هایی از دو نسل مهاجرت",
                   "یکی در هامبورگ بزرگ شده و دیگری تازه از ایران آمده. عشق هست، ولی تصویرشان از خانواده، پول و خانواده‌ی همسر یکی نیست.",
                   f"{S} · زوج", "زوج‌درمانی",
-                  read=("/blog/marriage-counseling-germany/", "بخوان: مشاوره ازدواج در آلمان")),
+                  read=("/blog/marriage-counseling-iranians-abroad/", "بخوان: زوج‌درمانی آنلاین به فارسی")),
         ]))
     + section("city-help", head(
         "کمک در هامبورگ",
@@ -61,7 +61,7 @@ fa_sections = (
                  f"نیک‌مایند خدمات اورژانسی ندارد. در خطر فوری با {num('112')} تماس بگیر. Telefonseelsorge با {num('0800 111 0 111')} یا {num('116 123')} شبانه‌روز جواب می‌دهد.")
         + f'    {src([(TS_DE, "Hamburg.de")])}\n'
         + reading("برای خواندن", [
-            ("/blog/marriage-counseling-germany/", "مشاوره ازدواج در آلمان: وقتی مهاجرت تعادل رابطه را به هم می‌زند"),
+            ("/blog/marriage-counseling-iranians-abroad/", "مشاوره ازدواج برای ایرانیان خارج از کشور: زوج‌درمانی آنلاین به فارسی"),
             ("/blog/bilingual-children/", "کودک دوزبانه در خانواده‌ی ایرانی مهاجر: زبان، هویت و نگرانی‌های پدر و مادر"),
             ("/blog/culture-shock-germany/", "شوک فرهنگی در آلمان: چیزهایی که ایرانی‌ها را غافلگیر می‌کند و اثرش روی روان"),
         ])
@@ -142,7 +142,7 @@ en_sections = (
         + f'    {src([(TS_DE, "Hamburg.de")])}\n'
         + reading("More to read", [
             ("/en/blog/bilingual-children/", "Raising Bilingual Children in an Iranian Family Abroad: Language, Identity and Common Worries"),
-            ("/en/blog/marriage-counseling-germany/", "Marriage Counseling in Germany in Farsi: When the Move Upsets the Balance"),
+            ("/en/blog/marriage-counseling-iranians-abroad/", "Farsi Speaking Marriage Counselor: Online Couples Therapy for Iranians Abroad"),
         ], lang="en")
         + de_others("hamburg", "en"),
         cls="section bg-fade-down")

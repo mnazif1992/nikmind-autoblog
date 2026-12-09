@@ -53,7 +53,7 @@ fa_sections = (
                  f"نیک‌مایند خدمات اورژانسی ندارد. در خطر فوری با {num('999')} تماس بگیر. Samaritans با {num('116 123')} شبانه‌روز و رایگان جواب می‌دهد.")
         + f'    {src([(NHS_LINES, "NHS، خطوط کمک")])}\n'
         + reading("برای خواندن", [
-            ("/blog/immigration-stress/", "استرس مهاجرت: از کجا می‌آید و چطور مدیریتش کنی"),
+            ("/blog/mental-health-after-immigration/", "سلامت روان بعد از مهاجرت: راهنمای ایرانیان خارج از کشور"),
             ("/blog/anxiety-after-immigration/", "اضطراب بعد از مهاجرت: چرا می‌آید و چه کاری از دستت برمی‌آید"),
             ("/blog/homesickness-family-after-immigration/", "دلتنگی خانواده بعد از مهاجرت: چرا گاهی شدیدتر می‌شود و چه کمکی می‌کند"),
         ])
@@ -130,7 +130,7 @@ en_sections = (
                  f"NikMind is not an emergency service. In immediate danger, call {num('999')}. Samaritans answer free, 24/7, on {num('116 123')}.")
         + f'    {src([(NHS_LINES, "NHS: helplines")])}\n'
         + reading("More to read", [
-            ("/en/blog/immigration-stress/", "Immigration Stress: Where It Comes From and How to Manage It"),
+            ("/en/blog/mental-health-after-immigration/", "Mental Health After Immigration: A Guide for Iranians Abroad"),
             ("/en/blog/anxiety-after-immigration/", "Anxiety After Immigration: Why It Happens and What Helps"),
         ], lang="en")
         + near("manchester", ["uk"], "More in the UK", "en"),
