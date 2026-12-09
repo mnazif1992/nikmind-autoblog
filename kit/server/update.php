@@ -5,17 +5,25 @@ declare(strict_types=1);
 require_once __DIR__ . '/lib.php';
 
 const KIT_KEEP = ['config.php', 'site.json', 'secrets.auto.php'];
+/** The kit's code lives in its own public repo; content repos (drafts, guides, keyword queues) can then be private.
+ *  Installs whose site.json still names the old combined repo are pointed at the new one. */
+const KIT_REPO_DEFAULT = 'mnazif1992/niknegar-kit';
+const KIT_REPO_MOVED = ['mnazif1992/nikmind-autoblog' => KIT_REPO_DEFAULT];
+function kit_repo(): string {
+    $r = (string)site('kit_repo', KIT_REPO_DEFAULT);
+    return KIT_REPO_MOVED[$r] ?? $r;
+}
 
 /** Exact commit of the kit branch, so every file comes from the same version (raw.githubusercontent.com caches branch URLs for minutes). */
 function kit_ref(): string {
     static $ref = null;
     if ($ref !== null) return $ref;
-    $r = http('https://api.github.com/repos/' . site('kit_repo', 'mnazif1992/nikmind-autoblog') . '/commits/' . site('kit_branch', 'main'));
+    $r = http('https://api.github.com/repos/' . kit_repo() . '/commits/' . site('kit_branch', 'main'));
     $j = json_decode($r['body'], true);
     return $ref = ($r['code'] === 200 && preg_match('/^[a-f0-9]{40}$/', (string)($j['sha'] ?? ''))) ? $j['sha'] : (string)site('kit_branch', 'main');
 }
 function kit_raw(string $file): array {
-    $url = 'https://raw.githubusercontent.com/' . site('kit_repo', 'mnazif1992/nikmind-autoblog') . '/' . kit_ref() . '/'
+    $url = 'https://raw.githubusercontent.com/' . kit_repo() . '/' . kit_ref() . '/'
          . trim((string)site('kit_path', 'kit/server'), '/') . '/' . $file . '?t=' . time();
     static $rawDead = false;                          // once raw.githubusercontent.com fails, use the API for the rest of this update
     $code = 0; $b = '';
@@ -27,7 +35,7 @@ function kit_raw(string $file): array {
         if ($code === 0) $rawDead = true;
     }
     if ($code !== 200) {   // raw.githubusercontent.com is unreachable from some hosts (e.g. in Iran) while api.github.com works: same file through the API
-        $api = 'https://api.github.com/repos/' . site('kit_repo', 'mnazif1992/nikmind-autoblog') . '/contents/'
+        $api = 'https://api.github.com/repos/' . kit_repo() . '/contents/'
              . trim((string)site('kit_path', 'kit/server'), '/') . '/' . $file . '?ref=' . kit_ref();
         $c = curl_init($api);
         curl_setopt_array($c, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 40, CURLOPT_CONNECTTIMEOUT => 10,
