@@ -27,6 +27,7 @@ function draft_buttons(string $key, string $status, string $byline = ''): array 
                                        [$edit, ['text' => '❌ رد', 'callback_data' => "r:$key"]], $by];
     if ($status === 'queued') return [[['text' => '🚀 انتشار همین حالا', 'callback_data' => "n:$key"], ['text' => '❌ رد', 'callback_data' => "r:$key"]], [$edit], $by];
     if ($status === 'published') return [$by];
+    if ($status === 'applied') return [[['text' => '↩️ برگردان به نسخه‌ی قبل', 'callback_data' => "b:$key"]]];
     return [];
 }
 function set_buttons(array $s, string $key): void {
@@ -62,6 +63,12 @@ function source_count(string $html): int {
     return count(array_unique($m[0]));
 }
 /** Approval message of an update: old vs new size and sources, the live page and the hidden preview of the new text. */
+/** "فارسی: ۱۲۴۹ → ۱۳۱۰ کلمه، منبع ۰ → ۲" for the message after an automatic update. */
+function update_stats_line(array $d): string {
+    $out = [];
+    foreach ((array)($d['stats'] ?? []) as $l => $st) $out[] = h(L((string)$l)['label']) . ': ' . fa_digits((string)$st[0]) . ' ← ' . fa_digits((string)$st[1]) . ' کلمه، منبع ' . fa_digits((string)$st[2]) . ' ← ' . fa_digits((string)$st[3]);
+    return implode(' · ', $out);
+}
 function update_body(array $a): string {
     $p = $a[lang1()];
     $t = '<b>' . h($p['title']) . "</b>\n";
@@ -73,6 +80,32 @@ function update_body(array $a): string {
             . 'صفحه‌ی فعلی: ' . post_url($l, $a['slug']) . "\n" . 'نسخه‌ی تازه: ' . page_url($l, $a['slug'], (string)($a['key'] ?? ''), true) . "\n";
     }
     return $t . "\nتا تأیید نشود، صفحه‌ی منتشرشده دست نمی‌خورد. نشانی صفحه عوض نمی‌شود و تاریخ «به‌روزرسانی» روی صفحه می‌آید.";
+}
+/** Updates of articles credited to these authors go live without approval (site.json "auto_update_bylines", default: the
+ *  editorial team). Updates of articles under a person's name, e.g. the clinic's lead psychologist, still wait for approval. */
+function update_auto(array $a): bool { return in_array(byline_of($a), (array)site('auto_update_bylines', ['team']), true); }
+/** Puts the text from before an applied update back on the live page (one tap in the messenger). */
+function rollback_update(array &$s, string $key): void {
+    $d = &$s['drafts'][$key];
+    if (($d['status'] ?? '') !== 'applied') { tg_all($s, 'این به‌روزرسانی قبلاً برگردانده شده یا هنوز منتشر نشده.'); return; }
+    $last = null;
+    foreach ((array)($s['updated'] ?? []) as $u) if (($u['slug'] ?? '') === ($d['slug'] ?? '')) $last = $u;
+    if (($last['key'] ?? '') !== $key) { tg_all($s, '↩️ برنگشت: این مقاله بعد از این، یک به‌روزرسانی تازه‌تر هم گرفته. اول آن را برگردان.'); return; }
+    $prev = json_load(AB . '/backups/updates/' . (string)($d['prev'] ?? '-'), []);
+    $orig = (string)($d['orig'] ?? '');
+    if (!$prev || $orig === '') { tg_all($s, '↩️ برنگشت: نسخه‌ی قبلی این مقاله روی سرور پیدا نشد.'); return; }
+    $prev = live_dates($prev);
+    foreach (langs() as $l) {
+        write_file(page_dir($l, (string)$prev['slug']) . '/index.html', render_article($l, $prev[$l], true));
+        refresh_side_effects($l, $prev[$l]);
+    }
+    indexnow(array_map(fn($l) => post_url($l, (string)$prev['slug']), langs()));
+    draft_store($orig, $prev);
+    $s['drafts'][$orig]['title'] = $prev[lang1()]['title'];
+    $d['status'] = 'rolled_back';
+    set_buttons($s, $key);
+    tg_all($s, '↩️ <b>نسخه‌ی قبل برگشت:</b> ' . h($prev[lang1()]['title']) . "\n" . post_url(lang1(), (string)$prev['slug']) . actor_note($s));
+    logline("rolled back update {$prev['slug']} ($key)");
 }
 /** True while a draft is an update that has not gone live yet: its pages are previews under _update/. */
 function update_preview(array $s, string $key): bool {
@@ -209,7 +242,18 @@ function check_drafts(array &$s): void {
         $status = $auto ? 'queued' : 'pending';
         $s['drafts'][$key] = ['file' => $f['name'], 'slug' => $a['slug'], 'title' => $a[lang1()]['title'], 'status' => $status, 'msgs' => [], 'at' => date('c'),
                               'words' => $a[lang1()]['words'], 'kw' => $a[lang1()]['primary_keyword'], 'byline' => byline_of($a)];
-        if ($orig !== '') { $s['drafts'][$key]['update_of'] = $a['slug']; $s['drafts'][$key]['orig'] = $orig; }
+        if ($orig !== '') {
+            $s['drafts'][$key]['update_of'] = $a['slug']; $s['drafts'][$key]['orig'] = $orig;
+            $s['drafts'][$key]['note'] = (string)($a['update_note'] ?? '');
+            foreach (langs() as $l) $s['drafts'][$key]['stats'][$l] = [(int)($a['update_stats'][$l]['words'][0] ?? 0), (int)$a[$l]['words'],
+                (int)($a['update_stats'][$l]['src'][0] ?? 0), source_count((string)($a[$l]['body_clean'] ?? ''))];
+            if (update_auto($a) && empty($s['paused'])) {
+                $s['drafts'][$key]['auto'] = true;
+                logline("update {$a['slug']} goes live without approval (byline " . byline_of($a) . ')');
+                publish_key($s, $key);
+                continue;
+            }
+        }
         if ($auto) $s['queue'][] = $key;
         $msg = $orig !== ''
             ? ($auto ? "🤖 <b>به‌روزرسانی — در صف انتشار خودکار</b> (" . next_slot_text($s) . ")\n\n" : "♻️ <b>به‌روزرسانی مقاله‌ی منتشرشده</b>\n\n") . update_body($a)
@@ -268,6 +312,9 @@ function do_publish_update(array &$s, string $key, array $a): void {
     $done[] = 'IndexNow ' . indexnow($urls);
     if (!empty($o['cover'])) $a['cover'] = $o['cover'];
     unset($a['key'], $a['update_of'], $a['update_note'], $a['update_stats']);
+    @mkdir(AB . '/backups/updates', 0700, true);
+    json_save(AB . "/backups/updates/$key-prev.json", $o);       // the text before this update, for "↩️ برگردان"
+    $d['prev'] = "$key-prev.json";
     draft_store($orig, $a);                        // later edits, byline changes and the next update start from this text
     $s['drafts'][$orig]['title'] = $a[lang1()]['title'];
     $s['drafts'][$orig]['words'] = $a[lang1()]['words'] ?? 0;
@@ -276,9 +323,14 @@ function do_publish_update(array &$s, string $key, array $a): void {
     $s['updated'][] = ['slug' => $a['slug'], 'day' => $today, 'at' => date('c'), 'key' => $key];
     $s['last_pub'] = time();
     set_buttons($s, $key);
-    tg_all($s, ($ok ? '♻️' : '⚠️') . ' <b>به‌روز شد:</b> ' . h($a[lang1()]['title']) . "\n" . implode("\n", $urls)
+    $auto = !empty($d['auto']);
+    $msgs = tg_all($s, ($ok ? '♻️' : '⚠️') . ' <b>' . ($auto ? 'به‌روز شد (خودکار، مقاله‌ی تحریریه):' : 'به‌روز شد:') . '</b> ' . h($a[lang1()]['title'])
+        . ($auto && !empty($d['note']) ? "\n" . h((string)$d['note']) : '') . "\n" . implode("\n", $urls)
+        . ($auto ? "\n" . update_stats_line($d) : '')
         . "\n\n" . ($ok ? 'صفحه‌ی زنده با متن تازه چک شد؛ تاریخ به‌روزرسانی امروز است.' : 'به‌روز شد ولی چک نهایی کامل رد نشد؛ لاگ را ببین.')
-        . "\nدر صف انتشار: " . fa_digits((string)count($s['queue'])) . actor_note($s));
+        . ($auto ? "\nاگر نسخه‌ی تازه را نمی‌پسندی، «↩️ برگردان» متن قبلی را همان لحظه برمی‌گرداند." : '')
+        . actor_note($s), draft_buttons($key, 'applied'));
+    $d['msgs'] = array_merge((array)($d['msgs'] ?? []), $msgs);
     logline("updated {$a['slug']} verify=" . ($ok ? 'ok' : 'fail') . ' ' . implode(',', $done));
 }
 function do_publish(array &$s, string $key): void {
@@ -486,6 +538,7 @@ function handle_update(array &$s, array $u): void {
             if ($act === 'n') { $ack(in_array($st, ['pending', 'queued'], true) ? 'در حال انتشار…' : 'قبلاً تصمیم گرفته شده'); publish_key($s, $arg); return; }
             if ($act === 'p') { $ack($st === 'pending' ? 'رفت در صف' : 'قبلاً تصمیم گرفته شده'); approve_key($s, $arg); return; }
             if ($act === 'r') { $ack(in_array($st, ['pending', 'queued'], true) ? 'رد شد' : 'قبلاً تصمیم گرفته شده'); reject_key($s, $arg); return; }
+            if ($act === 'b') { $ack($st === 'applied' ? 'در حال برگرداندن…' : 'قبلاً برگردانده شده'); rollback_update($s, $arg); return; }
         } catch (Throwable $e) {
             logline('action failed: ' . $e->getMessage());
             tg_all($s, '⚠️ خطا: ' . h($e->getMessage()));
