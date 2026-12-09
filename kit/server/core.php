@@ -46,6 +46,7 @@ function settings_buttons(array $s): array {
 }
 
 function draft_body(array $a): string {
+    if (!empty($a['update_of'])) return update_body($a);
     $p = $a[lang1()];
     $t = '<b>' . h($p['title']) . "</b>\n" . h($p['meta_description']) . "\n";
     foreach (langs() as $l) {
@@ -54,7 +55,37 @@ function draft_body(array $a): string {
     }
     return $t . "\nپیش‌نمایش‌ها فعلاً از دید گوگل مخفی‌اند.";
 }
+/** Outside links in an article body (sources), counted the same way for the old and the new text. */
+function source_count(string $html): int {
+    $host = preg_quote((string)parse_url(SITE, PHP_URL_HOST), '#');
+    preg_match_all('#href="https?://(?!(?:www\.)?' . $host . ')[^"]+"#i', $html, $m);
+    return count(array_unique($m[0]));
+}
+/** Approval message of an update: old vs new size and sources, the live page and the hidden preview of the new text. */
+function update_body(array $a): string {
+    $p = $a[lang1()];
+    $t = '<b>' . h($p['title']) . "</b>\n";
+    if (!empty($a['update_note'])) $t .= h($a['update_note']) . "\n";
+    foreach (langs() as $l) {
+        $st = $a['update_stats'][$l] ?? [];
+        $t .= "\n" . h(L($l)['label']) . ': ' . fa_digits((string)($st['words'][0] ?? '?')) . ' ← ' . fa_digits((string)$a[$l]['words']) . ' کلمه · منبع بیرونی '
+            . fa_digits((string)($st['src'][0] ?? '?')) . ' ← ' . fa_digits((string)source_count((string)($a[$l]['body_clean'] ?? ''))) . "\n"
+            . 'صفحه‌ی فعلی: ' . post_url($l, $a['slug']) . "\n" . 'نسخه‌ی تازه: ' . page_url($l, $a['slug'], (string)($a['key'] ?? ''), true) . "\n";
+    }
+    return $t . "\nتا تأیید نشود، صفحه‌ی منتشرشده دست نمی‌خورد. نشانی صفحه عوض نمی‌شود و تاریخ «به‌روزرسانی» روی صفحه می‌آید.";
+}
+/** True while a draft is an update that has not gone live yet: its pages are previews under _update/. */
+function update_preview(array $s, string $key): bool {
+    return !empty($s['drafts'][$key]['update_of']) && in_array($s['drafts'][$key]['status'] ?? '', ['pending', 'queued'], true);
+}
+/** Key of the draft that published an article, so an update can take over its cover, author and publish date. */
+function orig_key(array $s, string $slug): string {
+    foreach (array_reverse((array)($s['published'] ?? [])) as $p)
+        if (($p['slug'] ?? '') === $slug && !empty($p['key']) && empty($s['drafts'][$p['key']]['update_of']) && ($s['drafts'][$p['key']]['status'] ?? '') === 'published') return (string)$p['key'];
+    return '';
+}
 function draft_msg(array $s, array $a, bool $queued): string {
+    if (!empty($a['update_of'])) return ($queued ? "⏱ <b>به‌روزرسانی در صف انتشار</b> (" . next_slot_text($s) . ")\n\n" : "♻️ <b>به‌روزرسانی منتظر تأیید</b>\n\n") . update_body($a);
     return ($queued ? "⏱ <b>پیش‌نویس در صف انتشار</b> (" . next_slot_text($s) . ")\n\n" : "📝 <b>پیش‌نویس منتظر تأیید</b>\n\n") . draft_body($a);
 }
 
@@ -146,22 +177,45 @@ function check_drafts(array &$s): void {
             if ($s['fails'] >= 3) { $s['paused'] = true; tg_all($s, '⏸ سه پیش‌نویس پشت سر هم خطا داشتند؛ سیستم متوقف شد. از ⚙️ تنظیمات ادامه بده.'); }
             continue;
         }
+        $orig = '';
+        if (!empty($a['update_of'])) {
+            $orig = orig_key($s, $a['slug']);
+            if ($orig === '') {
+                $s['drafts'][$key] = ['file' => $f['name'], 'status' => 'invalid', 'errors' => ['update_of: this article was not published by Nik-Negar'], 'at' => date('c')];
+                tg_all($s, "⚠️ <b>به‌روزرسانی رد شد</b>\n<code>" . h($f['name']) . "</code>\nمقاله‌ی <code>" . h($a['slug']) . '</code> را نیک‌نگار منتشر نکرده و نمی‌تواند به‌روزش کند.');
+                logline("invalid update {$f['name']}: no published draft for {$a['slug']}");
+                continue;
+            }
+        }
         $s['fails'] = 0;
-        $a = attach_cover($a, $s);
+        if ($orig !== '') {
+            $o = draft_load($orig);
+            $a['key'] = $key;
+            if (!empty($o['cover'])) { $a['cover'] = $o['cover']; foreach (langs() as $l) $a[$l]['cover'] = $o['cover']; }
+            if (empty($d['byline'])) $a = with_byline($a, byline_of($o));
+            foreach (langs() as $l) {
+                $a[$l]['cluster'] = $o[$l]['cluster'] ?? $a[$l]['cluster'] ?? '';
+                $a['update_stats'][$l] = ['words' => [(int)($o[$l]['words'] ?? 0)], 'src' => [source_count((string)($o[$l]['body_clean'] ?? ''))]];
+            }
+            $a = live_dates($a);
+        } else $a = attach_cover($a, $s);
         if (!empty($d['on_demand'])) done_request($s);
         @mkdir(AB . '/drafts', 0700, true);
         file_put_contents(AB . "/drafts/$key.json", json_encode($a, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT));
         if ($warnings) logline("warnings {$a['slug']}: " . implode(' | ', $warnings));
-        foreach (langs() as $lang) write_file(L($lang)['dir'] . '/' . $a['slug'] . '/index.html', render_article($lang, $a[$lang], false));
+        foreach (langs() as $lang) write_file(page_dir($lang, $a['slug'], $key, $orig !== '') . '/index.html', render_article($lang, $a[$lang], false));
 
         $auto = auto_mode($s);
         $status = $auto ? 'queued' : 'pending';
         $s['drafts'][$key] = ['file' => $f['name'], 'slug' => $a['slug'], 'title' => $a[lang1()]['title'], 'status' => $status, 'msgs' => [], 'at' => date('c'),
                               'words' => $a[lang1()]['words'], 'kw' => $a[lang1()]['primary_keyword'], 'byline' => byline_of($a)];
+        if ($orig !== '') { $s['drafts'][$key]['update_of'] = $a['slug']; $s['drafts'][$key]['orig'] = $orig; }
         if ($auto) $s['queue'][] = $key;
-        $msg = ($auto ? "🤖 <b>پیش‌نویس تازه — در صف انتشار خودکار</b> (" . next_slot_text($s) . ")\n\n" : "📝 <b>پیش‌نویس تازه</b>\n\n") . draft_body($a);
+        $msg = $orig !== ''
+            ? ($auto ? "🤖 <b>به‌روزرسانی — در صف انتشار خودکار</b> (" . next_slot_text($s) . ")\n\n" : "♻️ <b>به‌روزرسانی مقاله‌ی منتشرشده</b>\n\n") . update_body($a)
+            : ($auto ? "🤖 <b>پیش‌نویس تازه — در صف انتشار خودکار</b> (" . next_slot_text($s) . ")\n\n" : "📝 <b>پیش‌نویس تازه</b>\n\n") . draft_body($a);
         $s['drafts'][$key]['msgs'] = tg_all($s, $msg, draft_buttons($key, $status, byline_of($a)));
-        send_cover_preview($s, $key, $a);
+        if ($orig === '') send_cover_preview($s, $key, $a);
         logline("draft ready {$a['slug']} ($status)");
     }
 }
@@ -189,9 +243,48 @@ function publish_key(array &$s, string $key): bool {
         return false;
     }
 }
+/** Approved update: the new text replaces the live article at the same address; publish date stays, "modified" is today. */
+function do_publish_update(array &$s, string $key, array $a): void {
+    $d = &$s['drafts'][$key];
+    $orig = (string)($d['orig'] ?? '') ?: orig_key($s, $a['slug']);
+    if ($orig === '') throw new RuntimeException('مقاله‌ی اصلی این به‌روزرسانی پیدا نشد');
+    $o = draft_load($orig);
+    $a = live_dates($a);
+    $today = date('Y-m-d');
+    $done = []; $urls = []; $ok = true;
+    foreach (langs() as $lang) {
+        $a[$lang]['modified'] = $today;
+        if (!empty($o['cover'])) $a[$lang]['cover'] = $o['cover'];
+        write_file(page_dir($lang, $a['slug']) . '/index.html', render_article($lang, $a[$lang], true));
+        $done = array_merge($done, array_map(fn($x) => "$lang $x", refresh_side_effects($lang, $a[$lang])));
+        $prev = page_dir($lang, $a['slug'], $key, true);              // the preview is kept, moved out of the public folder
+        if (is_dir($prev)) { @mkdir(AB . '/backups/updates', 0700, true); @rename($prev, AB . "/backups/updates/{$a['slug']}-$lang-" . date('Ymd-His')); }
+        $url = post_url($lang, $a['slug']);
+        $urls[] = $url;
+        $r = http($url . '?v=' . time());
+        if ($r['code'] === 0) $r = ['code' => 200, 'body' => (string)@file_get_contents(page_dir($lang, $a['slug']) . '/index.html')];
+        $ok = $ok && $r['code'] === 200 && str_contains($r['body'], '<link rel="canonical" href="' . $url . '">') && str_contains($r['body'], 'index, follow');
+    }
+    $done[] = 'IndexNow ' . indexnow($urls);
+    if (!empty($o['cover'])) $a['cover'] = $o['cover'];
+    unset($a['key'], $a['update_of'], $a['update_note'], $a['update_stats']);
+    draft_store($orig, $a);                        // later edits, byline changes and the next update start from this text
+    $s['drafts'][$orig]['title'] = $a[lang1()]['title'];
+    $s['drafts'][$orig]['words'] = $a[lang1()]['words'] ?? 0;
+    $d['status'] = 'applied';
+    $d['published_at'] = date('c');
+    $s['updated'][] = ['slug' => $a['slug'], 'day' => $today, 'at' => date('c'), 'key' => $key];
+    $s['last_pub'] = time();
+    set_buttons($s, $key);
+    tg_all($s, ($ok ? '♻️' : '⚠️') . ' <b>به‌روز شد:</b> ' . h($a[lang1()]['title']) . "\n" . implode("\n", $urls)
+        . "\n\n" . ($ok ? 'صفحه‌ی زنده با متن تازه چک شد؛ تاریخ به‌روزرسانی امروز است.' : 'به‌روز شد ولی چک نهایی کامل رد نشد؛ لاگ را ببین.')
+        . "\nدر صف انتشار: " . fa_digits((string)count($s['queue'])) . actor_note($s));
+    logline("updated {$a['slug']} verify=" . ($ok ? 'ok' : 'fail') . ' ' . implode(',', $done));
+}
 function do_publish(array &$s, string $key): void {
     $d = &$s['drafts'][$key];
     $a = json_decode((string)file_get_contents(AB . "/drafts/$key.json"), true);
+    if (!empty($a['update_of'])) { do_publish_update($s, $key, $a); return; }
     $today = date('Y-m-d');
     $done = []; $urls = []; $ok = true;
     foreach (langs() as $lang) {
@@ -227,15 +320,16 @@ function approve_key(array &$s, string $key): bool {
 function reject_key(array &$s, string $key): bool {
     $d = &$s['drafts'][$key];
     if (!in_array($d['status'] ?? '', ['pending', 'queued'], true)) return false;
+    $upd = update_preview($s, $key);
     foreach (langs() as $lang) {
-        $dir = L($lang)['dir'] . '/' . $d['slug'];
-        if (is_dir($dir)) { @mkdir(AB . '/rejected', 0700, true); rename($dir, AB . "/rejected/{$d['slug']}-$lang-" . date('Ymd-His')); }
+        $dir = page_dir($lang, (string)$d['slug'], $key, $upd);
+        if (is_dir($dir)) { @mkdir(AB . '/rejected', 0700, true); rename($dir, AB . "/rejected/{$d['slug']}-$lang-" . ($upd ? 'update-' : '') . date('Ymd-His')); }
     }
-    foreach (glob(COVER_DIR . '/' . $d['slug'] . '*.webp') ?: [] as $f) { @mkdir(AB . '/rejected', 0700, true); rename($f, AB . '/rejected/' . basename($f)); }
+    if (!$upd) foreach (glob(COVER_DIR . '/' . $d['slug'] . '*.webp') ?: [] as $f) { @mkdir(AB . '/rejected', 0700, true); rename($f, AB . '/rejected/' . basename($f)); }
     $d['status'] = 'rejected';
     $s['queue'] = array_values(array_diff($s['queue'], [$key]));
     set_buttons($s, $key);
-    tg_all($s, '🗑 رد شد و پیش‌نمایش‌ها از سایت برداشته شدند: ' . h($d['title']) . actor_note($s));
+    tg_all($s, ($upd ? '🗑 به‌روزرسانی رد شد؛ صفحه‌ی منتشرشده همان قبلی ماند: ' : '🗑 رد شد و پیش‌نمایش‌ها از سایت برداشته شدند: ') . h($d['title']) . actor_note($s));
     logline("rejected {$d['slug']}");
     return true;
 }
@@ -414,7 +508,8 @@ function panel_state(array $s): array {
         $items[] = ['key' => $k, 'status' => $d['status'], 'title' => $d['title'] ?? '', 'slug' => $d['slug'] ?? '',
             'title2' => count(langs()) > 1 ? ($a[langs()[1]]['title'] ?? '') : '', 'words' => (int)($a[lang1()]['words'] ?? 0), 'kw' => $a[lang1()]['primary_keyword'] ?? '',
             'cover' => $a['cover']['card'] ?? '', 'at' => $d['published_at'] ?? $d['at'] ?? '', 'byline' => byline_of($a),
-            'links' => array_map(fn($l) => ['label' => L($l)['label'], 'url' => post_url($l, (string)($d['slug'] ?? ''))], langs()),
+            'links' => array_map(fn($l) => ['label' => L($l)['label'], 'url' => page_url($l, (string)($d['slug'] ?? ''), (string)$k, update_preview($s, (string)$k))], langs()),
+            'update' => !empty($d['update_of']),
             'queue_pos' => ($i = array_search($k, $s['queue'], true)) === false ? null : $i + 1];
         if (count($items) >= 40) break;
     }
@@ -450,7 +545,7 @@ function draft_edit_view(array $s, string $key): array {
     foreach (langs() as $l) {
         $x = ['code' => $l, 'label' => L($l)['label'], 'dir' => L($l)['dir_attr'], 'kw' => $a[$l]['primary_keyword'] ?? '', 'words' => (int)($a[$l]['words'] ?? 0),
               'body' => preg_replace('# (id|target|rel)="[^"]*"#', '', (string)($a[$l]['body_clean'] ?? '')), 'faq' => $a[$l]['faq'] ?? [],
-              'url' => post_url($l, $a['slug'])];
+              'url' => page_url($l, $a['slug'], $key, update_preview($s, $key))];
         foreach (EDIT_FIELDS as $f) $x[$f] = $a[$l][$f] ?? '';
         $v['langs'][] = $x;
     }
@@ -464,7 +559,7 @@ function rerender_draft(array &$s, string $key, array $a): array {
     draft_store($key, $a);
     $done = [];
     foreach (langs() as $l) {
-        write_file(L($l)['dir'] . '/' . $a['slug'] . '/index.html', render_article($l, $a[$l], $live));
+        write_file(page_dir($l, $a['slug'], $key, update_preview($s, $key)) . '/index.html', render_article($l, $a[$l], $live));
         if ($live) $done = array_merge($done, array_map(fn($x) => "$l $x", refresh_side_effects($l, $a[$l])));
     }
     if ($live) {
@@ -555,7 +650,7 @@ function set_byline(array &$s, string $key, string $to, int $uid, bool $quiet = 
     $live = ($s['drafts'][$key]['status'] ?? '') === 'published';
     if ($live) $a = live_dates($a);
     draft_store($key, $a);
-    foreach (langs() as $l) write_file(L($l)['dir'] . '/' . $a['slug'] . '/index.html', render_article($l, $a[$l], $live));
+    foreach (langs() as $l) write_file(page_dir($l, $a['slug'], $key, update_preview($s, $key)) . '/index.html', render_article($l, $a[$l], $live));
     $s['drafts'][$key]['byline'] = $to;
     set_buttons($s, $key);
     if (!$quiet) notify_others($s, $uid, '✍️ «' . h($a[lang1()]['title']) . '» از حالا به نام <b>' . h($name) . '</b> است'
@@ -579,7 +674,7 @@ function rerender_author_articles(array &$s, string $id): int {
         if (!is_array($a) || byline_of($a) !== $id) continue;
         $live = $d['status'] === 'published';
         if ($live) $a = live_dates($a);
-        foreach (langs() as $l) write_file(L($l)['dir'] . '/' . $a['slug'] . '/index.html', render_article($l, $a[$l], $live));
+        foreach (langs() as $l) write_file(page_dir($l, $a['slug'], (string)$k, update_preview($s, (string)$k)) . '/index.html', render_article($l, $a[$l], $live));
         $s['drafts'][$k]['byline'] = $id;
         set_buttons($s, (string)$k);
         $n++;

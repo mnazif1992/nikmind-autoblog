@@ -187,17 +187,26 @@ def main(path):
     errs, warns = [], []
     slug = d.get("slug", "")
     re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug) and len(slug) <= 60 or errs.append("bad slug")
-    if any(x.get("slug") == slug for x in arts): errs.append("slug already drafted before")
+    update = bool(d.get("update_of"))   # rewrite of a published article: same slug, the server keeps its address, cover, author and date
+    if update:
+        d["update_of"] == slug or errs.append('"update_of" must be the same as "slug"')
+        for lang in ("fa", "en"):
+            any(x.get("slug") == slug and x.get("lang") == lang for x in arts) or errs.append(f"update_of: no published {lang} article with slug {slug}")
+        isinstance(d.get("update_note"), str) and d["update_note"].strip() or errs.append('update: add "update_note" — one Persian line saying what changed, shown to the approver')
+    else:
+        if any(x.get("slug") == slug for x in arts): errs.append("slug already drafted before")
+        check_repeat(slug, arts, links, errs, warns)
     pathlib.Path(path).name.endswith(f"-{slug}.json") or errs.append("file name must be YYYY-MM-DD-<slug>.json")
-    check_repeat(slug, arts, links, errs, warns)
     check_variety(path, d, errs, warns)
     iq = d.get("image_queries")
+    if update: iq = d.get("image_queries") or ["kept cover", "kept cover"]
     if not (isinstance(iq, list) and 2 <= len(iq) <= 3 and all(isinstance(q, str) and 2 <= len(q.split()) <= 5 and q.isascii() for q in iq)):
         errs.append("image_queries must be 2–3 short English phrases")
     elif any(w in " ".join(iq).lower() for w in ["iranian", "persian", "anxiety", "depression", "therapy", "suicide", "crying"]):
         errs.append("image_queries: use concrete visual scenes, not abstract/sensitive words")
     ip = d.get("image_prompt")
-    if not isinstance(ip, str) or not ip.strip():
+    if update and not ip: ip = None   # the cover stays
+    elif not isinstance(ip, str) or not ip.strip():
         errs.append("image_prompt missing: 1–3 English sentences describing this article's cover scene (see the guide)")
     else:
         n = len(ip.split())

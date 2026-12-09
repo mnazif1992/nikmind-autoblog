@@ -93,6 +93,15 @@ function with_byline(array $a, string $id): array {
 
 function abs_url(string $u): string { return ($u === '' || preg_match('#^https?://#', $u)) ? $u : SITE . '/' . ltrim($u, '/'); }
 function post_url(string $lang, string $slug): string { return SITE . L($lang)['base'] . $slug . '/'; }
+/** An update of a published article ("update_of" in the draft) is previewed under <base>_update/<slug>-<key>/, so the live page
+ *  stays exactly as it is until the update is approved. Everything else lives at <base><slug>/. */
+function page_dir(string $lang, string $slug, string $key = '', bool $updatePreview = false): string {
+    return L($lang)['dir'] . '/' . ($updatePreview ? "_update/$slug-$key" : $slug);
+}
+function page_url(string $lang, string $slug, string $key = '', bool $updatePreview = false): string {
+    return $updatePreview ? SITE . L($lang)['base'] . "_update/$slug-$key/" : post_url($lang, $slug);
+}
+function published_slugs(string $lang): array { return array_column(posts($lang), 'slug'); }
 
 /* ---------------- logging & state ---------------- */
 function logline(string $m): void {
@@ -419,13 +428,19 @@ function prepare_lang(string $lang, array $a, string $slug, string $date, array 
 function validate_draft(array $d, array &$errors, array &$warnings): array {
     $slug = (string)($d['slug'] ?? '');
     $date = (string)($d['date'] ?? date('Y-m-d'));
+    $upd = (string)($d['update_of'] ?? '');
     if (!preg_match('/^[a-z0-9]+(-[a-z0-9]+)*$/', $slug) || strlen($slug) > 60) $errors[] = 'bad slug';
+    elseif ($upd !== '') {   // a rewrite of a published article: same address, must already be live on every language
+        if ($upd !== $slug) $errors[] = 'update_of must be the same as slug';
+        else foreach (langs() as $l) if (!in_array($slug, published_slugs($l), true)) { $errors[] = strtoupper($l) . ": update_of — no published article /$slug/"; break; }
+    }
     else foreach (langs() as $l) if (is_dir(L($l)['dir'] . '/' . $slug)) { $errors[] = 'slug already exists'; break; }
     if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $date)) $date = date('Y-m-d');
     $cl = (string)($d['cluster'] ?? '');
     if ($cl !== '' && !array_key_exists($cl, (array)site('clusters', []))) { $warnings[] = "unknown cluster $cl"; $cl = ''; }
     $out = ['slug' => $slug, 'date' => $date, 'topic_id' => $d['topic_id'] ?? '', 'image_queries' => $d['image_queries'] ?? [], 'cluster' => $cl,
             'image_prompt' => mb_substr(trim(strip_tags((string)($d['image_prompt'] ?? ''))), 0, 1200)];
+    if ($upd !== '') { $out['update_of'] = $upd; $out['update_note'] = mb_substr(trim(strip_tags((string)($d['update_note'] ?? ''))), 0, 500); }
     foreach (langs() as $lang) {
         if (!isset($d[$lang]) || !is_array($d[$lang])) { $errors[] = strtoupper($lang) . ': version missing'; continue; }
         $out[$lang] = prepare_lang($lang, $d[$lang], $slug, $date, $errors, $warnings);
