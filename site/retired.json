@@ -11,6 +11,7 @@
    "earthquake-anxiety-istanbul",
    "elderly-iranians-loneliness-los-angeles",
    "farsi-speaking-psychiatrist-online",
+   "farsi-speaking-psychologist-for-immigrants",
    "farsi-therapist-los-angeles-usa",
    "financial-stress-immigrants-usa",
    "first-home-buyer-stress-perth",
@@ -29,7 +30,10 @@
    "marriage-counseling-germany",
    "new-mum-no-family-support-perth",
    "news-anxiety-iran-abroad",
+   "online-therapy-canada",
+   "online-therapy-europe",
    "online-therapy-in-farsi-from-the-us",
+   "online-therapy-netherlands",
    "partner-visa-waiting-australia",
    "postdoc-stress-san-diego",
    "remote-work-isolation-melbourne",
@@ -91,5 +95,5 @@
    "work-stress-in-dubai"
   ]
  },
- "merged_note": "These six are being merged into city, country and service pages by 301 (approved 2026-12-09). They are listed here first so the kit takes them out of the blog index, sitemap and related blocks before their folders move to the backup."
+ "merged_note": "Ten pages were merged by 301 on 2026-12-09 (six Nik-Negar articles in both languages, four older Persian pages). They stay on this list so the kit keeps them out of the blog index, sitemap and related blocks; their folders are in the server backup."
 }

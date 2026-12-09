@@ -190,9 +190,12 @@ function sync_retired(array &$s): void {
     $r = gh_api('GET', '/contents/site/retired.json?ref=main');
     if ($r['code'] !== 200) return;
     $raw = (string)base64_decode((string)($r['json']['content'] ?? ''));
-    if (($s['retired_sig'] ?? '') === md5($raw)) return;
     $j = json_decode($raw, true);
-    if (!is_array($j) || !is_array($j['noindex'] ?? null)) { logline('site/retired.json ignored: not valid'); $s['retired_sig'] = md5($raw); return; }
+    // Checked on every run (cheap when nothing is due): an article on the list that is published later leaves the lists within minutes.
+    if (!is_array($j) || !is_array($j['noindex'] ?? null)) {
+        if (($s['retired_bad'] ?? '') !== md5($raw)) { logline('site/retired.json ignored: not valid'); $s['retired_bad'] = md5($raw); }
+        return;
+    }
     $report = [];
     foreach (langs() as $lang) {
         $want = array_values(array_unique(array_filter(array_map('strval', (array)($j['noindex'][$lang] ?? [])), fn($x) => (bool)preg_match('/^[a-z0-9-]{1,120}$/', $x))));
@@ -204,16 +207,18 @@ function sync_retired(array &$s): void {
         $cats = []; $gone = []; $came = [];
         foreach ($out as $p) {
             $f = L($lang)['dir'] . '/' . $p['slug'] . '/index.html';
-            $new = page_robots((string)@file_get_contents($f), false);
-            if ($new === null) { logline("retire {$p['slug']} ($lang) skipped: page or robots tag not found"); continue; }
-            write_file($f, $new);
+            if (is_file($f)) {
+                $new = page_robots((string)file_get_contents($f), false);
+                if ($new === null) { if (empty($s['retired_noted'][$lang][$p['slug']])) { $s['retired_noted'][$lang][$p['slug']] = 1; logline("retire {$p['slug']} ($lang) skipped: robots tag not found"); } continue; }
+                write_file($f, $new);
+            } else logline("retire {$p['slug']} ($lang): the page is gone (moved or redirected), taken off the lists only");
             $ret[$p['slug']] = $p; $gone[] = $p['slug']; $cats[(string)($p['cat'] ?? '')] = 1;
         }
         foreach ($back as $slug) {
             $p = $ret[$slug];
             $f = L($lang)['dir'] . '/' . $slug . '/index.html';
             $new = page_robots((string)@file_get_contents($f), true);
-            if ($new === null) { logline("restore $slug ($lang) skipped: page or robots tag not found"); continue; }
+            if ($new === null) { if (empty($s['retired_noted'][$lang]["back:$slug"])) { $s['retired_noted'][$lang]["back:$slug"] = 1; logline("restore $slug ($lang) skipped: page or robots tag not found"); } continue; }
             write_file($f, $new);
             unset($ret[$slug]); $posts[] = $p; $came[] = $slug; $cats[(string)($p['cat'] ?? '')] = 1;
         }
@@ -241,7 +246,6 @@ function sync_retired(array &$s): void {
         logline("retired $lang: out " . (implode(',', $gone) ?: '-') . ' | back ' . (implode(',', $came) ?: '-') . " | related blocks rebuilt: $n");
         $report[] = h(L($lang)['name'] ?? $lang) . ': ' . num('fa', count($gone)) . ' بیرون، ' . num('fa', count($came)) . ' برگشت';
     }
-    $s['retired_sig'] = md5($raw);
     if ($report) tg_all($s, "🧹 <b>فهرست مقاله‌های بیرون از ایندکس گوگل به‌روز شد</b>\n" . implode("\n", $report)
         . "\nصفحه‌ها سر جایشان باز می‌مانند؛ فقط از فهرست بلاگ، صفحه‌ی اصلی و نقشه‌ی سایت برداشته شده‌اند.");
 }
