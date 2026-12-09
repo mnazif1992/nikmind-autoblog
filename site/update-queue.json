@@ -1,100 +1,135 @@
 {
- "note": "Order of published articles for the daily update mode (prompts/daily-task.md, «Update mode»). PROVISIONAL: ordered from the Search Console notes of 1405-09-18; it will be re-sorted with fresh Search Console data (articles with impressions first) before the update mode starts.",
+ "note": "Order of published articles for the daily update mode (prompts/daily-task.md, «Update mode»). Sorted by Search Console impressions, 90 days to 2026-12-07 (domain property). Articles merged by 301 are not here. online-therapy-turkey (old WordPress page, not managed by Nik-Negar) is updated by hand.",
  "items": [
   {
-   "slug": "regret-immigration-australia",
+   "slug": "farsi-therapist-toronto-vancouver",
    "status": "queued",
-   "why": ""
-  },
-  {
-   "slug": "regret-immigration-usa",
-   "status": "queued",
-   "why": ""
-  },
-  {
-   "slug": "returning-to-iran-after-immigration",
-   "status": "queued",
-   "why": ""
-  },
-  {
-   "slug": "culture-shock-germany",
-   "status": "queued",
-   "why": ""
-  },
-  {
-   "slug": "dark-winter-sweden",
-   "status": "queued",
-   "why": ""
-  },
-  {
-   "slug": "culture-shock-canada",
-   "status": "queued",
-   "why": ""
-  },
-  {
-   "slug": "regret-after-immigration",
-   "status": "queued",
-   "why": ""
-  },
-  {
-   "slug": "regret-immigration-canada",
-   "status": "queued",
-   "why": ""
-  },
-  {
-   "slug": "regret-immigration-germany",
-   "status": "queued",
-   "why": ""
-  },
-  {
-   "slug": "culture-shock-usa",
-   "status": "queued",
-   "why": ""
-  },
-  {
-   "slug": "culture-shock-after-immigration",
-   "status": "queued",
-   "why": ""
-  },
-  {
-   "slug": "loneliness-after-immigration",
-   "status": "queued",
-   "why": ""
-  },
-  {
-   "slug": "anxiety-after-immigration",
-   "status": "queued",
-   "why": ""
+   "why": "fa 1 کلیک/35 نمایش/جایگاه 66؛ en 0/44/23"
   },
   {
    "slug": "homesickness-family-after-immigration",
    "status": "queued",
-   "why": ""
+   "why": "fa 1/58/6.2؛ en 0/14/9.1"
   },
   {
-   "slug": "loneliness-in-berlin",
+   "slug": "regret-immigration-australia",
    "status": "queued",
-   "why": ""
+   "why": "fa 1/66/7.0؛ en 0/3/16"
   },
   {
-   "slug": "loneliness-after-moving-to-perth",
+   "slug": "regret-after-immigration",
    "status": "queued",
-   "why": ""
+   "why": "fa 0/31/6.3؛ en 0/33/7.6"
+  },
+  {
+   "slug": "culture-shock-germany",
+   "status": "queued",
+   "why": "fa 0/43/5.5؛ en 0/12/7.3"
+  },
+  {
+   "slug": "nhs-therapy-waiting-list",
+   "status": "queued",
+   "why": "en 0/52/31؛ fa 0/1/9"
+  },
+  {
+   "slug": "online-therapy-session-how-it-works",
+   "status": "queued",
+   "why": "fa 0/46/65؛ en 0/1/42"
+  },
+  {
+   "slug": "regret-immigration-canada",
+   "status": "queued",
+   "why": "fa 1/13/6.0؛ en 1/32/9.8"
+  },
+  {
+   "slug": "farsi-therapist-london",
+   "status": "queued",
+   "why": "fa 1/4/16.5؛ en 0/37/14.2"
+  },
+  {
+   "slug": "returning-to-iran-after-immigration",
+   "status": "queued",
+   "why": "fa 3/37/5.4؛ en 0/2/2"
+  },
+  {
+   "slug": "dark-winter-sweden",
+   "status": "queued",
+   "why": "fa 0/26/6.7؛ en 0/10/5.3"
+  },
+  {
+   "slug": "loneliness-after-immigration",
+   "status": "queued",
+   "why": "en 0/30/9.0؛ fa 0/6/6.8"
   },
   {
    "slug": "time-difference-family-australia-iran",
    "status": "queued",
-   "why": ""
+   "why": "fa 0/34/8.7؛ en 0/1/4"
   },
   {
-   "slug": "waiting-for-pr-australia-anxiety",
+   "slug": "anxiety-after-immigration",
    "status": "queued",
-   "why": ""
+   "why": "en 0/28/7.3؛ fa 0/3/8.3"
   },
   {
-   "slug": "rental-stress-sydney",
+   "slug": "regret-immigration-germany",
    "status": "queued",
-   "why": ""
+   "why": "fa 2/5/3.8؛ en 0/26/9.8"
+  },
+  {
+   "slug": "culture-shock-after-immigration",
+   "status": "queued",
+   "why": "fa 0/13/9.1؛ en 0/13/20.6"
+  },
+  {
+   "slug": "iranian-psychiatrist-toronto",
+   "status": "queued",
+   "why": "en 1/24/20.6"
+  },
+  {
+   "slug": "culture-shock-canada",
+   "status": "queued",
+   "why": "en 1/18/3.8؛ fa 0/4/7.8"
+  },
+  {
+   "slug": "marriage-counseling-iranians-abroad",
+   "status": "queued",
+   "why": "fa 0/19/52؛ en 0/3/3.3؛ ۱۲ لینک ورودی"
+  },
+  {
+   "slug": "culture-shock-usa",
+   "status": "queued",
+   "why": "fa 0/18/6.6"
+  },
+  {
+   "slug": "regret-immigration-usa",
+   "status": "queued",
+   "why": "fa 3/8/7.2؛ en 0/7/6.4"
+  },
+  {
+   "slug": "fifo-work-mental-health-perth",
+   "status": "queued",
+   "why": "en 0/14/35"
+  },
+  {
+   "slug": "moving-abroad-alone",
+   "status": "queued",
+   "why": "fa 0/9/7.1؛ en 0/1/1"
+  },
+  {
+   "slug": "persian-family-counseling-irvine",
+   "status": "queued",
+   "why": "en 0/8/10.4"
+  },
+  {
+   "slug": "persian-psychologist-australia",
+   "status": "queued",
+   "why": "fa 1/4/21؛ en ایندکس‌نشده"
+  },
+  {
+   "slug": "persian-couples-therapy-los-angeles",
+   "status": "queued",
+   "why": "fa 0/1/6؛ en 0/3/5"
   }
  ]
 }
