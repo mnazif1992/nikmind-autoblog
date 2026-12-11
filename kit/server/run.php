@@ -46,6 +46,7 @@ with_state(function (array &$s) use ($argv) {
     }
     sync_homes($s);
     try { reviews_tick($s); } catch (Throwable $e) { logline('google reviews error: ' . $e->getMessage()); }
+    try { weekly_report($s); } catch (Throwable $e) { logline('weekly report error: ' . $e->getMessage()); }
     if (!empty($s['paused'])) return;
     if (time() - (int)$s['last_gh'] >= 5 * 60 || in_array('--now', $argv ?? [], true)) {
         $s['last_gh'] = time();

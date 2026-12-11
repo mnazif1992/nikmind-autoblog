@@ -44,7 +44,10 @@
    "survival-job-canada-depression",
    "titre-de-sejour-renewal-stress",
    "work-life-balance-sydney",
-   "work-stress-in-dubai"
+   "work-stress-in-dubai",
+   "immigrant-mental-health",
+   "life-after-immigration",
+   "depression-after-immigration"
   ],
   "en": [
    "australian-workplace-culture-stress",
@@ -95,5 +98,6 @@
    "work-stress-in-dubai"
   ]
  },
- "merged_note": "Ten pages were merged by 301 on 2026-12-09 (six Nik-Negar articles in both languages, four older Persian pages). They stay on this list so the kit keeps them out of the blog index, sitemap and related blocks; their folders are in the server backup."
+ "merged_note": "Ten pages were merged by 301 on 2026-12-09 (six Nik-Negar articles in both languages, four older Persian pages). They stay on this list so the kit keeps them out of the blog index, sitemap and related blocks; their folders are in the server backup.",
+ "legacy_note": "2026-12-11 (Nik-Negar 2, verdicts of the five older WordPress pages): immigrant-mental-health (0 clicks, 2 impressions), life-after-immigration (0/10) and depression-after-immigration (0/1) answer the same question as the pillar page /blog/mental-health-after-immigration/ and are out of the index until their 301 to it; online-therapy-turkey (1 click/15) stays and is judged again on 20 Dey; mental-health-after-immigration is replaced by the new pillar article (replace_legacy)."
 }

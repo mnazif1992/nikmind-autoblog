@@ -1,137 +1,725 @@
 {
- "paused": true,
- "paused_note": "Paused 2026-12-09 until the Nik-Negar 2 writing standard is approved; then every published article gets its own verdict (rewrite / merge / noindex) and this queue is rebuilt.",
- "note": "Order of published articles for the daily update mode (prompts/daily-task.md, «Update mode»). Sorted by Search Console impressions, 90 days to 2026-12-07 (domain property). Articles merged by 301 are not here. online-therapy-turkey (old WordPress page, not managed by Nik-Negar) is updated by hand.",
+ "paused": false,
+ "open_from": "2026-12-12",
+ "per_run": 5,
+ "note": "Nik-Negar 2 rewrite queue (owner's verdict table of 2026-12-09: 63 Persian articles stay and are rewritten). Order: Search Console impressions (Persian + English, 90 days to 2026-12-09, domain property), most first. The last 10 (\"group\": \"control\", every 6th article of the ranking) are rewritten last so the effect of the rewrite can be compared with similar articles for a few days. \"queries\": the article's visible Search Console queries (impressions, average position; most queries of small pages are anonymised by Google). \"en_noindex\": the English version is out of Google's index (site/retired.json); keep it correct but do not invest in it. Each update carries \"byline\": \"team\" and goes live without approval; «↩️ برگردان» undoes it. Articles out of the index or merged are not here.",
  "items": [
   {
    "slug": "farsi-therapist-toronto-vancouver",
    "status": "queued",
-   "why": "fa 1 کلیک/35 نمایش/جایگاه 66؛ en 0/44/23"
+   "why": "کلیک 1؛ fa 35 نمایش، جایگاه 66.1؛ en 44 نمایش، جایگاه 23.3",
+   "queries": {
+    "fa": [
+     {
+      "q": "مشاور خانواده تورنتو",
+      "impressions": 17,
+      "position": 62
+     },
+     {
+      "q": "درمان اضطراب در ونکوور",
+      "impressions": 7,
+      "position": 86
+     },
+     {
+      "q": "مشاوره فردی در ونکوور",
+      "impressions": 4,
+      "position": 63
+     },
+     {
+      "q": "مشاور خانواده در تورنتو",
+      "impressions": 2,
+      "position": 31
+     }
+    ],
+    "en": [
+     {
+      "q": "farsi speaking psychologist",
+      "impressions": 6,
+      "position": 24
+     },
+     {
+      "q": "iranian therapist",
+      "impressions": 5,
+      "position": 31
+     },
+     {
+      "q": "iranian psychiatrist in toronto",
+      "impressions": 4,
+      "position": 24
+     },
+     {
+      "q": "farsi speaking counsellor vancouver",
+      "impressions": 4,
+      "position": 31
+     }
+    ]
+   }
   },
   {
    "slug": "homesickness-family-after-immigration",
    "status": "queued",
-   "why": "fa 1/58/6.2؛ en 0/14/9.1"
+   "why": "کلیک 1؛ fa 58 نمایش، جایگاه 6.2؛ en 14 نمایش، جایگاه 9.1",
+   "queries": {
+    "fa": [
+     {
+      "q": "دلتنگی خانواده راه دور",
+      "impressions": 31,
+      "position": 6
+     }
+    ],
+    "en": [
+     {
+      "q": "missing home after moving abroad with partner",
+      "impressions": 2,
+      "position": 18
+     }
+    ]
+   }
   },
   {
    "slug": "regret-immigration-australia",
    "status": "queued",
-   "why": "fa 1/66/7.0؛ en 0/3/16"
+   "why": "کلیک 1؛ fa 66 نمایش، جایگاه 7.0؛ en 3 نمایش، جایگاه 16.3",
+   "queries": {
+    "fa": [
+     {
+      "q": "پشیمانی از مهاجرت به استرالیا نی نی سایت",
+      "impressions": 47,
+      "position": 9
+     },
+     {
+      "q": "پشیمانی از مهاجرت به استرالیا",
+      "impressions": 17,
+      "position": 3
+     },
+     {
+      "q": "پشیمانی از مهاجرت",
+      "impressions": 1,
+      "position": 84
+     }
+    ]
+   }
   },
   {
    "slug": "regret-after-immigration",
    "status": "queued",
-   "why": "fa 0/31/6.3؛ en 0/33/7.6"
+   "why": "کلیک 0؛ fa 31 نمایش، جایگاه 6.3؛ en 33 نمایش، جایگاه 7.6",
+   "queries": {
+    "fa": [
+     {
+      "q": "پشیمانی از مهاجرت",
+      "impressions": 14,
+      "position": 7
+     }
+    ]
+   }
   },
   {
    "slug": "culture-shock-germany",
    "status": "queued",
-   "why": "fa 0/43/5.5؛ en 0/12/7.3"
-  },
-  {
-   "slug": "nhs-therapy-waiting-list",
-   "status": "queued",
-   "why": "en 0/52/31؛ fa 0/1/9"
+   "why": "کلیک 0؛ fa 43 نمایش، جایگاه 5.5؛ en 12 نمایش، جایگاه 7.3",
+   "queries": {
+    "en": [
+     {
+      "q": "germany culture shocks",
+      "impressions": 1,
+      "position": 8
+     }
+    ]
+   }
   },
   {
    "slug": "online-therapy-session-how-it-works",
    "status": "queued",
-   "why": "fa 0/46/65؛ en 0/1/42"
+   "why": "کلیک 0؛ fa 46 نمایش، جایگاه 64.7؛ en 1 نمایش، جایگاه 42.0",
+   "queries": {
+    "fa": [
+     {
+      "q": "مشاوره پزشکی آنلاین ایرانیان خارج از کشور",
+      "impressions": 27,
+      "position": 82
+     }
+    ]
+   }
   },
   {
    "slug": "regret-immigration-canada",
    "status": "queued",
-   "why": "fa 1/13/6.0؛ en 1/32/9.8"
+   "why": "کلیک 2؛ fa 13 نمایش، جایگاه 6.0؛ en 32 نمایش، جایگاه 9.8",
+   "queries": {
+    "fa": [
+     {
+      "q": "پشیمانی از مهاجرت به کانادا",
+      "impressions": 9,
+      "position": 5
+     },
+     {
+      "q": "پشیمانی از مهاجرت",
+      "impressions": 2,
+      "position": 31
+     },
+     {
+      "q": "پشیمانی از مهاجرت به کانادا نی نی سایت",
+      "impressions": 1,
+      "position": 22
+     }
+    ],
+    "en": [
+     {
+      "q": "regret moving to canada from uk",
+      "impressions": 2,
+      "position": 1
+     },
+     {
+      "q": "i respect myself too much to stay in canada",
+      "impressions": 1,
+      "position": 39
+     }
+    ]
+   }
   },
   {
    "slug": "farsi-therapist-london",
    "status": "queued",
-   "why": "fa 1/4/16.5؛ en 0/37/14.2"
+   "why": "کلیک 1؛ fa 4 نمایش، جایگاه 16.5؛ en 37 نمایش، جایگاه 14.2",
+   "queries": {
+    "en": [
+     {
+      "q": "iranian psychologist london",
+      "impressions": 16,
+      "position": 23
+     },
+     {
+      "q": "farsophone",
+      "impressions": 1,
+      "position": 28
+     }
+    ]
+   }
   },
   {
    "slug": "returning-to-iran-after-immigration",
    "status": "queued",
-   "why": "fa 3/37/5.4؛ en 0/2/2"
+   "why": "کلیک 3؛ fa 37 نمایش، جایگاه 5.4؛ en 2 نمایش، جایگاه 2.0",
+   "queries": {
+    "fa": [
+     {
+      "q": "بازگشت به ایران بعد از مهاجرت",
+      "impressions": 12,
+      "position": 6
+     }
+    ]
+   }
   },
   {
    "slug": "dark-winter-sweden",
    "status": "queued",
-   "why": "fa 0/26/6.7؛ en 0/10/5.3"
-  },
-  {
-   "slug": "loneliness-after-immigration",
-   "status": "queued",
-   "why": "en 0/30/9.0؛ fa 0/6/6.8"
+   "why": "کلیک 0؛ fa 26 نمایش، جایگاه 6.7؛ en 10 نمایش، جایگاه 5.3",
+   "queries": {
+    "fa": [
+     {
+      "q": "زمستان سوئد",
+      "impressions": 5,
+      "position": 8
+     }
+    ],
+    "en": [
+     {
+      "q": "depression days",
+      "impressions": 1,
+      "position": 12
+     }
+    ]
+   }
   },
   {
    "slug": "time-difference-family-australia-iran",
    "status": "queued",
-   "why": "fa 0/34/8.7؛ en 0/1/4"
-  },
-  {
-   "slug": "anxiety-after-immigration",
-   "status": "queued",
-   "why": "en 0/28/7.3؛ fa 0/3/8.3"
+   "why": "کلیک 0؛ fa 34 نمایش، جایگاه 8.7؛ en 1 نمایش، جایگاه 4.0",
+   "queries": {
+    "fa": [
+     {
+      "q": "اختلاف ساعت استرالیا با ایران",
+      "impressions": 3,
+      "position": 9
+     }
+    ]
+   }
   },
   {
    "slug": "regret-immigration-germany",
    "status": "queued",
-   "why": "fa 2/5/3.8؛ en 0/26/9.8"
+   "why": "کلیک 2؛ fa 5 نمایش، جایگاه 3.8؛ en 26 نمایش، جایگاه 9.8",
+   "queries": {
+    "en": [
+     {
+      "q": "do you regret moving to germany",
+      "impressions": 9,
+      "position": 10
+     }
+    ]
+   }
+  },
+  {
+   "slug": "anxiety-after-immigration",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 3 نمایش، جایگاه 8.3؛ en 28 نمایش، جایگاه 7.3",
+   "queries": {}
   },
   {
    "slug": "culture-shock-after-immigration",
    "status": "queued",
-   "why": "fa 0/13/9.1؛ en 0/13/20.6"
+   "why": "کلیک 0؛ fa 13 نمایش، جایگاه 9.1؛ en 13 نمایش، جایگاه 20.6",
+   "queries": {
+    "fa": [
+     {
+      "q": "شوک فرهنگی چیست",
+      "impressions": 2,
+      "position": 9
+     }
+    ]
+   }
   },
   {
    "slug": "iranian-psychiatrist-toronto",
    "status": "queued",
-   "why": "en 1/24/20.6"
-  },
-  {
-   "slug": "culture-shock-canada",
-   "status": "queued",
-   "why": "en 1/18/3.8؛ fa 0/4/7.8"
+   "why": "کلیک 1؛ fa 0 نمایش؛ en 24 نمایش، جایگاه 20.6",
+   "queries": {
+    "en": [
+     {
+      "q": "iranian psychiatrist in toronto",
+      "impressions": 8,
+      "position": 10
+     },
+     {
+      "q": "iranian therapist",
+      "impressions": 7,
+      "position": 55
+     },
+     {
+      "q": "farsi speaking psychiatrist near me",
+      "impressions": 2,
+      "position": 1
+     }
+    ]
+   }
   },
   {
    "slug": "marriage-counseling-iranians-abroad",
    "status": "queued",
-   "why": "fa 0/19/52؛ en 0/3/3.3؛ ۱۲ لینک ورودی"
+   "why": "کلیک 0؛ fa 19 نمایش، جایگاه 51.9؛ en 3 نمایش، جایگاه 3.3",
+   "queries": {
+    "fa": [
+     {
+      "q": "ازدواج ایرانیان خارج از کشور",
+      "impressions": 15,
+      "position": 60
+     }
+    ]
+   }
   },
   {
    "slug": "culture-shock-usa",
    "status": "queued",
-   "why": "fa 0/18/6.6"
+   "why": "کلیک 0؛ fa 18 نمایش، جایگاه 6.6؛ en 0 نمایش",
+   "queries": {
+    "fa": [
+     {
+      "q": "تفاوت های فرهنگی در ایالات متحده",
+      "impressions": 4,
+      "position": 13
+     }
+    ]
+   },
+   "en_noindex": true
   },
   {
    "slug": "regret-immigration-usa",
    "status": "queued",
-   "why": "fa 3/8/7.2؛ en 0/7/6.4"
+   "why": "کلیک 3؛ fa 8 نمایش، جایگاه 7.2؛ en 7 نمایش، جایگاه 6.4",
+   "queries": {
+    "fa": [
+     {
+      "q": "پشیمانی از مهاجرت",
+      "impressions": 1,
+      "position": 63
+     }
+    ]
+   }
   },
   {
    "slug": "fifo-work-mental-health-perth",
    "status": "queued",
-   "why": "en 0/14/35"
+   "why": "کلیک 0؛ fa 0 نمایش؛ en 14 نمایش، جایگاه 34.8",
+   "queries": {
+    "en": [
+     {
+      "q": "counselling for fifo workers",
+      "impressions": 11,
+      "position": 42
+     }
+    ]
+   }
+  },
+  {
+   "slug": "seasonal-depression-seattle",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 4 نمایش، جایگاه 8.8؛ en 7 نمایش، جایگاه 19.7",
+   "queries": {
+    "fa": [
+     {
+      "q": "دلگرفتگی",
+      "impressions": 2,
+      "position": 10
+     }
+    ]
+   }
   },
   {
    "slug": "moving-abroad-alone",
    "status": "queued",
-   "why": "fa 0/9/7.1؛ en 0/1/1"
+   "why": "کلیک 0؛ fa 9 نمایش، جایگاه 7.1؛ en 1 نمایش، جایگاه 1.0",
+   "queries": {}
+  },
+  {
+   "slug": "immigration-stress",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 0 نمایش؛ en 9 نمایش، جایگاه 8.3",
+   "queries": {
+    "en": [
+     {
+      "q": "immigration stress",
+      "impressions": 1,
+      "position": 6
+     }
+    ]
+   }
+  },
+  {
+   "slug": "loneliness-in-berlin",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 4 نمایش، جایگاه 7.2؛ en 5 نمایش، جایگاه 6.6",
+   "queries": {}
+  },
+  {
+   "slug": "long-distance-relationship-immigration",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 7 نمایش، جایگاه 4.6؛ en 2 نمایش، جایگاه 9.0",
+   "queries": {}
+  },
+  {
+   "slug": "homesick-in-new-zealand",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 3 نمایش، جایگاه 7.0؛ en 5 نمایش، جایگاه 14.2",
+   "queries": {
+    "fa": [
+     {
+      "q": "نظر ایرانیان مقیم نیوزیلند",
+      "impressions": 1,
+      "position": 31
+     }
+    ]
+   }
   },
   {
    "slug": "persian-family-counseling-irvine",
    "status": "queued",
-   "why": "en 0/8/10.4"
+   "why": "کلیک 0؛ fa 0 نمایش؛ en 8 نمایش، جایگاه 10.4",
+   "queries": {}
+  },
+  {
+   "slug": "adjusting-to-life-in-brisbane",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 5 نمایش، جایگاه 9.0؛ en 2 نمایش، جایگاه 3.0",
+   "queries": {
+    "fa": [
+     {
+      "q": "زندگی در بریزبن استرالیا",
+      "impressions": 6,
+      "position": 9
+     }
+    ]
+   }
+  },
+  {
+   "slug": "bilingual-children",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 5 نمایش، جایگاه 8.6؛ en 2 نمایش، جایگاه 6.0",
+   "queries": {}
+  },
+  {
+   "slug": "family-counseling-iranians-abroad",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 4 نمایش، جایگاه 17.0؛ en 3 نمایش، جایگاه 4.7",
+   "queries": {}
+  },
+  {
+   "slug": "caring-for-aging-parents-in-the-us",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 1 نمایش، جایگاه 3.0؛ en 4 نمایش، جایگاه 10.5",
+   "queries": {}
+  },
+  {
+   "slug": "stress-learning-german",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 3 نمایش، جایگاه 8.0؛ en 2 نمایش، جایگاه 10.5",
+   "queries": {}
   },
   {
    "slug": "persian-psychologist-australia",
    "status": "queued",
-   "why": "fa 1/4/21؛ en ایندکس‌نشده"
+   "why": "کلیک 1؛ fa 4 نمایش، جایگاه 21.2؛ en 0 نمایش",
+   "queries": {
+    "fa": [
+     {
+      "q": "روانشناس ایرانی در ملبورن",
+      "impressions": 1,
+      "position": 27
+     }
+    ]
+   },
+   "en_noindex": true
+  },
+  {
+   "slug": "auslanderbehorde-stress-germany",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 3 نمایش، جایگاه 9.0؛ en 1 نمایش، جایگاه 6.0",
+   "queries": {}
+  },
+  {
+   "slug": "imposter-syndrome-international-students",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 3 نمایش، جایگاه 7.3؛ en 1 نمایش، جایگاه 52.0",
+   "queries": {}
+  },
+  {
+   "slug": "loneliness-after-moving-to-perth",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 2 نمایش، جایگاه 4.5؛ en 2 نمایش، جایگاه 8.5",
+   "queries": {}
   },
   {
    "slug": "persian-couples-therapy-los-angeles",
    "status": "queued",
-   "why": "fa 0/1/6؛ en 0/3/5"
+   "why": "کلیک 0؛ fa 1 نمایش، جایگاه 6.0؛ en 3 نمایش، جایگاه 5.0",
+   "queries": {}
+  },
+  {
+   "slug": "social-anxiety-after-moving-to-australia",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 0 نمایش؛ en 4 نمایش، جایگاه 5.2",
+   "queries": {}
+  },
+  {
+   "slug": "waiting-for-canadian-pr-anxiety",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 0 نمایش؛ en 4 نمایش، جایگاه 1.0",
+   "queries": {}
+  },
+  {
+   "slug": "winter-blues-melbourne",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 4 نمایش، جایگاه 6.8؛ en 0 نمایش",
+   "queries": {
+    "fa": [
+     {
+      "q": "دلگرفتگی",
+      "impressions": 1,
+      "position": 10
+     }
+    ]
+   },
+   "en_noindex": true
+  },
+  {
+   "slug": "housing-stress-netherlands",
+   "status": "queued",
+   "why": "کلیک 1؛ fa 2 نمایش، جایگاه 5.0؛ en 1 نمایش، جایگاه 6.0",
+   "queries": {}
+  },
+  {
+   "slug": "medicare-mental-health-plan-farsi",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 1 نمایش، جایگاه 8.0؛ en 2 نمایش، جایگاه 15.5",
+   "queries": {}
+  },
+  {
+   "slug": "tech-layoff-visa-stress",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 1 نمایش، جایگاه 1.0؛ en 2 نمایش، جایگاه 5.0",
+   "queries": {}
+  },
+  {
+   "slug": "therapy-insurance-usa-farsi",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 0 نمایش؛ en 3 نمایش، جایگاه 4.3",
+   "queries": {}
+  },
+  {
+   "slug": "turkey-residence-permit-stress",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 3 نمایش، جایگاه 4.3؛ en 0 نمایش",
+   "queries": {},
+   "en_noindex": true
+  },
+  {
+   "slug": "green-card-waiting-anxiety",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 1 نمایش، جایگاه 3.0؛ en 1 نمایش، جایگاه 7.0",
+   "queries": {}
+  },
+  {
+   "slug": "living-in-limbo-armenia",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 2 نمایش، جایگاه 5.0؛ en 0 نمایش",
+   "queries": {},
+   "en_noindex": true
+  },
+  {
+   "slug": "waiting-for-pr-australia-anxiety",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 0 نمایش؛ en 2 نمایش، جایگاه 4.0",
+   "queries": {}
+  },
+  {
+   "slug": "hurricane-anxiety-houston",
+   "status": "queued",
+   "why": "کلیک 1؛ fa 1 نمایش، جایگاه 2.0؛ en 0 نمایش",
+   "queries": {},
+   "en_noindex": true
+  },
+  {
+   "slug": "parents-visiting-from-iran-australia",
+   "status": "queued",
+   "why": "کلیک 1؛ fa 0 نمایش؛ en 1 نمایش، جایگاه 2.0",
+   "queries": {}
+  },
+  {
+   "slug": "raising-iranian-teenagers-australia",
+   "status": "queued",
+   "why": "کلیک 1؛ fa 0 نمایش؛ en 1 نمایش، جایگاه 1.0",
+   "queries": {}
+  },
+  {
+   "slug": "international-student-stress-melbourne",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 0 نمایش؛ en 1 نمایش، جایگاه 54.0",
+   "queries": {}
+  },
+  {
+   "slug": "phd-student-mental-health-usa",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 0 نمایش؛ en 1 نمایش، جایگاه 1.0",
+   "queries": {}
+  },
+  {
+   "slug": "raising-iranian-kids-in-texas",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 1 نمایش، جایگاه 2.0؛ en 0 نمایش",
+   "queries": {},
+   "en_noindex": true
+  },
+  {
+   "slug": "nhs-therapy-waiting-list",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 1 نمایش، جایگاه 9.0؛ en 52 نمایش، جایگاه 31.1",
+   "queries": {
+    "en": [
+     {
+      "q": "nhs anxiety treatment wait times alternatives",
+      "impressions": 9,
+      "position": 10
+     }
+    ]
+   },
+   "group": "control"
+  },
+  {
+   "slug": "loneliness-after-immigration",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 6 نمایش، جایگاه 6.8؛ en 30 نمایش، جایگاه 9.0",
+   "queries": {
+    "en": [
+     {
+      "q": "loneliness after returning home from abroad",
+      "impressions": 5,
+      "position": 23
+     }
+    ]
+   },
+   "group": "control"
+  },
+  {
+   "slug": "culture-shock-canada",
+   "status": "queued",
+   "why": "کلیک 1؛ fa 4 نمایش، جایگاه 7.8؛ en 18 نمایش، جایگاه 3.8",
+   "queries": {},
+   "group": "control"
+  },
+  {
+   "slug": "anxiety-before-immigration",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 1 نمایش، جایگاه 6.0؛ en 9 نمایش، جایگاه 7.1",
+   "queries": {},
+   "group": "control"
+  },
+  {
+   "slug": "iranian-american-parents-and-kids",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 3 نمایش، جایگاه 8.3؛ en 5 نمایش، جایگاه 2.4",
+   "queries": {
+    "fa": [
+     {
+      "q": "شکاف نسلی بین والدین و فرزندان",
+      "impressions": 1,
+      "position": 9
+     }
+    ]
+   },
+   "group": "control"
+  },
+  {
+   "slug": "iranian-students-in-italy-stress",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 1 نمایش، جایگاه 8.0؛ en 4 نمایش، جایگاه 7.2",
+   "queries": {
+    "fa": [
+     {
+      "q": "مشکلات دانشجویان ایرانی در ایتالیا",
+      "impressions": 1,
+      "position": 8
+     }
+    ]
+   },
+   "group": "control"
+  },
+  {
+   "slug": "marrying-a-non-iranian",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 1 نمایش، جایگاه 3.0؛ en 3 نمایش، جایگاه 2.3",
+   "queries": {},
+   "group": "control"
+  },
+  {
+   "slug": "cant-see-family-visa-usa",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 2 نمایش، جایگاه 5.5؛ en 1 نمایش، جایگاه 11.0",
+   "queries": {},
+   "group": "control"
+  },
+  {
+   "slug": "homesick-in-adelaide",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 1 نمایش، جایگاه 10.0؛ en 1 نمایش، جایگاه 10.0",
+   "queries": {},
+   "group": "control"
+  },
+  {
+   "slug": "french-language-stress-montreal",
+   "status": "queued",
+   "why": "کلیک 0؛ fa 0 نمایش؛ en 1 نمایش، جایگاه 7.0",
+   "queries": {},
+   "group": "control"
   }
  ]
 }

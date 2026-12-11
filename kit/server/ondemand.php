@@ -33,6 +33,12 @@ function next_check_text(): string {
     return fa_digits(date('H:i', $n));
 }
 function request_write(array &$s, $cid): void {
+    $until = (string)site('new_articles_closed_until', '');
+    if ($until !== '' && date('Y-m-d') < $until) {
+        tg('sendMessage', ['chat_id' => $cid, 'reply_markup' => main_kb(), 'text' => '✍️ نوشتن مقاله‌ی تازه تا ' . show_date('fa', $until) . ' بسته است. '
+            . 'تا آن روز نیک‌نگار فقط مقاله‌های منتشرشده را بهتر می‌کند (تصمیم نیک‌نگار ۲).']);
+        return;
+    }
     $n = (int)($s['write_pending'] ?? 0);
     if ($n >= 3) { tg('sendMessage', ['chat_id' => $cid, 'text' => 'سه درخواست در صف هست؛ صبر کن تا نوشته شوند.', 'reply_markup' => main_kb()]); return; }
     $s['write_pending'] = $n + 1;

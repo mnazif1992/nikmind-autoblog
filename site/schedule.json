@@ -1,8 +1,14 @@
 {
-  "note": "Publish times (Tehran) used by the website server. Each time moves by a random 7-25 minutes every day. Edit only to change the publishing rhythm. 'announce' is sent once to the team with the change message.",
-  "posts_per_day": 1,
-  "publish_slots": [
-    "10:10"
-  ],
-  "announce": "*چرا یک مقاله در روز؟*\nاز امروز سقف انتشار iranian.nikmindclinic.com روزی یک مقاله است و نیک‌نگار هم روزی یک مقاله می‌نویسد، نه پنج تا. تعداد زیاد مقاله‌ی شبیه به هم را گوگل تولید انبوه می‌بیند و یک مقاله‌ی ضعیف به کل سایت ضرر می‌زند.\nتأیید را مثل قبل یک روز در میان انجام دهید. پیش از تأیید سه چیز را نگاه کنید: پاراگراف اول مستقیم به عنوان جواب می‌دهد، مقاله دست‌کم دو منبع واقعی دارد، و موضوعش تکراری نیست."
+ "note": "Publish times (Tehran) used by the website server for approved new articles (updates go live when they arrive). Nik-Negar 2: exact times (no random shift), the \"✍️ new article\" button closed until 2027-01-10 (20 Dey 1405), a weekly report on Saturdays. 'announce' is sent once to the team with the change message.",
+ "posts_per_day": 1,
+ "publish_slots": [
+  "10:10"
+ ],
+ "announce": "*نیک‌نگار ۲ شروع شد*\nاز فردا هر روز تا ۵ مقاله‌ی منتشرشده با استاندارد تازه بازنویسی می‌شود: جواب کوتاه بالای مقاله، منبع معتبر برای هر ادعا با فهرست «منابع» آخر مقاله، و تاریخ به‌روزرسانی روی صفحه. این به‌روزرسانی‌ها به نام «تحریریه نیک‌مایند» و بدون تأیید منتشر می‌شوند؛ اگر یکی را نپسندیدید، دکمه‌ی «↩️ برگردان» زیر پیامش نسخه‌ی قبلی را همان لحظه برمی‌گرداند.\nدکمه‌ی «✍️ مقاله‌ی جدید» تا ۲۰ دی بسته است. مقاله‌ی تازه (ماهانه‌ی روانشناسی سیاسی و دگرباشان) مثل قبل منتظر تأیید می‌ماند. شنبه‌ها گزارش هفتگی می‌آید.",
+ "slot_jitter_minutes": [
+  0,
+  0
+ ],
+ "new_articles_closed_until": "2027-01-10",
+ "weekly_report": true
 }

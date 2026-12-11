@@ -50,11 +50,14 @@ function draft_body(array $a): string {
     if (!empty($a['update_of'])) return update_body($a);
     $p = $a[lang1()];
     $t = '<b>' . h($p['title']) . "</b>\n" . h($p['meta_description']) . "\n";
+    $legacy = !empty($a['replace_legacy']);
     foreach (langs() as $l) {
         $t .= "\n" . h(L($l)['label']) . ': ' . ($l === lang1() ? '' : h($a[$l]['title']) . ' · ') . fa_digits((string)$a[$l]['words']) . ' کلمه · '
-            . h($a[$l]['primary_keyword']) . "\n" . post_url($l, $a['slug']) . "\n";
+            . h($a[$l]['primary_keyword']) . (!empty($a[$l]['sources']) ? ' · منبع ' . fa_digits((string)count($a[$l]['sources'])) : '') . "\n"
+            . ($legacy ? page_url($l, $a['slug'], (string)($a['key'] ?? ''), true) : post_url($l, $a['slug'])) . "\n";
     }
-    return $t . "\nپیش‌نمایش‌ها فعلاً از دید گوگل مخفی‌اند.";
+    if ($legacy) $t .= "\nصفحه‌ی قدیمی همین نشانی تا تأیید سر جایش می‌ماند؛ با انتشار، این مقاله جایش را می‌گیرد و نسخه‌ی قدیمی به پشتیبان می‌رود.";
+    return $t . source_warn_text($a) . "\nپیش‌نمایش‌ها فعلاً از دید گوگل مخفی‌اند.";
 }
 /** Outside links in an article body (sources), counted the same way for the old and the new text. */
 function source_count(string $html): int {
@@ -79,7 +82,7 @@ function update_body(array $a): string {
             . fa_digits((string)($st['src'][0] ?? '?')) . ' ← ' . fa_digits((string)source_count((string)($a[$l]['body_clean'] ?? ''))) . "\n"
             . 'صفحه‌ی فعلی: ' . post_url($l, $a['slug']) . "\n" . 'نسخه‌ی تازه: ' . page_url($l, $a['slug'], (string)($a['key'] ?? ''), true) . "\n";
     }
-    return $t . "\nتا تأیید نشود، صفحه‌ی منتشرشده دست نمی‌خورد. نشانی صفحه عوض نمی‌شود و تاریخ «به‌روزرسانی» روی صفحه می‌آید.";
+    return $t . source_warn_text($a) . "\nتا تأیید نشود، صفحه‌ی منتشرشده دست نمی‌خورد. نشانی صفحه عوض نمی‌شود و تاریخ «به‌روزرسانی» روی صفحه می‌آید.";
 }
 /** Updates of articles credited to these authors go live without approval (site.json "auto_update_bylines", default: the
  *  editorial team). Updates of articles under a person's name, e.g. the clinic's lead psychologist, still wait for approval. */
@@ -109,7 +112,7 @@ function rollback_update(array &$s, string $key): void {
 }
 /** True while a draft is an update that has not gone live yet: its pages are previews under _update/. */
 function update_preview(array $s, string $key): bool {
-    return !empty($s['drafts'][$key]['update_of']) && in_array($s['drafts'][$key]['status'] ?? '', ['pending', 'queued'], true);
+    return (!empty($s['drafts'][$key]['update_of']) || !empty($s['drafts'][$key]['legacy'])) && in_array($s['drafts'][$key]['status'] ?? '', ['pending', 'queued'], true);
 }
 /** Key of the draft that published an article, so an update can take over its cover, author and publish date. */
 function orig_key(array $s, string $slug): string {
@@ -146,6 +149,16 @@ function schedule_clean($j): ?array {
         if (!preg_match('/^([01]\d|2[0-3]):[0-5]\d$/', (string)$j['daily_write_time'])) return null;
         $out['daily_write_time'] = (string)$j['daily_write_time'];
     }
+    if (isset($j['new_articles_closed_until'])) {          // the "✍️ new article" button is closed until this day (Y-m-d)
+        if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', (string)$j['new_articles_closed_until'])) return null;
+        $out['new_articles_closed_until'] = (string)$j['new_articles_closed_until'];
+    }
+    if (isset($j['slot_jitter_minutes'])) {                // [lo, hi] minutes each publish time moves; [0, 0] = exact times
+        $v = array_map('intval', (array)$j['slot_jitter_minutes']);
+        if (count($v) !== 2 || $v[0] < 0 || $v[1] < $v[0] || $v[1] > 60) return null;
+        $out['slot_jitter_minutes'] = $v;
+    }
+    if (isset($j['weekly_report'])) $out['weekly_report'] = (bool)$j['weekly_report'];
     if (isset($j['announce'])) {                           // optional note for the team, sent once with the change message
         $a = trim((string)$j['announce']);
         if ($a !== '' && mb_strlen($a) <= 3000) $out['announce'] = $a;
@@ -167,7 +180,7 @@ function sync_schedule(array &$s): void {
     $old = (string)@file_get_contents($f);
     if ($old === $new) return;
     $o = json_decode($old, true) ?: [];
-    $same = fn(array $x) => array_diff_key($x, ['announce' => 1]);
+    $same = fn(array $x) => array_intersect_key($x, ['publish_slots' => 1, 'posts_per_day' => 1, 'daily_write_time' => 1, 'slot_jitter_minutes' => 1]);
     $timesChanged = $same($o) !== $same($c);
     $note = ($c['announce'] ?? '') !== '' && ($c['announce'] ?? '') !== ($o['announce'] ?? '')
         ? "\n\n" . preg_replace('/\*([^*\n]+)\*/u', '<b>$1</b>', h($c['announce'])) : '';
@@ -249,6 +262,71 @@ function sync_retired(array &$s): void {
     if ($report) tg_all($s, "🧹 <b>فهرست مقاله‌های بیرون از ایندکس گوگل به‌روز شد</b>\n" . implode("\n", $report)
         . "\nصفحه‌ها سر جایشان باز می‌مانند؛ فقط از فهرست بلاگ، صفحه‌ی اصلی و نقشه‌ی سایت برداشته شده‌اند.");
 }
+/* ---------------- Nik-Negar 2: sources are opened on the server ---------------- */
+/** Allowed source domains from site/source-domains.json in the content repo (the guideline, review, official and study lists); null = no list. */
+function source_domains(): ?array {
+    static $d = false;
+    if ($d !== false) return $d;
+    if (GITHUB_REPO === '') return $d = null;
+    $r = gh_api('GET', '/contents/site/source-domains.json?ref=main');
+    $j = $r['code'] === 200 ? json_decode((string)base64_decode((string)($r['json']['content'] ?? '')), true) : null;
+    if (!is_array($j)) return $d = null;
+    $all = [];
+    foreach (['guideline', 'review', 'official', 'study', 'allowed'] as $k) foreach ((array)($j[$k] ?? []) as $x) $all[] = strtolower(trim((string)$x));
+    $d = array_values(array_unique(array_filter($all))) ?: null;
+    return $d;
+}
+function host_allowed(string $url, array $allowed): bool {
+    $h = strtolower((string)parse_url($url, PHP_URL_HOST));
+    foreach ($allowed as $a) if ($h === $a || str_ends_with($h, '.' . $a)) return true;
+    return false;
+}
+function plain_text(string $html): string {
+    $t = preg_replace('#<(script|style|noscript)\b.*?</\1>#is', ' ', $html);
+    $t = html_entity_decode(strip_tags((string)$t), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+    return mb_strtolower(preg_replace('/[\s\x{00A0}\x{200C}]+/u', ' ', $t));
+}
+/** Opens every source of the draft at once. A missing page (404/410) or a domain off the list is an error; a publisher that does not
+ *  answer the server, or a "شاهد" sentence not found on the page (PDFs, scripts), is only a warning shown with the approval message. */
+function verify_sources(array &$a, array &$errors): void {
+    $urls = [];
+    foreach (langs() as $l) foreach ((array)($a[$l]['sources'] ?? []) as $x) $urls[$x['url']] = 1;
+    if (!$urls) return;
+    $allowed = source_domains();
+    $mh = curl_multi_init(); $hs = [];
+    foreach (array_keys($urls) as $u) {
+        $c = curl_init($u);
+        curl_setopt_array($c, [CURLOPT_RETURNTRANSFER => true, CURLOPT_FOLLOWLOCATION => true, CURLOPT_MAXREDIRS => 5, CURLOPT_TIMEOUT => 15, CURLOPT_CONNECTTIMEOUT => 8,
+            CURLOPT_USERAGENT => 'Mozilla/5.0 (compatible; nik-negar/' . KIT_VERSION . '; source check)', CURLOPT_ENCODING => '',
+            CURLOPT_HTTPHEADER => ['Accept: text/html,application/xhtml+xml,application/pdf;q=0.9,*/*;q=0.8', 'Accept-Language: en,fa;q=0.8']]);
+        curl_multi_add_handle($mh, $c); $hs[$u] = $c;
+    }
+    do { $st = curl_multi_exec($mh, $run); if ($run) curl_multi_select($mh, 1.0); } while ($run && $st === CURLM_OK);
+    $res = [];
+    foreach ($hs as $u => $c) {
+        $res[$u] = ['code' => (int)curl_getinfo($c, CURLINFO_HTTP_CODE), 'type' => (string)curl_getinfo($c, CURLINFO_CONTENT_TYPE), 'body' => (string)curl_multi_getcontent($c)];
+        curl_multi_remove_handle($mh, $c); curl_close($c);
+    }
+    curl_multi_close($mh);
+    $warn = [];
+    foreach (langs() as $l) foreach ((array)($a[$l]['sources'] ?? []) as $x) {
+        $u = $x['url']; $r = $res[$u] ?? ['code' => 0, 'type' => '', 'body' => ''];
+        if ($allowed !== null && !host_allowed($u, $allowed)) { $errors[] = strtoupper($l) . ": source domain not on site/source-domains.json: $u"; continue; }
+        if (in_array($r['code'], [404, 410], true)) { $errors[] = strtoupper($l) . ": source page not found ({$r['code']}): $u"; continue; }
+        $host = (string)parse_url($u, PHP_URL_HOST);
+        if ($r['code'] < 200 || $r['code'] >= 300) { $warn[$u] = "$host جواب سرور را نداد (" . ($r['code'] ?: 'بی‌پاسخ') . ')'; continue; }
+        $ev = trim((string)($x['evidence'] ?? ''));
+        if ($ev === '' || stripos($r['type'], 'pdf') !== false) continue;
+        $words = array_slice(preg_split('/\s+/u', mb_strtolower(preg_replace('/[\x{200C}]+/u', ' ', $ev))), 0, 8);
+        if (count($words) >= 4 && !str_contains(plain_text($r['body']), implode(' ', $words))) $warn[$u] = "جمله‌ی شاهد در صفحه‌ی $host پیدا نشد";
+    }
+    $a['source_warnings'] = array_values($warn);
+}
+function source_warn_text(array $a): string {
+    $w = (array)($a['source_warnings'] ?? []);
+    return $w ? "\n⚠️ منبع: " . h(implode(' · ', array_slice($w, 0, 4))) . (count($w) > 4 ? ' …' : '') . "\n" : '';
+}
+
 function check_drafts(array &$s): void {
     $files = [];
     if (GITHUB_REPO !== '') {
@@ -270,9 +348,12 @@ function check_drafts(array &$s): void {
         $errors = []; $warnings = [];
         $a = is_array($d) ? validate_draft($d, $errors, $warnings) : [];
         if (!is_array($d)) $errors[] = 'broken JSON';
+        $n0 = count($errors);
+        if (!$errors) { try { verify_sources($a, $errors); } catch (Throwable $e) { logline('source check failed: ' . $e->getMessage()); } }
+        if (!$errors && !empty($a['replace_legacy']) && orig_key($s, $a['slug']) !== '') $errors[] = 'replace_legacy: /' . $a['slug'] . '/ is already a Nik-Negar article; use update_of';
         if ($errors) {
             $s['drafts'][$key] = ['file' => $f['name'], 'status' => 'invalid', 'errors' => $errors, 'at' => date('c')];
-            $s['fails'] = (int)$s['fails'] + 1;
+            if ($n0 > 0) $s['fails'] = (int)$s['fails'] + 1;       // a dead source link alone does not count toward the three-strikes pause
             tg_all($s, "⚠️ <b>یک پیش‌نویس رد شد و منتشر نمی‌شود</b>\n<code>" . h($f['name']) . "</code>\n\n• " . implode("\n• ", array_map('h', $errors)));
             logline("invalid {$f['name']}: " . implode(' | ', $errors));
             if ($s['fails'] >= 3) { $s['paused'] = true; tg_all($s, '⏸ سه پیش‌نویس پشت سر هم خطا داشتند؛ سیستم متوقف شد. از ⚙️ تنظیمات ادامه بده.'); }
@@ -299,20 +380,27 @@ function check_drafts(array &$s): void {
                 $a['update_stats'][$l] = ['words' => [(int)($o[$l]['words'] ?? 0)], 'src' => [source_count((string)($o[$l]['body_clean'] ?? ''))]];
             }
             $a = live_dates($a);
-        } else $a = attach_cover($a, $s);
+        } else {
+            if (!empty($a['replace_legacy'])) $a['key'] = $key;
+            $a = attach_cover($a, $s);
+        }
         if (!empty($d['on_demand'])) done_request($s);
         @mkdir(AB . '/drafts', 0700, true);
         file_put_contents(AB . "/drafts/$key.json", json_encode($a, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT));
         if ($warnings) logline("warnings {$a['slug']}: " . implode(' | ', $warnings));
-        foreach (langs() as $lang) write_file(page_dir($lang, $a['slug'], $key, $orig !== '') . '/index.html', render_article($lang, $a[$lang], false));
+        $hidden = $orig !== '' || !empty($a['replace_legacy']);     // the live page stays as it is until approval
+        foreach (langs() as $lang) write_file(page_dir($lang, $a['slug'], $key, $hidden) . '/index.html', render_article($lang, $a[$lang], false));
 
         $auto = auto_mode($s);
         $status = $auto ? 'queued' : 'pending';
         $s['drafts'][$key] = ['file' => $f['name'], 'slug' => $a['slug'], 'title' => $a[lang1()]['title'], 'status' => $status, 'msgs' => [], 'at' => date('c'),
                               'words' => $a[lang1()]['words'], 'kw' => $a[lang1()]['primary_keyword'], 'byline' => byline_of($a)];
+        if (!empty($a['replace_legacy'])) $s['drafts'][$key]['legacy'] = true;
+        if (!empty($a['source_warnings'])) logline("source warnings {$a['slug']}: " . implode(' | ', $a['source_warnings']));
         if ($orig !== '') {
             $s['drafts'][$key]['update_of'] = $a['slug']; $s['drafts'][$key]['orig'] = $orig;
             $s['drafts'][$key]['note'] = (string)($a['update_note'] ?? '');
+            if (!empty($a['source_warnings'])) $s['drafts'][$key]['src_warn'] = $a['source_warnings'];
             foreach (langs() as $l) $s['drafts'][$key]['stats'][$l] = [(int)($a['update_stats'][$l]['words'][0] ?? 0), (int)$a[$l]['words'],
                 (int)($a['update_stats'][$l]['src'][0] ?? 0), source_count((string)($a[$l]['body_clean'] ?? ''))];
             if (update_auto($a) && empty($s['paused'])) {
@@ -379,7 +467,7 @@ function do_publish_update(array &$s, string $key, array $a): void {
     }
     $done[] = 'IndexNow ' . indexnow($urls);
     if (!empty($o['cover'])) $a['cover'] = $o['cover'];
-    unset($a['key'], $a['update_of'], $a['update_note'], $a['update_stats']);
+    unset($a['key'], $a['update_of'], $a['update_note'], $a['update_stats'], $a['source_warnings']);
     @mkdir(AB . '/backups/updates', 0700, true);
     json_save(AB . "/backups/updates/$key-prev.json", $o);       // the text before this update, for "↩️ برگردان"
     $d['prev'] = "$key-prev.json";
@@ -394,7 +482,7 @@ function do_publish_update(array &$s, string $key, array $a): void {
     $auto = !empty($d['auto']);
     $msgs = tg_all($s, ($ok ? '♻️' : '⚠️') . ' <b>' . ($auto ? 'به‌روز شد (خودکار، مقاله‌ی تحریریه):' : 'به‌روز شد:') . '</b> ' . h($a[lang1()]['title'])
         . ($auto && !empty($d['note']) ? "\n" . h((string)$d['note']) : '') . "\n" . implode("\n", $urls)
-        . ($auto ? "\n" . update_stats_line($d) : '')
+        . ($auto ? "\n" . update_stats_line($d) : '') . ($auto && !empty($d['src_warn']) ? "\n⚠️ منبع: " . h(implode(' · ', array_slice((array)$d['src_warn'], 0, 4))) : '')
         . "\n\n" . ($ok ? 'صفحه‌ی زنده با متن تازه چک شد؛ تاریخ به‌روزرسانی امروز است.' : 'به‌روز شد ولی چک نهایی کامل رد نشد؛ لاگ را ببین.')
         . ($auto ? "\nاگر نسخه‌ی تازه را نمی‌پسندی، «↩️ برگردان» متن قبلی را همان لحظه برمی‌گرداند." : '')
         . actor_note($s), draft_buttons($key, 'applied'));
@@ -410,7 +498,11 @@ function do_publish(array &$s, string $key): void {
     foreach (langs() as $lang) {
         $a[$lang]['date'] = $today;
         $done = array_merge($done, array_map(fn($x) => "$lang $x", publish_side_effects($lang, $a[$lang])));
-        write_file(L($lang)['dir'] . '/' . $a['slug'] . '/index.html', render_article($lang, $a[$lang], true));
+        write_file(L($lang)['dir'] . '/' . $a['slug'] . '/index.html', render_article($lang, $a[$lang], true));   // an old page's index.html is backed up first
+        if (!empty($a['replace_legacy'])) {
+            $prev = page_dir($lang, $a['slug'], $key, true);
+            if (is_dir($prev)) { @mkdir(AB . '/backups/updates', 0700, true); @rename($prev, AB . "/backups/updates/{$a['slug']}-$lang-legacy-" . date('Ymd-His')); }
+        }
         $url = post_url($lang, $a['slug']);
         $urls[] = $url;
         $r = http($url . '?v=' . time());
@@ -418,8 +510,10 @@ function do_publish(array &$s, string $key): void {
         $ok = $ok && $r['code'] === 200 && str_contains($r['body'], '<link rel="canonical" href="' . $url . '">') && str_contains($r['body'], 'index, follow');
     }
     $done[] = 'IndexNow ' . indexnow(array_merge($urls, array_map(fn($l) => SITE . L($l)['base'], langs())));
+    unset($a['key'], $a['replace_legacy'], $a['source_warnings']);
     draft_store($key, $a);                         // with the publish date, so later edits and byline changes keep it
     $d['status'] = 'published';
+    unset($d['legacy']);
     $d['published_at'] = date('c');
     $s['published'][] = ['slug' => $a['slug'], 'title' => $a[lang1()]['title'], 'pub_day' => $today, 'at' => date('c'), 'key' => $key];
     $s['last_pub'] = time();
@@ -464,7 +558,58 @@ function set_mode(array &$s, bool $auto): void {
 /* ---------------- telegram updates ---------------- */
 function main_kb2(): array {
     $last = messenger() === 'bale' ? [['text' => '🗂 پنل', 'web_app' => ['url' => panel_url()]], ['text' => '/status']] : [['text' => '/status']];
-    return ['keyboard' => [[['text' => '✍️ مقاله‌ی جدید'], ['text' => '⚙️ تنظیمات']], $last], 'resize_keyboard' => true, 'is_persistent' => true];
+    $until = (string)site('new_articles_closed_until', '');
+    $row = $until !== '' && date('Y-m-d') < $until ? [['text' => '⚙️ تنظیمات']] : [['text' => '✍️ مقاله‌ی جدید'], ['text' => '⚙️ تنظیمات']];
+    return ['keyboard' => [$row, $last], 'resize_keyboard' => true, 'is_persistent' => true];
+}
+
+/* ---------------- weekly report (site/schedule.json "weekly_report": true) ---------------- */
+/** Saturday morning: what Nik-Negar did this week and how many therapy-matching requests started on the blog
+ *  (public_html/_data/submissions.jsonl, written by the site's own form and WhatsApp tracking; only counted, never sent on). */
+function weekly_report(array &$s): void {
+    if (!site('weekly_report', false) || (int)date('w') !== 6 || (int)date('G') < 10) return;
+    if (($s['weekly_sent'] ?? '') === date('Y-m-d')) return;
+    $s['weekly_sent'] = date('Y-m-d');
+    $since = time() - 7 * 86400;
+    $in = fn($x) => strtotime((string)($x['at'] ?? '')) >= $since;
+    $upd = array_values(array_filter((array)($s['updated'] ?? []), $in));
+    $pub = array_values(array_filter((array)($s['published'] ?? []), $in));
+    $t = "📊 <b>گزارش هفتگی نیک‌نگار</b> (۷ روز گذشته)\n\n"
+       . '• مقاله‌ی به‌روزشده: ' . fa_digits((string)count($upd)) . ' · مقاله‌ی تازه: ' . fa_digits((string)count($pub)) . "\n";
+    $f = PUB . '/_data/submissions.jsonl';
+    if (is_file($f)) {
+        $forms = 0; $wa = 0; $blogForms = 0; $blogWa = 0; $arts = [];
+        foreach (file($f, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: [] as $line) {
+            $j = json_decode($line, true);
+            $when = 0;
+            if (is_array($j)) foreach (['time', 'ts', 'at', 'date', 'created', 'created_at', 'submitted_at'] as $k) {
+                if (!isset($j[$k])) continue;
+                $when = is_numeric($j[$k]) ? (int)$j[$k] : (int)strtotime((string)$j[$k]);
+                if ($when > 0) break;
+            }
+            if (!$when && preg_match('/20\d\d-\d\d-\d\d[T ]\d\d:\d\d(:\d\d)?/', $line, $m)) $when = (int)strtotime($m[0]);
+            if ($when < $since) continue;
+            $raw = str_replace('\\/', '/', $line);
+            $plain = json_encode($j, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?: $raw;
+            if (str_contains($plain, 'آزمون Claude') || preg_match('/"(?:ref|code|tracking)"\s*:\s*"test"/i', $plain)) continue;
+            $isWa = str_contains($plain, 'wa_click');
+            $isWa ? $wa++ : $forms++;
+            if (preg_match_all('#/(?:en/)?blog/([a-z0-9-]+)/#', $plain, $bm)) {
+                $isWa ? $blogWa++ : $blogForms++;
+                foreach (array_unique($bm[1]) as $sl) $arts[$sl] = ($arts[$sl] ?? 0) + 1;
+            }
+        }
+        arsort($arts);
+        $t .= '• درخواست مسیریابی درمان: ' . fa_digits((string)$forms) . ' فرم و ' . fa_digits((string)$wa) . " کلیک واتس‌اپ\n"
+            . '• از این‌ها از بلاگ شروع شده: ' . fa_digits((string)$blogForms) . ' فرم و ' . fa_digits((string)$blogWa) . " کلیک واتس‌اپ\n";
+        if ($arts) {
+            $top = [];
+            foreach (array_slice($arts, 0, 5, true) as $sl => $n) $top[] = h($sl) . ' (' . fa_digits((string)$n) . ')';
+            $t .= '• مقاله‌هایی که مراجع از آن‌ها آمد: ' . implode('، ', $top) . "\n";
+        }
+    }
+    tg_all($s, $t);
+    logline('weekly report sent');
 }
 function send_panel_link($cid): void {
     $rows = [[['text' => '🗂 باز کردن پنل نیک‌نگار', 'web_app' => ['url' => panel_url()]]]];

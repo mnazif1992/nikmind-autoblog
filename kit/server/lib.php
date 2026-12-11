@@ -10,13 +10,16 @@ if (!defined('GITHUB_REPO')) define('GITHUB_REPO', (string)site('content_repo', 
 const LANG_DEFAULTS = [
     'fa' => ['dir_attr' => 'rtl', 'label' => 'فارسی', 'read' => ' دقیقه مطالعه', 'toc' => 'فهرست مطالب', 'faq' => 'سؤال‌های متداول',
              'blog_name' => 'مقالات', 'home_name' => 'خانه', 'related' => 'مقاله‌های دیگر', 'cta_text' => 'تماس با ما', 'min_words' => 900,
-             'empty' => 'به‌زودی اولین مقاله این‌جا منتشر می‌شود.', 'words_per_min' => 200],
+             'empty' => 'به‌زودی اولین مقاله این‌جا منتشر می‌شود.', 'words_per_min' => 200,
+             'short_answer' => 'جواب کوتاه', 'sources' => 'منابع', 'updated' => 'به‌روزرسانی:', 'reviewed' => 'بازبینی علمی:', 'reviewer_note' => 'یادداشت بازبین'],
     'en' => ['dir_attr' => 'ltr', 'label' => 'English', 'read' => ' min read', 'toc' => 'Contents', 'faq' => 'Frequently asked questions',
              'blog_name' => 'Articles', 'home_name' => 'Home', 'related' => 'More articles', 'cta_text' => 'Contact us', 'min_words' => 900,
-             'empty' => 'The first article will appear here soon.', 'words_per_min' => 230],
+             'empty' => 'The first article will appear here soon.', 'words_per_min' => 230,
+             'short_answer' => 'Short answer', 'sources' => 'Sources', 'updated' => 'Updated', 'reviewed' => 'Clinically reviewed by', 'reviewer_note' => 'Reviewer\'s note'],
     'ar' => ['dir_attr' => 'rtl', 'label' => 'العربية', 'read' => ' دقائق للقراءة', 'toc' => 'المحتويات', 'faq' => 'الأسئلة الشائعة',
              'blog_name' => 'المقالات', 'home_name' => 'الرئيسية', 'related' => 'مقالات أخرى', 'cta_text' => 'تواصل معنا', 'min_words' => 800,
-             'empty' => 'ستُنشر المقالة الأولى هنا قريبًا.', 'words_per_min' => 200],
+             'empty' => 'ستُنشر المقالة الأولى هنا قريبًا.', 'words_per_min' => 200,
+             'short_answer' => 'إجابة مختصرة', 'sources' => 'المصادر', 'updated' => 'آخر تحديث:', 'reviewed' => 'مراجعة علمية:', 'reviewer_note' => 'ملاحظة المراجع'],
 ];
 function langs(): array { return array_map(fn($l) => (string)$l['code'], (array)site('langs', [])); }
 function lang1(): string { return langs()[0] ?? 'fa'; }
@@ -363,6 +366,27 @@ function sanitize_body(string $html, array &$errors): string {
     return trim($out);
 }
 
+/** Sources of a Nik-Negar 2 article: [{title, url, publisher?, author?, year?, evidence?}]. Returns the cleaned list. */
+function clean_sources(array $in, array &$errors, string $P): array {
+    $out = []; $seen = [];
+    foreach ($in as $i => $x) {
+        if (!is_array($x)) { $errors[] = $P . 'sources[' . ($i + 1) . '] is not an object'; continue; }
+        $url = trim((string)($x['url'] ?? ''));
+        $title = trim(preg_replace('/\s+/u', ' ', strip_tags((string)($x['title'] ?? ''))));
+        if (!preg_match('#^https://[^\s"<>]+$#', $url)) { $errors[] = $P . 'sources[' . ($i + 1) . ']: url must start with https://'; continue; }
+        if ($title === '') { $errors[] = $P . 'sources[' . ($i + 1) . ']: title missing'; continue; }
+        if (preg_match('#^https://([a-z0-9-]+\.)*wikipedia\.org#i', $url)) { $errors[] = $P . "source not allowed: $url"; continue; }
+        if (isset($seen[$url])) continue;
+        $seen[$url] = 1;
+        $y = trim((string)($x['year'] ?? ''));
+        $out[] = array_filter(['title' => mb_substr($title, 0, 300), 'url' => $url,
+            'publisher' => mb_substr(trim(strip_tags((string)($x['publisher'] ?? ''))), 0, 200),
+            'author' => mb_substr(trim(strip_tags((string)($x['author'] ?? ''))), 0, 200),
+            'year' => preg_match('/^(19|20)\d\d$/', $y) ? $y : '',
+            'evidence' => mb_substr(trim(preg_replace('/\s+/u', ' ', strip_tags((string)($x['evidence'] ?? '')))), 0, 400)], fn($v) => $v !== '');
+    }
+    return $out;
+}
 /** Validates one language version. Returns the prepared array; appends problems to $errors (prefixed with the language). */
 function prepare_lang(string $lang, array $a, string $slug, string $date, array &$errors, array &$warnings): array {
     $P = strtoupper($lang) . ': ';
@@ -378,6 +402,15 @@ function prepare_lang(string $lang, array $a, string $slug, string $date, array 
         $f['q'] = trim(strip_tags($f['q'])); $f['a'] = trim(strip_tags($f['a']));
         if ($lang === 'fa') { $f['q'] = normalize_fa($f['q']); $f['a'] = normalize_fa($f['a']); }
     } unset($f);
+    // Nik-Negar 2 (both optional, so older drafts and other sites are unchanged): a short answer shown in a box above the
+    // text, and the sources as a numbered list at the end (also schema.org "citation").
+    $a['short_answer'] = trim(preg_replace('/\s+/u', ' ', strip_tags((string)($a['short_answer'] ?? ''))));
+    if ($lang === 'fa') $a['short_answer'] = normalize_fa($a['short_answer']);
+    if ($a['short_answer'] !== '') {
+        $n = count(preg_split('/\s+/u', $a['short_answer']));
+        if ($n < 25 || $n > 90) $errors[] = $P . "short_answer has $n words (25–90)";
+    }
+    $a['sources'] = clean_sources((array)($a['sources'] ?? []), $errors, $P);
 
     $len = mb_strlen($a['seo_title']);
     if ($len < 20 || $len > 65) $errors[] = $P . "seo_title length $len (20–65)";
@@ -387,8 +420,9 @@ function prepare_lang(string $lang, array $a, string $slug, string $date, array 
 
     $body = sanitize_body($a['body_html'], $errors);
     $wc = word_count($body);
-    if ($wc < $Lc['min_words'] || $wc > 3000) $errors[] = $P . "word count $wc ({$Lc['min_words']}–3000)";
-    if (!kw_in($a['primary_keyword'], mb_substr(strip_tags($body), 0, 900))) $errors[] = $P . 'primary keyword not in the opening paragraphs';
+    $maxW = (int)site('max_words', 4500);              // a pillar page runs to about 4,000 words
+    if ($wc < $Lc['min_words'] || $wc > $maxW) $errors[] = $P . "word count $wc ({$Lc['min_words']}–$maxW)";
+    if (!kw_in($a['primary_keyword'], $a['short_answer'] . ' ' . mb_substr(strip_tags($body), 0, 900))) $errors[] = $P . 'primary keyword not in the opening paragraphs';
     preg_match_all('#<h2>(.*?)</h2>#su', $body, $hm);
     if (count($hm[1]) < 3) $errors[] = $P . 'needs at least 3 H2';
 
@@ -427,6 +461,14 @@ function prepare_lang(string $lang, array $a, string $slug, string $date, array 
         return '<img src="' . $m[1] . '" alt="' . $m[2] . '"' . ($sz ? ' width="' . $sz[0] . '" height="' . $sz[1] . '"' : '')
             . ' loading="lazy" decoding="async" style="max-width:100%;height:auto;border-radius:12px;display:block;margin:0 auto">';
     }, $body);
+    if ($a['sources']) {                                   // every outside link in the text should be in the source list too
+        $listed = array_map(fn($x) => rtrim($x['url'], '/'), $a['sources']);
+        preg_match_all('#<a href="(https://[^"]+)"#', $body, $em);
+        foreach (array_unique($em[1]) as $u) {
+            $u = rtrim(html_entity_decode($u), '/');
+            if (!in_array($u, $listed, true) && !str_starts_with($u, SITE)) $warnings[] = $P . "outside link not in sources: $u";
+        }
+    }
     $a['body_clean'] = $body;
     $a['toc'] = $toc;
     $a['words'] = $wc;
@@ -445,13 +487,15 @@ function validate_draft(array $d, array &$errors, array &$warnings): array {
         if ($upd !== $slug) $errors[] = 'update_of must be the same as slug';
         else foreach (langs() as $l) if (!in_array($slug, published_slugs($l), true)) { $errors[] = strtoupper($l) . ": update_of — no published article /$slug/"; break; }
     }
-    else foreach (langs() as $l) if (is_dir(L($l)['dir'] . '/' . $slug)) { $errors[] = 'slug already exists'; break; }
+    // "replace_legacy": a page that was on the site before Nik-Negar (e.g. an old WordPress page) gets this article at its address
+    else foreach (langs() as $l) if (is_dir(L($l)['dir'] . '/' . $slug) && empty($d['replace_legacy'])) { $errors[] = 'slug already exists'; break; }
     if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $date)) $date = date('Y-m-d');
     $cl = (string)($d['cluster'] ?? '');
     if ($cl !== '' && !array_key_exists($cl, (array)site('clusters', []))) { $warnings[] = "unknown cluster $cl"; $cl = ''; }
     $out = ['slug' => $slug, 'date' => $date, 'topic_id' => $d['topic_id'] ?? '', 'image_queries' => $d['image_queries'] ?? [], 'cluster' => $cl,
             'image_prompt' => mb_substr(trim(strip_tags((string)($d['image_prompt'] ?? ''))), 0, 1200)];
     if ($upd !== '') { $out['update_of'] = $upd; $out['update_note'] = mb_substr(trim(strip_tags((string)($d['update_note'] ?? ''))), 0, 500); }
+    elseif (!empty($d['replace_legacy'])) $out['replace_legacy'] = true;
     foreach (langs() as $lang) {
         if (!isset($d[$lang]) || !is_array($d[$lang])) { $errors[] = strtoupper($lang) . ': version missing'; continue; }
         $out[$lang] = prepare_lang($lang, $d[$lang], $slug, $date, $errors, $warnings);
@@ -485,6 +529,12 @@ function fill_alts(string $html, callable $urlOf): string {
     return $html;
 }
 
+/** The reviewer's check of an article: ['by' => author id, 'date' => Y-m-d, 'note' => text], or null. */
+function review_of(array $a): ?array {
+    $r = $a['reviewed'] ?? null;
+    if (!is_array($r) || !preg_match('/^\d{4}-\d{2}-\d{2}$/', (string)($r['date'] ?? '')) || !in_array((string)($r['by'] ?? ''), author_ids(), true)) return null;
+    return ['by' => (string)$r['by'], 'date' => (string)$r['date'], 'note' => trim((string)($r['note'] ?? ''))];
+}
 function render_article(string $lang, array $a, bool $live): string {
     $Lc = L($lang);
     $url = post_url($lang, $a['slug']);
@@ -498,10 +548,22 @@ function render_article(string $lang, array $a, bool $live): string {
         : array_filter(['@type' => 'Organization', 'name' => $au['name'], 'url' => $au['url'] ?: $Lc['home']]);
     $publisher = array_filter(['@type' => (string)site('publisher_type', 'Organization'), 'name' => $Lc['site_name'], 'url' => $Lc['home'],
                                'logo' => abs_url((string)site('logo', ''))]);
+    $sources = array_values(array_filter((array)($a['sources'] ?? []), 'is_array'));
+    $citation = array_map(fn($x) => array_filter(['@type' => 'CreativeWork', 'name' => $x['title'] ?? '', 'url' => $x['url'] ?? '',
+        'author' => !empty($x['author']) ? ['@type' => 'Person', 'name' => $x['author']] : null,
+        'publisher' => !empty($x['publisher']) ? ['@type' => 'Organization', 'name' => $x['publisher']] : null,
+        'datePublished' => $x['year'] ?? null]), $sources);
+    $rev = review_of($a);                                  // set only by the reviewer's own "بازبینی کردم" tap
+    $page = $url;
+    if ($rev) {
+        $ri = author_info($lang, $rev['by']);
+        $page = array_filter(['@type' => 'WebPage', '@id' => $url, 'url' => $url, 'lastReviewed' => $rev['date'],
+            'reviewedBy' => array_filter(['@type' => 'Person', 'name' => $ri['name'], 'url' => $ri['url'], 'jobTitle' => $ri['title']])]);
+    }
     $ld = [array_filter([
         '@context' => 'https://schema.org', '@type' => 'BlogPosting', 'headline' => $a['title'], 'description' => $a['meta_description'],
-        'datePublished' => $iso, 'dateModified' => $isoMod, 'inLanguage' => $lang, 'mainEntityOfPage' => $url,
-        'author' => $person, 'publisher' => $publisher, 'image' => $ogimg,
+        'abstract' => $a['short_answer'] ?? '', 'datePublished' => $iso, 'dateModified' => $isoMod, 'inLanguage' => $lang, 'mainEntityOfPage' => $page,
+        'author' => $person, 'publisher' => $publisher, 'image' => $ogimg, 'citation' => $citation ?: null,
     ]), [
         '@context' => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => [
             ['@type' => 'ListItem', 'position' => 1, 'name' => $Lc['home_name'], 'item' => $Lc['home']],
@@ -518,13 +580,39 @@ function render_article(string $lang, array $a, bool $live): string {
         $toc = '<details class="toc nn-toc"><summary>' . h($Lc['toc']) . '</summary><ol>';
         foreach ($a['toc'] as [$id, $t]) $toc .= '<li><a href="#' . h($id) . '">' . h($t) . '</a></li>';
         if ($a['faq']) $toc .= '<li><a href="#faq-section">' . h($Lc['faq']) . '</a></li>';
+        if ($sources) $toc .= '<li><a href="#sources">' . h($Lc['sources']) . '</a></li>';
         $toc .= '</ol></details>';
     }
-    $prose = $a['body_clean'];
+    $prose = '';
+    if (!empty($a['short_answer']))
+        $prose .= '<div class="nn-answer" style="background:var(--mint-soft,#eaf6f2);border-inline-start:4px solid var(--mint,#3f9e86);border-radius:12px;padding:14px 18px;margin:0 0 24px">'
+            . '<p style="margin:0 0 6px;font-weight:700">' . h($Lc['short_answer']) . '</p><p style="margin:0">' . h($a['short_answer']) . '</p></div>';
+    if ($rev) {
+        $ri = author_info($lang, $rev['by']);
+        $who = $ri['url'] ? '<a href="' . h($ri['url']) . '">' . h($ri['name']) . '</a>' : h($ri['name']);
+        $prose .= '<p class="nn-reviewed" style="font-size:.92em;opacity:.85;margin:0 0 20px">' . h($Lc['reviewed']) . ' ' . $who
+            . ($ri['title'] !== '' ? ($lang === 'en' ? ', ' : '، ') . h($ri['title']) : '') . ' · <time datetime="' . h($rev['date']) . '">' . show_date($lang, $rev['date']) . '</time></p>';
+    }
+    $prose .= $a['body_clean'];
+    if ($rev && ($rev['note'] ?? '') !== '')
+        $prose .= '<blockquote class="nn-review-note"><p><strong>' . h($Lc['reviewer_note']) . ':</strong> ' . h($rev['note']) . '</p></blockquote>';
     if ($a['faq']) {
         $prose .= '<h2 id="faq-section">' . h($Lc['faq']) . '</h2>';
         foreach ($a['faq'] as $f) $prose .= '<h3>' . h($f['q']) . '</h3><p>' . h($f['a']) . '</p>';
     }
+    if ($sources) {
+        $prose .= '<h2 id="sources">' . h($Lc['sources']) . '</h2><ol class="nn-sources" style="font-size:.92em">';
+        foreach ($sources as $x) {
+            $who = trim(implode($lang === 'en' ? ', ' : '، ', array_filter([$x['author'] ?? '', $x['publisher'] ?? ''])));
+            $prose .= '<li>' . ($who !== '' ? h($who) . ' ' : '') . (!empty($x['year']) ? '(' . h(num($lang, $x['year'])) . '). ' : ($who !== '' ? '. ' : ''))
+                . '<a href="' . h($x['url']) . '" target="_blank" rel="noopener">' . h($x['title']) . '</a></li>';
+        }
+        $prose .= '</ol>';
+    }
+    $time = '<time datetime="' . $a['date'] . '">' . show_date($lang, $a['date']) . '</time>';
+    // The update date shows beside the publish date. Templates with their own {{MODIFIED}} place it themselves.
+    if ($mod > $a['date'] && site('show_modified', str_contains(SITE, 'nikmindclinic.com')) && !str_contains(tpl($Lc['tpl']), '{{MODIFIED}}'))
+        $time .= ' · ' . h($Lc['updated']) . ' <time datetime="' . $mod . '">' . show_date($lang, $mod) . '</time>';
     $html = strtr(tpl($Lc['tpl']), common_vars($lang) + [
         '{{SEO_TITLE}}' => h($a['seo_title'] . $Lc['suffix']),
         '{{DESC}}' => h($a['meta_description']),
@@ -537,7 +625,7 @@ function render_article(string $lang, array $a, bool $live): string {
         '{{AUTHOR_HTML}}' => $au['url'] ? '<a href="' . h($au['url']) . '" rel="author">' . h($au['name']) . '</a>' : h($au['name']),
         '{{AUTHOR_NAME}}' => h($au['name']),
         '{{AUTHOR_BIO}}' => h(trim($au['title'] . (empty($Lc['disclaimer']) ? '' : '. ' . $Lc['disclaimer']), '. ')),
-        '{{TIME}}' => '<time datetime="' . $a['date'] . '">' . show_date($lang, $a['date']) . '</time>',
+        '{{TIME}}' => $time,
         '{{READ}}' => num($lang, $a['read_min']) . $Lc['read'],
         '{{COVER}}' => cover_html($lang, $a),
         '{{TOC}}' => $toc,
@@ -565,6 +653,17 @@ function card_html(string $lang, array $p): string {
  *  category page (so the block is never empty on a site that already had articles), then any other new post. */
 function related_cards(string $lang, string $slug, string $cat = ''): string {
     $others = array_values(array_filter(posts($lang), fn($p) => $p['slug'] !== $slug));
+    // Nik-Negar 2: the same city or country page first, then the same category, newest first within each
+    $hubs = post_hubs($lang);
+    $mine = $hubs[$slug] ?? [];
+    if ($mine) {
+        $score = fn($p) => (($hubs[$p['slug']] ?? [])[0] ?? '') === $mine[0] ? 3 : (array_intersect($mine, $hubs[$p['slug']] ?? []) ? 2 : 0);
+        $near = array_values(array_filter($others, fn($p) => $score($p) > 0));
+        usort($near, fn($x, $y) => $score($y) <=> $score($x));      // stable: newest first within a score
+        $rest = array_values(array_filter($others, fn($p) => $score($p) === 0));
+        $others = array_merge($near, $rest);
+        $same = array_values(array_merge($near, array_filter($rest, fn($p) => $cat !== '' && ($p['cat'] ?? '') === $cat)));
+    } else
     $same = array_values(array_filter($others, fn($p) => $cat !== '' && ($p['cat'] ?? '') === $cat));
     $cards = array_map(fn($p) => card_html($lang, $p), array_slice($same, 0, 3));
     $fallback = cat_url($cat) !== '' ? cat_url($cat) . 'index.html' : (string)site('related_fallback', '');   // e.g. "/blog/index.html"
@@ -583,6 +682,23 @@ function related_cards(string $lang, string $slug, string $cat = ''): string {
         if (!in_array($p, $same, true)) $cards[] = card_html($lang, $p);
     }
     return implode("\n", $cards) . ($cards ? "\n" : '');
+}
+/** slug => the city/country pages an article links to, its own place first (from Nik-Negar's copy of each published article). */
+function post_hubs(string $lang): array {
+    static $cache = [];
+    if (isset($cache[$lang])) return $cache[$lang];
+    $out = [];
+    $st = json_load(AB . '/state/state.json', []);
+    foreach (array_reverse((array)($st['published'] ?? [])) as $p) {
+        $slug = (string)($p['slug'] ?? ''); $key = (string)($p['key'] ?? '');
+        if ($slug === '' || $key === '' || isset($out[$slug])) continue;
+        $a = json_load(AB . "/drafts/$key.json", []);
+        preg_match_all('#href="(?:/[a-z]{2})?/((?:cities|countries)/[a-z0-9-]+)/"#', (string)($a[$lang]['body_clean'] ?? ''), $m);
+        $h = array_values(array_unique($m[1]));
+        usort($h, fn($x, $y) => str_starts_with($y, 'cities/') <=> str_starts_with($x, 'cities/'));   // a city before its country
+        $out[$slug] = $h;
+    }
+    return $cache[$lang] = $out;
 }
 function replace_region(string $html, string $name, string $inner, ?int &$count = 0): string {
     return preg_replace_callback('#<!--nn:' . $name . '-->.*?<!--/nn:' . $name . '-->#s',

@@ -1,29 +1,60 @@
 #!/usr/bin/env python3
-"""Checks a draft JSON against the same rules the server enforces (plus style rules).
-Usage: python3 tools/check.py drafts/2026-11-09-some-slug.json   -> exit 0 if OK, prints problems otherwise."""
+"""Checks a draft JSON against the Nik-Negar 2 standard (plus the rules the server enforces).
+Usage: python3 tools/check.py drafts/2026-12-12-some-slug.json   -> exit 0 if OK, prints problems otherwise.
+
+Nik-Negar 2 (owner's decisions of 18 Azar 1405, «طرح نیک‌نگار ۲»): a short answer box, sources for every clinical or
+statistical claim (at least 2, ranked), a numbered source list that the server opens, the editorial byline, length by
+question type, no keyword stuffing, no stock headings."""
 import json, re, sys, html, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ALLOWED = {"p", "h2", "h3", "h4", "ul", "ol", "li", "strong", "em", "b", "i", "a", "blockquote", "br", "table", "thead", "tbody", "tr", "th", "td"}
 BANNED = {
     "fa": ["در دنیای امروز", "به بررسی", "می‌پردازیم", "با ما همراه باشید", "در نهایت می‌توان گفت", "لازم به ذکر است", "حائز اهمیت",
-           "نقش کلیدی", "سفر مهاجرت", "یکی از مراجعانم", "مراجعانم", "در جلسه‌هایم", "در جلساتم"],
+           "نقش کلیدی", "سفر مهاجرت", "یکی از مراجعانم", "مراجعانم", "در جلسه‌هایم", "در جلساتم",
+           # names the clinic does not use (site names, 1405-09): the free first talk is «مسیریابی درمان»
+           "پیش‌مشاوره", "پیش مشاوره", "تعیین مسیر درمان", "جلسه‌ی انتخاب درمانگر", "جلسه انتخاب درمانگر"],
     "en": ["in today's fast-paced", "delve", "navigate the complexities", "it's important to note", "it is important to note",
-           "tapestry", "embark", "in conclusion", "game-changer", "unlock", "one of my clients", "my clients", "in my sessions"],
+           "tapestry", "embark", "in conclusion", "game-changer", "unlock", "one of my clients", "my clients", "in my sessions",
+           "pre-consultation", "preconsultation", "therapy-path session"],
+}
+# Stock headings that say nothing about the topic (plan, section 6)
+STOCK_HEADINGS = {
+    "fa": ["از کجا شروع کنی", "از کجا شروع کنیم", "کی وقت کمک گرفتن است", "کی کمک بگیری", "کی کمک بگیرم", "حرف آخر", "سخن آخر", "سخن پایانی",
+           "جمع بندی", "جمع‌بندی", "نتیجه گیری", "نتیجه‌گیری", "کلام آخر"],
+    "en": ["where to start", "where to begin", "when to get support", "when to get help", "when to seek help", "a last word", "final thoughts",
+           "conclusion", "the bottom line", "wrapping up", "key takeaways"],
 }
 CTA = {"fa": "/#precounsel", "en": "/en/#precounsel"}
 IMAGE_PROMPT_BAD = ["text", "words", "letters", "sign", "signboard", "caption", "logo", "brand", "crying", "tears", "blood", "bloody", "wound",
                     "hospital", "syringe", "pills", "nude", "naked", "suicide", "self-harm", "weapon", "gun", "cartoon", "illustration", "painting", "anime"]
+# No drug names or doses (content rules). Generic names in both scripts; classes are an open decision, so they are only warned.
+DRUGS = ["sertraline", "fluoxetine", "escitalopram", "citalopram", "paroxetine", "venlafaxine", "duloxetine", "bupropion", "mirtazapine",
+         "lorazepam", "alprazolam", "diazepam", "clonazepam", "quetiapine", "olanzapine", "risperidone", "aripiprazole", "lithium", "lamotrigine",
+         "methylphenidate", "zolpidem", "سرترالین", "فلوکستین", "اس‌سیتالوپرام", "اسیتالوپرام", "سیتالوپرام", "پاروکستین", "ونلافاکسین",
+         "دولوکستین", "بوپروپیون", "میرتازاپین", "لورازپام", "آلپرازولام", "دیازپام", "کلونازپام", "کوئتیاپین", "الانزاپین", "ریسپریدون",
+         "آریپیپرازول", "لیتیوم", "لاموتریژین", "متیل‌فنیدیت", "ریتالین", "زولپیدم"]
+DRUG_CLASSES = ["ssri", "snri", "benzodiazepine", "بنزودیازپین", "ضدافسردگی", "ضد افسردگی", "antidepressant"]
+# Clinical words: an article that uses them is clinical («در تردید، بالینی»)
+CLINICAL_WORDS = {
+    "fa": ["اضطراب", "افسردگی", "پانیک", "حمله‌ی هراس", "حمله هراس", "وسواس", "سوگ", "تروما", "بی‌خوابی", "بی خوابی", "فرسودگی", "درمان", "روان‌درمانی",
+           "اختلال", "نشانه", "علائم", "دلگرفتگی", "استرس"],
+    "en": ["anxiety", "depression", "panic", "ocd", "grief", "trauma", "insomnia", "burnout", "therapy", "disorder", "symptom", "stress"],
+}
+# High-risk topics need the emergency paragraph with a real number
+HIGH_RISK = {"fa": ["افسردگی", "خودکشی", "آسیب به خود", "پانیک", "حمله‌ی هراس", "سوگ", "اضطراب شدید", "ناامیدی", "تروما"],
+             "en": ["depression", "suicid", "self-harm", "panic", "grief", "hopeless", "trauma"]}
+EMERGENCY = re.compile(r"(۱۱۲|۹۱۱|۹۹۹|۰۰۰|۱۱۱|۹۸۸|۱۱۳|\b112\b|\b911\b|\b999\b|\b000\b|\b111\b|\b988\b|\b113\b|13 ?11 ?14|۱۳ ?۱۱ ?۱۴|116 ?123|۱۱۶ ?۱۲۳|اورژانس|emergency)", re.I)
+TYPE_WORDS = {"definition": (900, 1300), "place": (900, 1400), "pillar": (2500, 4000)}
+WORD_SLACK = 150      # the English version and edge cases: a warning inside the slack, an error beyond it
 
 LGBTQ_HUBS = {"/lgbtq/", "/lgbtq/coming-out-to-family/", "/lgbtq/same-sex-couples/", "/lgbtq/gender-identity/",
               "/lgbtq/shame-and-faith/", "/lgbtq/mixed-orientation-marriage/", "/lgbtq/loneliness-abroad/", "/lgbtq/for-parents/"}
-# Words the LGBTQ+ articles must never use: slurs, pathologising terms, and endorsing language (caution line of the plan, 1405-09-16).
 LGBTQ_BANNED = {
     "fa": ["همجنس باز", "همجنسباز", "انحراف", "اختلال هویت جنسی", "تاییدگر", "تأییدگر", "همان قدر جدی", "ازدواج همجنس", "ثبت رابطه", "بچه دار شدن"],
     "en": ["affirming", "affirmative", "pride", "same-sex marriage", "gay marriage", "marriage equality", "conversion therapy works"],
 }
 LGBTQ_IMAGE_BAD = ["rainbow", "flag", "flags", "pride", "kiss", "kissing", "protest", "parade", "banner"]
-
 POLITICS_BYLINE = "zeynab"
 POLITICS_AUTHOR_PAGE = {"fa": "/therapists/zeinab-nikdanesh/", "en": "/en/therapists/zeinab-nikdanesh/"}
 POLITICS_IMAGE_BAD = ["flag", "flags", "protest", "protests", "protester", "rally", "march", "banner", "placard", "slogan", "map",
@@ -31,76 +62,176 @@ POLITICS_IMAGE_BAD = ["flag", "flags", "protest", "protests", "protester", "rall
 
 def text(h): return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(h))).strip()
 def norm(s): return s.replace("‌", " ").lower()
+def words(s): return len(s.split())
+def sentences(t): return [x for x in re.split(r"(?<=[.!?؟])\s+", t) if x.strip()]
 
-# Answer first: the opening paragraph answers the title's question; no stock scene openings.
 BANNED_OPENINGS = {"fa": ["فرض کن", "فرض کنید", "تصور کن", "تصور کنید"], "en": ["imagine", "picture", "let's say", "let us say", "say you"]}
-# Clock-and-scene openings ("It's 2 a.m.", «ساعت سه نصف شب است»): a scene, not an answer.
 SCENE_OPENING = {
     "fa": re.compile(r"^(ساعت|نیمه ?شب|نصف شب|صبح|ظهر|عصر|غروب|شب|آخر ماه|اول ماه|جمعه|شنبه|یکشنبه|دوشنبه|سه ?شنبه|چهارشنبه|پنج ?شنبه)[^.؟!،]{0,20} است[.،\s]"),
     "en": re.compile(r"^(it'?s|it is)\s+(\d|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|midnight|noon|early|late|the end|the start|friday|saturday|sunday|monday|tuesday|wednesday|thursday|morning|evening|night)\b"),
 }
-# The text must not introduce itself ("this article looks at…", «این نوشته درباره‌ی…»): signposting reads as machine-written.
 SIGNPOST = {
     "fa": re.compile(r"این نوشته(?! ?ها)|این مقاله|در این نوشته|این جا می بینیم|اینجا می بینیم|در ادامه می (خوانی|خوانید|بینیم|بینی|گوییم)"),
     "en": re.compile(r"\bthis (article|guide|post|piece)\b|\bin this (article|guide|post)\b|\bwe'?ll (look|explore|walk)\b|\bbelow,? we\b|\bread on\b"),
 }
-FIRST_P_MAX_WORDS = 90
-RECENT_OPENINGS = 10   # compare the opening with this many of the latest drafts
 
-def sentences(t):
-    return [x for x in re.split(r"(?<=[.!?؟])\s+", t) if x.strip()]
+def load_domains():
+    try: return json.load(open(ROOT / "site/source-domains.json", encoding="utf-8"))
+    except Exception: return {}
 
-def check_opening(lang, a, P, errs, warns):
-    m = re.search(r"<p>(.*?)</p>", a["body_html"], re.S)
-    if not m or not a["body_html"].lstrip().startswith("<p>"):
-        errs.append(P + "body must start with a short answer paragraph <p>…</p>"); return
-    first = text(m.group(1))
-    start = norm(first)[:40]
+def host_of(url): return (re.match(r"https://([^/:?#]+)", url) or [None, ""])[1].lower()
+
+def domain_type(url, dom):
+    h = host_of(url)
+    for t in ("guideline", "review", "official", "study"):
+        for d in dom.get(t, []):
+            if h == d or h.endswith("." + d): return t
+    return None
+
+def shingles(t, k=3):
+    w = re.sub(r"[^\w\s]", " ", norm(t)).split()
+    return {tuple(w[i:i + k]) for i in range(max(0, len(w) - k + 1))}
+
+def check_sources(lang, a, clinical, qtype, P, errs, warns):
+    dom = load_domains()
+    src = a.get("sources")
+    if not isinstance(src, list) or not src:
+        errs.append(P + 'no "sources" list — every article needs its sources (guide: «منبع»)'); return []
+    urls = []
+    tiers = {"guideline": 0, "review": 0, "official": 0, "study": 0}
+    for i, x in enumerate(src, 1):
+        Q = P + f"sources[{i}]: "
+        if not isinstance(x, dict): errs.append(Q + "must be an object"); continue
+        u = str(x.get("url", "")).strip()
+        if not re.fullmatch(r"https://[^\s\"<>]+", u): errs.append(Q + "url must start with https://"); continue
+        if u in urls: errs.append(Q + "listed twice"); continue
+        urls.append(u)
+        for k in ("title", "publisher"):
+            if not str(x.get(k, "")).strip(): errs.append(Q + f"{k} missing")
+        y = str(x.get("year", "")).strip()
+        if not re.fullmatch(r"(19|20)\d\d", y): errs.append(Q + "year missing (4 digits, the year of the page or paper)")
+        ev = str(x.get("evidence", "")).strip()
+        if not ev: errs.append(Q + 'evidence missing: copy one sentence from the source page (max 25 words) that supports your text')
+        elif words(ev) > 30: errs.append(Q + f"evidence has {words(ev)} words (max 25)")
+        t = str(x.get("type", "")).strip()
+        if t not in tiers: errs.append(Q + 'type must be guideline, review, official or study'); continue
+        dt = domain_type(u, dom)
+        if re.search(r"wikipedia\.org", u): errs.append(Q + "Wikipedia is never a source"); continue
+        if dom and dt is None: errs.append(Q + f"{host_of(u)} is not in site/source-domains.json (news, magazines, clinic blogs and competitors are not sources)"); continue
+        # a page of a journal or PubMed can be a review or a single study; a guideline needs a guideline body, "official" a public body
+        ok = {"guideline": dt == "guideline", "official": dt in ("official", "guideline"),
+              "review": dt in ("review", "study", "guideline"), "study": dt in ("review", "study")}[t]
+        if dom and not ok: errs.append(Q + f'type "{t}" does not fit {host_of(u)} (that domain is a "{dt}" source)')
+        tiers[t] += 1
+    n = len(urls)
+    n >= 2 or errs.append(P + f"{n} source(s) — at least 2")
+    top = tiers["guideline"] + tiers["review"]
+    if clinical:
+        need = 2 if qtype == "pillar" else 1
+        top >= need or errs.append(P + f"needs at least {need} source(s) of type guideline or review (a clinical guideline, classification or systematic review)")
+    if qtype == "place" and tiers["official"] < 1:
+        errs.append(P + 'a place article needs at least 1 "official" source of that country (government or public health body)')
+    return urls
+
+def check_lang(lang, a, d, slug, links, arts, retired, errs, warns):
+    P = lang.upper() + ": "
+    req = ["title", "seo_title", "meta_description", "excerpt", "body_html", "primary_keyword", "short_answer"]
+    missing = [k for k in req if not isinstance(a.get(k), str) or not a[k].strip()]
+    for k in missing: errs.append(P + f"missing {k}")
+    if missing: return
+    if lang == "fa" and re.search("[يك]", json.dumps(a, ensure_ascii=False)): errs.append(P + "Arabic ي/ك found")
+    n = len(a["seo_title"]);        (30 <= n <= 60) or errs.append(P + f"seo_title {n} chars (30–60)")
+    n = len(a["meta_description"]); (120 <= n <= 160) or errs.append(P + f"meta_description {n} chars (120–160)")
+    len(a["excerpt"]) <= 200 or errs.append(P + "excerpt too long")
+    kw = norm(a["primary_keyword"])
+    kw in norm(a["title"] + " " + a["seo_title"]) or errs.append(P + "keyword not in title/seo_title")
+
+    # short answer box: a complete answer on its own, 40–60 words, keyword in its first two sentences
+    sa = text(a["short_answer"])
+    n = words(sa)
+    if n < 35 or n > 65: errs.append(P + f"short_answer has {n} words (40–60)")
+    elif not 40 <= n <= 60: warns.append(P + f"short_answer has {n} words (aim for 40–60)")
+    kw in norm(" ".join(sentences(sa)[:2])) or errs.append(P + "primary keyword not in the first two sentences of short_answer")
     for b in BANNED_OPENINGS[lang]:
-        if start.startswith(norm(b)): errs.append(P + f"first paragraph starts with «{b}» — start with the direct answer"); break
-    if SCENE_OPENING[lang].search(norm(first)):
-        errs.append(P + "first paragraph opens with a clock/scene line — open with the direct answer; scenes go in paragraph 2+")
-    n = len(first.split())
-    n <= FIRST_P_MAX_WORDS or errs.append(P + f"first paragraph has {n} words — keep it to a 2–3 sentence answer (max {FIRST_P_MAX_WORDS})")
-    two = " ".join(sentences(first)[:2])
-    norm(a["primary_keyword"]) in norm(two) or errs.append(
-        P + "primary keyword not in the first two sentences — the first two sentences must answer the title's question")
+        if norm(sa).startswith(norm(b)): errs.append(P + f"short_answer starts with «{b}»")
 
-def check_signpost(lang, a, P, errs):
-    found = SIGNPOST[lang].search(norm(text(a["body_html"])))
-    if found: errs.append(P + f"the text introduces itself («{found.group(0)}») — cut it; end the first paragraph on something real about the topic")
+    body = a["body_html"]
+    tags = {t.lower() for t in re.findall(r"<\s*([a-zA-Z0-9]+)", body)}
+    bad = tags - ALLOWED
+    if bad: errs.append(P + f"disallowed tags {sorted(bad)}")
+    if re.search(r"<(?!a\s)[a-z0-9]+\s+[^>]*=", body, re.I): errs.append(P + "attributes on non-<a> tags")
+    body.lstrip().startswith("<p>") or errs.append(P + "body must start with a paragraph <p>…</p> (no heading on top)")
+    t = text(body)
+    wc = words(t)
+    lo, hi = TYPE_WORDS.get(d.get("question_type"), (900, 1400))
+    if wc < 900 or wc > hi + WORD_SLACK * (3 if d.get("question_type") == "pillar" else 1): errs.append(P + f"{wc} words ({lo}–{hi} for {d.get('question_type')}; server min 900)")
+    elif not lo <= wc <= hi: warns.append(P + f"{wc} words (aim for {lo}–{hi} for {d.get('question_type')})")
 
-def opening_shape(a, k=3):
-    """First words of the opening; the primary keyword counts as one word "<kw>" so "<kw> یعنی …" is caught as one template."""
-    m = re.search(r"<p>(.*?)</p>", (a or {}).get("body_html") or "", re.S)
-    if not m: return ()
-    t = re.sub(r"[^\w\s]", " ", norm(text(m.group(1))))
-    kw = re.sub(r"[^\w\s]", " ", norm((a or {}).get("primary_keyword") or "")).split()
-    words = t.split()
-    if kw and words[:len(kw)] == kw: words = ["<kw>"] + words[len(kw):]
-    return tuple(words[:k])
+    # first paragraph: no stock scene, no signposting, and it does not repeat the short answer
+    m = re.search(r"<p>(.*?)</p>", body, re.S)
+    first = text(m.group(1)) if m else ""
+    for b in BANNED_OPENINGS[lang]:
+        if norm(first).startswith(norm(b)): errs.append(P + f"first paragraph starts with «{b}»"); break
+    if SCENE_OPENING[lang].search(norm(first)): errs.append(P + "first paragraph opens with a clock/scene line")
+    s1, s2 = shingles(sa), shingles(first)
+    if s1 and s2 and len(s1 & s2) / max(1, min(len(s1), len(s2))) > 0.35:
+        errs.append(P + "the first paragraph repeats the short answer — go on from it instead")
+    found = SIGNPOST[lang].search(norm(t))
+    if found: errs.append(P + f"the text introduces itself («{found.group(0)}») — cut it")
 
-def check_variety(path, d, errs, warns):
-    """Same opening template as one of the latest drafts (same first three words, or "<keyword> + same word")."""
-    me = pathlib.Path(path).resolve()
-    recent = [f for f in sorted((ROOT / "drafts").glob("*.json")) if f.resolve() != me][-RECENT_OPENINGS:]
-    others = []
-    for f in recent:
-        try: others.append((f.name, json.load(open(f, encoding="utf-8"))))
-        except Exception: pass
-    for lang in [k for k in ("fa", "en", "ar") if isinstance(d.get(k), dict)]:
-        mine = opening_shape(d[lang])
-        if len(mine) < 2: continue
-        L = lang.upper() + ": "
-        if mine[0] == "<kw>" and others and opening_shape(others[-1][1].get(lang))[:1] == ("<kw>",):
-            errs.append(L + f"opens with the keyword, like the previous article {others[-1][0]} — pick another opening shape (guide: «شکل شروع را عوض کن»)")
-        shapes = [(name, opening_shape(o.get(lang))) for name, o in others]
-        same = [n for n, t in shapes if mine[:2] == t[:2] and (mine[0] == "<kw>" or mine == t)]
-        if same:
-            errs.append(L + f"same opening template as {same[-1]} («{' '.join(mine[:2])} …») — pick another opening shape (guide: «شکل شروع را عوض کن»)")
-        elif mine[0] != "<kw>":
-            first = [n for n, t in shapes if mine[:1] == t[:1]]
-            if first: warns.append(L + f"first word is the same as in {first[-1]} — vary the opening")
+    h2 = [text(x) for x in re.findall(r"<h2>(.*?)</h2>", body, re.S)]
+    h23 = h2 + [text(x) for x in re.findall(r"<h3>(.*?)</h3>", body, re.S)]
+    len(h2) >= 3 or errs.append(P + f"only {len(h2)} H2")
+    for h in h23:
+        if norm(h).strip(" ؟?.:!") in [norm(x) for x in STOCK_HEADINGS[lang]]: errs.append(P + f"stock heading «{h}» — say something specific about this topic")
+
+    clinical = bool(d.get("clinical"))
+    if clinical:
+        hh = str(a.get("help_heading", "")).strip()
+        if not hh: errs.append(P + 'clinical article: add "help_heading" — the exact H2/H3 of the section on when to get help (and when it is urgent)')
+        elif norm(hh) not in [norm(x) for x in h23]: errs.append(P + f'help_heading «{hh}» is not one of the article\'s H2/H3 headings')
+    if any(norm(w) in norm(t) for w in HIGH_RISK[lang]) and not EMERGENCY.search(t):
+        errs.append(P + "high-risk topic: add the short emergency paragraph with the local emergency number")
+
+    hrefs = re.findall(r'<a href="([^"]+)">', body)
+    dead = {("/en" if lang == "en" else "") + f"/blog/{x}/" for x in retired.get(lang, [])}
+    allowed = ({l["url"] for l in links[lang]} | {a2["url"] for a2 in arts if a2.get("lang") == lang}) - dead
+    internal = [h for h in hrefs if h.startswith("/")]
+    for h in internal:
+        if h in dead: errs.append(P + f"link to an article that is out of Google's index or merged: {h}")
+        elif h not in allowed: errs.append(P + f"internal link not allowed: {h}")
+        if h.rstrip("/").endswith("/" + slug): errs.append(P + "self link")
+    for h in hrefs:
+        if not h.startswith("/") and not h.startswith("https://"): errs.append(P + f"bad href {h}")
+    3 <= len(internal) <= 6 or errs.append(P + f"{len(internal)} internal links (3–6)")
+    CTA[lang] in hrefs or errs.append(P + f"CTA {CTA[lang]} missing")
+    if "/cities/perth/" in " ".join(hrefs) and lang == "fa" and re.search(r"(?<![\w‌])پرت(?![\w‌])(?! استرالیا)", t):
+        errs.append(P + "write «پرت استرالیا», never «پرت» alone")
+
+    urls = check_sources(lang, a, clinical, d.get("question_type"), P, errs, warns)
+    external = sorted({h for h in hrefs if h.startswith("https://")})
+    for h in external:
+        if h not in urls: errs.append(P + f"outside link {h} is not in sources")
+    for u in urls:
+        if u not in external: errs.append(P + f"source {u} is not linked on the sentence it supports")
+    # a number in a paragraph needs a source in that paragraph
+    for blk in re.findall(r"<(p|li|td)>(.*?)</\1>", body, re.S):
+        bt = text(blk[1])
+        if re.search(r"\d+(\.\d+)?\s?%|[۰-۹]+(٫[۰-۹]+)?\s?٪|درصد|\bper ?cent\b|\bpercent\b", bt) and "https://" not in blk[1]:
+            errs.append(P + f"a percentage without a source in the same paragraph: «{bt[:60]}…»")
+
+    faq = a.get("faq") or []
+    (len(faq) == 0 or 3 <= len(faq) <= 5) or errs.append(P + "FAQ needs 3–5 items")
+    low = norm(json.dumps(a, ensure_ascii=False))
+    for b in BANNED[lang]:
+        if norm(b) in low: errs.append(P + f"banned phrase: {b}")
+    for b in DRUGS:
+        if re.search(r"(?<![\w‌])" + re.escape(norm(b)) + r"(?![\w‌])", low): errs.append(P + f"no drug names: {b}")
+    for b in DRUG_CLASSES:
+        if norm(b) in low: warns.append(P + f"drug class «{b}» — allowed only in general terms, never with a dose (open decision)")
+    if re.search(r"(\$|€|£|A\$|C\$)\s?\d|\d+\s?(دلار|یورو|پوند|تومان|ریال|dollars?|euros?|pounds?)\b", t, re.I):
+        errs.append(P + "no prices in the text")
+
 # Repeat check: same slug once place names and filler words are removed = same topic in another place.
 FILLER = {"in", "from", "for", "the", "to", "of", "a", "an", "and", "with", "after", "when", "as", "on", "at", "your", "you",
           "iranian", "iranians", "persian", "farsi", "us", "uk", "usa", "australia", "australian", "canada", "canadian",
@@ -130,74 +261,38 @@ def check_repeat(slug, arts, links, errs, warns):
         if len(core & c) / len(core | c) >= 0.75:
             warns.append(f"very close to /blog/{s}/ — make sure it answers a different question")
 
-def check_lang(lang, a, slug, links, arts, errs, warns):
-    P = lang.upper() + ": "
-    missing = [k for k in ["title", "seo_title", "meta_description", "excerpt", "body_html", "primary_keyword"]
-               if not isinstance(a.get(k), str) or not a[k].strip()]
-    for k in missing: errs.append(P + f"missing {k}")
-    if missing: return
-    if lang == "fa" and re.search("[يك]", json.dumps(a, ensure_ascii=False)): errs.append(P + "Arabic ي/ك found")
-    n = len(a["seo_title"]);       (30 <= n <= 60) or errs.append(P + f"seo_title {n} chars (30–60)")
-    n = len(a["meta_description"]); (120 <= n <= 160) or errs.append(P + f"meta_description {n} chars (120–160)")
-    len(a["excerpt"]) <= 200 or errs.append(P + "excerpt too long")
-    kw = norm(a["primary_keyword"])
-    kw in norm(a["title"] + " " + a["seo_title"]) or errs.append(P + "keyword not in title/seo_title")
-    body = a["body_html"]
-    tags = {t.lower() for t in re.findall(r"<\s*([a-zA-Z0-9]+)", body)}
-    bad = tags - ALLOWED
-    if bad: errs.append(P + f"disallowed tags {sorted(bad)}")
-    if re.search(r"<(?!a\s)[a-z0-9]+\s+[^>]*=", body, re.I): errs.append(P + "attributes on non-<a> tags")
-    t = text(body)
-    wc = len(t.split())
-    lo = 1100 if lang == "fa" else 1000
-    if wc < 900 or wc > 2800: errs.append(P + f"{wc} words (server min 900)")
-    elif wc < lo: warns.append(P + f"{wc} words (target {lo}+)")
-    kw in norm(" ".join(t.split()[:110])) or errs.append(P + "keyword not in first ~100 words")
-    check_opening(lang, a, P, errs, warns)
-    check_signpost(lang, a, P, errs)
-    h2 = re.findall(r"<h2>(.*?)</h2>", body, re.S)
-    len(h2) >= 3 or errs.append(P + f"only {len(h2)} H2")
-    any(kw in norm(text(x)) for x in h2) or warns.append(P + "keyword not in any H2")
-    hrefs = re.findall(r'<a href="([^"]+)">', body)
-    allowed = {l["url"] for l in links[lang]} | {a2["url"] for a2 in arts if a2.get("lang") == lang}
-    internal = [h for h in hrefs if h.startswith("/")]
-    for h in internal:
-        if h not in allowed: errs.append(P + f"internal link not allowed: {h}")
-        if h.rstrip("/").endswith(slug): errs.append(P + "self link")
-    for h in hrefs:
-        if not h.startswith("/") and not h.startswith("https://"): errs.append(P + f"bad href {h}")
-    3 <= len(internal) <= 6 or errs.append(P + f"{len(internal)} internal links (3–6)")
-    CTA[lang] in hrefs or errs.append(P + f"CTA {CTA[lang]} missing")
-    external = [h for h in hrefs if h.startswith("https://")]
-    bad = [h for h in external if re.search(r"wikipedia\.org", h)]
-    for h in bad: errs.append(P + f"external source not allowed: {h}")
-    len(external) >= 2 or errs.append(P + f"{len(external)} external source link(s) — need at least 2 real pages you opened in this run")
-    len(external) <= 4 or warns.append(P + f"{len(external)} external links; keep it to 2-3")
-    faq = a.get("faq") or []
-    (len(faq) == 0 or 3 <= len(faq) <= 5) or errs.append(P + "FAQ needs 3–5 items")
-    low = norm(json.dumps(a, ensure_ascii=False))
-    for b in BANNED[lang]:
-        if norm(b) in low: errs.append(P + f"banned phrase: {b}")
-    if re.search(r"\d+(\.\d+)?\s?%|[۰-۹]+\s?٪|درصد", t): warns.append(P + "contains a percentage — make sure the source is real and named")
 
 def main(path):
     d = json.load(open(path, encoding="utf-8"))
     links = json.load(open(ROOT / "site/links.json", encoding="utf-8"))
     arts = json.load(open(ROOT / "site/articles.json", encoding="utf-8"))
+    try: retired = json.load(open(ROOT / "site/retired.json", encoding="utf-8")).get("noindex", {})
+    except Exception: retired = {}
     errs, warns = [], []
     slug = d.get("slug", "")
     re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug) and len(slug) <= 60 or errs.append("bad slug")
-    update = bool(d.get("update_of"))   # rewrite of a published article: same slug, the server keeps its address, cover, author and date
+    update = bool(d.get("update_of"))
     if update:
         d["update_of"] == slug or errs.append('"update_of" must be the same as "slug"')
         for lang in ("fa", "en"):
             any(x.get("slug") == slug and x.get("lang") == lang for x in arts) or errs.append(f"update_of: no published {lang} article with slug {slug}")
-        isinstance(d.get("update_note"), str) and d["update_note"].strip() or errs.append('update: add "update_note" — one Persian line saying what changed, shown to the approver')
+        isinstance(d.get("update_note"), str) and d["update_note"].strip() or errs.append('update: add "update_note" — one Persian line saying what changed')
+        if slug in retired.get("fa", []): errs.append("this article is out of Google's index (site/retired.json); it is not updated")
+    elif d.get("replace_legacy"):
+        any(l["url"] == f"/blog/{slug}/" for l in links["fa"]) or errs.append("replace_legacy: /blog/<slug>/ must be an old page listed in site/links.json")
     else:
         if any(x.get("slug") == slug for x in arts): errs.append("slug already drafted before")
         check_repeat(slug, arts, links, errs, warns)
     pathlib.Path(path).name.endswith(f"-{slug}.json") or errs.append("file name must be YYYY-MM-DD-<slug>.json")
-    check_variety(path, d, errs, warns)
+
+    d.get("question_type") in TYPE_WORDS or errs.append('question_type must be "definition", "place" or "pillar" (sets the length)')
+    isinstance(d.get("clinical"), bool) or errs.append('clinical must be true or false (true for anything about symptoms, conditions, treatment or when to get help)')
+    if d.get("clinical") is False:
+        for lang in ("fa", "en"):
+            a = d.get(lang) or {}
+            hits = [w for w in CLINICAL_WORDS[lang] if norm(w) in norm(text(str(a.get("body_html", ""))))]
+            if len(hits) >= 2: errs.append(f'{lang.upper()}: the text talks about {", ".join(hits[:3])} — "clinical" must be true (when in doubt, clinical)'); break
+
     iq = d.get("image_queries")
     if update: iq = d.get("image_queries") or ["kept cover", "kept cover"]
     if not (isinstance(iq, list) and 2 <= len(iq) <= 3 and all(isinstance(q, str) and 2 <= len(q.split()) <= 5 and q.isascii() for q in iq)):
@@ -205,37 +300,36 @@ def main(path):
     elif any(w in " ".join(iq).lower() for w in ["iranian", "persian", "anxiety", "depression", "therapy", "suicide", "crying"]):
         errs.append("image_queries: use concrete visual scenes, not abstract/sensitive words")
     ip = d.get("image_prompt")
-    if update and not ip: ip = None   # the cover stays
+    if update and not ip: ip = None
     elif not isinstance(ip, str) or not ip.strip():
-        errs.append("image_prompt missing: 1–3 English sentences describing this article's cover scene (see the guide)")
+        errs.append("image_prompt missing: 1–3 English sentences describing this article's cover scene")
     else:
         n = len(ip.split())
         if not ip.isascii(): errs.append("image_prompt must be English")
         elif n < 15 or n > 80: errs.append(f"image_prompt has {n} words (15–80)")
         low = ip.lower()
         bad = [w for w in IMAGE_PROMPT_BAD if re.search(r"\b" + re.escape(w) + r"\b", low)]
-        if bad: errs.append("image_prompt: remove " + ", ".join(bad) + " (no readable text, brands, distress, medical or explicit scenes)")
-        words = set(re.findall(r"[a-z]{4,}", low))
-        for x in arts:
-            pw = set(re.findall(r"[a-z]{4,}", (x.get("image_prompt") or "").lower()))
-            if words and pw and len(words & pw) / len(words) > 0.6:
-                warns.append(f"image_prompt is very close to the cover of {x.get('slug')} — make the scene specific to this article"); break
-    # monthly political-psychology article: always under Ms. Nikdanesh's byline, no political imagery; no byline anywhere else
+        if bad: errs.append("image_prompt: remove " + ", ".join(bad))
+
+    # byline: Nik-Negar articles are «تحریریه نیک‌مایند» (team); the doctor's own monthly articles and the political article keep a person
     topic = next((x for x in json.load(open(ROOT / "topics.json", encoding="utf-8")) if x.get("id") == d.get("topic_id")), {})
     political = d.get("track") == "political-psychology" or topic.get("cluster") == "politics"
+    doctor = d.get("track") == "doctor"
     if political:
-        d.get("track") == "political-psychology" or errs.append('politics topic: add "track": "political-psychology" at the top level')
-        d.get("byline") == POLITICS_BYLINE or errs.append(f'politics topic: add "byline": "{POLITICS_BYLINE}" at the top level')
+        d.get("track") == "political-psychology" or errs.append('politics topic: add "track": "political-psychology"')
+        d.get("byline") == POLITICS_BYLINE or errs.append(f'politics topic: add "byline": "{POLITICS_BYLINE}"')
         if isinstance(ip, str):
             pol = [w for w in POLITICS_IMAGE_BAD if re.search(r"\b" + re.escape(w) + r"\b", ip.lower())]
             if pol: errs.append("image_prompt: no political imagery (" + ", ".join(pol) + ")")
-    elif "byline" in d:
-        errs.append('only political-psychology articles carry a "byline"; remove it')
-    # LGBTQ+ articles: own track, slug prefix the home page filters on, the hub page linked, no banned wording
+    elif doctor:
+        d.get("byline") == "main" or errs.append('a "track": "doctor" article carries "byline": "main"')
+    else:
+        d.get("byline") == "team" or errs.append('add "byline": "team" — Nik-Negar articles are published as «تحریریه نیک‌مایند»')
+
     lgbtq = d.get("track") == "lgbtq" or topic.get("cluster") == "lgbtq"
     if lgbtq:
-        d.get("track") == "lgbtq" or errs.append('lgbtq topic: add "track": "lgbtq" at the top level')
-        slug.startswith("lgbtq-") or errs.append('lgbtq topic: slug must start with "lgbtq-" (the home page hides these cards)')
+        d.get("track") == "lgbtq" or errs.append('lgbtq topic: add "track": "lgbtq"')
+        slug.startswith("lgbtq-") or errs.append('lgbtq topic: slug must start with "lgbtq-"')
         if isinstance(ip, str):
             bad = [w for w in LGBTQ_IMAGE_BAD if re.search(r"\b" + re.escape(w) + r"\b", ip.lower())]
             if bad: errs.append("image_prompt: no flags, rainbows, kisses or group symbols (" + ", ".join(bad) + ")")
@@ -249,20 +343,26 @@ def main(path):
             for h in want:
                 f'href="{h}"' in body or errs.append(f"{lang.upper()}: lgbtq article must link {h}")
             if not hub or hub not in LGBTQ_HUBS: errs.append("lgbtq topic: hub must be /lgbtq/ or one of its topic pages")
-            all_text = norm(text(body) + " " + " ".join(str(a.get(k, "")) for k in ("title", "seo_title", "meta_description", "excerpt"))
+            all_text = norm(text(body) + " " + " ".join(str(a.get(k, "")) for k in ("title", "seo_title", "meta_description", "excerpt", "short_answer"))
                             + " " + " ".join(str(x.get("q", "")) + " " + str(x.get("a", "")) for x in a.get("faq", []) if isinstance(x, dict)))
             hit = [w for w in LGBTQ_BANNED[lang] if norm(w) in all_text]
             if hit: errs.append(f"{lang.upper()}: lgbtq article uses banned wording: " + ", ".join(hit))
+    hub = topic.get("hub", "")
     for lang in ["fa", "en"]:
         if not isinstance(d.get(lang), dict): errs.append(f"{lang} version missing"); continue
-        check_lang(lang, d[lang], slug, links, arts, errs, warns)
-        if political and isinstance(d[lang].get("body_html"), str):
+        check_lang(lang, d[lang], d, slug, links, arts, retired, errs, warns)
+        body = d[lang].get("body_html") or ""
+        if hub and hub.startswith(("/cities/", "/countries/", "/afghan/")) and not update:
+            h = hub if lang == "fa" else "/en" + hub
+            f'href="{h}"' in body or errs.append(f"{lang.upper()}: link the hub page {h}")
+        if political:
             href = POLITICS_AUTHOR_PAGE[lang]
-            href in d[lang]["body_html"] or warns.append(f"{lang.upper()}: link to Ms. Nikdanesh's page ({href})")
+            href in body or warns.append(f"{lang.upper()}: link to Ms. Nikdanesh's page ({href})")
     for w in warns: print("WARN ", w)
     for e in errs: print("ERROR", e)
     print("OK" if not errs else f"{len(errs)} error(s)")
     sys.exit(1 if errs else 0)
+
 
 if __name__ == "__main__":
     main(sys.argv[1])
