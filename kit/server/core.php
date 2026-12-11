@@ -190,6 +190,15 @@ function retire_slug(array &$s, string $slug): bool {
 /** Puts the text from before an applied update back on the live page (one tap in the messenger). */
 function rollback_update(array &$s, string $key): void {
     $d = &$s['drafts'][$key];
+    if (!empty($d['legacy_prev']) && ($d['status'] ?? '') === 'published') {      // a rewrite that replaced an old page of the site
+        foreach ((array)$d['legacy_prev'] as $l => $f) if (is_file($f)) write_file(L($l)['dir'] . '/' . $d['slug'] . '/index.html', (string)file_get_contents($f));
+        indexnow(array_map(fn($l) => post_url($l, (string)$d['slug']), array_keys((array)$d['legacy_prev'])));
+        $d['status'] = 'rolled_back';
+        set_buttons($s, $key);
+        tg_all($s, '↩️ <b>صفحه‌ی قبلی برگشت:</b> ' . h((string)($d['title'] ?? $d['slug'])) . "\n" . post_url(lang1(), (string)$d['slug']) . actor_note($s));
+        logline("rolled back legacy rewrite {$d['slug']} ($key)");
+        return;
+    }
     if (($d['status'] ?? '') !== 'applied') { tg_all($s, 'این به‌روزرسانی قبلاً برگردانده شده یا هنوز منتشر نشده.'); return; }
     $last = null;
     foreach ((array)($s['updated'] ?? []) as $u) if (($u['slug'] ?? '') === ($d['slug'] ?? '')) $last = $u;
@@ -260,6 +269,7 @@ function schedule_clean($j): ?array {
     }
     if (isset($j['weekly_report'])) $out['weekly_report'] = (bool)$j['weekly_report'];
     if (isset($j['legacy_in_lists'])) $out['legacy_in_lists'] = (bool)$j['legacy_in_lists'];
+    if (isset($j['auto_legacy'])) $out['auto_legacy'] = (bool)$j['auto_legacy'];
     if (isset($j['auto_update_bylines'])) {               // authors whose updates go live without approval; [] = every update waits for approval
         $v = array_values(array_filter(array_map('strval', (array)$j['auto_update_bylines']), fn($x) => preg_match('/^[a-z0-9_-]{1,40}$/', $x)));
         if (count($v) > 10) return null;
@@ -519,12 +529,21 @@ function check_drafts(array &$s): void {
             $s['drafts'][$key]['quality'] = quality_line($a);
             foreach (langs() as $l) $s['drafts'][$key]['stats'][$l] = [(int)($a['update_stats'][$l]['words'][0] ?? 0), (int)$a[$l]['words'],
                 (int)($a['update_stats'][$l]['src'][0] ?? 0), source_count((string)($a[$l]['body_clean'] ?? ''))];
-            if (update_auto($a) && empty($s['paused'])) {
+            if (update_auto($a) && empty($s['paused']) && empty($d['needs_approval'])) {
                 $s['drafts'][$key]['auto'] = true;
                 logline("update {$a['slug']} goes live without approval (byline " . byline_of($a) . ')');
                 publish_key($s, $key);
                 continue;
             }
+        }
+        // a rewrite of an old page of the site (site/schedule.json "auto_legacy": true) goes live at once like an update,
+        // with «↩️ برگردان» that puts the old page back; "needs_approval" in the draft keeps it waiting
+        if (!empty($a['replace_legacy']) && site('auto_legacy', false) && !site('legacy_in_lists', true) && update_auto($a)
+            && empty($s['paused']) && empty($d['needs_approval'])) {
+            $s['drafts'][$key]['auto'] = true;
+            logline("legacy rewrite {$a['slug']} goes live without approval");
+            publish_key($s, $key);
+            continue;
         }
         if ($auto) $s['queue'][] = $key;
         $msg = $orig !== ''
@@ -617,7 +636,13 @@ function do_publish(array &$s, string $key): void {
         // points at this address; adding the article to the kit's lists would show it twice
         if (empty($a['replace_legacy']) || site('legacy_in_lists', true)) $done = array_merge($done, array_map(fn($x) => "$lang $x", publish_side_effects($lang, $a[$lang])));
         else $done[] = "$lang lists kept (old card)";
-        write_file(L($lang)['dir'] . '/' . $a['slug'] . '/index.html', render_article($lang, $a[$lang], true));   // an old page's index.html is backed up first
+        $live = L($lang)['dir'] . '/' . $a['slug'] . '/index.html';
+        if (!empty($a['replace_legacy']) && is_file($live)) {
+            @mkdir(AB . '/backups/updates', 0700, true);
+            $keep = AB . "/backups/updates/$key-legacy-$lang.html";
+            if (@copy($live, $keep)) $d['legacy_prev'][$lang] = $keep;
+        }
+        write_file($live, render_article($lang, $a[$lang], true));   // an old page's index.html is backed up first
         if (!empty($a['replace_legacy'])) {
             $prev = page_dir($lang, $a['slug'], $key, true);
             if (is_dir($prev)) { @mkdir(AB . '/backups/updates', 0700, true); @rename($prev, AB . "/backups/updates/{$a['slug']}-$lang-legacy-" . date('Ymd-His')); }
@@ -637,9 +662,11 @@ function do_publish(array &$s, string $key): void {
     $s['published'][] = ['slug' => $a['slug'], 'title' => $a[lang1()]['title'], 'pub_day' => $today, 'at' => date('c'), 'key' => $key];
     $s['last_pub'] = time();
     set_buttons($s, $key);
-    tg_all($s, ($ok ? '✅' : '⚠️') . ' <b>منتشر شد:</b> ' . h($a[lang1()]['title']) . "\n" . implode("\n", $urls)
+    $undo = !empty($d['legacy_prev']) && !site('legacy_in_lists', true);
+    tg_all($s, ($ok ? '✅' : '⚠️') . ' <b>' . ($undo ? 'بازنویسی منتشر شد' . (!empty($d['auto']) ? ' (خودکار)' : '') : 'منتشر شد') . ':</b> ' . h($a[lang1()]['title']) . "\n" . implode("\n", $urls)
         . "\n\n" . ($ok ? (count($urls) > 1 ? 'هر دو صفحه زنده‌اند و چک شدند.' : 'صفحه زنده است و چک شد.') : 'منتشر شد ولی چک نهایی کامل رد نشد؛ لاگ را ببین.')
-        . "\nدر صف انتشار: " . fa_digits((string)count($s['queue'])) . actor_note($s));
+        . ($undo ? "\nصفحه‌ی قدیمی نگه داشته شده؛ اگر نسخه‌ی تازه را نپسندیدید، «↩️ برگردان» آن را برمی‌گرداند." : '')
+        . "\nدر صف انتشار: " . fa_digits((string)count($s['queue'])) . actor_note($s), $undo ? [[['text' => '↩️ برگردان به صفحه‌ی قبلی', 'callback_data' => "b:$key"]]] : null);
     logline("published {$a['slug']} verify=" . ($ok ? 'ok' : 'fail') . ' ' . implode(',', $done));
 }
 function approve_key(array &$s, string $key): bool {
@@ -910,7 +937,7 @@ function handle_update(array &$s, array $u): void {
             if ($act === 'n') { $ack(in_array($st, ['pending', 'queued'], true) ? 'در حال انتشار…' : 'قبلاً تصمیم گرفته شده'); publish_key($s, $arg); return; }
             if ($act === 'p') { $ack($st === 'pending' ? 'رفت در صف' : 'قبلاً تصمیم گرفته شده'); approve_key($s, $arg); return; }
             if ($act === 'r') { $ack(in_array($st, ['pending', 'queued'], true) ? 'رد شد' : 'قبلاً تصمیم گرفته شده'); reject_key($s, $arg); return; }
-            if ($act === 'b') { $ack($st === 'applied' ? 'در حال برگرداندن…' : 'قبلاً برگردانده شده'); rollback_update($s, $arg); return; }
+            if ($act === 'b') { $ack($st === 'applied' || ($st === 'published' && !empty($s['drafts'][$arg]['legacy_prev'])) ? 'در حال برگرداندن…' : 'قبلاً برگردانده شده'); rollback_update($s, $arg); return; }
         } catch (Throwable $e) {
             logline('action failed: ' . $e->getMessage());
             tg_all($s, '⚠️ خطا: ' . h($e->getMessage()));
