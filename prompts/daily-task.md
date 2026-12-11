@@ -11,6 +11,7 @@ The person is not watching; do not ask questions. Decide, do it, and keep the fi
 2. Read these files in full: `prompts/article-guide.md` (the standard: follow it strictly), `site/update-queue.json`, `site/links.json`,
    `site/articles.json`, `site/retired.json`, `site/source-domains.json`, and `topics.json` when a new article is due.
 3. Today's date is the current date in Asia/Tehran.
+   - Check that the server runs kit 1.5.0 or later: fetch `https://iranian.nikmindclinic.com/blog/kit-version.txt` (WebFetch). If it shows an older version, write nothing and stop (final message: «server kit not updated yet: <version>»), because an older kit rejects the Nik-Negar 2 drafts. If the page cannot be fetched at all, go on.
    - If `site/update-queue.json` has `"paused": true`, or today is before its `"open_from"`, write nothing and stop (final message: «update queue paused» or «queue opens <date>»).
    - Count today's files in `drafts/` (`drafts/<today>-*.json`) that do not have `"on_demand": true`. Call it `done`. The day's budget is `per_run` from the queue file (5). If `done` ≥ budget, stop.
    - **New article due today?** (each one uses one slot of the budget, and goes first)

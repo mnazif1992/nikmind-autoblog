@@ -44,6 +44,9 @@ with_state(function (array &$s) use ($argv) {
                     : "• <b>عکس مخصوص هر مقاله با هوش مصنوعی:</b> آماده است و با یک کلید رایگان Cloudflare روشن می‌شود (مالک ربات: /aikey)."));
         }
     }
+    // the kit version on a public plain-text file, so the content side (scheduled writer, checks) can see which code is live
+    $vf = L(lang1())['dir'] . '/kit-version.txt';
+    if ((string)@file_get_contents($vf) !== KIT_VERSION . "\n") @file_put_contents($vf, KIT_VERSION . "\n");
     sync_homes($s);
     try { reviews_tick($s); } catch (Throwable $e) { logline('google reviews error: ' . $e->getMessage()); }
     try { weekly_report($s); } catch (Throwable $e) { logline('weekly report error: ' . $e->getMessage()); }

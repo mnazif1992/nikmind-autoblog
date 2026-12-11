@@ -203,7 +203,8 @@ def check_lang(lang, a, d, slug, links, arts, retired, errs, warns):
         if h.rstrip("/").endswith("/" + slug): errs.append(P + "self link")
     for h in hrefs:
         if not h.startswith("/") and not h.startswith("https://"): errs.append(P + f"bad href {h}")
-    3 <= len(internal) <= 6 or errs.append(P + f"{len(internal)} internal links (3–6)")
+    most = 40 if d.get("question_type") == "pillar" else 6       # a pillar page links every article of its cluster
+    3 <= len(internal) <= most or errs.append(P + f"{len(internal)} internal links (3–{most})")
     CTA[lang] in hrefs or errs.append(P + f"CTA {CTA[lang]} missing")
     if "/cities/perth/" in " ".join(hrefs) and lang == "fa" and re.search(r"(?<![\w‌])پرت(?![\w‌])(?! استرالیا)", t):
         errs.append(P + "write «پرت استرالیا», never «پرت» alone")
