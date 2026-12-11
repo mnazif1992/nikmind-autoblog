@@ -6,7 +6,7 @@
  "items": [
   {
    "slug": "farsi-therapist-toronto-vancouver",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 1؛ fa 35 نمایش، جایگاه 66.1؛ en 44 نمایش، جایگاه 23.3",
    "queries": {
     "fa": [
@@ -53,7 +53,8 @@
       "position": 31
      }
     ]
-   }
+   },
+   "drafted": "2026-12-11"
   },
   {
    "slug": "homesickness-family-after-immigration",
