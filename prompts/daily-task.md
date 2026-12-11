@@ -1,7 +1,7 @@
 # Daily task — iranian.nikmindclinic.com (Nik-Negar 2)
 
 Nik-Negar 2 started on 2026-12-12 (owner's decisions of 18 Azar 1405, «طرح نیک‌نگار ۲»). The site gets **fewer, better, maintained pages**:
-until 2027-01-10 (20 Dey 1405) no new general articles are written; every run **rewrites up to 10 published articles** from
+until 2027-01-10 (20 Dey 1405) no new general articles are written; every run **rewrites up to 5 published articles** from
 `site/update-queue.json` to the new standard, and those rewrites go live without approval (each has a «↩️ برگردان» button).
 New articles (only the monthly political-psychology article and the LGBTQ+ articles) always wait for approval in Telegram.
 
@@ -13,7 +13,7 @@ The person is not watching; do not ask questions. Decide, do it, and keep the fi
 3. Today's date is the current date in Asia/Tehran.
    - Check that the server runs kit 1.5.0 or later: fetch `https://iranian.nikmindclinic.com/blog/kit-version.txt` (WebFetch). If it shows an older version, write nothing and stop (final message: «server kit not updated yet: <version>»), because an older kit rejects the Nik-Negar 2 drafts. If the page cannot be fetched at all, go on.
    - If `site/update-queue.json` has `"paused": true`, or today is before its `"open_from"`, write nothing and stop (final message: «update queue paused» or «queue opens <date>»).
-   - Count today's files in `drafts/` (`drafts/<today>-*.json`) that do not have `"on_demand": true`. Call it `done`. The day's budget is `per_day` from the queue file (10). If `done` ≥ budget, stop. One run writes at most `per_run` drafts (10). Commit and push after each draft, so a run that stops early loses nothing.
+   - Count today's files in `drafts/` (`drafts/<today>-*.json`) that do not have `"on_demand": true`. Call it `done`. The day's budget is `per_day` from the queue file (5). If `done` ≥ budget, stop. One run writes at most `per_run` drafts (5). Commit and push after each draft, so a run that stops early loses nothing.
    - **New article due today?** (each one uses one slot of the budget, and goes first)
      - **Monthly political-psychology article:** if no draft of this month (`drafts/<YYYY-MM>-*.json`, Tehran month) has `"track": "political-psychology"`, write the next queued topic with `"cluster": "politics"` by the guide's section on political psychology (`"track": "political-psychology"`, `"byline": "zeynab"`).
      - **LGBTQ+ article:** otherwise, if fewer than **2** of this month's drafts have `"track": "lgbtq"` and none of the last 10 days has it, write the next queued topic with `"cluster": "lgbtq"` by the guide's LGBTQ+ section (`"track": "lgbtq"`, `"byline": "team"`).

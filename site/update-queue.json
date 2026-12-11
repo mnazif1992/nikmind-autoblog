@@ -1,7 +1,7 @@
 {
  "paused": false,
  "open_from": "2026-12-11",
- "per_run": 10,
+ "per_run": 5,
  "note": "Nik-Negar 2 rewrite queue (owner's verdict table of 2026-12-09: 63 Persian articles stay and are rewritten). Order: Search Console impressions (Persian + English, 90 days to 2026-12-09, domain property), most first. The last 10 (\"group\": \"control\", every 6th article of the ranking) are rewritten last so the effect of the rewrite can be compared with similar articles for a few days. \"queries\": the article's visible Search Console queries (impressions, average position; most queries of small pages are anonymised by Google). \"en_noindex\": the English version is out of Google's index (site/retired.json); keep it correct but do not invest in it. Each update carries \"byline\": \"team\" and goes live without approval; «↩️ برگردان» undoes it. Articles out of the index or merged are not here.",
  "items": [
   {
@@ -723,5 +723,5 @@
    "group": "control"
   }
  ],
- "per_day": 10
+ "per_day": 5
 }
