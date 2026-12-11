@@ -480,6 +480,14 @@ function check_drafts(array &$s): void {
             $o = draft_load($orig);
             $a['key'] = $key;
             if (!empty($o['cover'])) { $a['cover'] = $o['cover']; foreach (langs() as $l) $a[$l]['cover'] = $o['cover']; }
+            // "new_cover": true with an image_prompt: the rewrite gets a new AI cover, saved under its own file name so the
+            // live cover (and «↩️ برگردان») keep the old file; a stock photo is never swapped in for an existing cover
+            if (!empty($d['new_cover']) && trim((string)($a['image_prompt'] ?? '')) !== '' && ai_enabled()) {
+                try {
+                    $n = ai_cover(array_merge($a, ['slug' => $a['slug'] . '-' . substr(md5($key), 0, 6)]), $s);
+                    if (($n['cover']['source'] ?? '') === 'ai') { $a['cover'] = $n['cover']; $a['new_cover'] = true; foreach (langs() as $l) $a[$l]['cover'] = $n['cover']; }
+                } catch (Throwable $e) { logline("cover {$a['slug']}: new cover failed, old one kept (" . $e->getMessage() . ')'); }
+            }
             if (empty($d['byline'])) $a = with_byline($a, byline_of($o));
             foreach (langs() as $l) {
                 $a[$l]['cluster'] = $o[$l]['cluster'] ?? $a[$l]['cluster'] ?? '';
@@ -562,7 +570,7 @@ function do_publish_update(array &$s, string $key, array $a): void {
     $done = []; $urls = []; $ok = true;
     foreach (langs() as $lang) {
         $a[$lang]['modified'] = $today;
-        if (!empty($o['cover'])) $a[$lang]['cover'] = $o['cover'];
+        if (!empty($o['cover']) && empty($a['new_cover'])) $a[$lang]['cover'] = $o['cover'];
         write_file(page_dir($lang, $a['slug']) . '/index.html', render_article($lang, $a[$lang], true));
         $done = array_merge($done, array_map(fn($x) => "$lang $x", refresh_side_effects($lang, $a[$lang])));
         $prev = page_dir($lang, $a['slug'], $key, true);              // the preview is kept, moved out of the public folder
@@ -574,8 +582,8 @@ function do_publish_update(array &$s, string $key, array $a): void {
         $ok = $ok && $r['code'] === 200 && str_contains($r['body'], '<link rel="canonical" href="' . $url . '">') && str_contains($r['body'], 'index, follow');
     }
     $done[] = 'IndexNow ' . indexnow($urls);
-    if (!empty($o['cover'])) $a['cover'] = $o['cover'];
-    unset($a['key'], $a['update_of'], $a['update_note'], $a['update_stats'], $a['source_warnings']);
+    if (!empty($o['cover']) && empty($a['new_cover'])) $a['cover'] = $o['cover'];
+    unset($a['key'], $a['update_of'], $a['update_note'], $a['update_stats'], $a['source_warnings'], $a['new_cover']);
     @mkdir(AB . '/backups/updates', 0700, true);
     json_save(AB . "/backups/updates/$key-prev.json", $o);       // the text before this update, for "↩️ برگردان"
     $d['prev'] = "$key-prev.json";

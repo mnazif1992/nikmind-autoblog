@@ -35,7 +35,7 @@ page, moves the article to «تحریریه نیک‌مایند», and puts the 
 3. Do the steps of the guide's section «به‌روزرسانی مقاله‌ی منتشرشده: اول صفحه‌ی برنده»: main query (from `queries`, else the title), the top three Google results for it, why we lose, then the rewrite. Use `queries` for the main keyword when one clearly beats the current keyword.
 4. Write `drafts/<today>-<slug>.json` in the guide's format, with:
    - `"update_of": "<slug>"` (same as `slug`), `"update_note"` (one Persian line: what changed and why), `"byline": "team"`, `"clinical"`, `"question_type"`;
-   - no `image_prompt` / `image_queries` (the cover stays);
+   - `"new_cover": true` with a new `image_prompt` and `image_queries` by the guide's cover section (the old covers were still lifes that did not show the topic);
    - both languages complete: `short_answer`, `body_html`, `help_heading` (clinical), `faq`, `sources` (each language its own sources, opened in this run).
    - If the entry has `"en_noindex": true`, the English version is out of Google's index: it must still pass the checker, but keep it to the minimum length and do not spend research on it.
    - Never link an article that is in `site/retired.json`.

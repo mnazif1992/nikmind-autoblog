@@ -5,7 +5,7 @@ Usage: python3 tools/check.py drafts/2026-12-12-some-slug.json   -> exit 0 if OK
 Nik-Negar 2 (owner's decisions of 18 Azar 1405, «طرح نیک‌نگار ۲»): a short answer box, sources for every clinical or
 statistical claim (at least 2, ranked), a numbered source list that the server opens, the editorial byline, length by
 question type, no keyword stuffing, no stock headings."""
-import json, re, sys, html, pathlib
+import json, re, sys, html, pathlib, glob, os
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ALLOWED = {"p", "h2", "h3", "h4", "ul", "ol", "li", "strong", "em", "b", "i", "a", "blockquote", "br", "table", "thead", "tbody", "tr", "th", "td"}
@@ -295,13 +295,14 @@ def main(path):
             if len(hits) >= 2: errs.append(f'{lang.upper()}: the text talks about {", ".join(hits[:3])} — "clinical" must be true (when in doubt, clinical)'); break
 
     iq = d.get("image_queries")
-    if update: iq = d.get("image_queries") or ["kept cover", "kept cover"]
+    new_cover = bool(d.get("new_cover"))
+    if update and not new_cover: iq = d.get("image_queries") or ["kept cover", "kept cover"]
     if not (isinstance(iq, list) and 2 <= len(iq) <= 3 and all(isinstance(q, str) and 2 <= len(q.split()) <= 5 and q.isascii() for q in iq)):
         errs.append("image_queries must be 2–3 short English phrases")
     elif any(w in " ".join(iq).lower() for w in ["iranian", "persian", "anxiety", "depression", "therapy", "suicide", "crying"]):
         errs.append("image_queries: use concrete visual scenes, not abstract/sensitive words")
     ip = d.get("image_prompt")
-    if update and not ip: ip = None
+    if update and not new_cover and not ip: ip = None
     elif not isinstance(ip, str) or not ip.strip():
         errs.append("image_prompt missing: 1–3 English sentences describing this article's cover scene")
     else:
@@ -311,6 +312,21 @@ def main(path):
         low = ip.lower()
         bad = [w for w in IMAGE_PROMPT_BAD if re.search(r"\b" + re.escape(w) + r"\b", low)]
         if bad: errs.append("image_prompt: remove " + ", ".join(bad))
+        # covers must show the subject: a person doing the thing the article is about, not a still life of symbolic objects
+        if re.search(r"\b(estekan|tea glass(es)?|persian tea)\b", low):
+            errs.append("image_prompt: no tea glass / estekan — it was on almost every cover; show the article's own situation instead")
+        if not re.search(r"\b(man|men|woman|women|couple|father|mother|parents?|dad|mum|mom|teen(ager)?s?|girl|boy|child(ren)?|kids?|family|person|people|student|colleagues?|wife|husband|son|daughter|grandmother|grandfather|siblings?|friends?|hands?)\b", low):
+            errs.append("image_prompt: show a person (or their hands) doing what the article is about; a still life of objects does not tell the topic")
+        def grams(t):
+            w = re.findall(r"[a-z]+", t.lower()); return {" ".join(w[i:i + 4]) for i in range(len(w) - 3)}
+        mine = grams(ip)
+        for f in sorted(glob.glob(str(ROOT / "drafts" / "*.json")))[-40:]:
+            if os.path.basename(f) == os.path.basename(path): continue
+            try: other = json.load(open(f, encoding="utf-8")).get("image_prompt") or ""
+            except Exception: continue
+            g = grams(other)
+            if mine and g and len(mine & g) / min(len(mine), len(g)) > 0.3:
+                errs.append("image_prompt is too close to the cover of " + os.path.basename(f) + "; describe a different scene"); break
 
     # byline: Nik-Negar articles are «تحریریه نیک‌مایند» (team); the doctor's own monthly articles and the political article keep a person
     topic = next((x for x in json.load(open(ROOT / "topics.json", encoding="utf-8")) if x.get("id") == d.get("topic_id")), {})
