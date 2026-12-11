@@ -1,0 +1,4 @@
+{
+  "note": "Pruning suggestions for the Telegram bot (idea 14 of «طرح نیک‌نگار ۲»). Add a published article that has had no Search Console impression for 8 weeks: {\"slug\": \"...\", \"reason\": \"۸ هفته بی‌نمایش\"}. The kit (1.5.1+) checks this file hourly and sends each new slug once to the team with two buttons: out of Google's index (adds it to site/retired.json) or keep. Removing a slug from here changes nothing already decided.",
+  "candidates": []
+}

@@ -19,19 +19,20 @@ function auto_mode(array $s): bool { return array_key_exists('auto_publish', $s)
 function panel_url(): string { return SITE . '/' . PANEL_DIR . '/app/'; }
 
 /* ---------------- keyboards ---------------- */
-function draft_buttons(string $key, string $status, string $byline = ''): array {
+function draft_buttons(string $key, string $status, string $byline = '', bool $review = false): array {
+    $rev = $review && in_array($status, ['published', 'applied'], true) ? [[['text' => '🩺 بازبینی کردم', 'callback_data' => "y:$key"]]] : [];
     $edit = ['text' => '✏️ ویرایش متن و عکس', 'web_app' => ['url' => panel_url() . '?edit=' . $key]];   // opens the panel straight in this article's editor
     // who the article goes out under; a tap opens the list of the site's authors on this message
     $by = [['text' => '✍️ نویسنده: ' . byline_name(lang1(), $byline ?: byline_default()), 'callback_data' => "w:$key"]];
     if ($status === 'pending') return [[['text' => '🚀 انتشار همین حالا', 'callback_data' => "n:$key"], ['text' => '⏱ در نوبت بعدی', 'callback_data' => "p:$key"]],
                                        [$edit, ['text' => '❌ رد', 'callback_data' => "r:$key"]], $by];
     if ($status === 'queued') return [[['text' => '🚀 انتشار همین حالا', 'callback_data' => "n:$key"], ['text' => '❌ رد', 'callback_data' => "r:$key"]], [$edit], $by];
-    if ($status === 'published') return [$by];
-    if ($status === 'applied') return [[['text' => '↩️ برگردان به نسخه‌ی قبل', 'callback_data' => "b:$key"]]];
+    if ($status === 'published') return array_merge($rev, [$by]);
+    if ($status === 'applied') return array_merge([[['text' => '↩️ برگردان به نسخه‌ی قبل', 'callback_data' => "b:$key"]]], $rev);
     return [];
 }
 function set_buttons(array $s, string $key): void {
-    $kb = draft_buttons($key, $s['drafts'][$key]['status'] ?? '', (string)($s['drafts'][$key]['byline'] ?? ''));
+    $kb = draft_buttons($key, $s['drafts'][$key]['status'] ?? '', (string)($s['drafts'][$key]['byline'] ?? ''), review_wanted($s, $key));
     foreach ($s['drafts'][$key]['msgs'] ?? [] as [$c, $m]) tg('editMessageReplyMarkup', ['chat_id' => $c, 'message_id' => $m, 'reply_markup' => ['inline_keyboard' => $kb]]);
 }
 function settings_text(array $s): string {
@@ -56,6 +57,7 @@ function draft_body(array $a): string {
             . h($a[$l]['primary_keyword']) . (!empty($a[$l]['sources']) ? ' · منبع ' . fa_digits((string)count($a[$l]['sources'])) : '') . "\n"
             . ($legacy ? page_url($l, $a['slug'], (string)($a['key'] ?? ''), true) : post_url($l, $a['slug'])) . "\n";
     }
+    $t .= quality_line($a);
     if ($legacy) $t .= "\nصفحه‌ی قدیمی همین نشانی تا تأیید سر جایش می‌ماند؛ با انتشار، این مقاله جایش را می‌گیرد و نسخه‌ی قدیمی به پشتیبان می‌رود.";
     return $t . source_warn_text($a) . "\nپیش‌نمایش‌ها فعلاً از دید گوگل مخفی‌اند.";
 }
@@ -82,11 +84,109 @@ function update_body(array $a): string {
             . fa_digits((string)($st['src'][0] ?? '?')) . ' ← ' . fa_digits((string)source_count((string)($a[$l]['body_clean'] ?? ''))) . "\n"
             . 'صفحه‌ی فعلی: ' . post_url($l, $a['slug']) . "\n" . 'نسخه‌ی تازه: ' . page_url($l, $a['slug'], (string)($a['key'] ?? ''), true) . "\n";
     }
-    return $t . source_warn_text($a) . "\nتا تأیید نشود، صفحه‌ی منتشرشده دست نمی‌خورد. نشانی صفحه عوض نمی‌شود و تاریخ «به‌روزرسانی» روی صفحه می‌آید.";
+    return $t . quality_line($a) . source_warn_text($a) . "\nتا تأیید نشود، صفحه‌ی منتشرشده دست نمی‌خورد. نشانی صفحه عوض نمی‌شود و تاریخ «به‌روزرسانی» روی صفحه می‌آید.";
 }
 /** Updates of articles credited to these authors go live without approval (site.json "auto_update_bylines", default: the
  *  editorial team). Updates of articles under a person's name, e.g. the clinic's lead psychologist, still wait for approval. */
 function update_auto(array $a): bool { return in_array(byline_of($a), (array)site('auto_update_bylines', ['team']), true); }
+/** One line for the approval message, so the reader spends the time on the text, not on counting sources (idea 17). */
+function quality_line(array $a): string {
+    $p = $a[lang1()] ?? [];
+    if (!isset($p['short_answer']) && empty($p['sources'])) return '';          // an older-style draft: nothing to score
+    $bits = [];
+    $sa = trim((string)($p['short_answer'] ?? ''));
+    $bits[] = 'جواب کوتاه ' . ($sa !== '' ? '✓' : '✗');
+    $src = (array)($p['sources'] ?? []);
+    $top = count(array_filter($src, fn($x) => in_array($x['type'] ?? '', ['guideline', 'review'], true)));
+    $bits[] = 'منبع ' . fa_digits((string)count($src)) . ($src ? '، راهنما یا مرور ' . fa_digits((string)$top) : '');
+    if (!empty($a['clinical'])) $bits[] = 'بالینی، بخش کمک ' . (trim((string)($p['help_heading'] ?? '')) !== '' ? '✓' : '✗');
+    $bits[] = fa_digits((string)($p['words'] ?? 0)) . ' کلمه';
+    $w = count((array)($a['source_warnings'] ?? []));
+    if ($w) $bits[] = 'هشدار منبع ' . fa_digits((string)$w);
+    return "\n🔎 " . implode(' · ', $bits);
+}
+
+/* ---------------- scientific review («بازبینی کردم», only the registered reviewer) ---------------- */
+/** The review button shows under clinical articles that are live and not yet reviewed, once a reviewer is set (/reviewer). */
+function review_wanted(array $s, string $key): bool {
+    if (empty($s['reviewer']['cid'])) return false;
+    $d = $s['drafts'][$key] ?? [];
+    return !empty($d['clinical']) && empty($d['reviewed']) && in_array($d['status'] ?? '', ['published', 'applied'], true);
+}
+/** The key whose stored text is the live article: the original draft for an applied update, else the key itself. */
+function live_key(array $s, string $key): string {
+    $d = $s['drafts'][$key] ?? [];
+    if (!empty($d['update_of'])) return (string)($d['orig'] ?? '') ?: orig_key($s, (string)($d['slug'] ?? ''));
+    return $key;
+}
+function mark_reviewed(array &$s, string $key, string $note = ''): void {
+    $lk = live_key($s, $key);
+    if ($lk === '') throw new RuntimeException('مقاله‌ی منتشرشده‌ی این پیام پیدا نشد');
+    $a = live_dates(draft_load($lk));
+    $by = (string)($s['reviewer']['author'] ?? 'main');
+    $date = (string)($s['drafts'][$key]['reviewed'] ?? '') ?: date('Y-m-d');
+    foreach (langs() as $l) {
+        $a[$l]['reviewed'] = ['by' => $by, 'date' => $date, 'note' => mb_substr(trim(strip_tags($note)), 0, 600)];
+        write_file(page_dir($l, $a['slug']) . '/index.html', render_article($l, $a[$l], true));
+    }
+    draft_store($lk, $a);
+    $s['drafts'][$key]['reviewed'] = $date;
+    $s['drafts'][$lk]['reviewed'] = $date;
+    set_buttons($s, $key);
+    logline("reviewed {$a['slug']} by $by" . ($note !== '' ? ' with note' : ''));
+}
+function set_reviewer(array &$s, string $cid): string {
+    if ($cid === '0' || $cid === '') { $s['reviewer'] = null; return 'بازبین برداشته شد'; }
+    if (!in_array((int)$cid, $s['chat_ids'], true)) return 'این شخص عضو ربات نیست';
+    $s['reviewer'] = ['cid' => (int)$cid, 'author' => (string)site('reviewer_author', 'main')];
+    tg('sendMessage', ['chat_id' => (int)$cid, 'parse_mode' => 'HTML', 'text' => '🩺 شما بازبین علمی مقاله‌های نیک‌نگار شدید.' . "\n\n"
+        . 'زیر پیام مقاله‌های بالینیِ منتشرشده دکمه‌ی «🩺 بازبینی کردم» می‌آید. بعد از خواندن واقعی مقاله آن را بزنید؛ نام و تاریخ بازبینی روی صفحه می‌نشیند و می‌توانید دو سه جمله یادداشت بازبین هم بفرستید.']);
+    return '✔︎ بازبین: ' . (string)($s['members'][$cid]['name'] ?? $cid);
+}
+function reviewer_buttons(array $s): array {
+    $rows = [];
+    foreach ($s['chat_ids'] as $c) $rows[] = [['text' => (($s['reviewer']['cid'] ?? 0) === $c ? '✔︎ ' : '') . (string)($s['members'][(string)$c]['name'] ?? $c), 'callback_data' => "q:$c"]];
+    $rows[] = [['text' => '🚫 بدون بازبین', 'callback_data' => 'q:0']];
+    return $rows;
+}
+
+/* ---------------- pruning suggestions (site/prune.json in the content repo, idea 14) ---------------- */
+/** site/prune.json: {"candidates": [{"slug": "...", "reason": "۸ هفته بی‌نمایش"}]}, written by whoever reads Search Console.
+ *  Each new candidate comes once to the team with two buttons: out of Google's index (added to site/retired.json) or keep. */
+function prune_tick(array &$s): void {
+    if (!gh_can_write() || time() - (int)($s['prune_checked'] ?? 0) < 3600) return;
+    $s['prune_checked'] = time();
+    $r = gh_api('GET', '/contents/site/prune.json?ref=main');
+    if ($r['code'] !== 200) return;
+    $j = json_decode((string)base64_decode((string)($r['json']['content'] ?? '')), true);
+    foreach ((array)($j['candidates'] ?? []) as $c) {
+        $slug = (string)($c['slug'] ?? '');
+        if (!preg_match('/^[a-z0-9-]+$/', $slug) || isset($s['prune'][$slug])) continue;
+        $p = null;
+        foreach (posts(lang1()) as $x) if ($x['slug'] === $slug) $p = $x;
+        if (!$p) { $s['prune'][$slug] = ['status' => 'gone', 'at' => date('c')]; continue; }
+        $s['prune'][$slug] = ['status' => 'asked', 'at' => date('c')];
+        tg_all($s, '✂️ <b>پیشنهاد هرس:</b> ' . h((string)$p['title']) . "\n" . post_url(lang1(), $slug) . "\n" . h((string)($c['reason'] ?? '')),
+            [[['text' => '🚫 بیرون از ایندکس', 'callback_data' => "z:$slug"], ['text' => '✅ بماند', 'callback_data' => "Z:$slug"]]]);
+    }
+}
+/** Adds a slug (all languages) to site/retired.json; the kit applies it within minutes. */
+function retire_slug(array &$s, string $slug): bool {
+    for ($i = 0; $i < 3; $i++) {
+        $cur = gh_api('GET', '/contents/site/retired.json?ref=main');
+        if ($cur['code'] !== 200) return false;
+        $j = json_decode((string)base64_decode((string)$cur['json']['content']), true);
+        if (!is_array($j)) return false;
+        foreach (langs() as $l) { $list = (array)($j['noindex'][$l] ?? []); if (!in_array($slug, $list, true)) $list[] = $slug; $j['noindex'][$l] = $list; }
+        $body = json_encode($j, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) . "\n";
+        $put = gh_api('PUT', '/contents/site/retired.json', ['message' => "retired: $slug (pruned from Telegram)", 'branch' => 'main', 'content' => base64_encode($body), 'sha' => (string)$cur['json']['sha']]);
+        if (in_array($put['code'], [200, 201], true)) return true;
+        if (!in_array($put['code'], [409, 422], true)) return false;
+        usleep(700000);
+    }
+    return false;
+}
+
 /** Puts the text from before an applied update back on the live page (one tap in the messenger). */
 function rollback_update(array &$s, string $key): void {
     $d = &$s['drafts'][$key];
@@ -396,11 +496,13 @@ function check_drafts(array &$s): void {
         $s['drafts'][$key] = ['file' => $f['name'], 'slug' => $a['slug'], 'title' => $a[lang1()]['title'], 'status' => $status, 'msgs' => [], 'at' => date('c'),
                               'words' => $a[lang1()]['words'], 'kw' => $a[lang1()]['primary_keyword'], 'byline' => byline_of($a)];
         if (!empty($a['replace_legacy'])) $s['drafts'][$key]['legacy'] = true;
+        if (!empty($a['clinical'])) $s['drafts'][$key]['clinical'] = true;
         if (!empty($a['source_warnings'])) logline("source warnings {$a['slug']}: " . implode(' | ', $a['source_warnings']));
         if ($orig !== '') {
             $s['drafts'][$key]['update_of'] = $a['slug']; $s['drafts'][$key]['orig'] = $orig;
             $s['drafts'][$key]['note'] = (string)($a['update_note'] ?? '');
             if (!empty($a['source_warnings'])) $s['drafts'][$key]['src_warn'] = $a['source_warnings'];
+            $s['drafts'][$key]['quality'] = quality_line($a);
             foreach (langs() as $l) $s['drafts'][$key]['stats'][$l] = [(int)($a['update_stats'][$l]['words'][0] ?? 0), (int)$a[$l]['words'],
                 (int)($a['update_stats'][$l]['src'][0] ?? 0), source_count((string)($a[$l]['body_clean'] ?? ''))];
             if (update_auto($a) && empty($s['paused'])) {
@@ -482,10 +584,10 @@ function do_publish_update(array &$s, string $key, array $a): void {
     $auto = !empty($d['auto']);
     $msgs = tg_all($s, ($ok ? '♻️' : '⚠️') . ' <b>' . ($auto ? 'به‌روز شد (خودکار، مقاله‌ی تحریریه):' : 'به‌روز شد:') . '</b> ' . h($a[lang1()]['title'])
         . ($auto && !empty($d['note']) ? "\n" . h((string)$d['note']) : '') . "\n" . implode("\n", $urls)
-        . ($auto ? "\n" . update_stats_line($d) : '') . ($auto && !empty($d['src_warn']) ? "\n⚠️ منبع: " . h(implode(' · ', array_slice((array)$d['src_warn'], 0, 4))) : '')
+        . ($auto ? "\n" . update_stats_line($d) . (string)($d['quality'] ?? '') : '') . ($auto && !empty($d['src_warn']) ? "\n⚠️ منبع: " . h(implode(' · ', array_slice((array)$d['src_warn'], 0, 4))) : '')
         . "\n\n" . ($ok ? 'صفحه‌ی زنده با متن تازه چک شد؛ تاریخ به‌روزرسانی امروز است.' : 'به‌روز شد ولی چک نهایی کامل رد نشد؛ لاگ را ببین.')
         . ($auto ? "\nاگر نسخه‌ی تازه را نمی‌پسندی، «↩️ برگردان» متن قبلی را همان لحظه برمی‌گرداند." : '')
-        . actor_note($s), draft_buttons($key, 'applied'));
+        . actor_note($s), draft_buttons($key, 'applied', '', review_wanted($s, $key)));
     $d['msgs'] = array_merge((array)($d['msgs'] ?? []), $msgs);
     logline("updated {$a['slug']} verify=" . ($ok ? 'ok' : 'fail') . ' ' . implode(',', $done));
 }
@@ -632,6 +734,19 @@ function handle_update(array &$s, array $u): void {
         if (!in_array($cid, $s['chat_ids'], true)) { handle_stranger($s, $u['message']); return; }
         remember_member($s, $u['message']['from'] ?? []);
         set_actor($u['message']['from'] ?? []);
+        $wait = $s['await_note'][(string)$cid] ?? null;
+        if ($wait && (int)($u['message']['reply_to_message']['message_id'] ?? 0) === (int)$wait['mid'] && $text !== '' && $text[0] !== '/') {
+            unset($s['await_note'][(string)$cid]);
+            try { mark_reviewed($s, (string)$wait['key'], $text); tg('sendMessage', ['chat_id' => $cid, 'text' => '✔︎ یادداشت بازبین زیر مقاله نشست.']); }
+            catch (Throwable $e) { tg('sendMessage', ['chat_id' => $cid, 'text' => 'یادداشت ثبت نشد: ' . $e->getMessage()]); }
+            return;
+        }
+        if ($text === '/reviewer') {
+            $who = !empty($s['reviewer']['cid']) ? (string)($s['members'][(string)$s['reviewer']['cid']]['name'] ?? $s['reviewer']['cid']) : 'تعیین نشده';
+            tg('sendMessage', ['chat_id' => $cid, 'text' => '🩺 بازبین علمی: ' . $who . (is_owner($s, $cid) ? "\n\nبرای تعیین یا عوض کردن، روی نام بزن:" : '')]
+                + (is_owner($s, $cid) ? ['reply_markup' => ['inline_keyboard' => reviewer_buttons($s)]] : []));
+            return;
+        }
         if ($text === '/members' || $text === '👥 اعضا') {
             if (!is_owner($s, $cid)) { tg('sendMessage', ['chat_id' => $cid, 'parse_mode' => 'HTML', 'text' => members_text($s)]); return; }
             $kb = members_buttons($s);
@@ -713,6 +828,33 @@ function handle_update(array &$s, array $u): void {
         set_actor($cq['from'] ?? []);
         [$act, $arg] = array_pad(explode(':', $cq['data'] ?? '', 2), 2, '');
         $ack = fn($t) => tg('answerCallbackQuery', ['callback_query_id' => $cq['id'], 'text' => $t]);
+        if ($act === 'q') {                                         // choose the scientific reviewer: owner only
+            if (!is_owner($s, $cid)) { $ack('فقط مدیر می‌تواند بازبین را تعیین کند'); return; }
+            $ack(set_reviewer($s, preg_replace('/[^0-9\-]/', '', $arg)));
+            tg('editMessageReplyMarkup', ['chat_id' => $cid, 'message_id' => $cq['message']['message_id'], 'reply_markup' => ['inline_keyboard' => reviewer_buttons($s)]]);
+            return;
+        }
+        if ($act === 'y') {                                         // «بازبینی کردم»: only the reviewer
+            if ((int)($s['reviewer']['cid'] ?? 0) !== (int)($cq['from']['id'] ?? -1)) { $ack('فقط بازبین علمی می‌تواند این را بزند'); return; }
+            if (!empty($s['drafts'][$arg]['reviewed'])) { $ack('قبلاً بازبینی شده'); return; }
+            try { mark_reviewed($s, $arg); } catch (Throwable $e) { $ack('نشد: ' . $e->getMessage()); return; }
+            $ack('✔︎ ثبت شد');
+            $m = tg('sendMessage', ['chat_id' => $cid, 'text' => 'نام و تاریخ بازبینی روی صفحه نشست. اگر یادداشت بازبین دارید (دو سه جمله)، در جواب همین پیام بنویسید؛ وگرنه کاری لازم نیست.',
+                'reply_markup' => ['force_reply' => true, 'selective' => true]]);
+            $s['await_note'][(string)$cid] = ['key' => $arg, 'mid' => (int)($m['result']['message_id'] ?? 0), 'at' => time()];
+            notify_others($s, $cid, '🩺 «' . h((string)($s['drafts'][$arg]['title'] ?? $s['drafts'][$arg]['slug'] ?? '')) . '» بازبینی علمی شد.' . actor_note($s));
+            return;
+        }
+        if ($act === 'z' || $act === 'Z') {                         // pruning suggestion
+            $slug = preg_replace('/[^a-z0-9-]/', '', $arg);
+            if (($s['prune'][$slug]['status'] ?? '') !== 'asked') { $ack('قبلاً تصمیم گرفته شده'); return; }
+            if ($act === 'Z') { $s['prune'][$slug] = ['status' => 'kept', 'at' => date('c')]; $ack('می‌ماند'); }
+            elseif (retire_slug($s, $slug)) { $s['prune'][$slug] = ['status' => 'retired', 'at' => date('c')]; $ack('تا چند دقیقه‌ی دیگر از ایندکس بیرون می‌رود'); }
+            else { $ack('نوشتن در گیت‌هاب نشد؛ دوباره امتحان کن'); return; }
+            tg('editMessageReplyMarkup', ['chat_id' => $cid, 'message_id' => $cq['message']['message_id'], 'reply_markup' => ['inline_keyboard' => []]]);
+            notify_others($s, $cid, '✂️ ' . h($slug) . ': ' . ($act === 'Z' ? 'می‌ماند' : 'بیرون از ایندکس') . actor_note($s));
+            return;
+        }
         if (in_array($act, ['g', 'x', 'k'], true)) {               // access management: owner only
             $arg = preg_replace('/[^0-9\-]/', '', $arg);
             if (!is_owner($s, $cid)) { $ack('فقط مدیر می‌تواند اعضا را تغییر دهد'); return; }

@@ -383,6 +383,7 @@ function clean_sources(array $in, array &$errors, string $P): array {
             'publisher' => mb_substr(trim(strip_tags((string)($x['publisher'] ?? ''))), 0, 200),
             'author' => mb_substr(trim(strip_tags((string)($x['author'] ?? ''))), 0, 200),
             'year' => preg_match('/^(19|20)\d\d$/', $y) ? $y : '',
+            'type' => in_array((string)($x['type'] ?? ''), ['guideline', 'review', 'official', 'study'], true) ? (string)$x['type'] : '',
             'evidence' => mb_substr(trim(preg_replace('/\s+/u', ' ', strip_tags((string)($x['evidence'] ?? '')))), 0, 400)], fn($v) => $v !== '');
     }
     return $out;
@@ -496,6 +497,7 @@ function validate_draft(array $d, array &$errors, array &$warnings): array {
             'image_prompt' => mb_substr(trim(strip_tags((string)($d['image_prompt'] ?? ''))), 0, 1200)];
     if ($upd !== '') { $out['update_of'] = $upd; $out['update_note'] = mb_substr(trim(strip_tags((string)($d['update_note'] ?? ''))), 0, 500); }
     elseif (!empty($d['replace_legacy'])) $out['replace_legacy'] = true;
+    if (isset($d['clinical'])) $out['clinical'] = (bool)$d['clinical'];
     foreach (langs() as $lang) {
         if (!isset($d[$lang]) || !is_array($d[$lang])) { $errors[] = strtoupper($lang) . ': version missing'; continue; }
         $out[$lang] = prepare_lang($lang, $d[$lang], $slug, $date, $errors, $warnings);
