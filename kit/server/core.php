@@ -259,6 +259,12 @@ function schedule_clean($j): ?array {
         $out['slot_jitter_minutes'] = $v;
     }
     if (isset($j['weekly_report'])) $out['weekly_report'] = (bool)$j['weekly_report'];
+    if (isset($j['legacy_in_lists'])) $out['legacy_in_lists'] = (bool)$j['legacy_in_lists'];
+    if (isset($j['auto_update_bylines'])) {               // authors whose updates go live without approval; [] = every update waits for approval
+        $v = array_values(array_filter(array_map('strval', (array)$j['auto_update_bylines']), fn($x) => preg_match('/^[a-z0-9_-]{1,40}$/', $x)));
+        if (count($v) > 10) return null;
+        $out['auto_update_bylines'] = $v;
+    }
     if (isset($j['announce'])) {                           // optional note for the team, sent once with the change message
         $a = trim((string)$j['announce']);
         if ($a !== '' && mb_strlen($a) <= 3000) $out['announce'] = $a;
@@ -599,7 +605,10 @@ function do_publish(array &$s, string $key): void {
     $done = []; $urls = []; $ok = true;
     foreach (langs() as $lang) {
         $a[$lang]['date'] = $today;
-        $done = array_merge($done, array_map(fn($x) => "$lang $x", publish_side_effects($lang, $a[$lang])));
+        // a site whose old articles have hand-made cards (site/schedule.json "legacy_in_lists": false) keeps the old card, which already
+        // points at this address; adding the article to the kit's lists would show it twice
+        if (empty($a['replace_legacy']) || site('legacy_in_lists', true)) $done = array_merge($done, array_map(fn($x) => "$lang $x", publish_side_effects($lang, $a[$lang])));
+        else $done[] = "$lang lists kept (old card)";
         write_file(L($lang)['dir'] . '/' . $a['slug'] . '/index.html', render_article($lang, $a[$lang], true));   // an old page's index.html is backed up first
         if (!empty($a['replace_legacy'])) {
             $prev = page_dir($lang, $a['slug'], $key, true);
