@@ -111,16 +111,39 @@ def main():
     ht = os.path.join(pub, '.htaccess')
     root = read(ht) if os.path.isfile(ht) else ''
     if HT_BEGIN in root: bad.append('ریدایرکت‌ها قبلاً در .htaccess اضافه شده')
-    for slug in MERGE:
-        if re.search(r'^\s*(Redirect|RewriteRule)[^\n]*blog/%s\b' % re.escape(slug), root, re.M):
-            bad.append('برای /blog/%s/ از قبل قاعده‌ای در .htaccess هست' % slug)
+    # ریدایرکت‌های قدیمی (مثلاً نشانی فارسی وردپرس) که به این مقاله‌ها می‌رسند، مستقیم به مقصد تازه بروند
+    hts = {}
+    for f in (ht, os.path.join(pub, 'blog', '.htaccess')):
+        if not os.path.isfile(f): continue
+        t = read(f); out = []; changed = 0
+        for line in t.split('\n'):
+            tok = line.split()
+            if not tok or tok[0] not in ('Redirect', 'RedirectMatch', 'RedirectPermanent', 'RewriteRule'):
+                out.append(line); continue
+            if tok[0] == 'RewriteRule' and len(tok) >= 3: pi, ti = 1, 2
+            elif len(tok) >= 3: pi, ti = len(tok) - 2, len(tok) - 1
+            else: out.append(line); continue
+            for slug, dest in MERGE.items():
+                one = r'(?<![a-z0-9-])%s(?![a-z0-9-])' % re.escape(slug)
+                tgt = re.fullmatch(r'(?:%s)?/?blog/%s/?' % (re.escape(SITE), re.escape(slug)), tok[ti])
+                if tgt:
+                    tok[ti] = dest; changed += 1
+                    print('  %s\n    → %s' % (line.strip(), ' '.join(tok)))
+                    line = ' '.join(tok)
+                elif re.search(one, tok[pi]) and 'blog' in tok[pi]:
+                    bad.append('در %s قاعده‌ای هست که نشانی /blog/%s/ را به جای دیگری می‌برد: %s' % (os.path.relpath(f, pub), slug, line.strip()))
+            out.append(line)
+        if changed: hts[f] = ('\n'.join(out), changed)
+    if hts: print('ریدایرکت قدیمی که مستقیم به مقصد تازه می‌رود: %d' % sum(c for _, c in hts.values()))
     if bad:
         print('\nمتوقف شد، هیچ فایلی عوض نشد:\n- ' + '\n- '.join(sorted(set(bad)))); return False
 
     # ---------- قدم دوم: اجرا ----------
     os.makedirs(BK, exist_ok=True)
     print('\nپشتیبان:', BK)
-    # ۱) ریدایرکت ۳۰۱، بالای .htaccess تا پیش از هر قاعده‌ی دیگری خوانده شود
+    # ۱) ریدایرکت‌های قدیمی مستقیم می‌شوند، و ریدایرکت ۳۰۱ تازه بالای .htaccess می‌آید
+    for f, (t, c) in hts.items(): save(pub, f, t)
+    if ht in hts: root = hts[ht][0]
     rules = [HT_BEGIN] + ['RedirectMatch 301 ^/blog/%s/?$ %s' % (s, d) for s, d in MERGE.items()] + ['# END merged articles']
     if root: save(pub, ht, '\n'.join(rules) + '\n\n' + root)
     else: open(ht, 'w', encoding='utf-8').write('\n'.join(rules) + '\n')
