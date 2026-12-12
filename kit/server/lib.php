@@ -872,10 +872,30 @@ function publish_side_effects(string $lang, array $a): array {
     return $done;
 }
 
+/** IndexNow key: the secret from install, else site.json "indexnow_key", else a key file already in public_html (<hex>.txt holding its own name). */
+function indexnow_key(): string {
+    static $k = null;
+    if ($k !== null) return $k;
+    $k = (string)(INDEXNOW_KEY ?: site('indexnow_key', ''));
+    if ($k === '' && is_dir(PUB)) foreach ((array)glob(PUB . '/*.txt') as $f) {
+        $n = basename((string)$f, '.txt');
+        if (preg_match('/^[a-f0-9]{16,64}$/i', $n) && trim((string)@file_get_contents((string)$f)) === $n) { $k = $n; break; }
+    }
+    return $k;
+}
+
 function indexnow(array $urls): string {
-    if (!INDEXNOW_KEY) return 'no key';
-    $r = http((string)site('indexnow_endpoint', 'https://api.indexnow.org/indexnow'), ['host' => (string)parse_url(SITE, PHP_URL_HOST), 'key' => INDEXNOW_KEY,
-        'keyLocation' => SITE . '/' . INDEXNOW_KEY . '.txt', 'urlList' => $urls], 20);
+    if (site('indexnow', true) === false) return 'off';
+    $key = indexnow_key();
+    if ($key === '') return 'no key';
+    $urls = array_values(array_unique(array_filter($urls)));
+    if (!$urls) return 'no urls';
+    $down = AB . '/state/indexnow-down.txt';          // hosts that cannot reach the endpoint (e.g. in Iran) skip it for a day instead of waiting on every publish
+    if (is_file($down) && time() - (int)@filemtime($down) < 86400) return 'unreachable (skipped)';
+    $r = http((string)site('indexnow_endpoint', 'https://api.indexnow.org/indexnow'), ['host' => (string)parse_url(SITE, PHP_URL_HOST), 'key' => $key,
+        'keyLocation' => SITE . '/' . $key . '.txt', 'urlList' => $urls], 15);
+    if ($r['code'] === 0) { @file_put_contents($down, (string)$r['err']); return 'unreachable'; }
+    @unlink($down);
     return (string)$r['code'];
 }
 
