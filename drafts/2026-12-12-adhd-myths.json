@@ -1,0 +1,101 @@
+{
+ "slug": "adhd-myths",
+ "date": "2026-12-12",
+ "byline": "team",
+ "clinical": true,
+ "question_type": "definition",
+ "image_prompt": "A man in his thirties standing at a kitchen counter in a small apartment abroad, holding a stack of paper envelopes in one hand and his phone in the other, looking at a wall calendar crowded with notes, morning light from a window.",
+ "image_queries": [
+  "man kitchen envelopes phone",
+  "wall calendar notes apartment",
+  "man reading mail morning"
+ ],
+ "fa": {
+  "title": "باورهای غلط درباره نقص توجه، از «در ایران کسی نداشت» تا «یک تست کافی است»",
+  "seo_title": "باورهای غلط درباره نقص توجه؛ برای ایرانیان خارج",
+  "meta_description": "هفت باور غلط درباره نقص توجه که ایرانیان خارج از کشور زیاد می‌شنوند، از «مد شده» تا «حواس‌پرتی‌ام از مهاجرت است»، و اینکه ارزیابی درست چطور انجام می‌شود.",
+  "excerpt": "نقص توجه تازه مد نشده، فقط مال بچه‌ها نیست و با یک پرسشنامه تشخیص داده نمی‌شود. هفت باور رایج میان ایرانیان خارج از کشور و واقعیت هر کدام.",
+  "primary_keyword": "باورهای غلط درباره نقص توجه",
+  "short_answer": "باورهای غلط درباره نقص توجه بیشتر این‌هاست: اینکه تازه مد شده، فقط مال بچه‌هاست، با یک تست یا پرسشنامه‌ی اینترنتی تشخیص داده می‌شود و تشخیص یعنی حتماً دارو. نقص توجه یک اختلال رشدی عصبی است که اغلب تا بزرگسالی می‌ماند و تشخیصش به ارزیابی کامل، یعنی پرسشنامه‌ها کنار مصاحبه‌ی بالینی و تاریخچه‌ی کودکی، نیاز دارد.",
+  "body_html": "<p>خیلی از ایرانی‌های خارج از کشور اولین بار وقتی به نقص توجه فکر می‌کنند که از ایران دور شده‌اند: کار تازه، زبان تازه و کاغذبازی تازه، و ناگهان کارهایی که قبلاً با هزار ترفند جمع می‌شد، دیگر جمع نمی‌شود. همین لحظه پر از حرف‌های قطعی است که از فامیل، دوستان یا ویدیوهای کوتاه شنیده‌ای. هفت باور زیر بیشتر از بقیه آدم را به اشتباه می‌اندازند.</p>\n<h2>«در ایران کسی این چیزها را نداشت؛ تازه مد شده»</h2>\n<p>نقص توجه پدیده‌ی تازه‌ای نیست؛ <a href=\"https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd\">یک اختلال رشدی عصبی است</a> که از کودکی شروع می‌شود. چیزی که تازه است، شناختن آن است. خیلی از ایرانی‌ها در مدرسه‌هایی بزرگ شده‌اند که بچه‌ی حواس‌پرت را «تنبل» یا «بازیگوش» صدا می‌کردند و کسی به ارزیابی فکر نمی‌کرد.</p>\n<p>اینکه پدر یا عمه‌ات هم همیشه کلیدش را گم می‌کرد و کارها را لحظه‌ی آخر انجام می‌داد، دلیل بر نبودن نقص توجه نیست. گاهی فقط یعنی کسی آن موقع اسمی برایش نداشت.</p>\n<h2>«مال بچه‌هاست؛ بزرگسال‌ها نقص توجه نمی‌گیرند»</h2>\n<p>نشانه‌ها از کودکی شروع می‌شوند، ولی <a href=\"https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd\">معمولاً تا نوجوانی و بزرگسالی ادامه پیدا می‌کنند</a>. شکلشان با سن عوض می‌شود: بی‌قراری بدنی کمتر می‌شود و جایش را بی‌قراری ذهنی، عقب انداختن کارها و فراموش کردن قرارها می‌گیرد.</p>\n<p>در مهاجرت این نشانه‌ها پررنگ‌تر دیده می‌شوند، چون ساختارهای قدیمی از دست رفته‌اند: خانواده‌ای که یادت می‌انداخت، همکاری که کار را دنبال می‌کرد، شهری که راه‌هایش را از بر بودی. برای همین خیلی‌ها اولین بار در سی یا چهل‌سالگی و در کشوری دیگر سراغ ارزیابی می‌روند.</p>\n<h2>«حواس‌پرتی‌ام از مهاجرت است، پس نقص توجه نیست»</h2>\n<p>این باور هم درست است و هم نادرست. استرس اقامت، کم‌خوابی، فکر کردن به زبان دوم و دلتنگی واقعاً تمرکز را پایین می‌آورند و گاهی چیزی شبیه نقص توجه می‌سازند. اگر این‌ها پشت مشکل باشند، مقاله‌ی <a href=\"/blog/anxiety-after-immigration/\">اضطراب بعد از مهاجرت</a> احتمالاً به حالت نزدیک‌تر است.</p>\n<p>نکته‌ی تعیین‌کننده زمان شروع است. اگر حواس‌پرتی بعد از مهاجرت شروع شده، احتمال زیادی دارد که به استرس همین دوره مربوط باشد. اگر از دبستان همراهت بوده و مهاجرت فقط آن را بیرون ریخته، ارزیابی نقص توجه ارزشش را دارد. جدا کردن این دو کار یک مصاحبه‌ی بالینی دقیق است، نه حدس.</p>\n<p>گاهی هر دو با هم هستند: نقص توجهی که سال‌ها زیر نظم زندگی در ایران پوشیده مانده بود، حالا با فشار مهاجرت یک‌جا بیرون زده است. در این حالت هم ارزیابی کمک می‌کند بفهمی کدام بخش از مشکل به کدام مربوط است و از کجا باید شروع کرد.</p>\n<h2>«یک تست یا یک پرسشنامه‌ی اینترنتی کافی است»</h2>\n<p>پرسشنامه‌های آنلاین برای غربالگری خوب‌اند و تست‌های کامپیوتری هم اطلاعات دقیقی از توجه می‌دهند. ولی <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8328933/\">بیانیه‌ی اجماع بین‌المللی متخصصان نقص توجه</a> صریح می‌گوید این اختلال را نمی‌شود فقط با پرسشنامه، تست‌های عصب‌روان‌شناختی یا تصویربرداری مغز تشخیص داد. اضطراب، افسردگی و کم‌خوابی هم همان نمره‌ها را بالا می‌برند.</p>\n<p>نمره‌ی بالا در یک پرسشنامه یعنی موضوع ارزش بررسی دارد. تشخیص وقتی معنا پیدا می‌کند که نتیجه‌ی پرسشنامه‌ها کنار تاریخچه‌ی کودکی و اثر نشانه‌ها در کار و رابطه دیده شود.</p>\n<h2>«بیش‌فعال نیستم، پس نقص توجه ندارم»</h2>\n<p>همه‌ی آدم‌های دارای نقص توجه پرتحرک نیستند. <a href=\"https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd\">در بعضی افراد نشانه‌های بی‌توجهی از همه پررنگ‌تر است</a> و از بیرون فقط یک آدم خیال‌باف و کمی شلخته دیده می‌شود. چنین کسی معمولاً سال‌ها با یادآور گوشی، فهرست کارها و بی‌خوابی شب امتحان کمبودش را جبران کرده است.</p>\n<p>این ترفندها تا جایی کار می‌کنند که حجم مسئولیت کم باشد. وقتی کار، بچه و کارهای اداری کشور تازه هم‌زمان می‌شوند، معمولاً دیگر کافی نیستند.</p>\n<h2>«تشخیص یعنی حتماً دارو، آن هم در کشوری که پزشکش فارسی نمی‌فهمد»</h2>\n<p>تشخیص و درمان دو تصمیم جدا هستند. درمان‌های رایج <a href=\"https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd\">هم دارو را شامل می‌شوند و هم مداخله‌های روانی‌اجتماعی مثل درمان شناختی‌رفتاری (CBT)</a>. اینکه دارو لازم باشد یا نه به شدت نشانه‌ها و شرایط زندگی‌ات بستگی دارد و تصمیمش با روانپزشک است؛ اگر لازم شد، هماهنگی با پزشک محل زندگی‌ات هم بخشی از کار است.</p>\n<p>برای خیلی‌ها، همین که بالاخره بفهمند چرا سال‌ها با کارهای ساده کلنجار رفته‌اند، قدم اول درمان است.</p>\n<h2>«نقص توجه یعنی تنبلی؛ اگر بخواهی می‌توانی»</h2>\n<p>خیلی از ایرانی‌ها این جمله را از بچگی شنیده‌اند و هنوز هم در خانواده‌ها زیاد گفته می‌شود. نقص توجه ضعف اخلاقی یا کم‌کاری نیست. آدمی که آن را دارد معمولاً بیشتر از بقیه زحمت می‌کشد و نتیجه‌ی کمتری می‌گیرد، و سرزنش «حواست کجاست؟» فقط احساس شرم را بیشتر می‌کند.</p>\n<p>برنامه‌ریزی، یادآور و شکستن کار به قدم‌های کوچک کمک می‌کنند، ولی جای ارزیابی و درمان را نمی‌گیرند. اگر سال‌هاست همه‌ی این ترفندها را امتحان کرده‌ای و باز هم کم آورده‌ای، مشکل از اراده‌ات نیست.</p>\n<h2>ارزیابی نقص توجه به فارسی، وقتی نشانه‌ها از کودکی بوده</h2>\n<p>اگر حواس‌پرتی، فراموشی یا عقب انداختن کارها از بچگی همراهت بوده و حالا در کار، درس یا رابطه دردسر درست کرده، وقت یک ارزیابی کامل است. توضیح دادن کودکی‌ات، مدرسه‌ات و حرف‌هایی که آن موقع می‌شنیدی به زبان مادری خیلی راحت‌تر است. <a href=\"/services/attention-assessment/\">ارزیابی توجه و تمرکز</a> نیک‌مایند آنلاین و به فارسی انجام می‌شود و با پرسشنامه‌ها و مصاحبه‌ی بالینی روشن می‌کند مشکل از نقص توجه است یا از چیز دیگری. اگر نمی‌دانی از کجا شروع کنی، <a href=\"/#precounsel\">مسیریابی درمان</a> کمکت می‌کند مسیر درست را پیدا کنی. برای فشارهای کلی‌تر این دوره هم صفحه‌ی <a href=\"/blog/mental-health-after-immigration/\">سلامت روان بعد از مهاجرت</a> را ببین.</p>\n<p>اگر پدر و مادرت در ایران‌اند، حرف‌هایشان درباره‌ی بچگی‌ات و عکس کارنامه‌های دبستان برای ارزیابی خیلی کمک می‌کند. لازم نیست چیزی را از قبل ثابت کنی؛ همین که بدانی کدام کارها همیشه برایت سخت‌تر از بقیه بوده، شروع خوبی است.</p>\n<p>اگر کنار مشکل تمرکز ناامیدی شدید یا فکر آسیب به خودت داری، منتظر ارزیابی نمان و همین حالا با اورژانس محل زندگی‌ات تماس بگیر (اروپا ۱۱۲، آمریکا و کانادا ۹۱۱ یا ۹۸۸، بریتانیا ۹۹۹، استرالیا ۰۰۰).</p>",
+  "help_heading": "ارزیابی نقص توجه به فارسی، وقتی نشانه‌ها از کودکی بوده",
+  "faq": [
+   {
+    "q": "استرس مهاجرت می‌تواند شبیه نقص توجه باشد؟",
+    "a": "بله. کم‌خوابی، استرس اقامت و فکر کردن به زبان دوم تمرکز را پایین می‌آورند. فرق اصلی این است که نشانه‌های نقص توجه از کودکی شروع شده‌اند، نه بعد از مهاجرت."
+   },
+   {
+    "q": "ارزیابی نقص توجه آنلاین هم انجام می‌شود؟",
+    "a": "بله. پرسشنامه‌ها با لینک فرستاده می‌شوند و مصاحبه‌ی بالینی در جلسه‌ی آنلاین انجام می‌شود؛ فقط تست کامپیوتری حضوری در مسیر آنلاین نیست."
+   },
+   {
+    "q": "اگر تشخیص بگیرم، باید دارو بخورم؟",
+    "a": "نه لزوماً. تصمیم دارو با روانپزشک است و درمان شناختی‌رفتاری و یاد گرفتن مهارت‌ها هم بخشی از درمان است."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Attention-Deficit/Hyperactivity Disorder (ADHD)",
+    "publisher": "National Institute of Mental Health (NIMH)",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd",
+    "type": "official",
+    "evidence": "Symptoms begin in childhood and usually continue into the teen years and adulthood."
+   },
+   {
+    "title": "The World Federation of ADHD International Consensus Statement: 208 Evidence-based Conclusions about the Disorder",
+    "publisher": "Neuroscience & Biobehavioral Reviews",
+    "author": "Faraone SV, et al.",
+    "year": "2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8328933/",
+    "type": "review",
+    "evidence": "It cannot be diagnosed by rating scales alone, neuropsychological tests, or methods for imaging the brain."
+   }
+  ]
+ },
+ "en": {
+  "title": "ADHD Myths Iranians Abroad Often Hear, From 'It Is a Trend' to 'One Test Is Enough'",
+  "seo_title": "ADHD Myths: What Iranians Abroad Get Wrong",
+  "meta_description": "Seven ADHD myths that Iranians abroad often hear, from 'it is just a trend' to 'my focus is bad because I moved', and how a proper assessment is done.",
+  "excerpt": "ADHD is not a trend, not only a childhood problem and not diagnosed by one questionnaire. Seven common beliefs among Iranians abroad, and the facts.",
+  "primary_keyword": "ADHD myths",
+  "short_answer": "Common ADHD myths are that it is a new trend, that only children have it, that one test or online questionnaire can diagnose it, and that a diagnosis always means medication. ADHD is a neurodevelopmental disorder that often lasts into adulthood, and diagnosing it takes a full assessment: questionnaires together with a clinical interview and childhood history.",
+  "body_html": "<p>Many Iranians abroad first wonder about ADHD after they move. A new job, a new language and a new pile of paperwork arrive at once, and the tricks that used to hold daily life together stop working. That moment comes with plenty of confident advice from relatives, friends and short videos. Seven beliefs in particular send people the wrong way.</p>\n<h2>\"Nobody had this back in Iran; it is just a trend\"</h2>\n<p>ADHD is not new. It is <a href=\"https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd\">a neurodevelopmental disorder</a> that starts in childhood. What is new is recognising it. Many Iranians grew up in schools where a distracted child was called lazy or playful, and nobody thought of an assessment.</p>\n<p>If your father or aunt always lost their keys and did everything at the last minute, that is not proof that ADHD does not exist. Sometimes it only means nobody had a name for it then.</p>\n<h2>\"It is a childhood thing; adults do not have ADHD\"</h2>\n<p>Symptoms start in childhood, but they <a href=\"https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd\">usually continue into the teen years and adulthood</a>. Their shape changes with age: physical restlessness fades and is replaced by restless thoughts, putting tasks off and missing appointments.</p>\n<p>After migration these signs often stand out more, because the old structures are gone: the family that reminded you, the colleague who followed up, the city whose streets you knew by heart. That is why many people first look for an assessment in their thirties or forties, in another country.</p>\n<h2>\"My focus is bad because I moved, so it cannot be ADHD\"</h2>\n<p>This belief is half right. Residence stress, poor sleep, thinking in a second language and homesickness really do lower concentration, and together they can look a lot like ADHD. If those are behind it, the article on <a href=\"/en/blog/anxiety-after-immigration/\">anxiety after immigration</a> may fit you better.</p>\n<p>The deciding point is when it began. If the distraction started after the move, the stress of this period is a likely cause. If it has been with you since primary school and migration simply exposed it, an ADHD assessment is worth it. Telling the two apart takes a careful clinical interview, not a guess.</p>\n<h2>\"One test or one online questionnaire is enough\"</h2>\n<p>Online questionnaires are useful for screening, and computer tests give precise information about attention. But <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8328933/\">the international consensus statement on ADHD</a> says plainly that the disorder cannot be diagnosed by rating scales, neuropsychological tests or brain imaging alone. Anxiety, depression and lack of sleep push the same scores up.</p>\n<p>A high score means the question deserves a closer look. A diagnosis only makes sense once the questionnaires are read together with your childhood history and the effect of the symptoms on work and relationships.</p>\n<h2>\"I am not hyperactive, so I do not have ADHD\"</h2>\n<p>Not everyone with ADHD is restless or talkative. <a href=\"https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd\">For some people, inattention symptoms are the strongest</a>, and from the outside they just look dreamy and a little disorganised. Someone like this has usually spent years making up for it with phone reminders, to-do lists and all-nighters before exams.</p>\n<p>Those tricks work while responsibilities stay small. When a job, children and the paperwork of a new country arrive together, they are usually no longer enough.</p>\n<h2>\"A diagnosis means medication, from a doctor who does not speak my language\"</h2>\n<p>Diagnosis and treatment are two separate decisions. Standard treatments <a href=\"https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd\">include medication and psychosocial interventions such as cognitive behavioural therapy (CBT)</a>. Whether medication is needed depends on how strong the symptoms are and on your circumstances, and that decision belongs to a psychiatrist; if it is needed, working with your local doctor is part of the plan.</p>\n<p>For many people, finally understanding why simple tasks were such a struggle for so long is the first step of treatment.</p>\n<h2>\"ADHD is just laziness; you could do it if you tried\"</h2>\n<p>Many Iranians heard this sentence as children, and it is still common in families. ADHD is not a moral weakness or a lack of effort. People who have it usually work harder than others for smaller results, and being told \"where is your head?\" only adds shame.</p>\n<p>Planning, reminders and breaking tasks into small steps help, but they do not replace an assessment and treatment. If you have tried every trick for years and still fall short, the problem is not your willpower.</p>\n<h2>An ADHD assessment in Farsi when the signs go back to childhood</h2>\n<p>If distraction, forgetting or putting things off has been with you since childhood and now causes trouble at work, in study or in a relationship, a full assessment makes sense. Describing your childhood, your school and the things you were told back then is far easier in your first language. The <a href=\"/en/services/attention-assessment/\">ADHD assessment</a> at NikMind runs online in Farsi or English and uses questionnaires and a clinical interview to tell ADHD apart from other causes. If you are not sure where to begin, <a href=\"/en/#precounsel\">therapy matching</a> helps you find the right path.</p>\n<p>If your parents are in Iran, what they remember about your childhood and photos of your primary school report cards help a lot. You do not have to prove anything beforehand; knowing which tasks were always harder for you than for others is a good start.</p>\n<p>If you are also feeling deeply hopeless or having thoughts of harming yourself, do not wait for an assessment: call your local emergency number now (112 in Europe, 911 or 988 in the US and Canada, 999 in the UK, 000 in Australia).</p>",
+  "help_heading": "An ADHD assessment in Farsi when the signs go back to childhood",
+  "faq": [
+   {
+    "q": "Can migration stress look like ADHD?",
+    "a": "Yes. Poor sleep, residence stress and thinking in a second language all lower concentration. The main difference is that ADHD symptoms started in childhood, not after the move."
+   },
+   {
+    "q": "Can an ADHD assessment be done online?",
+    "a": "Yes. Questionnaires are sent by link and the clinical interview happens in an online session; only the in-clinic computer test is not part of the online route."
+   },
+   {
+    "q": "Does a diagnosis mean I have to take medication?",
+    "a": "Not necessarily. Medication is a psychiatrist's decision, and cognitive behavioural therapy and learning practical skills are also part of treatment."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Attention-Deficit/Hyperactivity Disorder (ADHD)",
+    "publisher": "National Institute of Mental Health (NIMH)",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd",
+    "type": "official",
+    "evidence": "Symptoms begin in childhood and usually continue into the teen years and adulthood."
+   },
+   {
+    "title": "The World Federation of ADHD International Consensus Statement: 208 Evidence-based Conclusions about the Disorder",
+    "publisher": "Neuroscience & Biobehavioral Reviews",
+    "author": "Faraone SV, et al.",
+    "year": "2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8328933/",
+    "type": "review",
+    "evidence": "It cannot be diagnosed by rating scales alone, neuropsychological tests, or methods for imaging the brain."
+   }
+  ]
+ }
+}
