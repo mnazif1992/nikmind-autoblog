@@ -58,7 +58,7 @@
   },
   {
    "slug": "homesickness-family-after-immigration",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 1؛ fa 58 نمایش، جایگاه 6.2؛ en 14 نمایش، جایگاه 9.1",
    "queries": {
     "fa": [
@@ -75,7 +75,8 @@
       "position": 18
      }
     ]
-   }
+   },
+   "drafted": "2026-12-12"
   },
   {
    "slug": "regret-immigration-australia",
