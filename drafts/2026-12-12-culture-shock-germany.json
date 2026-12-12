@@ -1,0 +1,175 @@
+{
+ "slug": "culture-shock-germany",
+ "update_of": "culture-shock-germany",
+ "update_note": "برنده‌های گوگل فهرست‌وار و پرجزئیات بودند (یکشنبه‌ی تعطیل، ساعت سکوت، پول نقد، تفکیک زباله)؛ جدول ۱۱ غافلگیری با «چه کمک می‌کند» اضافه شد. جواب کوتاه، ۶ منبع (مرور نظام‌مند فرهنگ‌پذیری، WHO، BAMF، gesund.bund.de، دو صفحه‌ی Berlin.de)، مرز عادی و بالینی، ۱۱۲ و ۱۱۶ ۱۲۳، لینک صفحه‌ی آلمان؛ پیوندهای بازنشسته و نام قدیمی خدمت حذف شد.",
+ "byline": "team",
+ "clinical": true,
+ "question_type": "place",
+ "new_cover": true,
+ "image_prompt": "A man in his early thirties standing outside a closed neighbourhood bakery on a quiet Sunday morning in a German residential street, holding an empty cloth shopping bag and looking at the dark shop window, cobblestones, parked bicycles and shuttered shops around him, grey autumn light.",
+ "image_queries": [
+  "man closed shop street",
+  "empty sunday street bicycles",
+  "man shopping bag sidewalk"
+ ],
+ "date": "2026-12-12",
+ "fa": {
+  "title": "شوک فرهنگی در آلمان: ۱۱ غافلگیری رایج و اثرشان روی روان",
+  "seo_title": "شوک فرهنگی در آلمان؛ ۱۱ غافلگیری و راه کنار آمدن",
+  "meta_description": "شوک فرهنگی در آلمان از یکشنبه‌های تعطیل، ساعت سکوت، رک‌گویی و Termin شروع می‌شود. جدول غافلگیری‌ها، اثرشان روی روان و نشانه‌های نیاز به کمک.",
+  "excerpt": "یازده غافلگیری رایج زندگی در آلمان برای ایرانی‌ها، منطقی که پشتشان است، اثرشان روی روان و اینکه کی وقت مراجعه است.",
+  "primary_keyword": "شوک فرهنگی در آلمان",
+  "short_answer": "شوک فرهنگی در آلمان بیشتر از جزئیات روزمره می‌آید: یکشنبه‌های تعطیل، ساعت‌های سکوت، رک‌گویی، Termin برای هر کاری و دوستی‌هایی که دیر گرم می‌شوند. این خستگی و دلخوری در ماه‌های اول طبیعی است و با شناختن قاعده‌ها معمولاً کم می‌شود. اگر بیش از دو هفته، بیشتر روزها خواب، حال یا کارت را به هم ریخت، وقت مراجعه است.",
+  "body_html": "<p>برای خیلی از ایرانی‌هایی که به آلمان می‌آیند، سخت‌ترین بخش ماه‌های اول نه زبان است و نه کار. سختی در قاعده‌های نانوشته است: کارهایی که آلمانی‌ها بی‌فکر انجام می‌دهند و تو باید یکی‌یکی، و گاهی با یک تذکر، یادشان بگیری. هر کدام جداگانه کوچک است. روی هم که جمع شوند، ذهن را مدام در حالت «نکند اشتباه کنم» نگه می‌دارند و همین حالت است که آدم را خسته می‌کند.</p>\n<h2>غافلگیری‌های رایج زندگی در آلمان، در یک نگاه</h2>\n<p>آلمان یک‌دست نیست و زندگی در برلین با یک شهر کوچک در بایرن فرق دارد. با این حال، این موارد بین ایرانی‌ها بارها تکرار می‌شود:</p>\n<table><thead><tr><th>غافلگیری</th><th>پشتش چیست</th><th>چه کمک می‌کند</th></tr></thead><tbody>\n<tr><td>یکشنبه‌ی تعطیل</td><td>روز استراحت است و بیشتر مغازه‌ها بسته‌اند</td><td>خرید را شنبه انجام بده و یکشنبه را برای پیاده‌روی و تماس با خانواده نگه دار</td></tr>\n<tr><td>ساعت‌های سکوت</td><td>آرامش شب و روز تعطیل حق همسایه‌هاست</td><td>لباسشویی و جاروبرقی را به ساعت‌های روز ببر و مقررات ساختمانت را بپرس</td></tr>\n<tr><td>رک‌گویی</td><td>حرف مستقیم برای خیلی‌ها یعنی صداقت، نه تحقیر</td><td>نقد کارت را از ارزش خودت جدا کن</td></tr>\n<tr><td>«نه»ی بی‌تعارف</td><td>تعارف رسم نیست؛ «نه، ممنون» یعنی واقعاً نه</td><td>اگر چیزی می‌خواهی، همان بار اول بگو</td></tr>\n<tr><td>Termin برای همه‌چیز</td><td>کار اداری و پزشکی با وقت قبلی جلو می‌رود</td><td>زود اقدام کن و همه‌ی وقت‌ها را در یک تقویم نگه دار</td></tr>\n<tr><td>نامه‌های کاغذی اداری</td><td>بیشتر مکاتبه‌ی رسمی با پست می‌رسد و مهلت دارد</td><td>یک پوشه برای نامه‌ها و یک فهرست مهلت‌ها بساز</td></tr>\n<tr><td>Sie و du</td><td>رسمی حرف زدن نشانه‌ی احترام است، نه سردی</td><td>بگذار طرف مقابل پیشنهاد du را بدهد</td></tr>\n<tr><td>دوستی آهسته</td><td>رابطه دیر شروع می‌شود ولی معمولاً ماندگار است</td><td>در یک جمع ثابت و هفتگی شرکت کن</td></tr>\n<tr><td>تفکیک زباله و Pfand</td><td>زباله چند سطل جدا دارد و خیلی از بطری‌ها ودیعه دارند</td><td>راهنمای سطل‌ها را از همسایه یا مدیر ساختمان بپرس</td></tr>\n<tr><td>پول نقد</td><td>بعضی جاها هنوز کارت قبول نمی‌کنند</td><td>همیشه کمی پول نقد همراهت باشد</td></tr>\n<tr><td>زمستان خاکستری</td><td>روزهای کوتاه و ابری انرژی را پایین می‌آورد</td><td>هر روز کمی نور روز ببین و ساعت خوابت را ثابت نگه دار</td></tr>\n</tbody></table>\n<h3>یکشنبه و ساعت سکوت: آرامشی که اول شبیه تنهایی است</h3>\n<p>در برلین، طبق سایت رسمی شهر، <a href=\"https://www.berlin.de/en/tourism/travel-information/1740536-2862820-shopping-hours-sunday-shopping.en.html\">مغازه‌ها یکشنبه‌ها و روزهای تعطیل رسمی معمولاً بسته‌اند</a> و فقط چند یکشنبه‌ی خاص در سال استثناست. همان سایت می‌گوید <a href=\"https://www.berlin.de/umwelt/themen/laerm/artikel.256230.php\">استراحت شبانه از ساعت ۲۲ تا ۶ صبح و آرامش یکشنبه‌ها و تعطیلات در تمام روز</a> باید رعایت شود. ایالت‌های دیگر قاعده‌های کمی متفاوت دارند و قرارداد اجاره هم مهم است. برای کسی که به خیابان شلوغ پنجشنبه‌شب و مهمانی تا دیروقت عادت دارد، این سکوت اول بیشتر تنهایی است تا آرامش.</p>\n<h3>رک‌گویی و «نه»ای که تعارف نیست</h3>\n<p>در فرهنگ ما «نه» را نرم و غیرمستقیم می‌گوییم و تعارف بخشی از ادب است. در آلمان خیلی‌ها حرفشان را مستقیم می‌زنند. همکارت ممکن است بی‌مقدمه بگوید گزارشت ایراد دارد و همسایه صریح بگوید از چیزی ناراضی است. اول ممکن است این را تحقیر برداشت کنی، ولی برای خیلی از آلمانی‌ها این فقط شکل صادقانه‌ی حرف زدن است. طرف دیگرش هم هست: اگر تعارف کنی و بگویی «نه، ممنون»، احتمالاً کسی اصرار نمی‌کند.</p>\n<h3>Termin، نامه و اداره</h3>\n<p>تقریباً برای هر کاری وقت قبلی لازم است: ثبت آدرس، اداره‌ی اتباع، پزشک و بانک. «سر زدن و حل کردن» معمولاً جواب نمی‌دهد. وقتی اقامت یا کارت به یک وقت خالی گره خورده باشد، انتظار حس بی‌قدرتی می‌آورد. اگر همین بخش بیشتر از همه اذیتت می‌کند، <a href=\"/blog/auslanderbehorde-stress-germany/\">استرس اداره اتباع آلمان</a> را بخوان.</p>\n<h3>دوستی‌هایی که دیر گرم می‌شوند</h3>\n<p>ممکن است ماه‌ها با همکارت Sie حرف بزنی و هیچ‌وقت به خانه‌اش دعوت نشوی. این معمولاً به معنی دوست نداشتن تو نیست؛ دوستی در آلمان آهسته شکل می‌گیرد. مقایسه‌اش با گرمای سریع رابطه‌ها در ایران دل آدم را می‌شکند، به‌خصوص در شهرهای بزرگ. درباره‌ی این حس در <a href=\"/blog/loneliness-in-berlin/\">تنهایی در برلین</a> مفصل‌تر نوشته‌ایم.</p>\n<h2>چرا این جزئیات کوچک این‌قدر خسته‌ات می‌کند</h2>\n<p>شوک فرهنگی یعنی دانسته‌هایی که در ایران بی‌فکر به کارت می‌آمد، اینجا یک‌باره کار نمی‌کند: کی تعارف کنی، چطور چیزی بخواهی، کار اداری را چطور جلو ببری. آدمی که در ایران همه‌چیز را بلد بود، حالا برای یک نامه‌ی ساده از مترجم کمک می‌گیرد و این به حس کفایتش ضربه می‌زند. این تجربه معمولاً مرحله‌هایی دارد که در <a href=\"/blog/culture-shock-after-immigration/\">شوک فرهنگی بعد از مهاجرت</a> توضیح داده‌ایم.</p>\n<p>پژوهش‌ها نشان می‌دهد شکل کنار آمدن با فرهنگ تازه روی حال روان اثر دارد. یک <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9461568\">مرور نظام‌مند روی ۲۱ مطالعه</a> نشان داد مهاجرانی که هم فرهنگ خودشان را نگه می‌دارند و هم در جامعه‌ی تازه شریک می‌شوند، کمترین نشانه‌های افسردگی را داشتند. در مقابل، کنار ماندن از هر دو فرهنگ احتمال نشانه‌های اضطراب را بیش از سه برابر می‌کرد. همان مرور، تسلط کم به زبان کشور میزبان و فشار مالی را از منبع‌های اصلی این فشار می‌داند.</p>\n<p>سازمان جهانی بهداشت هم می‌گوید اضطراب، غم، بی‌خوابی و زودرنجی بعد از مهاجرت شایع است و <a href=\"https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health\">برای بیشتر آدم‌ها با گذشت زمان بهتر می‌شود</a>؛ برای بعضی هم به یک مشکل سلامت روان تبدیل می‌شود. تصویر کامل‌تر این مسیر را در <a href=\"/blog/mental-health-after-immigration/\">سلامت روان بعد از مهاجرت</a> می‌بینی.</p>\n<h2>نشانه‌هایی که می‌گوید شوک فرهنگی‌ات کمک تخصصی می‌خواهد</h2>\n<p>دلخوری، دلتنگی، خستگی آخر روز و روزهای خوب و بدِ پشت سر هم بخشی از سازگاری است. ولی اگر بیش از دو هفته، بیشتر روزها این‌ها را می‌بینی، وقت مراجعه است:</p>\n<ul><li>غم یا بی‌علاقگی که حتی در روزهای آرام هم کنار نمی‌رود.</li><li>خوابی که به هم ریخته، یا خستگی‌ای که با استراحت بهتر نمی‌شود.</li><li>اضطرابی که نمی‌گذارد سر کار یا کلاس زبان بروی، یا باز کردن صندوق پست را برایت ترسناک کرده.</li><li>کناره‌گیری از آدم‌ها، حتی از ایرانی‌هایی که می‌شناسی.</li><li>فکر برگشتن که با ناامیدی همراه است، نه با سبک‌سنگین کردن.</li></ul>\n<p>جلسه‌ی حضوری در خود آلمان وقتی لازم است که حالت فوری است، به ویزیت روانپزشک نیاز داری یا برای گواهی و بیمه باید پزشک محلی ببیندت؛ معمولاً قدم اول پزشک خانواده (Hausarzt) است. اگر زبان مانع است، صف انتظار طولانی است یا می‌خواهی درباره‌ی خانواده و ایران بی‌ترجمه حرف بزنی، جلسه‌ی آنلاین به فارسی منطقی است. گزینه‌ها را در <a href=\"/countries/germany/\">روانشناس ایرانی در آلمان</a> کنار هم گذاشته‌ایم.</p>\n<p>اگر فکر آسیب زدن به خودت داری، همین حالا با ۱۱۲ تماس بگیر. TelefonSeelsorge هم با شماره‌ی ۱۱۶ ۱۲۳ <a href=\"https://gesund.bund.de/en/emergency-numbers\">هر روز هفته و شبانه‌روزی</a> رایگان و ناشناس جواب می‌دهد، ولی گفت‌وگو به زبان آلمانی است.</p>\n<h2>کارهایی که از همین هفته شوک فرهنگی را سبک‌تر می‌کند</h2>\n<ul><li><strong>منطق قاعده را بپرس.</strong> وقتی بدانی پشت یک رفتار چیست، کمتر شخصی برداشتش می‌کنی.</li><li><strong>از کلاس ادغام استفاده کن.</strong> اگر شرایطش را داری، دوره‌ی جهت‌یابی کلاس ادغام BAMF درباره‌ی نظام حقوقی، تاریخ و فرهنگ آلمان است و بخش زبانش <a href=\"https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/InhaltAblauf/inhaltablauf-node.html\">نوشتن نامه، پر کردن فرم و تماس تلفنی</a> را تمرین می‌دهد.</li><li><strong>برای نامه‌ها سیستم بساز.</strong> یک پوشه، یک فهرست مهلت و یک آشنا برای ترجمه، اضطراب صندوق پست را کم می‌کند.</li><li><strong>یک جمع هفتگی پیدا کن.</strong> باشگاه، گروه داوطلبی یا کلاس؛ دوستی در آلمان بیشتر از تکرار شکل می‌گیرد.</li><li><strong>چیزی از خودت نگه دار.</strong> آشپزی ایرانی، نوروز و دوستان فارسی‌زبان، کنار آشنایی با آدم‌های تازه، نه به‌جای آن.</li><li><strong>برای زمستان برنامه داشته باش.</strong> نور روز، تحرک و ساعت خواب ثابت.</li></ul>\n<p>اگر می‌خواهی به فارسی درباره‌اش حرف بزنی، درمانگرهای نیک‌مایند در ایران‌اند و جلسه‌ها آنلاین است. تهران زمستان‌ها دو ساعت و نیم و تابستان‌ها یک ساعت و نیم از آلمان جلوتر است و پیدا کردن وقت عصر معمولاً ساده است. قدم اول <a href=\"/#precounsel\">مسیریابی درمان</a> است: گفت‌وگویی رایگان و ۲۰ دقیقه‌ای که مسیر درمان را زیر نظر مدیر علمی کلینیک تعیین می‌کند.</p>",
+  "help_heading": "نشانه‌هایی که می‌گوید شوک فرهنگی‌ات کمک تخصصی می‌خواهد",
+  "faq": [
+   {
+    "q": "شوک فرهنگی در آلمان چقدر طول می‌کشد؟",
+    "a": "زمان ثابتی ندارد. برای بیشتر آدم‌ها با آشنا شدن با قاعده‌ها کم‌کم سبک‌تر می‌شود، ولی سازگاری خطی نیست و روزهای بد هم می‌آیند."
+   },
+   {
+    "q": "چرا آلمانی‌ها این‌قدر رک حرف می‌زنند؟",
+    "a": "برای خیلی از آلمانی‌ها حرف مستقیم نشانه‌ی صداقت است، نه بی‌ادبی. دانستن این، کمک می‌کند کمتر شخصی برداشتش کنی."
+   },
+   {
+    "q": "چرا یکشنبه‌ها در آلمان مغازه‌ها بسته‌اند؟",
+    "a": "یکشنبه و تعطیلات رسمی روز استراحت است و قانون بیشتر مغازه‌ها را می‌بندد. در برلین فقط چند فروشگاه در ایستگاه‌های بزرگ قطار و چند یکشنبه‌ی خاص در سال استثناست."
+   },
+   {
+    "q": "کی شوک فرهنگی کمک تخصصی می‌خواهد؟",
+    "a": "اگر بیش از دو هفته بیشتر روزها غمگین، مضطرب یا بی‌خوابی، یا از آدم‌ها کناره گرفته‌ای، وقت حرف زدن با یک متخصص است. اگر فکر آسیب به خودت داری، همین حالا با ۱۱۲ تماس بگیر."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Systematic review: Acculturation strategies and their impact on the mental health of migrant populations",
+    "publisher": "Public Health in Practice",
+    "author": "Choy B, et al.",
+    "year": "2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9461568",
+    "type": "review",
+    "evidence": "Marginalisation more than triples the likelihood of anxiety-related symptoms compared to integration."
+   },
+   {
+    "title": "Refugee and migrant mental health",
+    "publisher": "World Health Organization",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health",
+    "type": "official",
+    "evidence": "For most people, these reactions improve over time."
+   },
+   {
+    "title": "Numbers to call in the event of an emergency",
+    "publisher": "gesund.bund.de, Bundesministerium für Gesundheit",
+    "author": "",
+    "year": "2022",
+    "url": "https://gesund.bund.de/en/emergency-numbers",
+    "type": "official",
+    "evidence": "The telephone and online advice service can be contacted seven days a week, 24 hours a day."
+   },
+   {
+    "title": "Shop Opening Hours & Sunday Shopping",
+    "publisher": "Berlin.de",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.berlin.de/en/tourism/travel-information/1740536-2862820-shopping-hours-sunday-shopping.en.html",
+    "type": "official",
+    "evidence": "On Sundays and public holidays, shops are generally closed."
+   },
+   {
+    "title": "Haus- und Nachbarschaftslärm",
+    "publisher": "Berlin.de, Senatsverwaltung",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.berlin.de/umwelt/themen/laerm/artikel.256230.php",
+    "type": "official",
+    "evidence": "Die Nachtruhe von 22.00 bis 6.00 Uhr und die Sonntags- bzw. Feiertagsruhe ganztags sind dabei einzuhalten."
+   },
+   {
+    "title": "Content and stages of the procedure (integration course)",
+    "publisher": "Bundesamt für Migration und Flüchtlinge (BAMF)",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/InhaltAblauf/inhaltablauf-node.html",
+    "type": "official",
+    "evidence": "You will also learn to write letters and e-mails in German, complete forms, make telephone calls and apply for jobs."
+   }
+  ]
+ },
+ "en": {
+  "title": "Germany Culture Shocks: 11 Surprises for Iranians and How They Affect You",
+  "seo_title": "Germany Culture Shocks: 11 Surprises and How to Cope",
+  "meta_description": "Germany culture shocks for Iranians: closed Sundays, quiet hours, directness, a Termin for everything. The surprises, their toll and when to get help.",
+  "excerpt": "Eleven everyday surprises of life in Germany, the logic behind them, how they affect your mental health, and when it is time to talk to someone.",
+  "primary_keyword": "germany culture shocks",
+  "short_answer": "The biggest Germany culture shocks for Iranians are everyday ones: closed Sundays, quiet hours, blunt feedback, a Termin (appointment) for everything and slow friendships. Feeling drained by them in the first months is normal and usually eases as the rules sink in. If sleep, mood or work suffer most days for over two weeks, talk to a professional.",
+  "body_html": "<p>For most Iranians who move to Germany, the hardest part of the first months is neither the language nor the job. It is the unwritten rules: the things Germans do without thinking, which you have to learn one by one, sometimes through a stern reminder from a neighbour. Each rule is small. Stacked together, they keep your mind in a constant \"don't get it wrong\" mode, and that is what wears you down.</p>\n<h2>The culture shocks Iranians in Germany mention most</h2>\n<p>Germany is not uniform, and Berlin is not a village in Bavaria. Still, these come up again and again:</p>\n<table><thead><tr><th>Culture shock</th><th>What is behind it</th><th>What helps</th></tr></thead><tbody>\n<tr><td>Closed Sundays</td><td>Sunday is a day of rest and most shops shut</td><td>Shop on Saturday; keep Sunday for a walk or a call home</td></tr>\n<tr><td>Quiet hours</td><td>Neighbours expect quiet at night and on holidays</td><td>Run the washing machine in the daytime; ask about your house rules</td></tr>\n<tr><td>Directness</td><td>Plain speech often signals honesty, not contempt</td><td>Separate criticism of your work from your worth</td></tr>\n<tr><td>No taarof</td><td>\"No, thanks\" is taken at face value</td><td>If you want something, say so the first time</td></tr>\n<tr><td>A Termin for everything</td><td>Offices and doctors run on appointments</td><td>Book early and keep every appointment in one calendar</td></tr>\n<tr><td>Paper letters</td><td>Official mail arrives by post, often with a deadline</td><td>One folder for letters, one list of deadlines</td></tr>\n<tr><td>Sie and du</td><td>The formal \"you\" is respect, not coldness</td><td>Let the other person offer du</td></tr>\n<tr><td>Slow friendships</td><td>Bonds start late but tend to last</td><td>Join something that meets every week</td></tr>\n<tr><td>Waste sorting and Pfand</td><td>Several bins, and a deposit on many bottles</td><td>Ask a neighbour or the building manager which bin is which</td></tr>\n<tr><td>Cash</td><td>Some places still refuse cards</td><td>Always carry a little cash</td></tr>\n<tr><td>Grey winters</td><td>Short, overcast days drain energy</td><td>Get daylight every day and keep a steady sleep time</td></tr>\n</tbody></table>\n<h3>Quiet Sundays and quiet hours</h3>\n<p>In Berlin, the city's official site says <a href=\"https://www.berlin.de/en/tourism/travel-information/1740536-2862820-shopping-hours-sunday-shopping.en.html\">shops are generally closed on Sundays and public holidays</a>, with a handful of special shopping Sundays each year. Other states have their own rules, and your lease or house rules matter too. If you grew up with busy Thursday nights and gatherings that ran past midnight, the silence can feel less like rest and more like loneliness.</p>\n<h3>Directness without taarof</h3>\n<p>Iranian manners run on <em>taarof</em>, the ritual of offering, declining and insisting before anyone accepts. In Germany many people simply say what they mean. A colleague may tell you flatly that your report has a mistake. At first that can sting like an insult; for many Germans it is just honest talk. The flip side is that a polite \"no\" will not be followed by a second offer.</p>\n<h3>Appointments, letters and offices</h3>\n<p>Registering your address, the immigration office, the doctor, the bank: almost everything needs a Termin. Walking in and sorting it out rarely works. When your residence permit depends on an open slot, waiting can feel like losing control of your life. If that is the part that weighs most, read our piece on <a href=\"/en/blog/auslanderbehorde-stress-germany/\">Ausländerbehörde stress</a>.</p>\n<h3>Friendships that warm up slowly</h3>\n<p>You may say Sie to a colleague for months and never see their home. That rarely means they dislike you; friendship here usually builds through repetition. Next to how fast relationships warm up in Iran, it can still hurt. We wrote more about this in <a href=\"/en/blog/loneliness-in-berlin/\">loneliness in Berlin</a>.</p>\n<h2>Why small surprises are so exhausting</h2>\n<p>Culture shock is what happens when the know-how that ran your life on autopilot stops working: when to accept an offer, how to ask a favour, how to get a form processed. Someone who was competent at home now needs help reading a simple letter, and that dents their sense of who they are. The phases are described in <a href=\"/en/blog/culture-shock-after-immigration/\">culture shock after moving abroad</a>.</p>\n<p>How you adapt seems to matter. A <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9461568\">systematic review of 21 studies</a> found that migrants who kept their own culture while also taking part in the new society reported the fewest depressive symptoms, while being cut off from both cultures more than tripled the likelihood of anxiety symptoms. The same review named weak host-language skills and financial hardship among the main sources of acculturation stress.</p>\n<p>The World Health Organization notes that anxiety, sadness, poor sleep and irritability are common after migration and that <a href=\"https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health\">for most people these reactions improve over time</a>, while some go on to develop a mental health condition. For the wider picture, see <a href=\"/en/blog/mental-health-after-immigration/\">mental health after immigration</a>.</p>\n<h2>Signs your culture shock needs more than time</h2>\n<p>Irritation, homesickness, evening fatigue and up-and-down weeks are part of adjusting. If any of the following lasts more than two weeks, most days, it is time to talk to someone:</p>\n<ul><li>Low mood or loss of interest that stays even on calm days.</li><li>Sleep that has fallen apart, or tiredness that rest does not fix.</li><li>Anxiety that keeps you from work or class, or makes the mailbox feel threatening.</li><li>Pulling away from people, including other Iranians you know.</li><li>Thoughts of going back that come with hopelessness rather than weighing options.</li></ul>\n<p>See someone in person in Germany if it is urgent, if you may need a psychiatrist, or if insurance or a sick note requires a local doctor; the usual first step is a family doctor (Hausarzt). Online sessions in Farsi make sense when language is the barrier, waiting lists are long, or you want to talk about family and Iran without translating yourself. Our page for <a href=\"/en/countries/germany/\">Iranians in Germany</a> sets out the options.</p>\n<p>If you are thinking about harming yourself, call 112 now. TelefonSeelsorge on 116 123 is free, anonymous and <a href=\"https://gesund.bund.de/en/emergency-numbers\">available seven days a week, 24 hours a day</a>, though the counselling is in German.</p>\n<h2>What makes German culture shock lighter this week</h2>\n<ul><li><strong>Ask for the logic.</strong> Once you know why a rule exists, it feels less personal.</li><li><strong>Use the integration course if you are eligible.</strong> Its orientation part covers German law, history and culture, and the language part has you <a href=\"https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/InhaltAblauf/inhaltablauf-node.html\">practise letters, forms and phone calls</a>.</li><li><strong>Build a system for mail.</strong> A folder, a deadline list and a friend who can translate.</li><li><strong>Find a weekly group.</strong> A club, a volunteer team or a class.</li><li><strong>Keep something of your own.</strong> Persian cooking, Nowruz (the Persian New Year in March) and Farsi-speaking friends, alongside new people rather than instead of them.</li><li><strong>Plan for winter.</strong> Daylight, movement and a fixed bedtime.</li></ul>\n<p>If you would rather talk it through in Farsi, NikMind's therapists are based in Iran and work online; Tehran is two and a half hours ahead of Germany in winter and one and a half in summer, so evening slots are easy. The first step is <a href=\"/en/#precounsel\">Therapy Matching</a>, a free 20-minute conversation that sets your treatment path under the clinic's scientific director.</p>",
+  "help_heading": "Signs your culture shock needs more than time",
+  "faq": [
+   {
+    "q": "How long does culture shock in Germany last?",
+    "a": "There is no fixed timeline. For most people it eases as the rules become familiar, but adjustment is not a straight line and bad weeks still happen."
+   },
+   {
+    "q": "Why are Germans so direct?",
+    "a": "For many Germans, saying things plainly is a form of honesty and respect. Knowing that makes it easier not to take it personally."
+   },
+   {
+    "q": "Why are shops closed on Sundays in Germany?",
+    "a": "Sundays and public holidays are protected rest days, so most shops close. In Berlin a few supermarkets in large train stations and a handful of special Sundays are the exceptions."
+   },
+   {
+    "q": "When does culture shock need professional help?",
+    "a": "If low mood, anxiety, poor sleep or withdrawal last more than two weeks, most days, talk to a professional. If you are thinking of harming yourself, call 112."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Systematic review: Acculturation strategies and their impact on the mental health of migrant populations",
+    "publisher": "Public Health in Practice",
+    "author": "Choy B, et al.",
+    "year": "2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9461568",
+    "type": "review",
+    "evidence": "Marginalisation more than triples the likelihood of anxiety-related symptoms compared to integration."
+   },
+   {
+    "title": "Refugee and migrant mental health",
+    "publisher": "World Health Organization",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health",
+    "type": "official",
+    "evidence": "For most people, these reactions improve over time."
+   },
+   {
+    "title": "Numbers to call in the event of an emergency",
+    "publisher": "gesund.bund.de, Bundesministerium für Gesundheit",
+    "author": "",
+    "year": "2022",
+    "url": "https://gesund.bund.de/en/emergency-numbers",
+    "type": "official",
+    "evidence": "The telephone and online advice service can be contacted seven days a week, 24 hours a day."
+   },
+   {
+    "title": "Shop Opening Hours & Sunday Shopping",
+    "publisher": "Berlin.de",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.berlin.de/en/tourism/travel-information/1740536-2862820-shopping-hours-sunday-shopping.en.html",
+    "type": "official",
+    "evidence": "On Sundays and public holidays, shops are generally closed."
+   },
+   {
+    "title": "Content and stages of the procedure (integration course)",
+    "publisher": "Bundesamt für Migration und Flüchtlinge (BAMF)",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/InhaltAblauf/inhaltablauf-node.html",
+    "type": "official",
+    "evidence": "You will also learn to write letters and e-mails in German, complete forms, make telephone calls and apply for jobs."
+   }
+  ]
+ }
+}
