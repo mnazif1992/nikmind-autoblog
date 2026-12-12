@@ -388,6 +388,10 @@
     {
       "url": "/lgbtq/for-parents/",
       "title": "فرزندم گفته دگرباش است: برای پدر و مادرها"
+    },
+    {
+      "url": "/services/attention-assessment/",
+      "title": "ارزیابی توجه و تمرکز (نقص توجه یا ADHD؛ پرسشنامه‌ها و مصاحبه‌ی بالینی، آنلاین)"
     }
   ],
   "en": [
@@ -770,6 +774,10 @@
     {
       "url": "/en/lgbtq/for-parents/",
       "title": "My child came out: for Iranian parents (LGBTQ+)"
+    },
+    {
+      "url": "/en/services/attention-assessment/",
+      "title": "ADHD assessment in Farsi or English (questionnaires and a clinical interview, online)"
     }
   ]
 }
