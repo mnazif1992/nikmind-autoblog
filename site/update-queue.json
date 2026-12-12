@@ -105,7 +105,7 @@
   },
   {
    "slug": "regret-after-immigration",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 31 نمایش، جایگاه 6.3؛ en 33 نمایش، جایگاه 7.6",
    "queries": {
     "fa": [
@@ -115,7 +115,8 @@
       "position": 7
      }
     ]
-   }
+   },
+   "drafted": "2026-12-12"
   },
   {
    "slug": "culture-shock-germany",
