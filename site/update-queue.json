@@ -80,7 +80,7 @@
   },
   {
    "slug": "regret-immigration-australia",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 1؛ fa 66 نمایش، جایگاه 7.0؛ en 3 نمایش، جایگاه 16.3",
    "queries": {
     "fa": [
@@ -100,7 +100,8 @@
       "position": 84
      }
     ]
-   }
+   },
+   "drafted": "2026-12-12"
   },
   {
    "slug": "regret-after-immigration",
