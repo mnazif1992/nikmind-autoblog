@@ -207,7 +207,7 @@
   },
   {
    "slug": "returning-to-iran-after-immigration",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 3؛ fa 37 نمایش، جایگاه 5.4؛ en 2 نمایش، جایگاه 2.0",
    "queries": {
     "fa": [
@@ -217,7 +217,8 @@
       "position": 6
      }
     ]
-   }
+   },
+   "drafted": "2026-12-13"
   },
   {
    "slug": "dark-winter-sweden",
