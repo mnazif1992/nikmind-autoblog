@@ -150,7 +150,7 @@
   },
   {
    "slug": "regret-immigration-canada",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 2؛ fa 13 نمایش، جایگاه 6.0؛ en 32 نمایش، جایگاه 9.8",
    "queries": {
     "fa": [
@@ -182,7 +182,8 @@
       "position": 39
      }
     ]
-   }
+   },
+   "drafted": "2026-12-13"
   },
   {
    "slug": "farsi-therapist-london",
