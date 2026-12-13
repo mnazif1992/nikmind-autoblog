@@ -1,0 +1,184 @@
+{
+ "slug": "dark-winter-sweden",
+ "update_of": "dark-winter-sweden",
+ "update_note": "برنده‌های «زمستان سوئد» راهنمای عملی روشنایی و زندگی در زمستان بودند و صفحه‌ی ما هیچ منبعی نداشت؛ بازنویسی با جواب کوتاه، جدول «دلگرفتگی زمستانی یا وقت مراجعه»، بخش کمک در سوئد (vårdcentral، ۱۱۷۷، ۱۱۲)، درمان‌های شواهدمحور با نگاه صادقانه به نوردرمانی، و منبع از ۱۱۷۷، NHS، کاکرین و پژوهش دالارنا.",
+ "byline": "team",
+ "clinical": true,
+ "question_type": "place",
+ "new_cover": true,
+ "image_prompt": "A woman in her thirties in a long winter coat and knitted hat walking home along a snowy residential street in mid-afternoon darkness, a grocery bag in one hand, streetlamps glowing and warm lit windows in the low apartment blocks around her.",
+ "image_queries": [
+  "woman snowy street dusk",
+  "woman walking streetlamps snow",
+  "snowy apartment street"
+ ],
+ "date": "2026-12-13",
+ "fa": {
+  "title": "زمستان سوئد و حال روحی: دلگرفتگی زمستانی یا افسردگی فصلی؟",
+  "seo_title": "زمستان سوئد: دلگرفتگی زمستانی یا افسردگی فصلی؟",
+  "meta_description": "زمستان سوئد و روزهای کوتاهش چرا خواب و حالت را به هم می‌ریزد؟ فرق دلگرفتگی زمستانی با افسردگی فصلی، درمان‌های شواهدمحور و اینکه در سوئد کجا کمک بگیری.",
+  "excerpt": "تاریکی زمستان سوئد برای خیلی از ایرانی‌ها خستگی و دلگرفتگی می‌آورد؛ کی طبیعی است، کی وقت مراجعه است و چه چیزی واقعاً کمک می‌کند.",
+  "primary_keyword": "زمستان سوئد",
+  "short_answer": "زمستان سوئد با روزهای کوتاه و تاریکی زودهنگام برای خیلی از ایرانی‌ها خستگی، خواب زیاد و دلگرفتگی می‌آورد. بیشتر وقت‌ها این همان دلگرفتگی زمستانی است و با نور روز، ساعت خواب ثابت و رفت‌وآمد با آدم‌ها سبک‌تر می‌شود. اگر بیش از دو هفته بیشتر روزها غمگین یا بی‌انگیزه‌ای و کار و رابطه‌ات آسیب دیده، وقت مراجعه است.",
+  "body_html": "<p>سوئد تا مدار قطبی فاصله‌ی زیادی ندارد و همین جغرافیا زمستانش را از تهران و شیراز و مشهد خیلی تاریک‌تر می‌کند. در دسامبر، در استکهلم هنوز ساعت کاری تمام نشده که هوا تاریک است و در شمال کشور، بالای مدار قطبی، خورشید چند هفته اصلاً از افق بالا نمی‌آید. سرما را با لباس گرم می‌شود حل کرد؛ تاریکی را نه. برای کسی که در شهرهای آفتابی ایران بزرگ شده، اولین زمستان سوئد اغلب سخت‌تر از چیزی است که فکرش را می‌کرد.</p>\n<h2>چرا تاریکی زمستان سوئد روی خواب و حالت اثر می‌گذارد</h2>\n<p>نور صبح مهم‌ترین نشانه‌ای است که ساعت درونی بدن با آن تنظیم می‌شود. وقتی صبح‌ها تاریک است و عصرها زود شب می‌شود، این ساعت راحت‌تر به هم می‌ریزد: بیدار شدن سخت‌تر می‌شود، بعدازظهر خواب‌آلودگی سراغت می‌آید و دلت بیشتر شیرینی و نان می‌خواهد. <a href=\"https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/overview/\">سرویس سلامت بریتانیا (NHS)</a> افسردگی فصلی (SAD) را نوعی افسردگی می‌داند که معمولاً در زمستان پیش می‌آید و در تابستان برطرف می‌شود.</p>\n<p>این مشکل در خود سوئد هم ناشناخته نیست. در <a href=\"https://pubmed.ncbi.nlm.nih.gov/16401242/\">پژوهشی در استان دالارنا در مرکز سوئد</a>، حدود ۸ درصد از بزرگسالانی که به پرسشنامه جواب دادند نشانه‌های افسردگی فصلی زمستانی را گزارش کردند و حدود ۱۱ درصد شکل خفیف‌ترش را. این عددها از پرسشنامه‌ی خودگزارشی آمده‌اند، نه از تشخیص پزشک، ولی نشان می‌دهند اگر زمستان حالت را پایین می‌آورد، تنها نیستی.</p>\n<h2>اولین زمستان یک مهاجر در سوئد چرا سنگین‌تر است</h2>\n<p>سوئدی‌ها از بچگی با این زمستان بزرگ شده‌اند و عادت‌هایش را بلدند. برای تازه‌واردها چند فشار هم‌زمان روی هم جمع می‌شود:</p>\n<ul>\n<li><strong>زندگی اجتماعی به خانه‌ها می‌رود.</strong> در تابستان آدم‌ها بیرون‌اند و آشنا شدن راحت‌تر است. در زمستان رفت‌وآمدها کمتر و خصوصی‌تر می‌شود و اگر هنوز دوست نزدیکی پیدا نکرده‌ای، تنهایی پررنگ‌تر حس می‌شود.</li>\n<li><strong>زبان و کار تازه.</strong> کلاس زبان، کار یا دنبال کار گشتن انرژی زیادی می‌گیرد و تاریکی همان انرژی کم را کمتر هم می‌کند.</li>\n<li><strong>دوری از خانواده.</strong> سوئد در زمستان دو ساعت و نیم از تهران عقب‌تر است. وقتی تو تازه از سر کار برگشته‌ای، شب آن‌ها دیر شده و تماس‌ها کوتاه می‌شود.</li>\n<li><strong>مقایسه با خاطره.</strong> آسمان آبی دی‌ماه، یلدا و شب‌نشینی با خانواده در ذهنت زنده است و هر روز خاکستری اینجا با آن مقایسه می‌شود.</li>\n</ul>\n<p>هیچ‌کدام از این‌ها به این معنا نیست که ایرادی در توست. بدن و ذهنت دارند با یک تغییر بزرگ کنار می‌آیند و این کار وقت می‌برد.</p>\n<h2>دلگرفتگی زمستانی یا افسردگی فصلی: فرقشان کجاست</h2>\n<p>کمی کم‌انرژی‌تر بودن، خواب بیشتر و حوصله‌ی کمتر برای بیرون رفتن در زمستان سوئد برای خیلی‌ها پیش می‌آید و معمولاً با برنامه‌ی روزانه‌ی بهتر سبک‌تر می‌شود. افسردگی فصلی شکل جدی‌تر همین حالت است. <a href=\"https://www.1177.se/depression\">۱۱۷۷، راهنمای رسمی سلامت در سوئد</a>، می‌نویسد بیشتر کسانی که افسردگی فصلی دارند در فصل تاریک سال دچار مشکل می‌شوند. این جدول برای تشخیص نیست؛ فقط کمک می‌کند ببینی کجای ماجرا هستی:</p>\n<table><thead><tr><th>نشانه</th><th>دلگرفتگی زمستانی</th><th>وقت مراجعه است</th></tr></thead><tbody>\n<tr><td>حال روحی</td><td>روزهای خوب و بد دارد</td><td>بیش از دو هفته، بیشتر روزها غمگین یا بی‌حسی</td></tr>\n<tr><td>لذت</td><td>هنوز از چیزهای کوچک لذت می‌بری</td><td>چیزهایی که دوست داشتی دیگر برایت مهم نیست</td></tr>\n<tr><td>خواب و انرژی</td><td>کمی بیشتر می‌خوابی</td><td>با خواب زیاد هم خسته‌ای یا خوابت کاملاً به هم ریخته</td></tr>\n<tr><td>کار و رابطه</td><td>سخت‌تر است ولی پیش می‌رود</td><td>از کار، کلاس یا آدم‌ها کناره می‌گیری</td></tr>\n<tr><td>فکرها</td><td>غر زدن از هوا و دلتنگی</td><td>احساس بی‌ارزشی، ناامیدی یا فکر آسیب به خود</td></tr>\n</tbody></table>\n<h2>کی در سوئد باید کمک بگیری و کی کار فوری است</h2>\n<p>اگر بیش از دو هفته بیشتر روزها حالت پایین است، یا خواب، کار و رابطه‌هایت آسیب دیده، وقت حرف زدن با متخصص است. در سوئد قدم اول معمولاً مرکز درمانی محله (vårdcentral) است. <a href=\"https://www.1177.se/depression\">۱۱۷۷</a> توصیه می‌کند اگر فکر می‌کنی خودت یا کسی افسردگی دارد، با vårdcentral یا درمانگاه سرپایی روانپزشکی تماس بگیری. با شماره‌ی تلفن ۱۱۷۷ هم می‌توانی مشاوره‌ی پزشکی بگیری و بپرسی کجا مراجعه کنی. بسته به منطقه‌ات ممکن است صف انتظار روان‌درمانی طولانی باشد و درمانگر فارسی‌زبان هم کم است.</p>\n<p><strong>اگر فکر آسیب به خودت داری، همین حالا با اورژانس سوئد، شماره‌ی ۱۱۲، تماس بگیر.</strong> اگر نگران کسی در اطرافت هستی هم همین شماره را بگیر.</p>\n<p>جلسه‌ی حضوری محلی وقتی بهتر است که به ویزیت روانپزشک، معاینه یا نسخه نیاز داری یا شرایطت فوری است. جلسه‌ی آنلاین فارسی وقتی منطقی است که می‌خواهی حس‌هایت را به زبان مادری بگویی، یا در صف انتظاری و نمی‌خواهی دست‌خالی منتظر بمانی. درمانگرهای نیک‌مایند در ایران هستند و جلسه‌ها آنلاین برگزار می‌شود. برای پیدا کردن درمانگر مناسب می‌توانی از <a href=\"/#precounsel\">مسیریابی درمان</a> شروع کنی: یک گفت‌وگوی رایگان ۲۰ دقیقه‌ای که مسیر درمانت در آن زیر نظر مدیر علمی کلینیک تعیین می‌شود. گزینه‌های بیشتر در صفحه‌ی <a href=\"/countries/sweden/\">روانشناس فارسی‌زبان برای ایرانیان سوئد</a> آمده است.</p>\n<h2>درمان‌هایی که برای افسردگی فصلی شواهد دارند</h2>\n<p><strong>درمان شناختی‌رفتاری (CBT).</strong> <a href=\"https://www.1177.se/depression\">۱۱۷۷</a> رایج‌ترین درمان افسردگی را درمان شناختی‌رفتاری (به سوئدی KBT) یا درمان بین‌فردی (IPT) می‌داند. نسخه‌ای از CBT مخصوص افسردگی فصلی هم ساخته شده که روی فکرهای منفی درباره‌ی زمستان و برنامه‌ریزی کارهای خوشایند در ماه‌های تاریک کار می‌کند. در <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7962797\">یک کارآزمایی بالینی در آمریکا</a> این نوع CBT و نوردرمانی در دوره‌ی حاد افسردگی فصلی اثر مشابهی داشتند.</p>\n<p><strong>نوردرمانی.</strong> در نوردرمانی هر روز مدتی کنار یک لامپ پرنور مخصوص می‌نشینی که نور روز را شبیه‌سازی می‌کند. <a href=\"https://www.nhs.uk/conditions/seasonal-affective-disorder-sad/treatment\">NHS</a> می‌گوید شواهد کافی برای اثبات اثر نوردرمانی وجود ندارد، ولی خیلی‌ها حس می‌کنند به نشانه‌هایشان کمک می‌کند. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6422319\">مرور کاکرین</a> هم شواهد استفاده از نوردرمانی برای پیشگیری از افسردگی فصلی را محدود می‌داند. پس اگر می‌خواهی لامپ بخری، اول با پزشکت مشورت کن و آن را جانشین درمان نکن.</p>\n<p>اگر پزشک دارو را لازم بداند، تصمیمش با خود او و توست. درمان دارویی و روان‌درمانی رقیب هم نیستند و گاهی کنار هم پیش می‌روند.</p>\n<h2>کارهایی که از همین هفته در زمستان سوئد کمک می‌کند</h2>\n<p><a href=\"https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/overview/\">NHS</a> برای افسردگی فصلی چند کار ساده پیشنهاد می‌کند، مثل اینکه هر روز تا جایی که می‌شود نور طبیعی بگیری و هر روز در یک ساعت بخوابی و بیدار شوی. با زندگی در سوئد این‌طور پیاده‌شان کن:</p>\n<ul>\n<li><strong>نور روز را شکار کن.</strong> ساعت‌های روشن کوتاه است، پس پیاده‌روی را بگذار برای ظهر، نه بعد از کار. حتی روز ابری، بیرون از خانه خیلی روشن‌تر از داخل است.</li>\n<li><strong>ساعت بیدار شدن را ثابت نگه دار.</strong> آخر هفته هم. خواب زیاد در صبح‌های تاریک وسوسه‌انگیز است، ولی ساعت بدن را بیشتر به هم می‌ریزد.</li>\n<li><strong>میزت را کنار پنجره بگذار.</strong> چه سر کار و چه در خانه، جایی بنشین که نور روز را ببینی.</li>\n<li><strong>بدنت را تکان بده.</strong> پیاده‌روی کوتاه، دوچرخه یا یک کلاس ورزشی ثابت به روزهای بی‌شکل زمستان ساختار می‌دهد.</li>\n<li><strong>برای آدم‌ها برنامه بگذار.</strong> فیکا، یعنی قهوه و شیرینی با دوست یا هم‌کار که رسم رایج سوئدی است، راه ساده‌ای برای آشنایی است. یک وقت ثابت هم برای تماس طولانی با خانواده بگذار، مثلاً آخر هفته که اختلاف ساعت کمتر اذیت می‌کند.</li>\n<li><strong>شب‌های بلند را معنا بده.</strong> یلدا را با دوستان ایرانی یا هم‌کلاسی‌های سوئدی جشن بگیر. شمع و نور گرم در خانه همان کاری است که سوئدی‌ها هم در این ماه‌ها می‌کنند.</li>\n</ul>\n<p>اگر بعد از چند هفته این کارها فرقی نکرد، یعنی تلاشت کم نبوده؛ یعنی شاید به کمک بیشتری نیاز داری. تجربه‌ی ایرانی‌های شهرهای ابری دیگر را هم در <a href=\"/blog/seasonal-depression-seattle/\">افسردگی فصلی در سیاتل</a> می‌توانی بخوانی.</p>\n<h2>بهار برمی‌گردد؛ زمستان بعد را از پاییز آماده کن</h2>\n<p>بعد از شب یلدا روزها کم‌کم بلندتر می‌شوند و تابستان سوئد شب‌های کوتاه و روشنی دارد. اگر امسال زمستان سختی داشتی، یادداشت کن چه چیزی کمک کرد و چه چیزی نه. از اوایل پاییز برنامه‌ی نور، خواب و رفت‌وآمد را شروع کن. اگر نشانه‌ها هر سال برمی‌گردند، قبل از تاریک شدن هوا با درمانگر حرف بزن، نه وسط زمستان. برای دیدن تصویر بزرگ‌تر فشارهای بعد از مهاجرت، <a href=\"/blog/mental-health-after-immigration/\">راهنمای سلامت روان بعد از مهاجرت</a> را هم ببین.</p>",
+  "help_heading": "کی در سوئد باید کمک بگیری و کی کار فوری است",
+  "faq": [
+   {
+    "q": "خستگی و خواب زیاد در زمستان سوئد طبیعی است؟",
+    "a": "تا حدی بله؛ خیلی‌ها در ماه‌های تاریک کم‌انرژی‌ترند. اگر بیش از دو هفته بیشتر روزها غمگین یا بی‌انگیزه‌ای و کار و رابطه‌ات آسیب دیده، با پزشک یا درمانگر حرف بزن."
+   },
+   {
+    "q": "فرق دلگرفتگی زمستانی با افسردگی فصلی چیست؟",
+    "a": "دلگرفتگی زمستانی خفیف است و روزهای خوب هم دارد. افسردگی فصلی هر سال در فصل تاریک برمی‌گردد و لذت، خواب، کار و رابطه را جدی‌تر درگیر می‌کند."
+   },
+   {
+    "q": "لامپ نوردرمانی برای زمستان سوئد مفید است؟",
+    "a": "خیلی‌ها حس می‌کنند کمک می‌کند، ولی شواهد علمی‌اش هنوز محدود است. قبل از خرید با پزشکت مشورت کن و آن را جانشین درمان نکن."
+   },
+   {
+    "q": "از سوئد می‌توانم با روانشناس فارسی‌زبان جلسه‌ی آنلاین داشته باشم؟",
+    "a": "بله. درمانگرهای نیک‌مایند در ایران هستند و جلسه‌ها آنلاین است، پس از هر شهری در سوئد می‌توانی به فارسی شرکت کنی. برای شرایط فوری، اورژانس محلی (۱۱۲) را بگیر."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Seasonal affective disorder (SAD)",
+    "publisher": "NHS",
+    "author": "",
+    "year": "2024",
+    "url": "https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/overview/",
+    "type": "official",
+    "evidence": "Seasonal affective disorder (SAD) is a type of depression that usually happens in the winter."
+   },
+   {
+    "title": "Seasonal affective disorder (SAD): Treatment",
+    "publisher": "NHS",
+    "author": "",
+    "year": "2024",
+    "url": "https://www.nhs.uk/conditions/seasonal-affective-disorder-sad/treatment",
+    "type": "official",
+    "evidence": "It’s not usually available on the NHS as there’s not enough evidence to tell whether it’s effective."
+   },
+   {
+    "title": "Depression",
+    "publisher": "1177 (Sveriges regioner)",
+    "author": "",
+    "year": "2024",
+    "url": "https://www.1177.se/depression",
+    "type": "official",
+    "evidence": "Den vanligaste behandlingen vid depression är kognitiv terapi, KBT, eller interpersonell terapi, IPT."
+   },
+   {
+    "title": "High prevalence of self-reported winter depression in a Swedish county",
+    "publisher": "Psychiatry and Clinical Neurosciences",
+    "author": "",
+    "year": "2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16401242/",
+    "type": "study",
+    "evidence": "self-reported recurrent depression during winter is common in Sweden"
+   },
+   {
+    "title": "Light therapy for preventing seasonal affective disorder",
+    "publisher": "Cochrane Database of Systematic Reviews",
+    "author": "Nussbaumer-Streit B, et al.",
+    "year": "2019",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6422319",
+    "type": "review",
+    "evidence": "Evidence on light therapy as preventive treatment for people with a history of SAD is limited."
+   },
+   {
+    "title": "Randomized Trial of Cognitive-Behavioral Therapy vs. Light Therapy for Seasonal Affective Disorder: Acute Outcomes",
+    "publisher": "American Journal of Psychiatry",
+    "author": "Rohan KJ, et al.",
+    "year": "2015",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7962797",
+    "type": "study",
+    "evidence": "CBT-SAD and LT are comparably effective for SAD during an acute episode."
+   }
+  ]
+ },
+ "en": {
+  "title": "Dark Winter in Sweden: Winter Blues or Seasonal Depression?",
+  "seo_title": "Dark Winter in Sweden: Winter Blues or SAD?",
+  "meta_description": "Why the dark winter in Sweden disrupts sleep and mood, how winter blues differ from seasonal depression, what treatments have evidence and where to get help.",
+  "excerpt": "The dark winter in Sweden leaves many Iranians tired and low; when that is normal, when to see someone, and what actually helps.",
+  "primary_keyword": "dark winter in Sweden",
+  "short_answer": "The dark winter in Sweden, with short days and early nightfall, leaves many newcomers tired and low. Most of the time this is the winter blues, and daylight, a fixed sleep schedule and regular contact with people ease it. If you feel low most days for more than two weeks and work or relationships suffer, see a professional.",
+  "body_html": "<p>Sweden sits close to the Arctic Circle, and that geography makes its winter far darker than anything most people from Iran grew up with. In December, Stockholm is dark before the working day ends, and in the far north, above the Arctic Circle, the sun does not rise above the horizon for weeks. You can dress for the cold. You cannot dress for the dark. For someone raised in sunny Tehran, Shiraz or Mashhad, the first Swedish winter is often harder than expected.</p>\n<h2>Why the dark winter in Sweden affects sleep and mood</h2>\n<p>Morning light is the main signal that sets the body clock. When mornings are dark and night falls mid-afternoon, that clock drifts: getting up gets harder, an afternoon slump arrives, and cravings for sugar and bread grow. The <a href=\"https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/overview/\">NHS</a> describes seasonal affective disorder (SAD) as a type of depression that usually happens in winter and lifts in summer.</p>\n<p>This is well known in Sweden itself. In a <a href=\"https://pubmed.ncbi.nlm.nih.gov/16401242/\">survey in Dalarna county in central Sweden</a>, about 8% of adults who replied reported symptoms matching winter SAD and close to 11% a milder form. These figures come from a self-report questionnaire, not a doctor's diagnosis, but they show you are far from alone if winter pulls your mood down.</p>\n<h2>Why a newcomer's first Swedish winter feels heavier</h2>\n<p>Swedes grow up with this winter and know its habits. Newcomers face several pressures at once:</p>\n<ul>\n<li><strong>Social life moves indoors.</strong> Summer is easy for meeting people. In winter, socialising becomes smaller and more private, and without close friends yet, loneliness gets louder.</li>\n<li><strong>New language, new job.</strong> Language classes, work or job hunting use a lot of energy, and darkness shrinks what little is left.</li>\n<li><strong>Family far away.</strong> In winter Sweden is two and a half hours behind Tehran. By the time you are home from work, it is late at night for your parents, and calls get shorter.</li>\n<li><strong>Comparison with memory.</strong> Blue winter skies back home, Yalda (the Persian longest-night gathering) and evenings with family stay vivid, and every grey day here is measured against them.</li>\n</ul>\n<p>None of this means something is wrong with you. Your body and mind are adjusting to a big change, and that takes time.</p>\n<h2>Winter blues or seasonal depression: where the line sits</h2>\n<p>Feeling a bit flatter, sleeping more and going out less in a Swedish winter is common, and it usually eases with a better daily routine. Seasonal depression is the more serious form. <a href=\"https://www.1177.se/depression\">1177, Sweden's official health guide</a>, notes that most people with seasonal depression struggle during the dark part of the year. This table is not a diagnosis; it simply helps you see where you are:</p>\n<table><thead><tr><th>Sign</th><th>Winter blues</th><th>Time to see someone</th></tr></thead><tbody>\n<tr><td>Mood</td><td>Good and bad days</td><td>Low or numb most days for more than two weeks</td></tr>\n<tr><td>Enjoyment</td><td>Small things still feel good</td><td>Things you loved no longer matter</td></tr>\n<tr><td>Sleep and energy</td><td>Sleeping a little more</td><td>Exhausted despite long sleep, or sleep badly disrupted</td></tr>\n<tr><td>Work and people</td><td>Harder, but still going</td><td>Pulling away from work, classes or friends</td></tr>\n<tr><td>Thoughts</td><td>Complaining about the weather</td><td>Worthlessness, hopelessness or thoughts of self-harm</td></tr>\n</tbody></table>\n<h2>When to get help in Sweden, and when it is urgent</h2>\n<p>If your mood has been low most days for more than two weeks, or your sleep, work or relationships are suffering, it is time to talk to a professional. In Sweden the usual first step is your local health centre (vårdcentral). <a href=\"https://www.1177.se/depression\">1177</a> advises contacting a vårdcentral or a psychiatric outpatient clinic if you think you or someone else has depression, and you can call 1177 for medical advice and help finding the right place. Depending on your region, waiting lists for therapy can be long, and Farsi-speaking therapists are scarce.</p>\n<p><strong>If you are thinking about harming yourself, call 112, Sweden's emergency number, now.</strong> Do the same if you are worried about someone near you.</p>\n<p>Local in-person care is better when you need a psychiatrist, an examination or a prescription, or when things are urgent. Online therapy in Farsi makes sense when you want to talk about feelings in your first language, or while you wait on a list. Nikmind's therapists are based in Iran and all sessions are online. You can start with <a href=\"/en/#precounsel\">Therapy Matching</a>, a free 20-minute conversation where your therapy path is set under the supervision of the clinic's clinical director. More options are on our page for <a href=\"/en/countries/sweden/\">Farsi-speaking therapists for Iranians in Sweden</a>.</p>\n<h2>Treatments with evidence for seasonal depression</h2>\n<p><strong>Cognitive behavioural therapy (CBT).</strong> <a href=\"https://www.1177.se/depression\">1177</a> names CBT (KBT in Swedish) and interpersonal therapy (IPT) as the most common treatments for depression. There is also a version of CBT built for seasonal depression, which works on negative thoughts about winter and on planning rewarding activities through the dark months. In <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7962797\">a randomised trial in the United States</a>, this form of CBT and light therapy worked comparably well during an acute episode of SAD.</p>\n<p><strong>Light therapy.</strong> Light therapy means sitting near a special bright lamp that mimics daylight for a set time each day. The <a href=\"https://www.nhs.uk/conditions/seasonal-affective-disorder-sad/treatment\">NHS</a> says there is not enough evidence to tell whether it works, though many people find it helps. A <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6422319\">Cochrane review</a> also rates the evidence for using light therapy to prevent SAD as limited. If you are thinking of buying a lamp, talk to your doctor first and do not treat it as a replacement for care.</p>\n<p>If a doctor thinks medication could help, that decision belongs to you and them. Medication and talking therapy are not rivals, and they are often used together.</p>\n<h2>Things that help this week in a Swedish winter</h2>\n<p>The <a href=\"https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/overview/\">NHS</a> suggests simple steps for SAD, such as getting as much natural daylight as you can and going to bed and waking up at the same time every day. Here is how that looks in Sweden:</p>\n<ul>\n<li><strong>Chase the daylight.</strong> Light hours are short, so walk at lunchtime rather than after work. Even on a cloudy day, outdoors is much brighter than indoors.</li>\n<li><strong>Keep your wake-up time fixed.</strong> Weekends included. Sleeping in on dark mornings is tempting but pushes your body clock further off.</li>\n<li><strong>Sit by a window.</strong> At work and at home, choose a spot where you can see daylight.</li>\n<li><strong>Move every day.</strong> A short walk, a bike ride or a regular class gives shape to shapeless winter days.</li>\n<li><strong>Schedule people.</strong> Fika, the Swedish habit of coffee and a pastry with a friend or colleague, is an easy way in. Set a regular time for a long call with family, for example at the weekend when the time difference bites less.</li>\n<li><strong>Give the long nights meaning.</strong> Celebrate Yalda with Iranian friends or Swedish classmates. Candles and warm light at home are exactly what Swedes do in these months too.</li>\n</ul>\n<p>If nothing changes after a few weeks, it does not mean you tried too little; it may mean you need more support. You can also read how Iranians in another grey city cope in <a href=\"/en/blog/seasonal-depression-seattle/\">seasonal depression in Seattle</a>.</p>\n<h2>Spring comes back: prepare for next winter in autumn</h2>\n<p>After the winter solstice the days slowly lengthen, and Swedish summer brings short, bright nights. If this winter was hard, write down what helped and what did not. Start your light, sleep and social plan in early autumn, and if the symptoms return every year, talk to a therapist before the dark arrives, not in the middle of it. For the wider picture of life after a move, see our guide to <a href=\"/en/blog/mental-health-after-immigration/\">mental health after immigration</a>.</p>",
+  "help_heading": "When to get help in Sweden, and when it is urgent",
+  "faq": [
+   {
+    "q": "Is it normal to feel tired and low during a Swedish winter?",
+    "a": "To a degree, yes; many people have less energy in the dark months. If you feel low most days for more than two weeks and it affects work or relationships, talk to a doctor or therapist."
+   },
+   {
+    "q": "What is the difference between winter blues and seasonal depression?",
+    "a": "Winter blues are mild and still leave good days. Seasonal depression returns each dark season and affects enjoyment, sleep, work and relationships more seriously."
+   },
+   {
+    "q": "Do light therapy lamps help in Sweden?",
+    "a": "Many people find them helpful, but the scientific evidence is still limited. Check with your doctor first and do not use a lamp as a replacement for care."
+   },
+   {
+    "q": "Can I see a Farsi-speaking therapist online from Sweden?",
+    "a": "Yes. Nikmind's therapists are based in Iran and sessions are online, so you can join in Farsi from anywhere in Sweden. In an emergency, call 112."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Seasonal affective disorder (SAD)",
+    "publisher": "NHS",
+    "author": "",
+    "year": "2024",
+    "url": "https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/overview/",
+    "type": "official",
+    "evidence": "Seasonal affective disorder (SAD) is a type of depression that usually happens in the winter."
+   },
+   {
+    "title": "Seasonal affective disorder (SAD): Treatment",
+    "publisher": "NHS",
+    "author": "",
+    "year": "2024",
+    "url": "https://www.nhs.uk/conditions/seasonal-affective-disorder-sad/treatment",
+    "type": "official",
+    "evidence": "It’s not usually available on the NHS as there’s not enough evidence to tell whether it’s effective."
+   },
+   {
+    "title": "Depression",
+    "publisher": "1177 (Sveriges regioner)",
+    "author": "",
+    "year": "2024",
+    "url": "https://www.1177.se/depression",
+    "type": "official",
+    "evidence": "Den vanligaste behandlingen vid depression är kognitiv terapi, KBT, eller interpersonell terapi, IPT."
+   },
+   {
+    "title": "High prevalence of self-reported winter depression in a Swedish county",
+    "publisher": "Psychiatry and Clinical Neurosciences",
+    "author": "",
+    "year": "2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16401242/",
+    "type": "study",
+    "evidence": "self-reported recurrent depression during winter is common in Sweden"
+   },
+   {
+    "title": "Light therapy for preventing seasonal affective disorder",
+    "publisher": "Cochrane Database of Systematic Reviews",
+    "author": "Nussbaumer-Streit B, et al.",
+    "year": "2019",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6422319",
+    "type": "review",
+    "evidence": "Evidence on light therapy as preventive treatment for people with a history of SAD is limited."
+   },
+   {
+    "title": "Randomized Trial of Cognitive-Behavioral Therapy vs. Light Therapy for Seasonal Affective Disorder: Acute Outcomes",
+    "publisher": "American Journal of Psychiatry",
+    "author": "Rohan KJ, et al.",
+    "year": "2015",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7962797",
+    "type": "study",
+    "evidence": "CBT-SAD and LT are comparably effective for SAD during an acute episode."
+   }
+  ]
+ }
+}

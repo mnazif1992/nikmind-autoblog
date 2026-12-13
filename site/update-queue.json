@@ -222,7 +222,7 @@
   },
   {
    "slug": "dark-winter-sweden",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 26 نمایش، جایگاه 6.7؛ en 10 نمایش، جایگاه 5.3",
    "queries": {
     "fa": [
@@ -239,7 +239,8 @@
       "position": 12
      }
     ]
-   }
+   },
+   "drafted": "2026-12-13"
   },
   {
    "slug": "time-difference-family-australia-iran",
