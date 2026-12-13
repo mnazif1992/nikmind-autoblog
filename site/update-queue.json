@@ -187,7 +187,7 @@
   },
   {
    "slug": "farsi-therapist-london",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 1؛ fa 4 نمایش، جایگاه 16.5؛ en 37 نمایش، جایگاه 14.2",
    "queries": {
     "en": [
@@ -202,7 +202,8 @@
       "position": 28
      }
     ]
-   }
+   },
+   "drafted": "2026-12-13"
   },
   {
    "slug": "returning-to-iran-after-immigration",
