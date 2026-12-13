@@ -135,7 +135,7 @@
   },
   {
    "slug": "online-therapy-session-how-it-works",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 46 نمایش، جایگاه 64.7؛ en 1 نمایش، جایگاه 42.0",
    "queries": {
     "fa": [
@@ -145,7 +145,8 @@
       "position": 82
      }
     ]
-   }
+   },
+   "drafted": "2026-12-13"
   },
   {
    "slug": "regret-immigration-canada",
