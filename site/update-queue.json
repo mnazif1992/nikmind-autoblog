@@ -244,7 +244,7 @@
   },
   {
    "slug": "time-difference-family-australia-iran",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 34 نمایش، جایگاه 8.7؛ en 1 نمایش، جایگاه 4.0",
    "queries": {
     "fa": [
@@ -254,7 +254,8 @@
       "position": 9
      }
     ]
-   }
+   },
+   "drafted": "2026-12-14"
   },
   {
    "slug": "regret-immigration-germany",
