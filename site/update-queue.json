@@ -281,7 +281,7 @@
   },
   {
    "slug": "culture-shock-after-immigration",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 13 نمایش، جایگاه 9.1؛ en 13 نمایش، جایگاه 20.6",
    "queries": {
     "fa": [
@@ -291,7 +291,8 @@
       "position": 9
      }
     ]
-   }
+   },
+   "drafted": "2026-12-14"
   },
   {
    "slug": "iranian-psychiatrist-toronto",
