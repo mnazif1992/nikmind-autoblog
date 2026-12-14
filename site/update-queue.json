@@ -274,9 +274,10 @@
   },
   {
    "slug": "anxiety-after-immigration",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 3 نمایش، جایگاه 8.3؛ en 28 نمایش، جایگاه 7.3",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-14"
   },
   {
    "slug": "culture-shock-after-immigration",
