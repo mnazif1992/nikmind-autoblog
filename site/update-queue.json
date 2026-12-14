@@ -259,7 +259,7 @@
   },
   {
    "slug": "regret-immigration-germany",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 2؛ fa 5 نمایش، جایگاه 3.8؛ en 26 نمایش، جایگاه 9.8",
    "queries": {
     "en": [
@@ -269,7 +269,8 @@
       "position": 10
      }
     ]
-   }
+   },
+   "drafted": "2026-12-14"
   },
   {
    "slug": "anxiety-after-immigration",

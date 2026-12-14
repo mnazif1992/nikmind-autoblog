@@ -1,0 +1,166 @@
+{
+ "slug": "regret-immigration-germany",
+ "update_of": "regret-immigration-germany",
+ "update_note": "برنده‌های گوگل برای این پرسش انجمن و روایت شخصی بی‌منبع بودند و صفحه‌ی ما شروع «فرض کن» و هیچ منبعی نداشت؛ بازنویسی با جواب کوتاه، بخش سوگ مهاجرت با مرور نظام‌مند ۲۰۲۴، جدول «خستگی یا نیاز به کمک»، چک‌لیست پیش از برگشتن، مسیر Sprechstunde و ۱۱۶۱۱۷ با منبع وزارت بهداشت آلمان، و منبع از WHO و Make it in Germany.",
+ "byline": "team",
+ "clinical": true,
+ "question_type": "place",
+ "new_cover": true,
+ "image_prompt": "A woman in her early thirties sitting on the front steps of an old apartment building in a German city on a grey afternoon, opening an official envelope with a small pile of unopened mail on her knees, bicycles chained along the wall and a yellow tram passing in the background.",
+ "image_queries": [
+  "woman opening mail steps",
+  "apartment steps bicycles",
+  "tram street grey afternoon"
+ ],
+ "date": "2026-12-14",
+ "fa": {
+  "title": "پشیمانی از مهاجرت به آلمان: سوگ است یا تصمیم اشتباه؟",
+  "seo_title": "پشیمانی از مهاجرت به آلمان: سوگ یا اشتباه؟",
+  "meta_description": "پشیمانی از مهاجرت به آلمان اغلب از مدرک، زبان، اداره‌ها و زمستان می‌آید. فرقش با سوگ مهاجرت، چک‌لیست پیش از برگشتن و زمان کمک گرفتن را بخوان.",
+  "excerpt": "پشیمانی از مهاجرت به آلمان معمولاً از چند فشار مشخص می‌آید؛ چطور آن را از سوگ مهاجرت جدا کنی و قبل از برگشتن چه چیزهایی را بسنجی.",
+  "primary_keyword": "پشیمانی از مهاجرت به آلمان",
+  "short_answer": "پشیمانی از مهاجرت به آلمان حسی رایج است که بیشتر وقت‌ها از شناسایی مدرک، زبانی که هنوز روان نیست، اداره‌ها، دوستی‌های کند و زمستان تاریک می‌آید. این حس اغلب سوگ از دست دادن‌هاست، نه نشانه‌ی تصمیم غلط. اگر بیش از دو هفته با غم، بی‌خوابی یا ناامیدی همراه بود، با یک درمانگر حرف بزن.",
+  "body_html": "<p>خیلی از ایرانی‌هایی که در آلمان زندگی می‌کنند، دست‌کم یک بار این سؤال را از خودشان پرسیده‌اند: «اشتباه کردم؟» این فکر اغلب وقتی سر می‌رسد که هیجان روزهای اول تمام شده، ولی کارهای سخت هنوز تمام نشده‌اند. زبان نیمه‌کاره است، مدرک در صف شناسایی است و دوستی‌ها هنوز جا نیفتاده‌اند. پشیمانی در این وضعیت پیامی دارد، ولی آن پیام همیشه «برگرد» نیست. اول باید دید دقیقاً از کدام گوشه‌ی زندگی‌ات می‌آید.</p>\n<h2>پنج فشار آشنا که در آلمان صدای پشیمانی را بلند می‌کنند</h2>\n<p><a href=\"https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health\">سازمان جهانی بهداشت</a> می‌گوید ناامنی در درآمد، کار، مسکن و وضعیت اقامت می‌تواند به سلامت روان آسیب بزند. این فشارها در آلمان شکل خودشان را دارند و بیشتر وقت‌ها پشیمانی درباره‌ی «کل آلمان» نیست، درباره‌ی یکی دو تا از همین‌هاست که روی هم جمع شده‌اند.</p>\n<h3>مدرکی که بدون شناسایی به کار نمی‌آید</h3>\n<p>اگر در ایران پزشک، پرستار یا معلم بودی، احتمالاً با روند شناسایی مدرک (Anerkennung) آشنا شده‌ای. <a href=\"https://www.make-it-in-germany.com/en/visa-recognition/recognition/who-needs\">سایت رسمی دولت آلمان برای نیروی متخصص</a> می‌گوید در شغل‌هایی که قانون برایشان شرط گذاشته، فقط با مدرک مشخص و شناخته‌شده می‌توانی در آلمان کار کنی. ماه‌ها کار کردن پایین‌تر از تخصصت فقط فشار مالی نیست. به حس ارزشمندی‌ات ضربه می‌زند، و ذهن خسته این ضربه را به زبان «اشتباه کردم» ترجمه می‌کند.</p>\n<h3>زبانی که همیشه یک قدم عقب است</h3>\n<p>امتحان B2 یا C1 را داده‌ای، ولی در جلسه‌ی کاری هنوز نیم‌قدم عقب‌تری. شوخی همکار را دیر می‌فهمی و تلفن زدن به اداره دلت را می‌لرزاند. برای کسی که در ایران آدم خوش‌صحبت و مطمئنی بوده، این حس که همیشه نسخه‌ی کم‌رنگ‌تری از خودش است، فرساینده است.</p>\n<h3>اداره‌ها، نوبت‌ها و نامه‌ها</h3>\n<p>نامه‌هایی که باید با دیکشنری خواند، مهلت‌هایی که نباید از دست برود و نوبت اداره‌ی اتباع که پیدا نمی‌شود. هر کدام جدا تحمل‌شدنی است، ولی با هم یک نگرانی دائمی در پس‌زمینه می‌سازند. اگر بخش بزرگی از فشارت از همین‌جاست، <a href=\"/blog/auslanderbehorde-stress-germany/\">استرس اداره‌ی اتباع آلمان</a> را هم بخوان.</p>\n<h3>دوستی‌هایی که دیر گرم می‌شوند</h3>\n<p>همکارها مؤدب‌اند، ولی بعد از کار هر کس به خانه‌ی خودش می‌رود. دعوت به خانه دیر اتفاق می‌افتد و قرار را باید هفته‌ها قبل گذاشت. اگر به مهمانی سرزده و تلفن بی‌دلیل عادت داشته‌ای، این فاصله شبیه سردی به نظر می‌رسد، در حالی که بیشتر وقت‌ها فقط آهسته‌تر است. تفاوت‌های دیگر را در <a href=\"/blog/culture-shock-germany/\">شوک فرهنگی در آلمان</a> باز کرده‌ایم.</p>\n<h3>زمستان تاریک و خانواده‌ای که دور است</h3>\n<p>در ماه‌های سرد آلمان، هوا عصر زود تاریک می‌شود و آسمان روزها خاکستری می‌ماند. خواب بیشتر و حوصله‌ی کمتر در این ماه‌ها برای خیلی‌ها آشناست، و همین ماه‌هاست که فکر برگشتن بلندتر می‌شود. اختلاف ساعت با تهران کم است (در زمستان دو ساعت و نیم و در تابستان یک ساعت و نیم)، ولی نزدیکی ساعت دوری را کم نمی‌کند. نوروز، تولد پدر یا بیماری مادر را باز هم از پشت صفحه‌ی گوشی می‌بینی.</p>\n<h2>پشیمانی یا سوگ مهاجرت؟</h2>\n<p>بخشی از چیزی که اسمش را پشیمانی می‌گذاریم، در واقع سوگ است. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10904569/\">یک مرور نظام‌مند در سال ۲۰۲۴</a> توضیح می‌دهد که مهاجرت با از دست دادن آدم‌ها، چیزها و داشته‌های نادیدنی همراه است: جایگاه، نقش اجتماعی، هویت و راحتیِ حرف زدن به زبان خودت. همه‌ی پژوهش‌های این مرور بین این سوگ و پریشانی روانی رابطه دیده‌اند. سوگ یعنی چیزی برایت ارزش داشته، نه اینکه راهت غلط بوده.</p>\n<p>حافظه هم کار را سخت‌تر می‌کند. وقتی اینجا روز سختی داری، ذهن از ایران شب‌های گرم و سفره‌ی شلوغ را جلوی چشمت می‌آورد و دلیل‌هایی را که باعث رفتنت شد، کم‌رنگ می‌کند. یک سؤال ساده کمک می‌کند این دو را جدا کنی: دلت برای چه تنگ است و از چه خسته‌ای؟ فرق پشیمانی معمولی با زنگ خطر را در <a href=\"/blog/regret-after-immigration/\">پشیمانی از مهاجرت</a> مفصل‌تر نوشته‌ایم.</p>\n<table><thead><tr><th>نشانه</th><th>بیشتر شبیه خستگی و سوگ</th><th>بیشتر شبیه چیزی که کمک تخصصی می‌خواهد</th></tr></thead><tbody>\n<tr><td>شکل حس</td><td>موجی است و با فصل و اتفاق‌ها بالا و پایین می‌رود</td><td>یکنواخت و سنگین است و روزهای خوب هم کمکی نمی‌کنند</td></tr>\n<tr><td>لذت</td><td>هنوز از بعضی چیزها لذت می‌بری</td><td>تقریباً هیچ چیز برایت جذابیتی ندارد</td></tr>\n<tr><td>خواب و انرژی</td><td>گاهی به‌هم می‌ریزد و برمی‌گردد</td><td>هفته‌هاست به‌هم ریخته است</td></tr>\n<tr><td>نگاه به آینده</td><td>«اینجا سخت است»</td><td>«هیچ جا و هیچ چیز درست نمی‌شود»</td></tr>\n</tbody></table>\n<h2>قبل از تصمیم به برگشتن از آلمان، این‌ها را بسنج</h2>\n<p>هدف خاموش کردن پشیمانی نیست. هدف این است که آن را بشنوی و ببینی چه چیزی در دست توست.</p>\n<ul>\n<li><strong>از دست رفته‌ها را دقیق نام ببر.</strong> «همه‌چیز بد است» قابل کار کردن نیست؛ «کسی را ندارم که جمعه‌شب زنگش بزنم» هست.</li>\n<li><strong>چیزهای تغییرپذیر را جدا کن.</strong> روند شناسایی مدرک، دوره‌ی زبان تخصصی، یا عضویت در یک باشگاه یا گروه محلی (Verein) ممکن است بخشی از خلأ را پر کند.</li>\n<li><strong>گزینه‌های میانی را هم ببین.</strong> شهر دیگر، کار دیگر، یا یک سفر طولانی‌تر به ایران گاهی همان چیزی است که لازم داری، نه برگشتن کامل.</li>\n<li><strong>تصمیم بزرگ را در تاریک‌ترین ماه‌ها نگیر.</strong> به خودت یک بازه‌ی چندماهه بده و حالت را در روزهای مختلف یادداشت کن.</li>\n<li><strong>با خانواده صادق باش.</strong> گفتن «سخت است» پشت تماس تصویری گاهی بخشی از بار را برمی‌دارد.</li>\n<li><strong>از خودت بپرس:</strong> اگر حالم کمی بهتر بود، باز هم همین را می‌خواستم؟</li>\n</ul>\n<p>بعضی‌ها بعد از فکر کافی تصمیم می‌گیرند برگردند یا به کشور دیگری بروند، و این هم می‌تواند تصمیمی سالم باشد. مهاجرت امتحانی نیست که باید به هر قیمتی قبولش شوی. فرق در این است که تصمیم با چشم باز گرفته شود، نه از سر خستگی.</p>\n<h2>کی پشیمانی از آلمان کمک تخصصی می‌خواهد و کی فوری است</h2>\n<p>اگر غم، بی‌حسی یا بی‌علاقگی <a href=\"https://www.who.int/News-Room/Fact-Sheets/Detail/Depression\">بیشتر ساعت‌های روز، تقریباً هر روز و دست‌کم دو هفته</a> ادامه پیدا کرده، خوابت به‌هم ریخته یا آینده را بی‌امید می‌بینی، وقت حرف زدن با یک درمانگر است. در این حال تصمیم درباره‌ی ماندن یا برگشتن هم تیره‌تر از واقعیت دیده می‌شود. درمان‌های روانی شواهدمحور مثل درمان شناختی‌رفتاری (CBT)، فعال‌سازی رفتاری و درمان بین‌فردی برای همین وضعیت‌ها به کار می‌روند.</p>\n<p>اگر فکر آسیب زدن به خودت داری، همین حالا با اورژانس تماس بگیر. شماره‌ی اورژانس در آلمان و بقیه‌ی اروپا ۱۱۲ است.</p>\n<h2>کمک گرفتن در آلمان: درمانگر محلی یا جلسه‌ی آنلاین به فارسی</h2>\n<p>اگر بیمه‌ی درمانی عمومی داری، قدم اول معمولاً «ساعت مشاوره‌ی روان‌درمانی» (Sprechstunde) است. به گفته‌ی <a href=\"https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/p/psychotherapeutische-sprechstunde\">وزارت بهداشت آلمان</a>، این جلسه راه ورود ساده به درمان است و می‌توانی مستقیم با درمانگر یا از طریق مرکز نوبت‌دهی با شماره‌ی ۱۱۶۱۱۷ وقت بگیری. با این حال درمان منظم ممکن است صف انتظار داشته باشد، درمانگر فارسی‌زبان کم است و جزئیات پوشش بسته به بیمه‌ات فرق می‌کند. صفحه‌ی <a href=\"/countries/germany/\">روانشناس ایرانی در آلمان</a> این گزینه‌ها را کنار هم گذاشته است.</p>\n<p>اگر حالت شدید است، به ویزیت حضوری روانپزشک نیاز داری یا بیمه‌ات درمان محلی را شرط کرده، کمک حضوری در آلمان اولویت دارد. ولی برای کار کردن روی سوگ مهاجرت، تصمیم ماندن یا رفتن و فشارهای روزمره، جلسه‌ی آنلاین به فارسی گزینه‌ی منطقی است؛ لازم نیست برای «دلم گرفته» معادل آلمانی پیدا کنی. درمانگرهای نیک‌مایند همه در ایران‌اند و جلسه‌ها آنلاین و ۴۵ دقیقه‌ای‌اند. اگر نمی‌دانی از کجا شروع کنی، <a href=\"/#precounsel\">مسیریابی درمان</a> یک گفت‌وگوی رایگان ۲۰ دقیقه‌ای است که مسیر درمانت را زیر نظر مدیر علمی کلینیک روشن می‌کند. برای تصویر کامل‌تر، <a href=\"/blog/mental-health-after-immigration/\">سلامت روان بعد از مهاجرت</a> را هم ببین.</p>",
+  "help_heading": "کی پشیمانی از آلمان کمک تخصصی می‌خواهد و کی فوری است",
+  "faq": [
+   {
+    "q": "پشیمانی بعد از مهاجرت به آلمان طبیعی است؟",
+    "a": "بله، خیلی از مهاجرها دست‌کم یک دوره این حس را دارند. وقتی موجی است و با فصل و اتفاق‌ها بالا و پایین می‌رود، بیشتر بخشی از جا افتادن است."
+   },
+   {
+    "q": "زمستان آلمان روی این حس اثر دارد؟",
+    "a": "برای خیلی‌ها بله. روزهای کوتاه و آسمان خاکستری خواب و انرژی را تغییر می‌دهد و همه‌چیز را سنگین‌تر نشان می‌دهد، برای همین بهتر است تصمیم بزرگ را به ماه‌های روشن‌تر بسپاری."
+   },
+   {
+    "q": "اگر به ایران برگردم یعنی شکست خورده‌ام؟",
+    "a": "نه. برگشتن برای بعضی‌ها تصمیم درستی است. مهم این است که با ذهن آرام و بعد از سنجیدن گزینه‌های میانی گرفته شود، نه در بدترین هفته‌ها."
+   },
+   {
+    "q": "در آلمان روانشناس فارسی‌زبان پیدا می‌شود؟",
+    "a": "هست، ولی کم است و ممکن است صف داشته باشد. جلسه‌ی آنلاین با درمانگر فارسی‌زبان نیک‌مایند که در ایران است، گزینه‌ی دیگری است."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Refugee and migrant mental health",
+    "publisher": "World Health Organization",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health",
+    "type": "guideline",
+    "evidence": "Insecure income, work, housing, legal status and access to food can contribute to poor mental health."
+   },
+   {
+    "title": "Migratory grief: a systematic review",
+    "publisher": "Frontiers in Psychiatry",
+    "author": "Anna Renner et al.",
+    "year": "2024",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904569/",
+    "type": "review",
+    "evidence": "Migration is often accompanied by interpersonal, material and abstract losses and can be associated with migratory grief."
+   },
+   {
+    "title": "Depressive disorder (depression)",
+    "publisher": "World Health Organization",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.who.int/News-Room/Fact-Sheets/Detail/Depression",
+    "type": "guideline",
+    "evidence": "They last most of the day, nearly every day, for at least two weeks."
+   },
+   {
+    "title": "Who needs recognition?",
+    "publisher": "Make it in Germany (Federal Government of Germany)",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.make-it-in-germany.com/en/visa-recognition/recognition/who-needs",
+    "type": "official",
+    "evidence": "you may only work in Germany if you hold a specific qualification"
+   },
+   {
+    "title": "Psychotherapeutische Sprechstunde",
+    "publisher": "Bundesministerium für Gesundheit",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/p/psychotherapeutische-sprechstunde",
+    "type": "official",
+    "evidence": "Die psychotherapeutische Sprechstunde ermöglicht einen niedrigschwelligen Zugang"
+   }
+  ]
+ },
+ "en": {
+  "title": "Regret Moving to Germany? Grief, Pressure and What to Weigh Before Leaving",
+  "seo_title": "Regret Moving to Germany? What to Weigh Before Leaving",
+  "meta_description": "Regret moving to Germany often comes from recognition delays, language, bureaucracy and dark winters. How to tell it from grief, and when to get help.",
+  "excerpt": "Regret moving to Germany usually comes from a few specific pressures; how to tell it apart from migration grief and what to weigh before going back.",
+  "primary_keyword": "regret moving to germany",
+  "short_answer": "If you regret moving to Germany, the feeling usually comes from waiting for qualification recognition, a language that still feels unfinished, bureaucracy, slow friendships and dark winters. It is often grief for what you left, not proof of a wrong decision. If it lasts over two weeks with low mood, poor sleep or hopelessness, talk to a therapist.",
+  "body_html": "<p>Plenty of Iranians in Germany have asked themselves the same quiet question at some point: did I get this wrong? It tends to show up once the excitement of arrival has faded but the hard parts are still unfinished. Your German is halfway there, your degree is waiting for recognition, and friendships have not settled yet. Regret at this stage is telling you something, but it is not always telling you to leave. First you need to know which part of life it is coming from.</p>\n<h2>Five German pressures that make regret louder</h2>\n<p>The <a href=\"https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health\">World Health Organization</a> notes that insecure income, work, housing and legal status can all contribute to poor mental health. In Germany those pressures take a particular shape. Most of the time the regret is not about the whole country; it is about one or two of these piling up.</p>\n<h3>A qualification that needs recognition first</h3>\n<p>If you were a doctor, nurse or teacher in Iran, you have probably met the recognition process (Anerkennung). The <a href=\"https://www.make-it-in-germany.com/en/visa-recognition/recognition/who-needs\">German government's skilled-immigration portal</a> explains that in regulated professions you may only work if you hold a specific, recognised qualification. Months of working below your skills are not only a money problem. They hit your sense of worth, and a tired mind translates that into \"I made a mistake\".</p>\n<h3>A language that keeps you half a step behind</h3>\n<p>You passed B2 or C1, yet in meetings you still lag a little. You catch the joke a beat late, and calling a government office makes your heart race. For someone who was articulate and confident back home, always feeling like a faded version of yourself wears you down.</p>\n<h3>Offices, appointments and letters</h3>\n<p>Letters you read with a dictionary open, deadlines you cannot miss, an immigration office appointment that never seems to appear. Each is manageable alone; together they create a constant background worry. If that is most of your stress, read our piece on <a href=\"/en/blog/auslanderbehorde-stress-germany/\">Ausländerbehörde stress</a>.</p>\n<h3>Friendships that warm up slowly</h3>\n<p>Colleagues are polite, but after work everyone goes home. Invitations come late and plans are made weeks ahead. If you grew up with drop-in visits, this can feel cold, though usually it is just slower. More on these differences in <a href=\"/en/blog/culture-shock-germany/\">culture shock in Germany</a>.</p>\n<h3>Dark winters and family far away</h3>\n<p>In the German winter it gets dark early and the sky can stay grey for days. Sleeping more and having less drive in those months is familiar to many people, and that is often when thoughts of going back get louder. The time difference with Tehran is small (two and a half hours in winter, one and a half in summer), yet being close on the clock does not shrink the distance. Nowruz, the Persian New Year in March, or a parent's illness still arrives through a phone screen.</p>\n<h2>Is it regret, or the grief of leaving?</h2>\n<p>Part of what feels like regret is grief. A <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10904569/\">2024 systematic review of migratory grief</a> describes how migration comes with interpersonal, material and abstract losses: status, social role, identity and the ease of speaking your own language. Every study in that review found a link between this grief and psychological distress. Grief means something mattered to you, not that your path was wrong.</p>\n<p>Memory adds a twist. On a hard day here, your mind serves up warm evenings and crowded dinner tables from Iran and quietly drops the reasons you left. One question helps separate the two: what do you miss, and what are you tired of? Our article on <a href=\"/en/blog/regret-after-immigration/\">regret after moving abroad</a> goes deeper into normal regret versus warning signs.</p>\n<table><thead><tr><th>Sign</th><th>More like tiredness and grief</th><th>More like something that needs professional help</th></tr></thead><tbody>\n<tr><td>Pattern</td><td>Comes in waves with seasons and events</td><td>Flat and heavy; good days do not lift it</td></tr>\n<tr><td>Enjoyment</td><td>Some things still feel good</td><td>Almost nothing interests you</td></tr>\n<tr><td>Sleep and energy</td><td>Off at times, then back</td><td>Disrupted for weeks</td></tr>\n<tr><td>The future</td><td>\"Life here is hard\"</td><td>\"Nothing will ever get better, anywhere\"</td></tr>\n</tbody></table>\n<h2>What to weigh before moving back from Germany</h2>\n<ul>\n<li><strong>Name the losses precisely.</strong> \"Everything is bad\" cannot be worked on; \"I have no one to call on a Friday night\" can.</li>\n<li><strong>Separate what can change.</strong> The recognition process, a job-specific language course or joining a local club (a Verein) may fill part of the gap.</li>\n<li><strong>Look at middle options.</strong> Another city, another job or a longer visit to Iran is sometimes what you need, rather than a full return.</li>\n<li><strong>Do not decide in the darkest months.</strong> Give yourself a few months and note how you feel on different days.</li>\n<li><strong>Be honest with family.</strong> Saying \"it's hard\" on a video call can lift some of the weight.</li>\n<li><strong>Ask yourself:</strong> if I felt a little better, would I still want this?</li>\n</ul>\n<p>Some people think it through and decide to go back or move elsewhere, and that can be a healthy choice. Moving abroad is not an exam you must pass at any cost. The difference is whether the decision is made with open eyes or out of exhaustion.</p>\n<h2>When regret about Germany needs professional help, and when it is urgent</h2>\n<p>If low mood, numbness or loss of interest has lasted <a href=\"https://www.who.int/News-Room/Fact-Sheets/Detail/Depression\">most of the day, nearly every day, for at least two weeks</a>, if your sleep is disrupted or the future looks hopeless, it is time to talk to a therapist. In that state, the stay-or-go decision also looks darker than it is. Evidence-based talking therapies such as cognitive behavioural therapy (CBT), behavioural activation and interpersonal therapy are used for exactly this.</p>\n<p>If you are having thoughts of harming yourself, call emergency services now. In Germany and the rest of Europe the number is 112.</p>\n<h2>Getting support in Germany: local care or online therapy in Farsi</h2>\n<p>With statutory health insurance, the usual first step is a psychotherapeutic consultation (Sprechstunde). The <a href=\"https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/p/psychotherapeutische-sprechstunde\">German Federal Ministry of Health</a> describes it as a low-threshold way in, and you can book directly with a therapist or through the appointment service on 116117. Regular therapy may still involve a wait, Farsi-speaking therapists are rare, and coverage depends on your insurer. Our <a href=\"/en/countries/germany/\">Farsi-speaking therapist in Germany</a> page lays out the options.</p>\n<p>If things are severe, you need to see a psychiatrist in person, or your insurer requires local care, in-person help in Germany comes first. For working through migration grief, the stay-or-go question and everyday strain, online sessions in Farsi make sense. NikMind's therapists are all based in Iran and sessions are online and last 45 minutes. A free 20-minute <a href=\"/en/#precounsel\">Therapy Matching</a> conversation helps set your path, overseen by the clinic's scientific director. For the wider picture, see <a href=\"/en/blog/mental-health-after-immigration/\">mental health after immigration</a>.</p>",
+  "help_heading": "When regret about Germany needs professional help, and when it is urgent",
+  "faq": [
+   {
+    "q": "Is it normal to regret moving to Germany?",
+    "a": "Yes. Many people who move have at least one stretch of regret. When it comes in waves with seasons and events, it is usually part of settling in."
+   },
+   {
+    "q": "Does the German winter make it worse?",
+    "a": "For many people, yes. Short grey days change sleep and energy and make everything feel heavier, so it helps to leave big decisions for brighter months."
+   },
+   {
+    "q": "Does moving back mean I failed?",
+    "a": "No. Going back is the right call for some people. What matters is making the decision calmly, after weighing middle options, not in your worst weeks."
+   },
+   {
+    "q": "Can I see a Farsi-speaking therapist from Germany?",
+    "a": "Local Farsi-speaking therapists are rare. Online sessions in Farsi with a NikMind therapist, who are based in Iran, are another option."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Refugee and migrant mental health",
+    "publisher": "World Health Organization",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health",
+    "type": "guideline",
+    "evidence": "Insecure income, work, housing, legal status and access to food can contribute to poor mental health."
+   },
+   {
+    "title": "Migratory grief: a systematic review",
+    "publisher": "Frontiers in Psychiatry",
+    "author": "Anna Renner et al.",
+    "year": "2024",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904569/",
+    "type": "review",
+    "evidence": "Migration is often accompanied by interpersonal, material and abstract losses and can be associated with migratory grief."
+   },
+   {
+    "title": "Depressive disorder (depression)",
+    "publisher": "World Health Organization",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.who.int/News-Room/Fact-Sheets/Detail/Depression",
+    "type": "guideline",
+    "evidence": "They last most of the day, nearly every day, for at least two weeks."
+   },
+   {
+    "title": "Who needs recognition?",
+    "publisher": "Make it in Germany (Federal Government of Germany)",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.make-it-in-germany.com/en/visa-recognition/recognition/who-needs",
+    "type": "official",
+    "evidence": "you may only work in Germany if you hold a specific qualification"
+   },
+   {
+    "title": "Psychotherapeutische Sprechstunde",
+    "publisher": "Bundesministerium für Gesundheit",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/p/psychotherapeutische-sprechstunde",
+    "type": "official",
+    "evidence": "Die psychotherapeutische Sprechstunde ermöglicht einen niedrigschwelligen Zugang"
+   }
+  ]
+ }
+}
