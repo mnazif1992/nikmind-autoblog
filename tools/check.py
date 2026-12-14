@@ -18,6 +18,23 @@ BANNED = {
            "tapestry", "embark", "in conclusion", "game-changer", "unlock", "one of my clients", "my clients", "in my sessions",
            "pre-consultation", "preconsultation", "therapy-path session"],
 }
+# English is always American spelling (site-wide decision, 24 Azar 1405). Lowercase British forms are errors; capitalized ones are
+# only warned, because real names keep their spelling (British Association for Counselling…, Centre for Addiction and Mental Health).
+BRITISH = {"licence": "license", "licences": "licenses", "licenced": "licensed", "counselling": "counseling", "counsellor": "counselor",
+           "counsellors": "counselors", "centre": "center", "centres": "centers", "organisation": "organization", "organisations": "organizations",
+           "behaviour": "behavior", "behaviours": "behaviors", "behavioural": "behavioral", "neighbour": "neighbor", "neighbours": "neighbors",
+           "neighbourhood": "neighborhood", "neighbourhoods": "neighborhoods", "programme": "program", "programmes": "programs",
+           "recognise": "recognize", "recognised": "recognized", "recognises": "recognizes", "realise": "realize", "realised": "realized",
+           "analyse": "analyze", "analysed": "analyzed", "organise": "organize", "organised": "organized", "specialise": "specialize",
+           "specialised": "specialized", "specialises": "specializes", "practise": "practice", "practised": "practiced", "practising": "practicing",
+           "travelling": "traveling", "travelled": "traveled", "ageing": "aging", "enrolment": "enrollment", "grey": "gray",
+           "colour": "color", "colours": "colors", "defence": "defense", "whilst": "while", "mum": "mom", "mums": "moms",
+           "apologise": "apologize", "emphasise": "emphasize", "prioritise": "prioritize", "normalise": "normalize", "minimise": "minimize",
+           "favour": "favor", "favourite": "favorite", "honour": "honor", "labour": "labor", "judgement": "judgment", "paediatric": "pediatric",
+           "anaesthesia": "anesthesia", "oestrogen": "estrogen", "fulfil": "fulfill"}
+BRITISH_NAMES = ["British Association for Counselling and Psychotherapy", "Counselling Connect", "CMHA Edmonton Counselling",
+                 "Centre for Addiction and Mental Health"]
+BRITISH_RE = re.compile(r"\b(" + "|".join(sorted(BRITISH, key=len, reverse=True)) + r")\b", re.I)
 # Stock headings that say nothing about the topic (plan, section 6)
 STOCK_HEADINGS = {
     "fa": ["از کجا شروع کنی", "از کجا شروع کنیم", "کی وقت کمک گرفتن است", "کی کمک بگیری", "کی کمک بگیرم", "حرف آخر", "سخن آخر", "سخن پایانی",
@@ -223,6 +240,15 @@ def check_lang(lang, a, d, slug, links, arts, retired, errs, warns):
 
     faq = a.get("faq") or []
     (len(faq) == 0 or 3 <= len(faq) <= 5) or errs.append(P + "FAQ needs 3–5 items")
+    if lang == "en":
+        prose = " ".join([a["title"], a["seo_title"], a["meta_description"], a["excerpt"], sa, t]
+                         + [str(x.get("q", "")) + " " + str(x.get("a", "")) for x in faq if isinstance(x, dict)])
+        for nm in BRITISH_NAMES: prose = prose.replace(nm, " ")
+        low_hits, cap_hits = set(), set()
+        for m in BRITISH_RE.finditer(prose):
+            (low_hits if m.group(0).islower() else cap_hits).add(m.group(0))
+        for w in sorted(low_hits): errs.append(P + f"British spelling «{w}» — write «{BRITISH[w.lower()]}» (American spelling only)")
+        for w in sorted(cap_hits): warns.append(P + f"«{w}»: American spelling is «{BRITISH[w.lower()]}» — keep it only if it is part of a real name")
     low = norm(json.dumps(a, ensure_ascii=False))
     for b in BANNED[lang]:
         if norm(b) in low: errs.append(P + f"banned phrase: {b}")

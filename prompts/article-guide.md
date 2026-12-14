@@ -112,6 +112,7 @@
 - مخاطبش ایرانی‌هایی است که انگلیسی جست‌وجو می‌کنند، یا همسر و فرزندِ غیرفارسی‌زبانشان.
 - اصطلاح‌های فرهنگی (نوروز، تعارف و…) را یک بار کوتاه توضیح بده.
 - لینک‌ها فقط به مسیرهای `/en/` بروند.
+- **املا همیشه آمریکایی است**، حتی در مقاله‌ی بریتانیا، استرالیا یا کانادا، و حتی وقتی متن قبلی یا منبع بریتانیایی است: license، counseling، counselor، center، organization، behavior، neighbor، program، recognize، specialize، practice (فعل هم)، traveling، aging، enrollment، gray، color، defense، mom؛ نه licence، counselling، centre، behaviour، programme، -ise، whilst و mum. فقط نام خاص یک نهاد واقعی همان‌طور که هست می‌ماند (مثلاً British Association for Counselling and Psychotherapy، Counselling Connect، Centre for Addiction and Mental Health). در بازنویسی، املای متن قبلی را هم آمریکایی کن. چک‌کننده املای بریتانیایی را با حرف کوچک رد می‌کند و با حرف بزرگ هشدار می‌دهد.
 
 ## موضوع‌های کشوری (cluster = country)
 
