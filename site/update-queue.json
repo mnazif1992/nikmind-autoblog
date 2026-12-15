@@ -336,7 +336,7 @@
   },
   {
    "slug": "culture-shock-usa",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 18 نمایش، جایگاه 6.6؛ en 0 نمایش",
    "queries": {
     "fa": [
@@ -347,7 +347,8 @@
      }
     ]
    },
-   "en_noindex": true
+   "en_noindex": true,
+   "drafted": "2026-12-15"
   },
   {
    "slug": "regret-immigration-usa",
