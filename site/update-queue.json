@@ -321,7 +321,7 @@
   },
   {
    "slug": "marriage-counseling-iranians-abroad",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 19 نمایش، جایگاه 51.9؛ en 3 نمایش، جایگاه 3.3",
    "queries": {
     "fa": [
@@ -331,7 +331,8 @@
       "position": 60
      }
     ]
-   }
+   },
+   "drafted": "2026-12-15"
   },
   {
    "slug": "culture-shock-usa",
