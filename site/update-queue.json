@@ -367,7 +367,7 @@
   },
   {
    "slug": "fifo-work-mental-health-perth",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 14 نمایش، جایگاه 34.8",
    "queries": {
     "en": [
@@ -377,7 +377,8 @@
       "position": 42
      }
     ]
-   }
+   },
+   "drafted": "2026-12-15"
   },
   {
    "slug": "seasonal-depression-seattle",
