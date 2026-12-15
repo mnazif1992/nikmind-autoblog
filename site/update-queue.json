@@ -382,7 +382,7 @@
   },
   {
    "slug": "seasonal-depression-seattle",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 4 نمایش، جایگاه 8.8؛ en 7 نمایش، جایگاه 19.7",
    "queries": {
     "fa": [
@@ -392,7 +392,8 @@
       "position": 10
      }
     ]
-   }
+   },
+   "drafted": "2026-12-15"
   },
   {
    "slug": "moving-abroad-alone",
