@@ -352,7 +352,7 @@
   },
   {
    "slug": "regret-immigration-usa",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 3؛ fa 8 نمایش، جایگاه 7.2؛ en 7 نمایش، جایگاه 6.4",
    "queries": {
     "fa": [
@@ -362,7 +362,8 @@
       "position": 63
      }
     ]
-   }
+   },
+   "drafted": "2026-12-15"
   },
   {
    "slug": "fifo-work-mental-health-perth",
