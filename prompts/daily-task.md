@@ -3,7 +3,7 @@
 Nik-Negar 2 started on 2026-12-12 (owner's decisions of 18 Azar 1405, «طرح نیک‌نگار ۲»). The site gets **fewer, better, maintained pages**:
 until 2027-01-10 (20 Dey 1405) no new general articles are written; every run **rewrites up to 5 published articles** from
 `site/update-queue.json` to the new standard, and those rewrites go live without approval (each has a «↩️ برگردان» button).
-New articles (only the monthly political-psychology article and the LGBTQ+ articles) always wait for approval in Telegram.
+**No new articles at all for now:** the monthly political-psychology article and the LGBTQ+ articles are **paused** by the owner (decision of 25 Azar 1405, 2026-12-16) until this file says otherwise. Every run only does updates.
 
 The person is not watching; do not ask questions. Decide, do it, and keep the final message short.
 
@@ -14,12 +14,9 @@ The person is not watching; do not ask questions. Decide, do it, and keep the fi
    - Check that the server runs kit 1.5.0 or later: fetch `https://iranian.nikmindclinic.com/blog/kit-version.txt` (WebFetch). If it shows an older version, write nothing and stop (final message: «server kit not updated yet: <version>»), because an older kit rejects the Nik-Negar 2 drafts. If the page cannot be fetched at all, go on.
    - If `site/update-queue.json` has `"paused": true`, or today is before its `"open_from"`, write nothing and stop (final message: «update queue paused» or «queue opens <date>»).
    - Count today's files in `drafts/` (`drafts/<today>-*.json`) that do not have `"on_demand": true`. Call it `done`. The day's budget is `per_day` from the queue file (5). If `done` ≥ budget, stop. One run writes at most `per_run` drafts (5). Commit and push after each draft, so a run that stops early loses nothing.
-   - **New article due today?** (each one uses one slot of the budget, and goes first)
-     - **Monthly political-psychology article:** if no draft of this month (`drafts/<YYYY-MM>-*.json`, Tehran month) has `"track": "political-psychology"`, write the next queued topic with `"cluster": "politics"` by the guide's section on political psychology (`"track": "political-psychology"`, `"byline": "zeynab"`).
-     - **LGBTQ+ article:** otherwise, if fewer than **2** of this month's drafts have `"track": "lgbtq"` and none of the last 10 days has it, write the next queued topic with `"cluster": "lgbtq"` by the guide's LGBTQ+ section (`"track": "lgbtq"`, `"byline": "team"`).
-     - No other new article before 2027-01-10. After that date the owner sets the new-article rules; until this file changes, still none.
-   - The rest of the budget is **updates** (section «Update mode» below), one after another, until the budget is used or the queue has no `"queued"` entry.
-4. For a new article: follow steps 5–7 of «New article», then go on with the updates.
+   - **No new article today.** The political-psychology and LGBTQ+ articles are paused (owner, 25 Azar 1405), and no other new article is written before 2027-01-10; after that date the owner sets the rules, and until this file changes, still none. Never write a topic with `"cluster": "politics"` or `"cluster": "lgbtq"`.
+   - The whole budget is **updates** (section «Update mode» below), one after another, until the budget is used or the queue has no `"queued"` entry.
+4. (New articles are paused; the section «New article» below is kept for when the owner reopens them.)
 5. Commit after each finished draft (`drafts: <date> <slug>` or `drafts (update): <date> <slug>`) and push to `main`; if the push is rejected, pull with rebase and push again, once. The server picks up new files in `drafts/` within 5 minutes.
 6. Final message: one line per draft (slug, Persian title, "update" or "new"), and any queue entry you set to `needs_review` with its reason.
 
@@ -42,7 +39,7 @@ page, moves the article to «تحریریه نیک‌مایند», and puts the 
 5. Run `python3 tools/check.py drafts/<file>.json` until it prints `OK` (at most 4 rounds). If it still fails, delete the file, set the entry to `"status": "needs_review"` with a short `"note"`, and go on with the next entry (at most 2 such failures per run).
 6. In `site/update-queue.json` set the entry to `"status": "drafted"` and `"drafted": "<today>"`. Do not touch `topics.json` or `site/articles.json`.
 
-## New article (political-psychology or LGBTQ+ only, until the owner opens more)
+## New article (PAUSED since 25 Azar 1405 — political-psychology and LGBTQ+ included; do not use until the owner reopens it)
 
 5. Write `drafts/<date>-<slug>.json` by the guide: topic's `slug`, `fa_keyword`, `en_keyword`, `angle`, `hub`; `"byline"`, `"track"`, `"clinical"`, `"question_type"`, `image_prompt`, `image_queries`, both languages complete with sources opened in this run. Run the checker until `OK` (at most 4 rounds); if it still fails, delete the file and set the topic to `"status": "needs_review"` with a `"note"`.
 6. Set the topic to `"status": "drafted"` with `"drafted": "<date>"` in `topics.json`, and append both versions to `site/articles.json` (`{"slug", "lang": "fa", "url": "/blog/<slug>/", "title", "image_prompt"}` and the `en` line).

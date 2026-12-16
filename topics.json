@@ -2045,7 +2045,7 @@
   "cluster": "lgbtq",
   "track": "lgbtq",
   "angle": "احساس گناهی که از تربیت مذهبی خانواده و مدرسه مانده و سال‌ها بعد از مهاجرت هم با فرد است: اثرش بر خواب و اضطراب و رابطه‌ها، و کار درمانگر که با احترام به باور فرد کمک می‌کند با شرم و اضطراب کنار بیاید، بدون نقد هیچ باوری.",
-  "hub": "/lgbtq/shame-and-faith/",
+  "hub": "/lgbtq/shame-and-guilt/",
   "region": "other",
   "status": "queued"
  },
@@ -2117,7 +2117,7 @@
   "cluster": "lgbtq",
   "track": "lgbtq",
   "angle": "رابطه‌ای که یکی از دو نفر پیش خانواده‌اش علنی است و دیگری نه: دعوا سر عکس و تماس تصویری و سفر خانواده، احساس پنهان شدن، و گفت‌وگو بدون فشار برای تصمیم دیگری.",
-  "hub": "/lgbtq/same-sex-couples/",
+  "hub": "/lgbtq/relationships/",
   "region": "other",
   "status": "queued"
  },
@@ -2141,7 +2141,7 @@
   "cluster": "lgbtq",
   "track": "lgbtq",
   "angle": "شرمی که حتی دور از خانه دست برنمی‌دارد: صدای حرف‌های دوران مدرسه و خانواده، اثرش بر اعتمادبه‌نفس و رابطه‌ها، و کاری که در روان‌درمانی روی آن می‌شود.",
-  "hub": "/lgbtq/shame-and-faith/",
+  "hub": "/lgbtq/shame-and-guilt/",
   "region": "other",
   "status": "queued"
  },

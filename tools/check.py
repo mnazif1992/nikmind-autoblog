@@ -65,8 +65,8 @@ EMERGENCY = re.compile(r"(۱۱۲|۹۱۱|۹۹۹|۰۰۰|۱۱۱|۹۸۸|۱۱۳|\b112
 TYPE_WORDS = {"definition": (900, 1300), "place": (900, 1400), "pillar": (2500, 4000)}
 WORD_SLACK = 150      # the English version and edge cases: a warning inside the slack, an error beyond it
 
-LGBTQ_HUBS = {"/lgbtq/", "/lgbtq/coming-out-to-family/", "/lgbtq/same-sex-couples/", "/lgbtq/gender-identity/",
-              "/lgbtq/shame-and-faith/", "/lgbtq/mixed-orientation-marriage/", "/lgbtq/loneliness-abroad/", "/lgbtq/for-parents/"}
+LGBTQ_HUBS = {"/lgbtq/", "/lgbtq/coming-out-to-family/", "/lgbtq/relationships/", "/lgbtq/gender-identity/",
+              "/lgbtq/shame-and-guilt/", "/lgbtq/mixed-orientation-marriage/", "/lgbtq/loneliness-abroad/", "/lgbtq/for-parents/"}
 LGBTQ_BANNED = {
     "fa": ["همجنس باز", "همجنسباز", "انحراف", "اختلال هویت جنسی", "تاییدگر", "تأییدگر", "همان قدر جدی", "ازدواج همجنس", "ثبت رابطه", "بچه دار شدن"],
     "en": ["affirming", "affirmative", "pride", "same-sex marriage", "gay marriage", "marriage equality", "conversion therapy works"],
