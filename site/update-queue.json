@@ -426,9 +426,10 @@
   },
   {
    "slug": "long-distance-relationship-immigration",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 7 نمایش، جایگاه 4.6؛ en 2 نمایش، جایگاه 9.0",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-16"
   },
   {
    "slug": "homesick-in-new-zealand",
