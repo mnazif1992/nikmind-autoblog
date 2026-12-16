@@ -397,9 +397,10 @@
   },
   {
    "slug": "moving-abroad-alone",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 9 نمایش، جایگاه 7.1؛ en 1 نمایش، جایگاه 1.0",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-16"
   },
   {
    "slug": "immigration-stress",
