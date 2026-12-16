@@ -1,0 +1,202 @@
+{
+  "slug": "loneliness-in-berlin",
+  "update_of": "loneliness-in-berlin",
+  "update_note": "برنده‌های گوگل (The Local و Euronews) دلیل‌های ساختاری تنهایی در برلین را با داده می‌گفتند و صفحه‌ی ما با صحنه و «این مقاله» شروع می‌شد، بی‌منبع بود، شماره‌ی کمک آلمان نداشت و نام قدیمی دعوت به اقدام را داشت؛ بازنویسی با جواب کوتاه، دلیل‌های مشخص برلین (رفت‌وآمد آدم‌ها، دورکاری، اسباب‌کشی، اداره)، سازوکار ذهن تنها و CBT، مرز دو هفته، مسیر کمک در آلمان (ساعت مشاوره‌ی روان‌درمانی و ۱۱۶۱۱۷) و ۱۱۲ و TelefonSeelsorge، با منبع WHO، سنجه‌ی تنهایی وزارت خانواده‌ی آلمان، وزارت بهداشت آلمان و دو مرور علمی.",
+  "byline": "team",
+  "clinical": true,
+  "question_type": "place",
+  "new_cover": true,
+  "image_prompt": "A man in his early thirties standing a few steps apart from a lively courtyard gathering in an old brick apartment-building courtyard on a cold gray evening, string lights overhead, small groups of young people chatting and laughing, he holds a paper cup and watches them from the edge, bare tree and bicycles along the wall.",
+  "image_queries": [
+    "man alone courtyard party",
+    "people chatting string lights",
+    "young man cold evening"
+  ],
+  "date": "2026-12-16",
+  "fa": {
+    "title": "تنهایی در برلین: چرا وسط این همه آدم کسی را نداری و چه کمک می‌کند",
+    "seo_title": "تنهایی در برلین: آشنای زیاد، دوست نزدیک کم",
+    "meta_description": "تنهایی در برلین بیشتر از رفت‌وآمد آدم‌ها، دورکاری و اسباب‌کشی‌های پشت‌سرهم می‌آید. دلیل‌ها، کارهای عملی، مرز افسردگی و راه کمک در آلمان و به فارسی.",
+    "excerpt": "در برلین آشنا کم نیست، ولی رابطه‌ی نزدیک دیر ساخته می‌شود؛ دلیل‌های مشخص این تنهایی، کارهایی که از همین هفته کمک می‌کند و وقتی که باید کمک گرفت.",
+    "primary_keyword": "تنهایی در برلین",
+    "short_answer": "تنهایی در برلین برای خیلی از ایرانی‌ها یعنی آشنای زیاد و رابطه‌ی نزدیک کم. بیشترش از رفت‌وآمد دائمی آدم‌ها، کار بدون همکار، اسباب‌کشی‌های پشت‌سرهم و دیر گرم شدن دوستی‌ها می‌آید، نه از ایرادی در تو. دیدار ثابت هفتگی با همان آدم‌ها بیشترین کمک را می‌کند. اگر غم و کناره‌گیری بیش از دو هفته ماند، وقت مراجعه است.",
+    "body_html": "<p>برلین شهری است که آخر هفته‌اش کمتر خالی می‌ماند: همیشه یک دورهمی، یک نمایشگاه یا یک جمع بین‌المللی هست. با این حال خیلی از ایرانی‌هایی که تازه آمده‌اند، بعد از چند ماه می‌بینند کسی را ندارند که بی‌برنامه به او زنگ بزنند. این فاصله میان «آدم‌های دوروبر» و «آدم‌های خودم» همان جایی است که تنهایی شروع می‌شود، و در این شهر دلیل‌های کاملاً مشخصی دارد.</p><h2>چرا وسط شلوغی برلین تنها می‌مانی</h2><p><a href=\"https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death\">سازمان جهانی بهداشت</a> تنهایی را احساس دردناکی می‌داند که از فاصله‌ی میان رابطه‌ای که می‌خواهی و رابطه‌ای که داری می‌آید. پس تعداد آدم‌ها تعیین‌کننده نیست. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4391342/\">یک مرور علمی درباره‌ی تنهایی</a> هم تأکید می‌کند که احساس تنهایی با تنها بودن یکی نیست و می‌شود وسط جمع تنها بود.</p><p>در برلین چند چیز با هم جمع می‌شوند:</p><ul><li><strong>آدم‌ها می‌روند.</strong> بخش بزرگی از جمع بین‌المللی شهر برای چند سال آمده‌اند. دوستی که سال اول هر جمعه می‌دیدی، کارش را جای دیگری پیدا می‌کند. بعد از دو سه خداحافظی، ذهن یاد می‌گیرد کمتر دل ببندد.</li><li><strong>کار بدون همکار.</strong> فریلنس و دورکاری یعنی جای ثابتی نداری که هر روز همان آدم‌ها را ببینی و دوستی آهسته از دل گپ‌های کوچک دربیاید.</li><li><strong>خانه‌ی موقت.</strong> پیدا کردن خانه در برلین معمولاً سخت است و خیلی‌ها سال‌های اول در اتاق اجاره‌ای یا خانه‌ی اشتراکی زندگی می‌کنند و چند بار اسباب‌کشی می‌کنند. با هر جابه‌جایی، همسایه‌ها و آشناهای محله هم عوض می‌شوند.</li><li><strong>اداره و کاغذبازی.</strong> نوبت‌هایی که پیدا نمی‌شود و نامه‌هایی که پشت‌سرهم می‌رسد، حس «مهمان موقت» بودن را زنده نگه می‌دارد. اگر این بخش برایت سنگین است، <a href=\"/blog/auslanderbehorde-stress-germany/\">استرس اداره‌ی اتباع آلمان</a> را بخوان.</li><li><strong>دوستی آهسته.</strong> خیلی از آلمانی‌ها دیر گرم می‌شوند، ولی وقتی رابطه ساخته شد معمولاً پایش می‌مانند. برای کسی که به در زدن بی‌خبر همسایه عادت داشته، این فاصله سرد به نظر می‌رسد؛ <a href=\"/blog/culture-shock-germany/\">شوک فرهنگی در آلمان</a> این تفاوت‌ها را با جزئیات بیشتر توضیح می‌دهد.</li></ul><p>این تجربه فقط حس شخصی تو نیست. طبق <a href=\"https://www.bmbfsfj.bund.de/resource/blob/252070/138acce165dcc4bb928312b141e4c478/einsamkeitsbarometer-loneliness-barometer-2024-data.pdf\">«سنجه‌ی تنهایی ۲۰۲۴» وزارت خانواده‌ی آلمان</a>، تنهایی میان کسانی که تجربه‌ی مهاجرت دارند همیشه به‌طور معناداری بیشتر از بقیه بوده است. همین گزارش نشان می‌دهد سهم آدم‌های خیلی تنها در کل جمعیت از ۷٫۶ درصد در سال ۲۰۱۷ به ۲۸٫۲ درصد در قرنطینه‌ی بهار ۲۰۲۰ رسید و بعد دوباره پایین آمد.</p><h2>ذهن تنها چطور دیوار را بلندتر می‌کند</h2><p>تنهایی فقط یک حال بد نیست؛ نگاهت به آدم‌ها را هم عوض می‌کند. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4391342/\">کاچیوپو و همکارانش</a> توضیح می‌دهند که ذهن آدم تنها، بی‌آنکه خودش بداند، گوش‌به‌زنگ نشانه‌های طرد می‌شود و همین می‌تواند او را سردتر یا کناره‌گیرتر کند.</p><p>در عمل این‌طور است: هم‌کلاسی زبان جواب پیامت را دیر می‌دهد و ذهن می‌گوید «حوصله‌ام را ندارد». دعوت بعدی را رد می‌کنی تا دوباره دلت نشکند، و طرف مقابل فکر می‌کند تو علاقه‌ای نداری. چرخه همین‌طور می‌چرخد.</p><p>خبر خوب این است که همین چرخه قابل تغییر است. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3865701/\">فراتحلیل ماسی و همکاران</a> چهار نوع مداخله را مقایسه کرد: تقویت مهارت‌های اجتماعی، تقویت حمایت اجتماعی، فرصت بیشتر برای دیدار، و کار روی فکرهای ناکارآمد درباره‌ی دیگران. موفق‌ترین‌ها همان‌هایی بودند که سراغ فکرها رفتند. این کاری است که درمان شناختی‌رفتاری (CBT) انجام می‌دهد: فکری مثل «همه بالاخره می‌روند» را فرضیه‌ای برای آزمودن می‌بیند، نه واقعیت.</p><h2>زمستان برلین و چرخه‌ی خانه ماندن</h2><p>در آذر و دی هوای برلین پیش از ساعت پنج عصر تاریک می‌شود و آسمان بیشتر روزها ابری است. بیرون رفتن سخت‌تر می‌شود و خانه ماندن راحت‌تر. کمتر آدم می‌بینی، حالت پایین‌تر می‌آید و باز کمتر بیرون می‌روی.</p><p>اختلاف ساعت هم وسوسه‌ی دیگری است. تهران در زمستان دو ساعت و نیم و در تابستان یک ساعت و نیم از برلین جلوتر است، پس تماس طولانی هر شب با خانه آسان است. این تماس‌ها ارزشمندند، ولی اگر همه‌ی عصرهایت را پر کنند، جایی برای ساختن رابطه در شهر خودت نمی‌ماند. برای تصویر کامل‌تر، <a href=\"/blog/loneliness-after-immigration/\">تنهایی بعد از مهاجرت</a> را ببین.</p><h2>کارهایی که از همین هفته در برلین جواب می‌دهد</h2><ul><li><strong>یک قرار ثابت هفتگی بگذار.</strong> کلاس ورزش، گروه کوه‌پیمایی آخر هفته، کار داوطلبانه یا یک گروه کتاب‌خوانی. مهم دیدن همان آدم‌ها هر هفته است، نه رفتن به جای تازه در هر بار.</li><li><strong>یک رابطه را عمیق‌تر کن، نه ده رابطه را.</strong> یکی دو نفر را که با آن‌ها راحت‌تری انتخاب کن و قدم بعدی را خودت بردار: شامی ساده در خانه یا یک پیاده‌روی.</li><li><strong>فکرت را آزمایش کن.</strong> وقتی ذهن گفت «او هم به‌زودی می‌رود»، بپرس شاهدش چیست. بعد کوچک‌ترین کار مخالف را بکن: یک پیام بی‌بهانه بفرست و ببین چه می‌شود.</li><li><strong>آلمانی را فقط برای اداره یاد نگیر.</strong> حتی آلمانی دست‌وپاشکسته درهایی را باز می‌کند که انگلیسی باز نمی‌کند؛ همسایه و همکار وقتی تلاشت را ببینند معمولاً گرم‌تر می‌شوند.</li><li><strong>با ایرانی‌ها باش، ولی نه فقط با آن‌ها.</strong> خندیدن به شوخی‌ای که لازم نیست توضیحش بدهی آرامت می‌کند. کنارش جایی هم برای آدم‌های دیگر نگه دار.</li><li><strong>تنهایی خودخواسته را یاد بگیر.</strong> تنها رفتن به موزه یا پارک با یک کتاب با احساس تنهایی فرق دارد و فشار پیدا کردن فوری آدم‌ها را کم می‌کند.</li></ul><h2>دو هفته غم و کناره‌گیری در برلین یعنی وقت مراجعه</h2><p>تنهایی بیماری نیست، ولی اگر بماند بی‌خطر هم نیست. به گفته‌ی <a href=\"https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death\">سازمان جهانی بهداشت</a>، آدم‌های تنها دو برابر بیشتر در خطر افسردگی‌اند. وقت مراجعه است اگر:</p><ul><li>غم یا بی‌حوصلگی بیشتر روز و تقریباً هر روز، بیش از دو هفته مانده است؛ <a href=\"https://www.who.int/news-room/fact-sheets/detail/depression\">سازمان جهانی بهداشت</a> هم همین دو هفته را مرز دوره‌ی افسردگی می‌داند.</li><li>از چیزهایی که قبلاً دوست داشتی دیگر لذت نمی‌بری.</li><li>خواب یا اشتهایت به هم ریخته است.</li><li>جواب پیام دوستان و خانواده را نمی‌دهی چون حوصله‌ی توضیح نداری.</li><li>حس می‌کنی بودن یا نبودنت برای کسی فرقی نمی‌کند.</li></ul><p>در آلمان برای شروع لازم نیست اول ارجاع بگیری. طبق <a href=\"https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/p/psychotherapeutische-sprechstunde\">وزارت بهداشت آلمان</a>، برای «ساعت مشاوره‌ی روان‌درمانی» (psychotherapeutische Sprechstunde) ارجاع لازم نیست و مرکز نوبت‌دهی با شماره‌ی ۱۱۶۱۱۷ موظف است برای همین گفت‌وگوی اول برایت نوبت پیدا کند. صف درمان ادامه‌دار معمولاً طولانی‌تر است و جزئیات به بیمه‌ات بستگی دارد. اگر شاید دارو یا ویزیت حضوری روانپزشک لازم باشد، پزشک خانواده (Hausarzt) نقطه‌ی شروع خوبی است.</p><p><strong>کمک فوری:</strong> اگر فکر آسیب زدن به خودت داری، همین حالا با ۱۱۲ تماس بگیر. <a href=\"https://www.telefonseelsorge.de/telefon/\">خط تلفنی TelefonSeelsorge</a> با شماره‌های ۰۸۰۰ ۱۱۱ ۰ ۱۱۱ و ۰۸۰۰ ۱۱۱ ۰ ۲۲۲ رایگان و ناشناس است و شبانه‌روز، حتی روزهای تعطیل، جواب می‌دهد.</p><h2>حرف زدن به فارسی وقتی در برلین زندگی می‌کنی</h2><p>درمانگری که هم فارسی حرف بزند و هم مهاجرت را از نزدیک بفهمد در آلمان کم پیدا می‌شود. گفتن از دلتنگی و شرمِ «هنوز دوست نزدیکی ندارم» به زبان مادری حس دیگری دارد. گزینه‌های مختلف را در صفحه‌ی <a href=\"/cities/berlin/\">روانشناس فارسی‌زبان برای ساکنان برلین</a> کنار هم آورده‌ایم.</p><p>درمانگرهای نیک‌مایند همه در ایران هستند و جلسه‌ها آنلاین برگزار می‌شود؛ برای اورژانس و دارو مسیر محلی آلمان سر جایش است. قدم اول <a href=\"/#precounsel\">مسیریابی درمان</a> است: گفت‌وگویی رایگان و ۲۰ دقیقه‌ای که مسیر درمان در آن زیر نظر مدیر علمی کلینیک تعیین می‌شود. اگر تنهایی فقط یکی از فشارهای زندگی تازه‌ات است، <a href=\"/blog/mental-health-after-immigration/\">راهنمای سلامت روان بعد از مهاجرت</a> تصویر بزرگ‌تری می‌دهد.</p>",
+    "help_heading": "دو هفته غم و کناره‌گیری در برلین یعنی وقت مراجعه",
+    "faq": [
+      {
+        "q": "چرا با اینکه در برلین آدم زیادی می‌شناسم، باز احساس تنهایی می‌کنم؟",
+        "a": "تنهایی به عمق رابطه‌ها ربط دارد، نه به تعدادشان. در شهری که آدم‌ها زیاد می‌آیند و می‌روند، خیلی از آشنایی‌ها سطحی می‌ماند و جای یک رابطه‌ی نزدیک را پر نمی‌کند."
+      },
+      {
+        "q": "پیدا کردن دوست آلمانی چقدر طول می‌کشد؟",
+        "a": "زمان مشخصی ندارد. خیلی از آلمانی‌ها دیر گرم می‌شوند، ولی دیدن منظم همان آدم‌ها در یک فعالیت ثابت و تلاش برای حرف زدن به آلمانی معمولاً راه را کوتاه‌تر می‌کند."
+      },
+      {
+        "q": "تنهایی کی به افسردگی تبدیل می‌شود؟",
+        "a": "اگر بیش از دو هفته، بیشتر روزها غمگین یا بی‌حوصله‌ای، از چیزی لذت نمی‌بری و خواب یا اشتهایت به هم ریخته، وقت مراجعه است. اگر فکر آسیب به خودت داری، با ۱۱۲ تماس بگیر."
+      },
+      {
+        "q": "برای روان‌درمانی در آلمان ارجاع لازم است؟",
+        "a": "برای ساعت مشاوره‌ی روان‌درمانی (psychotherapeutische Sprechstunde) ارجاع لازم نیست و شماره‌ی ۱۱۶۱۱۷ برای پیدا کردن نوبت اول کمک می‌کند. جزئیات درمان ادامه‌دار به بیمه‌ات بستگی دارد."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Social connection linked to improved health and reduced risk of early death",
+        "publisher": "World Health Organization",
+        "author": "",
+        "year": "2025",
+        "url": "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+        "type": "guideline",
+        "evidence": "It also affects mental health, with people who are lonely twice as likely to get depressed."
+      },
+      {
+        "title": "Loneliness: Clinical Import and Interventions",
+        "publisher": "Perspectives on Psychological Science",
+        "author": "Stephanie Cacioppo et al.",
+        "year": "2015",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4391342/",
+        "type": "review",
+        "evidence": "feeling alone or lonely does not necessarily mean being alone"
+      },
+      {
+        "title": "A Meta-Analysis of Interventions to Reduce Loneliness",
+        "publisher": "Personality and Social Psychology Review",
+        "author": "Christopher M. Masi et al.",
+        "year": "2011",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3865701/",
+        "type": "review",
+        "evidence": "Among studies that used the latter design, the most successful interventions addressed maladaptive social cognition."
+      },
+      {
+        "title": "Einsamkeitsbarometer 2024 / Loneliness Barometer 2024: Data",
+        "publisher": "Bundesministerium für Familie, Senioren, Frauen und Jugend",
+        "author": "",
+        "year": "2024",
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/252070/138acce165dcc4bb928312b141e4c478/einsamkeitsbarometer-loneliness-barometer-2024-data.pdf",
+        "type": "official",
+        "evidence": "loneliness levels among the total population rose from 7.6 per cent in 2017 to 28.2 per cent in 2020"
+      },
+      {
+        "title": "Depressive disorder (depression)",
+        "publisher": "World Health Organization",
+        "author": "",
+        "year": "2025",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/depression",
+        "type": "guideline",
+        "evidence": "They last most of the day, nearly every day, for at least two weeks."
+      },
+      {
+        "title": "Psychotherapeutische Sprechstunde",
+        "publisher": "Bundesministerium für Gesundheit",
+        "author": "",
+        "year": "2026",
+        "url": "https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/p/psychotherapeutische-sprechstunde",
+        "type": "official",
+        "evidence": "Es ist keine Überweisung erforderlich"
+      },
+      {
+        "title": "Telefon",
+        "publisher": "TelefonSeelsorge Deutschland",
+        "author": "",
+        "year": "2026",
+        "url": "https://www.telefonseelsorge.de/telefon/",
+        "type": "official",
+        "evidence": "Die Nummern der TelefonSeelsorge sind rund um die Uhr erreichbar, auch an Sonn- und Feiertagen."
+      }
+    ]
+  },
+  "en": {
+    "title": "Loneliness in Berlin: Why a Crowded City Can Leave You With No One",
+    "seo_title": "Loneliness in Berlin: Many Contacts, Few Close Friends",
+    "meta_description": "Loneliness in Berlin often comes from people moving on, remote work and frequent moves. Why it happens, what helps, and how to get support in Germany.",
+    "excerpt": "Berlin is full of people, but close friendships take time to build. The specific reasons for this loneliness, what helps this week, and when to get support.",
+    "primary_keyword": "loneliness in Berlin",
+    "short_answer": "Loneliness in Berlin usually means plenty of acquaintances and few close relationships. It mostly comes from a transient crowd, work without colleagues, repeated moves and slow-building friendships, not from something wrong with you. Seeing the same people every week helps most. If low mood and withdrawal last more than two weeks, it is time to talk to someone.",
+    "body_html": "<p>Berlin rarely leaves a weekend empty. There is always a meetup, an opening or an international crowd somewhere. Yet many Iranians who move here notice, a few months in, that there is nobody they could call without a reason. That gap between the people around you and the people who are yours is where loneliness starts, and in this city it has some very concrete causes.</p><h2>Why you can feel alone in a city this busy</h2><p>The <a href=\"https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death\">World Health Organization</a> describes loneliness as the painful feeling that comes from a gap between the connection you want and the connection you have. The headcount is not the point. A <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4391342/\">scientific review on loneliness</a> makes the same distinction: feeling lonely is not the same as being alone, and you can feel it in a full room.</p><p>In Berlin, several things tend to pile up at once:</p><ul><li><strong>People leave.</strong> A large part of the city's international crowd is here for a few years. The friend you met every Friday in year one takes a job elsewhere. After two or three goodbyes, your mind learns to hold back.</li><li><strong>Work without colleagues.</strong> Freelancing and remote work mean there is no fixed place where you see the same faces daily and let friendship grow out of small talk.</li><li><strong>Temporary housing.</strong> Finding an apartment in Berlin is usually hard, so many people spend their first years in sublets or shared flats (a WG) and move several times. Each move resets your neighbors and your local faces.</li><li><strong>Paperwork.</strong> Appointments you cannot get and letters that keep arriving keep the feeling of being a temporary guest alive. If that part weighs on you, read about <a href=\"/en/blog/auslanderbehorde-stress-germany/\">Ausländerbehörde stress</a>.</li><li><strong>Slow friendships.</strong> Many Germans take time to warm up, but once a friendship forms, they tend to stay. If you grew up with neighbors who drop by unannounced, that distance can feel cold; <a href=\"/en/blog/culture-shock-germany/\">culture shock in Germany</a> covers these differences in more depth.</li></ul><p>It is not just you. The German family ministry's <a href=\"https://www.bmbfsfj.bund.de/resource/blob/252070/138acce165dcc4bb928312b141e4c478/einsamkeitsbarometer-loneliness-barometer-2024-data.pdf\">Loneliness Barometer 2024</a> reports that loneliness among people with a migration background has always been significantly higher than among those without one. The same report found that the share of highly lonely adults rose from 7.6% in 2017 to 28.2% during the spring 2020 lockdown before falling again.</p><h2>How a lonely mind builds the wall higher</h2><p>Loneliness is more than a bad mood; it changes how you read other people. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4391342/\">Cacioppo and colleagues</a> explain that a lonely mind becomes quietly hypervigilant for social threat, which can make a person more negative toward others or more likely to withdraw.</p><p>In practice it goes like this. A classmate from your language course replies late, and your mind says they are not interested. You turn down the next invitation so you will not be let down again, and the other person concludes that you are the one who is not interested. The loop keeps turning.</p><p>The good news is that the loop can change. A <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3865701/\">meta-analysis by Masi and colleagues</a> compared four kinds of interventions: building social skills, increasing support, creating more chances for contact, and working on unhelpful thoughts about others. The most successful ones targeted those thoughts. That is what cognitive behavioral therapy (CBT) does: it treats a thought like \"everyone leaves eventually\" as a hypothesis to test, not a fact.</p><h2>Berlin winters and the stay-home loop</h2><p>In December, it is dark in Berlin well before five in the afternoon, and the sky is overcast most days. Going out gets harder and staying in gets easier. You see fewer people, feel lower, and go out even less.</p><p>The time difference adds its own pull. Tehran is two and a half hours ahead of Berlin in winter and one and a half in summer, so long calls home every evening are easy. Those calls matter, but if they fill every evening, there is no room left to build a life where you are. For a broader look, see <a href=\"/en/blog/loneliness-after-immigration/\">loneliness after moving abroad</a>.</p><h2>What works in Berlin, starting this week</h2><ul><li><strong>Set one fixed weekly plan.</strong> A sports class, a weekend hiking group, volunteering or a book club. What matters is seeing the same people every week, not trying somewhere new each time.</li><li><strong>Deepen one relationship instead of ten.</strong> Pick one or two people you feel at ease with and take the next step yourself: a simple dinner at home or a walk.</li><li><strong>Test the thought.</strong> When your mind says \"they will leave soon anyway,\" ask what the evidence is. Then do the smallest opposite action: send a message with no particular reason and see what happens.</li><li><strong>Learn German for people, not just paperwork.</strong> Even broken German opens doors that English does not, and neighbors and coworkers usually warm up when they see you trying.</li><li><strong>Spend time with other Iranians, but not only them.</strong> Laughing at jokes you do not have to explain is a relief. Leave room for other people too.</li><li><strong>Practice being alone on purpose.</strong> Going to a museum or a park with a book is different from feeling lonely, and it takes pressure off finding people right away.</li></ul><h2>Two weeks of low mood and withdrawal in Berlin means it is time to see someone</h2><p>Loneliness is not an illness, but it is not harmless when it lingers. According to the <a href=\"https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death\">WHO</a>, people who are lonely are twice as likely to become depressed. It is time to get support if:</p><ul><li>Low mood or loss of interest has lasted most of the day, nearly every day, for more than two weeks; the <a href=\"https://www.who.int/news-room/fact-sheets/detail/depression\">WHO</a> uses the same two-week line for a depressive episode.</li><li>Things you used to enjoy no longer give you pleasure.</li><li>Your sleep or appetite is off.</li><li>You stop answering friends and family because explaining feels like too much.</li><li>You feel it would not matter to anyone whether you were here or not.</li></ul><p>In Germany you do not need a referral to start. The <a href=\"https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/p/psychotherapeutische-sprechstunde\">Federal Ministry of Health</a> states that no referral is required for a first psychotherapy consultation (psychotherapeutische Sprechstunde), and the appointment service at 116117 has to help you find one. Waits for ongoing therapy are usually longer, and details depend on your insurance. If you may need medication or an in-person psychiatric visit, your family doctor (Hausarzt) is a good first stop.</p><p><strong>If it is urgent:</strong> if you are having thoughts of harming yourself, call 112 now. The <a href=\"https://www.telefonseelsorge.de/telefon/\">TelefonSeelsorge</a> crisis line at 0800 111 0 111 or 0800 111 0 222 is free and anonymous and answers around the clock, including Sundays and holidays.</p><h2>Talking it through in Farsi while living in Berlin</h2><p>A therapist who speaks Farsi and understands immigration from the inside is hard to find in Germany. Talking about homesickness, or the embarrassment of still not having a close friend, simply lands differently in your first language. Our page on <a href=\"/en/cities/berlin/\">Farsi-speaking therapy for Berlin residents</a> puts the options side by side.</p><p>All NikMind therapists are based in Iran and sessions are online; for emergencies and medication, local care in Germany stays in place. The first step is <a href=\"/en/#precounsel\">Therapy Matching</a>, a free 20-minute conversation in which your path is set under the supervision of the clinic's scientific director. If loneliness is only one of the pressures of your new life, the guide to <a href=\"/en/blog/mental-health-after-immigration/\">mental health after immigration</a> gives the bigger picture.</p>",
+    "help_heading": "Two weeks of low mood and withdrawal in Berlin means it is time to see someone",
+    "faq": [
+      {
+        "q": "Why do I feel lonely in Berlin when I know lots of people?",
+        "a": "Loneliness is about depth, not numbers. In a city where people constantly come and go, many connections stay on the surface and do not replace one close relationship."
+      },
+      {
+        "q": "How long does it take to make German friends?",
+        "a": "There is no set timeline. Many Germans warm up slowly, but seeing the same people regularly through one fixed activity and making an effort with German usually shortens the road."
+      },
+      {
+        "q": "When does loneliness turn into depression?",
+        "a": "If you have felt low or flat most days for more than two weeks, enjoy little and your sleep or appetite is off, it is time to get support. If you have thoughts of harming yourself, call 112."
+      },
+      {
+        "q": "Do I need a referral for therapy in Germany?",
+        "a": "Not for a first psychotherapy consultation (psychotherapeutische Sprechstunde); the 116117 appointment service can help you find one. Coverage for ongoing therapy depends on your insurance."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Social connection linked to improved health and reduced risk of early death",
+        "publisher": "World Health Organization",
+        "author": "",
+        "year": "2025",
+        "url": "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+        "type": "guideline",
+        "evidence": "Loneliness is described as the painful feeling that arises from a gap between desired and actual social connections."
+      },
+      {
+        "title": "Loneliness: Clinical Import and Interventions",
+        "publisher": "Perspectives on Psychological Science",
+        "author": "Stephanie Cacioppo et al.",
+        "year": "2015",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4391342/",
+        "type": "review",
+        "evidence": "their non-conscious hypervigilance for social threat can lead them to be negative with or withdraw from others"
+      },
+      {
+        "title": "A Meta-Analysis of Interventions to Reduce Loneliness",
+        "publisher": "Personality and Social Psychology Review",
+        "author": "Christopher M. Masi et al.",
+        "year": "2011",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3865701/",
+        "type": "review",
+        "evidence": "Among studies that used the latter design, the most successful interventions addressed maladaptive social cognition."
+      },
+      {
+        "title": "Einsamkeitsbarometer 2024 / Loneliness Barometer 2024: Data",
+        "publisher": "Bundesministerium für Familie, Senioren, Frauen und Jugend",
+        "author": "",
+        "year": "2024",
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/252070/138acce165dcc4bb928312b141e4c478/einsamkeitsbarometer-loneliness-barometer-2024-data.pdf",
+        "type": "official",
+        "evidence": "has always been significantly higher than among people without migration experience."
+      },
+      {
+        "title": "Depressive disorder (depression)",
+        "publisher": "World Health Organization",
+        "author": "",
+        "year": "2025",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/depression",
+        "type": "guideline",
+        "evidence": "They last most of the day, nearly every day, for at least two weeks."
+      },
+      {
+        "title": "Psychotherapeutische Sprechstunde",
+        "publisher": "Bundesministerium für Gesundheit",
+        "author": "",
+        "year": "2026",
+        "url": "https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/p/psychotherapeutische-sprechstunde",
+        "type": "official",
+        "evidence": "Es ist keine Überweisung erforderlich"
+      },
+      {
+        "title": "Telefon",
+        "publisher": "TelefonSeelsorge Deutschland",
+        "author": "",
+        "year": "2026",
+        "url": "https://www.telefonseelsorge.de/telefon/",
+        "type": "official",
+        "evidence": "Die Nummern der TelefonSeelsorge sind rund um die Uhr erreichbar, auch an Sonn- und Feiertagen."
+      }
+    ]
+  }
+}

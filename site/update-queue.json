@@ -419,9 +419,10 @@
   },
   {
    "slug": "loneliness-in-berlin",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 4 نمایش، جایگاه 7.2؛ en 5 نمایش، جایگاه 6.6",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-16"
   },
   {
    "slug": "long-distance-relationship-immigration",
