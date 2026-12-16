@@ -404,7 +404,7 @@
   },
   {
    "slug": "immigration-stress",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 9 نمایش، جایگاه 8.3",
    "queries": {
     "en": [
@@ -414,7 +414,8 @@
       "position": 6
      }
     ]
-   }
+   },
+   "drafted": "2026-12-16"
   },
   {
    "slug": "loneliness-in-berlin",
