@@ -433,7 +433,7 @@
   },
   {
    "slug": "homesick-in-new-zealand",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 3 نمایش، جایگاه 7.0؛ en 5 نمایش، جایگاه 14.2",
    "queries": {
     "fa": [
@@ -443,7 +443,8 @@
       "position": 31
      }
     ]
-   }
+   },
+   "drafted": "2026-12-16"
   },
   {
    "slug": "persian-family-counseling-irvine",
