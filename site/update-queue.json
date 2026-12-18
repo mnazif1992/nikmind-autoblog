@@ -470,9 +470,10 @@
   },
   {
    "slug": "bilingual-children",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 5 نمایش، جایگاه 8.6؛ en 2 نمایش، جایگاه 6.0",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-18"
   },
   {
    "slug": "family-counseling-iranians-abroad",
