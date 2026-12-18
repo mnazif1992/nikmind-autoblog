@@ -448,9 +448,10 @@
   },
   {
    "slug": "persian-family-counseling-irvine",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 8 نمایش، جایگاه 10.4",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-18"
   },
   {
    "slug": "adjusting-to-life-in-brisbane",
