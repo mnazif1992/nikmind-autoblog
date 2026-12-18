@@ -484,9 +484,10 @@
   },
   {
    "slug": "caring-for-aging-parents-in-the-us",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 3.0؛ en 4 نمایش، جایگاه 10.5",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-18"
   },
   {
    "slug": "stress-learning-german",
