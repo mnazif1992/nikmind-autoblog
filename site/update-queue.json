@@ -455,7 +455,7 @@
   },
   {
    "slug": "adjusting-to-life-in-brisbane",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 5 نمایش، جایگاه 9.0؛ en 2 نمایش، جایگاه 3.0",
    "queries": {
     "fa": [
@@ -465,7 +465,8 @@
       "position": 9
      }
     ]
-   }
+   },
+   "drafted": "2026-12-18"
   },
   {
    "slug": "bilingual-children",
