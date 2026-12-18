@@ -477,9 +477,10 @@
   },
   {
    "slug": "family-counseling-iranians-abroad",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 4 نمایش، جایگاه 17.0؛ en 3 نمایش، جایگاه 4.7",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-18"
   },
   {
    "slug": "caring-for-aging-parents-in-the-us",
