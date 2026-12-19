@@ -514,9 +514,10 @@
   },
   {
    "slug": "auslanderbehorde-stress-germany",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 3 نمایش، جایگاه 9.0؛ en 1 نمایش، جایگاه 6.0",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-19"
   },
   {
    "slug": "imposter-syndrome-international-students",
