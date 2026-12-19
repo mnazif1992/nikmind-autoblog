@@ -491,9 +491,10 @@
   },
   {
    "slug": "stress-learning-german",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 3 نمایش، جایگاه 8.0؛ en 2 نمایش، جایگاه 10.5",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-19"
   },
   {
    "slug": "persian-psychologist-australia",
