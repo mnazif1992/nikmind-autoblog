@@ -521,9 +521,10 @@
   },
   {
    "slug": "imposter-syndrome-international-students",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 3 نمایش، جایگاه 7.3؛ en 1 نمایش، جایگاه 52.0",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-19"
   },
   {
    "slug": "loneliness-after-moving-to-perth",
