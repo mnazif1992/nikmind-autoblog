@@ -556,7 +556,7 @@
   },
   {
    "slug": "winter-blues-melbourne",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 4 نمایش، جایگاه 6.8؛ en 0 نمایش",
    "queries": {
     "fa": [
@@ -567,7 +567,8 @@
      }
     ]
    },
-   "en_noindex": true
+   "en_noindex": true,
+   "drafted": "2026-12-20"
   },
   {
    "slug": "housing-stress-netherlands",
