@@ -1,0 +1,144 @@
+{
+ "slug": "winter-blues-melbourne",
+ "update_of": "winter-blues-melbourne",
+ "update_note": "متن قبلی بی‌منبع بود، با «فرض کن» شروع می‌شد، تیتر قالبی «کی کمک بگیری» داشت و به مقاله‌ی بیرون از ایندکس لینک می‌داد؛ جواب کوتاه، منبع healthdirect (نادر بودن اختلال فصلی در استرالیا)، NIMH، NHS و مرور کاکرین نوردرمانی، جدول عادی در برابر وقت مراجعه، CBT و شماره‌های ۰۰۰ و Lifeline اضافه شد.",
+ "byline": "team",
+ "clinical": true,
+ "question_type": "place",
+ "new_cover": true,
+ "image_prompt": "A woman in her thirties in a dark raincoat standing at an outdoor tram stop on a gray drizzly winter morning, holding a takeaway coffee and lifting her face toward a thin break of pale sunlight in the clouds, wet road, bare plane trees and a green and yellow tram approaching in the distance.",
+ "image_queries": [
+  "woman tram stop rain",
+  "woman raincoat coffee morning",
+  "tram wet street winter"
+ ],
+ "date": "2026-12-20",
+ "fa": {
+  "title": "دلگرفتگی زمستان در ملبورن: هوا مقصر است یا چیز دیگری؟",
+  "seo_title": "دلگرفتگی زمستان در ملبورن و راه کنار آمدن با آن",
+  "meta_description": "دلگرفتگی زمستان در ملبورن برای تازه‌واردها رایج است. چرا آسمان خاکستری روی حال اثر می‌گذارد، فرقش با افسردگی فصلی چیست و کی وقت مراجعه است.",
+  "excerpt": "آسمان ابری، روزهای کوتاه و تقویم برعکس؛ چرا زمستان ملبورن حال را پایین می‌آورد و نور، حرکت و آدم‌ها چطور کمک می‌کنند.",
+  "primary_keyword": "دلگرفتگی زمستان در ملبورن",
+  "short_answer": "دلگرفتگی زمستان در ملبورن یعنی کم شدن انرژی و حوصله در ماه‌های ابری و کوتاه سال، و برای تازه‌واردها رایج است. بیشتر وقت‌ها خفیف است و با نور صبح، حرکت روزانه و دیدن آدم‌ها سبک‌تر می‌شود. اگر بیش از دو هفته بیشتر روزها غمگین بودی و کار و خوابت به هم ریخت، وقت مراجعه به متخصص است.",
+  "body_html": "<p>زمستان ملبورن نه برف سنگین دارد و نه سرمای کانادا، ولی خیلی از ایرانی‌هایی که تازه به این شهر آمده‌اند، از خرداد تا شهریور حس می‌کنند باتری‌شان خالی شده است. چیزی که اذیت می‌کند شدت سرما نیست؛ تکرار است. هفته‌ها آسمان ابری، باران ریز، باد سرد و روزهایی که پیش از برگشتن از سر کار تمام می‌شوند. وقتی بدانی این سنگینی از کجا می‌آید، راحت‌تر می‌شود برایش برنامه ریخت و کمتر خودت را مقصر می‌دانی.</p><h2>چرا زمستان ملبورن روی حال آدم سنگینی می‌کند</h2><p>ملبورن معروف است که در یک روز چهار فصل دارد. صبح با آفتاب بیرون می‌روی و ظهر زیر باران سرد گیر می‌کنی. این بی‌ثباتی کوچک به نظر می‌رسد، ولی وقتی هر روز برنامه‌ات را به هم بزند، حس کنترل را کم می‌کند و ماندن در خانه وسوسه‌انگیزتر می‌شود.</p><p>بدن هم سهم خودش را دارد. ساعت درونی ما با نور روز تنظیم می‌شود. مؤسسه‌ی ملی سلامت روان آمریکا (NIMH) می‌نویسد پژوهش‌ها نشان می‌دهند <a href=\"https://www.nimh.nih.gov/health/publications/seasonal-affective-disorder\">نور خورشید روی مولکول‌هایی اثر دارد که سطح سروتونین را عادی نگه می‌دارند</a>، و به گفته‌ی همین مؤسسه، در افسردگی فصلی زمستانی بدن ملاتونین بیشتری می‌سازد؛ هورمونی که خواب‌آلودگی می‌آورد. برای همین در روزهای تاریک میل به خواب و خوراکی‌های شیرین و نشاسته‌ای بیشتر است و انرژی کمتر.</p><p>خانه هم مهم است. خیلی از خانه‌های قدیمی‌تر و اجاره‌ای عایق خوبی ندارند و گرم نگه داشتنشان سخت است. برای کسی که به خانه‌های گرم ایران عادت دارد، سرمای داخل خانه غافلگیرکننده است. آدم بیشتر زیر پتو می‌ماند، کمتر بیرون می‌رود و کمتر نور می‌بیند؛ و این چرخه حال را پایین‌تر می‌آورد.</p><h3>تقویمی که برعکس شده</h3><p>برای ایرانی‌ها لایه‌ی دیگری هم هست. نوروز این‌جا در پاییز می‌افتد و یلدا، بلندترین شب سال در ایران، در ملبورن یکی از کوتاه‌ترین شب‌هاست. درست وقتی خانواده در تهران از گرمای تیر و مرداد می‌نالند، تو در سرما و تاریکی هستی. در زمستان ملبورن شش ساعت و نیم از تهران جلوتر است، پس عصر تو ظهر آن‌هاست. تماس تصویری با مادری که در آفتاب نشسته، گاهی دلتنگی را بیشتر می‌کند. ذهن سال‌ها فصل‌ها را با خاطره‌ها و آیین‌ها جفت کرده و حالا همه‌چیز جابه‌جا شده است. اگر این دلتنگی پررنگ‌تر از هواست، <a href=\"/blog/homesickness-family-after-immigration/\">دلتنگی خانواده بعد از مهاجرت</a> را هم بخوان.</p><h2>دلگرفتگی زمستانی یا افسردگی فصلی؟</h2><p>«اختلال عاطفی فصلی» نوعی افسردگی است که با فصل می‌آید و می‌رود. NIMH می‌گوید این حالت در جاهایی که روزهای زمستانشان کوتاه‌تر است بیشتر دیده می‌شود. سایت سلامت دولت استرالیا، healthdirect، صریح‌تر است: <a href=\"https://www.healthdirect.gov.au/conditions/mental-health-conditions/seasonal-affective-disorder\">اختلال عاطفی فصلی در استرالیا بسیار نادر است</a>. پس بیشتر آدم‌ها در ملبورن دلگرفتگی زمستانی را تجربه می‌کنند، نه یک اختلال فصلی کامل.</p><p>نتیجه‌ی عملی‌اش مهم است: اگر زمستانت در ملبورن خیلی سنگین است، فقط هوا را مقصر ندان. تنهایی، فشار کار، دلتنگی و خستگی سال‌های اول مهاجرت ممکن است در تاریکی زمستان خودشان را بیشتر نشان بدهند. جدول زیر کمک می‌کند حالت را بسنجی:</p><table><thead><tr><th>معمولاً دلگرفتگی زمستانی</th><th>نشانه‌ی اینکه وقت مراجعه است</th></tr></thead><tbody><tr><td>انرژی کمتر، ولی کار و درس پیش می‌رود</td><td>بیش از دو هفته، بیشتر روزها غمگین یا بی‌حسی</td></tr><tr><td>میل بیشتر به خواب در روزهای ابری</td><td>خواب خیلی زیاد یا خیلی کم که کار و رابطه را به هم زده</td></tr><tr><td>یک روز آفتابی حالت را بهتر می‌کند</td><td>از چیزهایی که دوست داشتی دیگر لذت نمی‌بری</td></tr><tr><td>دلتنگی موجی دور نوروز و یلدا</td><td>حس بی‌ارزشی، گناه یا ناامیدی</td></tr></tbody></table><h2>نور صبح، ساده‌ترین چیزی که دست خودت است</h2><p>حتی در روز ابری، نور بیرون خیلی بیشتر از نور داخل خانه است. سرویس سلامت بریتانیا (NHS) برای افسردگی فصلی توصیه می‌کند <a href=\"https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/treatment\">تا می‌توانی نور طبیعی روز بگیری و هر روز در ساعت‌های روشن بیرون بروی</a>. در ملبورن یعنی این‌ها:</p><ul><li>در یک ساعت اول بعد از بیدار شدن، دست‌کم ربع ساعت بیرون باش: پیاده تا ایستگاه ترام، یا قهوه‌ی صبح در بالکن.</li><li>میز کارت را کنار پنجره بگذار، مخصوصاً اگر از خانه کار می‌کنی.</li><li>ناهار را اگر می‌شود بیرون بخور. این‌جا یک کاپشن ضدآب خوب تجمل نیست، ضرورت است.</li><li>پرده‌ها را صبح زود کنار بزن و عصرها خانه را با نور گرم و کافی روشن نگه دار.</li></ul><p>درباره‌ی لامپ‌های نوردرمانی زیاد می‌شنوی. NHS می‌گوید این روش معمولاً در خدمات عمومی‌اش ارائه نمی‌شود، چون شواهد کافی درباره‌ی اثرش نیست، و مرور کاکرین هم نتیجه گرفته <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6422319\">شواهد درباره‌ی نوردرمانی برای پیشگیری از اختلال عاطفی فصلی محدود است</a>. پس اگر به خریدنش فکر می‌کنی، اول با GP خودت مشورت کن، به‌خصوص اگر مشکل چشمی داری.</p><h2>حرکت و آدم‌ها در روزهای سرد و بارانی</h2><p>در زمستان بدن کمتر میل به حرکت دارد و همین کم‌تحرکی حال را پایین‌تر می‌آورد. NHS ورزش منظم را هم کنار نور روز توصیه می‌کند. لازم نیست ورزشکار شوی: یک پیاده‌روی نیم‌ساعته کنار رودخانه یا در پارک محله، حتی با چتر، کافی است. اگر باران شدید است، کلاس گروهی یا استخر سرپوشیده دو فایده دارد: هم حرکت است و هم آدم دیدن.</p><p>تنهایی و تاریکی ترکیب بدی‌اند. یک شب ثابت در هفته را برای شام ساده با یک یا دو دوست بگذار؛ یک قابلمه آش کافی است. تماس با خانواده را هم برنامه‌دار کن تا منتظرش باشی. عضو گروهی شو که زمستان هم فعال است: کلاس، گروه داوطلبی یا تیم ورزشی سرپوشیده. برنامه‌ی کوچک و ثابت («هر روز بعد از ناهار ده دقیقه راه می‌روم») بیشتر از تصمیم‌های بزرگ دوام می‌آورد.</p><h2>اگر دو هفته بیشتر روزها حالت پایین است، دیگر فقط هوا نیست</h2><p>healthdirect می‌گوید <a href=\"https://www.healthdirect.gov.au/conditions/mental-health-conditions/seasonal-affective-disorder\">اگر نشانه‌ها از بین نمی‌روند و روی زندگی روزمره‌ات اثر گذاشته‌اند، مهم است پیش پزشک بروی</a>. این تشخیص نیست؛ فقط یعنی بهتر است تنها بارش را نکشی. برای افسردگی فصلی، درمان شناختی‌رفتاری (CBT) از رویکردهای شواهدمحور است. NIMH نسخه‌ی مخصوص آن را توضیح می‌دهد که <a href=\"https://www.nimh.nih.gov/health/publications/seasonal-affective-disorder\">معمولاً در دو جلسه‌ی گروهی در هفته و به مدت شش هفته</a> اجرا می‌شود. هدفش این است که فکرهای منفی درباره‌ی زمستان را بشناسی و کارهای خوشایند را عمداً به برنامه‌ات برگردانی.</p><p>در استرالیا معمولاً قدم اول GP است که در صورت نیاز ارجاعت می‌دهد؛ درباره‌ی <a href=\"/blog/medicare-mental-health-plan-farsi/\">برنامه‌ی سلامت روان مدیکر</a> جدا نوشته‌ایم. پوشش هزینه بسته به نوع ویزا و بیمه‌ات فرق می‌کند. اگر در بحران هستی، به ویزیت حضوری روانپزشک نیاز داری یا بیمه‌ات درمان محلی می‌خواهد، گزینه‌ی حضوری در خود شهر بهتر است. ولی اگر می‌خواهی به زبان مادری درباره‌ی حالت حرف بزنی، با کسی که می‌فهمد نوروز پاییزی یعنی چه، جلسه‌ی آنلاین فارسی منطقی است. صفحه‌ی <a href=\"/cities/melbourne/\">روانشناس فارسی‌زبان برای ساکنان ملبورن</a> توضیح می‌دهد جلسه‌ها چطور با ساعت شهر هماهنگ می‌شود، و <a href=\"/countries/australia/\">روانشناس ایرانی در استرالیا</a> بقیه‌ی شهرها را پوشش می‌دهد. درمانگرهای نیک‌مایند در ایران هستند و جلسه‌ها آنلاین است.</p><p>اگر فکر آسیب به خودت داری، همین حالا با اورژانس استرالیا یعنی ۰۰۰ تماس بگیر. به گفته‌ی <a href=\"https://www.healthdirect.gov.au/conditions/mental-health-conditions/seasonal-affective-disorder\">healthdirect</a>، Lifeline هم با شماره‌ی 13 11 14 در دسترس است.</p><p>اگر دوست داری مسیر درست را با کسی پیدا کنی که زبانت را می‌فهمد، از <a href=\"/#precounsel\">مسیریابی درمان</a> شروع کن: گفت‌وگویی ۲۰ دقیقه‌ای و رایگان که مسیر درمانت در آن زیر نظر مدیر علمی کلینیک تعیین می‌شود.</p>",
+  "help_heading": "اگر دو هفته بیشتر روزها حالت پایین است، دیگر فقط هوا نیست",
+  "faq": [
+   {
+    "q": "دلگرفتگی زمستانی همان افسردگی است؟",
+    "a": "نه همیشه. دلگرفتگی زمستانی معمولاً خفیف است و زندگی روزمره را مختل نمی‌کند. اگر بیش از دو هفته بیشتر روزها غمگینی و کار و رابطه‌ات آسیب دیده، با یک متخصص حرف بزن."
+   },
+   {
+    "q": "در هوای ابری ملبورن بیرون رفتن فایده دارد؟",
+    "a": "بله. نور بیرون حتی در روز ابری خیلی بیشتر از نور داخل خانه است و به تنظیم خواب و انرژی کمک می‌کند."
+   },
+   {
+    "q": "لامپ نوردرمانی برای دلگرفتگی زمستان خوب است؟",
+    "a": "شواهد درباره‌اش محدود است. اگر به آن فکر می‌کنی، اول با GP خودت مشورت کن، مخصوصاً اگر مشکل چشمی داری."
+   },
+   {
+    "q": "اختلاف ساعت ملبورن و تهران در زمستان چقدر است؟",
+    "a": "در زمستان ملبورن شش ساعت و نیم از تهران جلوتر است؛ یعنی عصر تو ظهر تهران است."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Seasonal affective disorder",
+    "publisher": "healthdirect Australia",
+    "author": "",
+    "year": "2024",
+    "url": "https://www.healthdirect.gov.au/conditions/mental-health-conditions/seasonal-affective-disorder",
+    "type": "official",
+    "evidence": "Seasonal affective disorder is very rare in Australia."
+   },
+   {
+    "title": "Seasonal Affective Disorder",
+    "publisher": "National Institute of Mental Health (NIMH)",
+    "author": "",
+    "year": "2023",
+    "url": "https://www.nimh.nih.gov/health/publications/seasonal-affective-disorder",
+    "type": "official",
+    "evidence": "Research also suggests that sunlight affects levels of molecules that help maintain normal serotonin levels."
+   },
+   {
+    "title": "Seasonal affective disorder (SAD) - Treatment",
+    "publisher": "NHS",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/treatment",
+    "type": "official",
+    "evidence": "get as much natural daylight as you can – try to go outside in the daytime every day"
+   },
+   {
+    "title": "Light therapy for preventing seasonal affective disorder",
+    "publisher": "Cochrane Database of Systematic Reviews",
+    "author": "Nussbaumer-Streit B, et al.",
+    "year": "2019",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6422319",
+    "type": "review",
+    "evidence": "Evidence on light therapy as preventive treatment for people with a history of SAD is limited."
+   }
+  ]
+ },
+ "en": {
+  "title": "Winter Blues in Melbourne: Is It the Weather or Something More?",
+  "seo_title": "Winter Blues in Melbourne: Why It Happens and What Helps",
+  "meta_description": "Winter blues in Melbourne are common for newcomers. Why gray skies affect mood, how it differs from seasonal depression, and when it is time to get help.",
+  "excerpt": "Gray skies, short days and an upside-down calendar: why Melbourne's winter drags mood down, and how light, movement and people help.",
+  "primary_keyword": "winter blues in melbourne",
+  "short_answer": "Winter blues in Melbourne means lower energy and motivation during the cloudy, short days of the year, and it is common among newcomers. It is usually mild and eases with morning light, daily movement and time with people. If you feel low most days for more than two weeks and your sleep or work suffers, see a professional.",
+  "body_html": "<p>Melbourne's winter has no heavy snow and none of Canada's deep cold, yet many Iranians who are new to the city feel drained from June to August. The problem is not how cold it gets; it is how long the gray lasts. Weeks of cloud, drizzle, cold wind and days that end before you leave work wear people down. Knowing where that heaviness comes from makes it easier to plan around it and to stop blaming yourself.</p><h2>Why Melbourne's winter weighs on your mood</h2><p>The city is famous for having four seasons in one day. You leave home in sunshine and get caught in cold rain at lunchtime. That unpredictability sounds minor, but when it keeps breaking your plans, staying home starts to feel easier.</p><p>Your body plays a part too. The US National Institute of Mental Health (NIMH) notes that research suggests <a href=\"https://www.nimh.nih.gov/health/publications/seasonal-affective-disorder\">sunlight affects levels of molecules that help keep serotonin normal</a>, and that people with winter-pattern SAD make too much melatonin, the hormone that makes you sleepy. That is why short days often bring more sleep, more cravings for sweet and starchy food, and less energy.</p><p>Housing matters as well. Many older rentals are poorly insulated and hard to heat. If you grew up in a warm home in Iran, a cold living room is a surprise, and more time under a blanket means less daylight.</p><h3>A calendar turned upside down</h3><p>For Iranians there is another layer. Nowruz, the Persian New Year that marks spring back home, falls in autumn here, and Yalda, the celebration of Iran's longest night, lands on one of Melbourne's shortest. In winter Melbourne is six and a half hours ahead of Tehran, so your evening is their afternoon. A video call with your mom sitting in the sun can make you miss home more. If homesickness is the bigger weight, read <a href=\"/en/blog/homesickness-family-after-immigration/\">homesickness for family after immigration</a>.</p><h2>Winter blues or seasonal depression?</h2><p>Seasonal affective disorder (SAD) is a type of depression that comes and goes with the seasons. NIMH says it is more common where winter days are shorter. The Australian government's health site, healthdirect, is blunt: <a href=\"https://www.healthdirect.gov.au/conditions/mental-health-conditions/seasonal-affective-disorder\">seasonal affective disorder is very rare in Australia</a>. So most people in Melbourne are dealing with the winter blues, not full SAD.</p><p>That has a practical meaning. If your Melbourne winter feels very heavy, do not blame the weather alone. Loneliness, work pressure, homesickness or the strain of the first years abroad can show up more in the dark months. If you are studying here, <a href=\"/en/blog/international-student-stress-melbourne/\">international student stress in Melbourne</a> covers that side.</p><table><thead><tr><th>Usually the winter blues</th><th>A sign it is time to see someone</th></tr></thead><tbody><tr><td>Less energy, but work and study go on</td><td>Low or numb most days for more than two weeks</td></tr><tr><td>Sleeping a bit more on cloudy days</td><td>Sleeping far more or far less, and it is hurting work or relationships</td></tr><tr><td>A sunny day lifts your mood</td><td>You no longer enjoy things you used to like</td></tr><tr><td>Waves of homesickness around Nowruz and Yalda</td><td>Feeling worthless, guilty or hopeless</td></tr></tbody></table><h2>Morning light is the easiest thing to change</h2><p>Even on a cloudy day, outdoor light is far brighter than indoor light. For seasonal depression, the NHS advises people to <a href=\"https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/treatment\">get as much natural daylight as they can and go outside in the daytime every day</a>.</p><ul><li>In the first hour after waking, spend at least fifteen minutes outside: walk to the tram stop or drink your coffee on the balcony.</li><li>Put your desk by a window, especially if you work from home.</li><li>Eat lunch outdoors when you can. A good waterproof jacket is not a luxury here.</li><li>Open the curtains early and keep your home warmly lit in the evening.</li></ul><p>You will hear a lot about light therapy lamps. The NHS says they are not usually offered on the NHS because the evidence is not strong enough, and a Cochrane review found that <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6422319\">evidence on light therapy for preventing SAD is limited</a>. If you are thinking of buying one, check with your GP first, especially if you have eye problems.</p><h2>Movement and people on cold, wet days</h2><p>In winter the body wants to move less, and that pulls mood down further. The NHS also recommends regular exercise. A thirty-minute walk along the river or in your local park, even with an umbrella, is enough. On heavy rain days, a group class or an indoor pool gives you movement and other people at once.</p><p>Isolation and darkness are a bad mix. Keep one regular evening a week for a simple dinner with a friend or two, schedule family calls so you have something to look forward to, and join something that keeps going through winter. Small steady habits outlast big resolutions.</p><h2>Two weeks of low mood most days is more than the weather</h2><p>healthdirect advises that <a href=\"https://www.healthdirect.gov.au/conditions/mental-health-conditions/seasonal-affective-disorder\">if symptoms don't go away and are affecting your everyday life, it's important to see a doctor</a>. That is not a diagnosis; it simply means you should not carry it alone. For seasonal depression, cognitive behavioral therapy (CBT) is an evidence-based option, and NIMH describes a version for SAD that is <a href=\"https://www.nimh.nih.gov/health/publications/seasonal-affective-disorder\">typically run in two weekly group sessions for six weeks</a>.</p><p>In Australia the usual first step is a GP, who can refer you if needed; what is covered depends on your visa and insurance. In a crisis, if you need an in-person psychiatrist, or if your insurer requires local care, in-person help in Melbourne is the better choice. If you would rather talk in Farsi with someone who understands an autumn Nowruz, online sessions make sense; see <a href=\"/en/cities/melbourne/\">Farsi-speaking therapist for Melbourne residents</a>. NikMind's therapists are based in Iran and all sessions are online.</p><p>If you are having thoughts of harming yourself, call 000 now. According to <a href=\"https://www.healthdirect.gov.au/conditions/mental-health-conditions/seasonal-affective-disorder\">healthdirect</a>, Lifeline is also available on 13 11 14.</p><p>To find the right path, start with <a href=\"/en/#precounsel\">Therapy Matching</a>: a free 20-minute conversation in which your treatment path is set under the supervision of the clinic's scientific director.</p>",
+  "help_heading": "Two weeks of low mood most days is more than the weather",
+  "faq": [
+   {
+    "q": "Are the winter blues the same as depression?",
+    "a": "Not always. The winter blues are usually mild and do not disrupt daily life. If you have felt low most days for more than two weeks and it is affecting work or relationships, talk to a professional."
+   },
+   {
+    "q": "Does going outside help on cloudy Melbourne days?",
+    "a": "Yes. Outdoor light on a cloudy day is still much brighter than indoor light, and it helps regulate sleep and energy."
+   },
+   {
+    "q": "Should I use a light therapy lamp?",
+    "a": "The evidence is limited. If you are considering one, check with your GP first, especially if you have eye problems."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Seasonal affective disorder",
+    "publisher": "healthdirect Australia",
+    "author": "",
+    "year": "2024",
+    "url": "https://www.healthdirect.gov.au/conditions/mental-health-conditions/seasonal-affective-disorder",
+    "type": "official",
+    "evidence": "Seasonal affective disorder is very rare in Australia."
+   },
+   {
+    "title": "Seasonal Affective Disorder",
+    "publisher": "National Institute of Mental Health (NIMH)",
+    "author": "",
+    "year": "2023",
+    "url": "https://www.nimh.nih.gov/health/publications/seasonal-affective-disorder",
+    "type": "official",
+    "evidence": "Research also suggests that sunlight affects levels of molecules that help maintain normal serotonin levels."
+   },
+   {
+    "title": "Seasonal affective disorder (SAD) - Treatment",
+    "publisher": "NHS",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/treatment",
+    "type": "official",
+    "evidence": "get as much natural daylight as you can – try to go outside in the daytime every day"
+   },
+   {
+    "title": "Light therapy for preventing seasonal affective disorder",
+    "publisher": "Cochrane Database of Systematic Reviews",
+    "author": "Nussbaumer-Streit B, et al.",
+    "year": "2019",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6422319",
+    "type": "review",
+    "evidence": "Evidence on light therapy as preventive treatment for people with a history of SAD is limited."
+   }
+  ]
+ }
+}

@@ -486,7 +486,8 @@ function validate_draft(array $d, array &$errors, array &$warnings): array {
     if (!preg_match('/^[a-z0-9]+(-[a-z0-9]+)*$/', $slug) || strlen($slug) > 60) $errors[] = 'bad slug';
     elseif ($upd !== '') {   // a rewrite of a published article: same address, must already be live on every language
         if ($upd !== $slug) $errors[] = 'update_of must be the same as slug';
-        else foreach (langs() as $l) if (!in_array($slug, published_slugs($l), true)) { $errors[] = strtoupper($l) . ": update_of — no published article /$slug/"; break; }
+        // a version taken out of Google's index (site/retired.json) is still a published page: it is rewritten in place and stays noindex
+        else foreach (langs() as $l) if (!in_array($slug, published_slugs($l), true) && !is_retired($l, $slug)) { $errors[] = strtoupper($l) . ": update_of — no published article /$slug/"; break; }
     }
     // "replace_legacy": a page that was on the site before Nik-Negar (e.g. an old WordPress page) gets this article at its address
     else foreach (langs() as $l) if (is_dir(L($l)['dir'] . '/' . $slug) && empty($d['replace_legacy'])) { $errors[] = 'slug already exists'; break; }
