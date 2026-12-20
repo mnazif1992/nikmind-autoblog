@@ -549,9 +549,10 @@
   },
   {
    "slug": "waiting-for-canadian-pr-anxiety",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 4 نمایش، جایگاه 1.0",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-20"
   },
   {
    "slug": "winter-blues-melbourne",
