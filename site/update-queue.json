@@ -586,9 +586,10 @@
   },
   {
    "slug": "tech-layoff-visa-stress",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 1.0؛ en 2 نمایش، جایگاه 5.0",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-21"
   },
   {
    "slug": "therapy-insurance-usa-farsi",
