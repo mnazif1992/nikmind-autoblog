@@ -14,6 +14,14 @@ The person is not watching; do not ask questions. Decide, do it, and keep the fi
    - Check that the server runs kit 1.5.0 or later: fetch `https://iranian.nikmindclinic.com/blog/kit-version.txt` (WebFetch). If it shows an older version, write nothing and stop (final message: «server kit not updated yet: <version>»), because an older kit rejects the Nik-Negar 2 drafts. If the page cannot be fetched at all, go on.
    - If `site/update-queue.json` has `"paused": true`, or today is before its `"open_from"`, write nothing and stop (final message: «update queue paused» or «queue opens <date>»).
    - Count today's files in `drafts/` (`drafts/<today>-*.json`) that do not have `"on_demand": true`. Call it `done`. The day's budget is `per_day` from the queue file (5). If `done` ≥ budget, stop. One run writes at most `per_run` drafts (5). Commit and push after each draft, so a run that stops early loses nothing.
+   - **Held rewrites first (kit 1.5.6 or later only).** Until kit 1.5.6 the server refused every update whose English version is in
+     `site/retired.json` (`EN: update_of — no published article`), so four finished rewrites never went live. They wait in
+     `drafts-hold/resubmit-<slug>.json`. If kit-version.txt shows 1.5.6 or later, for each such file: delete the old refused
+     `drafts/*-<slug>.json` with the newest date (the server never reads a refused file name again, and the checker would call
+     the cover a copy of it), move the held file to `drafts/<today>-<slug>.json`, set its `"date"` to today, run the checker until
+     `OK`, commit (`drafts (update): <today> <slug> (resubmit)`) and push. Each counts toward today's budget. Leave the queue entry as
+     it is (`drafted`). If the kit is older than 1.5.6, leave these files and **skip** queue entries with `"en_noindex": true`
+     (take the next `queued` one instead), because they would be refused too.
    - **No new article today.** The political-psychology and LGBTQ+ articles are paused (owner, 25 Azar 1405), and no other new article is written before 2027-01-10; after that date the owner sets the rules, and until this file changes, still none. Never write a topic with `"cluster": "politics"` or `"cluster": "lgbtq"`.
    - The whole budget is **updates** (section «Update mode» below), one after another, until the budget is used or the queue has no `"queued"` entry.
 4. (New articles are paused; the section «New article» below is kept for when the owner reopens them.)
