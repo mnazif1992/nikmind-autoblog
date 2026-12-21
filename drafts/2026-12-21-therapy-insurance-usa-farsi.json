@@ -1,0 +1,210 @@
+{
+ "slug": "therapy-insurance-usa-farsi",
+ "update_of": "therapy-insurance-usa-farsi",
+ "update_note": "برنده‌های گوگل بیمه را به تفکیک نوع (کارفرما، Marketplace، Medicare، Medicaid) و با سؤال‌های تماس با بیمه توضیح می‌دادند و متن ما بی‌منبع بود، با صحنه شروع می‌شد و به مقاله‌ی بازنشسته و اسم قدیمی خدمت لینک داشت؛ جواب کوتاه، جدول انواع بیمه، منابع HealthCare.gov و وزارت کار و Medicare، مرور نظام‌مند درباره‌ی زبان، بخش وقت مراجعه و ۹۱۱ و ۹۸۸ اضافه شد.",
+ "byline": "team",
+ "clinical": true,
+ "question_type": "place",
+ "new_cover": true,
+ "image_prompt": "A woman in her late thirties sitting at a small desk by a window in a suburban American living room, phone pressed to her ear while on hold, an open benefits booklet and a plain plastic member card in front of her, pen in hand, a laptop beside her turned away from view, late afternoon light.",
+ "image_queries": [
+  "woman phone desk booklet",
+  "woman laptop desk window",
+  "living room desk afternoon"
+ ],
+ "date": "2026-12-21",
+ "fa": {
+  "title": "پوشش بیمه برای روان‌درمانی در آمریکا: راهنمای ساده برای فارسی‌زبان‌ها",
+  "seo_title": "پوشش بیمه برای روان‌درمانی در آمریکا: راهنمای ساده",
+  "meta_description": "پوشش بیمه برای روان‌درمانی در آمریکا به زبان ساده: بیمه‌ی کارفرما، Marketplace و Medicare، فرق in-network و out-of-network و سؤال‌هایی که از بیمه بپرسی.",
+  "excerpt": "بیمه‌ی آمریکا کی جلسه‌ی روان‌درمانی را پوشش می‌دهد، in-network یعنی چه و چرا درمانگر فارسی‌زبانِ داخل شبکه کم پیدا می‌شود.",
+  "primary_keyword": "پوشش بیمه برای روان‌درمانی در آمریکا",
+  "short_answer": "پوشش بیمه برای روان‌درمانی در آمریکا معمولاً وجود دارد، ولی اندازه‌اش به طرح تو بستگی دارد. طرح‌های Marketplace باید سلامت روان را پوشش بدهند و خیلی از طرح‌های کارفرما هم بخشی برای آن دارند. ساده‌ترین مسیر درمانگر داخل شبکه (in-network) است. درمانگر فارسی‌زبانِ داخل شبکه کم است و بیمه‌ی آمریکایی جلسه با درمانگر ساکن ایران را معمولاً پوشش نمی‌دهد.",
+  "body_html": "<p>اگر تازه به آمریکا آمده‌ای، بیمه‌ی درمانی احتمالاً یکی از گیج‌کننده‌ترین بخش‌های زندگی تازه است. هر طرح قاعده‌ی خودش را دارد، واژه‌هایش فنی است و جواب یک سؤال ساده، یعنی «جلسه‌ی روانشناس را پوشش می‌دهد یا نه»، به چند چیز بستگی دارد: بیمه‌ات از کجا می‌آید، در کدام ایالت زندگی می‌کنی و درمانگر با بیمه‌ات قرارداد دارد یا نه. جزئیات هر طرح فقط در مدارک خود طرح معلوم می‌شود. پس آنچه این‌جا می‌خوانی نقشه‌ی کلی است، نه جواب قطعی برای طرح تو.</p>\n\n<h2>بیمه‌ات از کجا می‌آید؟ چهار مسیر رایج و پوشش سلامت روان</h2>\n<p>اولین قدم این است که بدانی بیمه‌ات از چه نوعی است، چون قاعده‌ی هر کدام فرق می‌کند:</p>\n<table>\n<thead><tr><th>نوع بیمه</th><th>سلامت روان</th><th>چه بپرسی</th></tr></thead>\n<tbody>\n<tr><td>بیمه‌ی کارفرما</td><td>خیلی از طرح‌ها دارند؛ اگر داشته باشند، قانون برابری شامل حالشان می‌شود</td><td>از منابع انسانی یا شماره‌ی پشت کارت بپرس؛ برنامه‌ی کمک به کارکنان (EAP) هم هست؟</td></tr>\n<tr><td>طرح‌های Marketplace</td><td>جزو مزایای ضروری است</td><td>کدام درمانگرها داخل شبکه‌ی همین طرح‌اند؟</td></tr>\n<tr><td>Medicare</td><td>خدمات سرپایی سلامت روان در بخش B</td><td>درمانگر Medicare را قبول می‌کند؟</td></tr>\n<tr><td>Medicaid و بیمه‌ی دانشجویی</td><td>بسته به ایالت یا دانشگاه</td><td>از خود برنامه یا مرکز مشاوره‌ی دانشگاه بپرس</td></tr>\n</tbody>\n</table>\n<p>اگر بیمه‌ات را از HealthCare.gov خریده‌ای، کار ساده‌تر است. طبق توضیح خود این سایت، <a href=\"https://www.healthcare.gov/do-marketplace-insurance-plans-cover-mental-health-and-substance-abuse-services/\">همه‌ی طرح‌های Marketplace خدمات سلامت روان را جزو «مزایای ضروری سلامت» پوشش می‌دهند</a> و این فهرست به‌صراحت <a href=\"https://www.healthcare.gov/coverage/mental-health-substance-abuse-coverage/index.html\">درمان رفتاری مثل روان‌درمانی و مشاوره</a> را هم در بر می‌گیرد. با این حال، اینکه دقیقاً چه چیزی و با چه سهمی پوشش داده شود، بسته به ایالت و طرحی که انتخاب کرده‌ای فرق می‌کند.</p>\n<p>بیمه‌ی کارفرما کمی فرق دارد. وزارت کار آمریکا توضیح می‌دهد که قانون برابری سلامت روان (MHPAEA) <a href=\"https://www.dol.gov/general/topic/health-plans/mental\">طرح را مجبور نمی‌کند که اصلاً پوشش سلامت روان داشته باشد</a>؛ ولی اگر طرحی هم درمان جسمی و هم سلامت روان را پوشش بدهد، شرط‌های مالی‌اش برای سلامت روان نباید سخت‌گیرانه‌تر از درمان جسمی باشد. خیلی از طرح‌های کارفرمایی بخشی برای سلامت روان دارند، ولی تنها راه مطمئن پرسیدن است.</p>\n<p>اگر خودت یا پدر و مادرت Medicare دارید، <a href=\"https://www.medicare.gov/coverage/mental-health-care-outpatient\">بخش B مدیکر طیف گسترده‌ای از خدمات سرپایی سلامت روان را پوشش می‌دهد</a> و جلسه‌ی از راه دور (telehealth) هم در فهرست شیوه‌های دریافت این خدمات آمده است. Medicaid از ایالتی به ایالت دیگر و بیمه‌ی دانشجویی از دانشگاهی به دانشگاه دیگر فرق می‌کند. اگر دانشجویی، مرکز مشاوره‌ی دانشگاه معمولاً ساده‌ترین نقطه‌ی شروع است؛ درباره‌ی فشارهای خاص این دوره در <a href=\"/blog/phd-student-mental-health-usa/\">سلامت روان دانشجویان دکتری ایرانی در آمریکا</a> نوشته‌ایم.</p>\n\n<h2>In-network و out-of-network: فرقی که بیشترین اثر را روی هزینه دارد</h2>\n<p>در واژه‌نامه‌ی رسمی HealthCare.gov، <a href=\"https://www.healthcare.gov/SBC-GLOSSARY/\">ارائه‌دهنده‌ی داخل شبکه کسی است که با بیمه یا طرح تو قرارداد دارد</a> و پذیرفته است به اعضای طرح خدمات بدهد. یعنی بیمه مستقیم با او حساب می‌کند و تو معمولاً فقط سهم خودت را می‌دهی. این ساده‌ترین و اغلب کم‌هزینه‌ترین راه است.</p>\n<p>درمانگر خارج از شبکه با طرح تو قرارداد ندارد. معمولاً کل هزینه را خودت به او می‌دهی و بعضی طرح‌ها بخشی از آن را بعداً برمی‌گردانند: درمانگر صورت‌حساب جزئی‌ای به اسم superbill می‌دهد و تو آن را برای بیمه می‌فرستی. بعضی طرح‌ها هم اصلاً پوشش خارج از شبکه ندارند.</p>\n<p>سه واژه هم معمولاً تعیین می‌کنند چقدر از جیب خودت می‌رود:</p>\n<ul>\n<li><strong>Deductible:</strong> مبلغی که در طول دوره‌ی بیمه (معمولاً یک سال) خودت می‌پردازی تا سهم بیمه شروع شود.</li>\n<li><strong>Copay:</strong> مبلغ ثابتی که برای هر جلسه می‌دهی.</li>\n<li><strong>Coinsurance:</strong> سهمی از هزینه‌ی هر جلسه که طبق طرحت به عهده‌ی توست.</li>\n</ul>\n\n<h3>پنج سؤال برای تماس با بیمه</h3>\n<ol>\n<li>جلسه‌ی روان‌درمانی سرپایی (outpatient mental health) زیر پوشش است؟</li>\n<li>جلسه‌ی ویدیویی (telehealth) هم همان پوشش را دارد؟</li>\n<li>برای شروع، ارجاع از پزشک یا مجوز قبلی (prior authorization) لازم است؟</li>\n<li>پوشش out-of-network دارم؟ اگر دارم، superbill را چطور بفرستم؟</li>\n<li>تعداد جلسه‌ها در سال سقف دارد؟</li>\n</ol>\n<p>جواب‌ها را با تاریخ و اسم کسی که با او حرف زدی یادداشت کن. اگر بعداً سوءتفاهمی پیش آمد، همین یادداشت به دردت می‌خورد.</p>\n\n<h2>چرا درمانگر فارسی‌زبانِ داخل شبکه کم پیدا می‌شود</h2>\n<p>درمانگر فارسی‌زبان در آمریکا هست، ولی نسبت به کل درمانگرها کم است و بیشترشان در چند شهر بزرگ جمع شده‌اند. از همین تعداد هم همه با همه‌ی بیمه‌ها قرارداد ندارند و خیلی از درمانگرها، فارسی‌زبان یا نه، ترجیح می‌دهند خارج از شبکه کار کنند.</p>\n<p>لایه‌ی دیگری هم هست: درمانگرهای آمریکایی معمولاً فقط برای کسی جلسه می‌گذارند که در ایالت محل مجوزشان زندگی می‌کند، حتی اگر جلسه آنلاین باشد. پس اگر در ایالتی هستی که جامعه‌ی ایرانی کوچکی دارد، گزینه‌هایت محدودتر می‌شود.</p>\n<p>بیشتر شرکت‌های بیمه فهرست آنلاینی از درمانگرهای داخل شبکه دارند و گاهی می‌شود آن را بر اساس زبان فیلتر کرد. این فهرست‌ها همیشه به‌روز نیستند؛ قبل از وقت گرفتن، از خود درمانگر بپرس که هنوز بیمه‌ی تو را قبول می‌کند یا نه. یک تماس کوتاه آشنایی هم کمک می‌کند ببینی با او راحتی یا نه.</p>\n\n<h2>زبان یا پوشش بیمه؟ انتخابی که فقط خودت می‌توانی بکنی</h2>\n<p>نتیجه‌ی همه‌ی این‌ها برای خیلی‌ها یک انتخاب است: درمانگر داخل شبکه که انگلیسی حرف می‌زند، یا درمانگر فارسی‌زبان که بیمه پوشش نمی‌دهد. اگر انگلیسی‌ات خوب است و موضوعت بیشتر کاری یا روزمره است، درمانگر انگلیسی‌زبان داخل شبکه می‌تواند خیلی هم مفید باشد.</p>\n<p>ولی زبان در مراقبت سلامت بی‌اثر نیست. یک <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8017287\">مرور نظام‌مند درباره‌ی هم‌زبان نبودن پزشک و بیمار</a> نشان داد که در حدود نیمی از مطالعه‌ها، هم‌زبان نبودن با دست‌کم یک پیامد بالینی بدتر همراه بوده است. این مرور درباره‌ی مراقبت سلامت به‌طور عام است، نه فقط روان‌درمانی، ولی برای خیلی‌ها حرف زدن از رابطه با پدر و مادر، از تعارف و خجالت، یا از غم خبرهای ایران به زبان دوم واقعاً سخت‌تر است. وقتی هم‌زمان باید کلمه پیدا کنی و فرهنگ را توضیح بدهی، بخشی از انرژی جلسه صرف ترجمه می‌شود.</p>\n<p>بعضی‌ها راه میانه را انتخاب می‌کنند: برای ویزیت روانپزشک و پیگیری پزشکی از مسیر بیمه می‌روند و برای گفت‌وگوی درمانی، جلسه‌ی فارسی را جدا انتخاب می‌کنند. اگر دلت می‌خواهد تصویر بزرگ‌تری از فشارهای روانی بعد از مهاجرت داشته باشی، <a href=\"/blog/mental-health-after-immigration/\">سلامت روان بعد از مهاجرت</a> را بخوان.</p>\n\n<h3>محرمانگی و پرونده‌ی بیمه</h3>\n<p>برای اینکه بیمه هزینه‌ی جلسه را بپردازد، معمولاً درمانگر باید یک تشخیص در پرونده ثبت کند. این روال عادی است، ولی بعضی‌ها ترجیح می‌دهند جلسه‌هایشان اصلاً از مسیر بیمه نگذرد. اگر این برایت مهم است، از درمانگرت بپرس دقیقاً چه چیزی برای بیمه فرستاده می‌شود.</p>\n\n<h2>جلسه‌ی آنلاین با درمانگر ساکن ایران و بیمه‌ی آمریکایی</h2>\n<p>درمانگرهای نیک‌مایند همه در ایران هستند و جلسه‌ها آنلاین برگزار می‌شود. صادقانه بگوییم: این جلسه‌ها داخل شبکه‌ی هیچ بیمه‌ی آمریکایی نیست و بیمه‌ی آمریکایی معمولاً هزینه‌اش را برنمی‌گرداند. اگر پوشش بیمه برایت اولویت اول است، اول گزینه‌های داخل شبکه‌ات را بررسی کن.</p>\n<p>این جلسه‌ها جای مراقبت محلی را هم نمی‌گیرند. اگر به ویزیت حضوری روانپزشک یا دارو نیاز داری یا حالت شدید است، مسیر محلی و بیمه‌ات درست‌تر است. جلسه‌ی آنلاین فارسی برای وقتی منطقی است که دنبال گفت‌وگوی عمیق به زبان خودت هستی، با کسی که فرهنگ خانواده‌ی ایرانی و فشار مهاجرت را بدون توضیح می‌فهمد. اگر می‌خواهی بدانی جلسه چطور پیش می‌رود، <a href=\"/blog/online-therapy-session-how-it-works/\">جلسه‌ی مشاوره‌ی آنلاین دقیقاً چطور برگزار می‌شود</a> را ببین و گزینه‌های ساکنان آمریکا را در صفحه‌ی <a href=\"/countries/usa/\">روانشناس ایرانی در آمریکا</a> کنار هم بگذار.</p>\n<p>اگر هنوز مطمئن نیستی چه نوع کمکی به دردت می‌خورد، <a href=\"/#precounsel\">مسیریابی درمان</a> یک گفت‌وگوی رایگان ۲۰ دقیقه‌ای است که در آن مسیر درمانت زیر نظر مدیر علمی کلینیک تعیین می‌شود.</p>\n\n<h2>اگر دو هفته است حالت بد است، منتظر کاغذبازی بیمه نمان</h2>\n<p>کارهای بیمه گاهی هفته‌ها طول می‌کشد، ولی بعضی نشانه‌ها یعنی وقت مراجعه است، چه بیمه‌ات روشن شده باشد چه نه: اگر بیش از دو هفته، بیشتر روزها غمگین، بی‌حوصله یا نگرانی، خواب و غذایت به هم ریخته، یا سر کار و در خانه دیگر از پس کارهای معمول برنمی‌آیی. پزشک عمومی‌ات (primary care) هم نقطه‌ی شروع خوبی است؛ معمولاً می‌تواند ارجاع بدهد و در بعضی طرح‌ها همین ارجاع لازم است.</p>\n<p>اگر فکر آسیب زدن به خودت داری، همین حالا با ۹۱۱ تماس بگیر، یا با ۹۸۸ تماس بگیر یا پیامک بزن. <a href=\"https://988lifeline.org/get-help/\">استفاده از خط ۹۸۸ رایگان است</a> و گفت‌وگویت محرمانه می‌ماند؛ برای این تماس لازم نیست اول وضعیت بیمه‌ات معلوم باشد.</p>\n<p>بیمه ابزار است، نه شرط کمک گرفتن. هر تماس یک سؤال، هر هفته یک قدم؛ کم‌کم تصویر روشن می‌شود.</p>",
+  "help_heading": "اگر دو هفته است حالت بد است، منتظر کاغذبازی بیمه نمان",
+  "faq": [
+   {
+    "q": "بیمه‌ی آمریکا جلسه‌ی روانشناس را پوشش می‌دهد؟",
+    "a": "خیلی از طرح‌ها بخشی برای سلامت روان دارند و طرح‌های Marketplace باید آن را پوشش بدهند. مقدار پوشش و سهم خودت بسته به طرح فرق می‌کند؛ مطمئن‌ترین جواب در مدارک طرح یا تماس با بیمه است."
+   },
+   {
+    "q": "فرق in-network و out-of-network چیست؟",
+    "a": "درمانگر in-network با بیمه‌ات قرارداد دارد و معمولاً فقط سهم خودت را می‌دهی. درمانگر out-of-network قرارداد ندارد و بعضی طرح‌ها فقط بخشی از هزینه را بعداً با superbill برمی‌گردانند."
+   },
+   {
+    "q": "بیمه تعداد جلسه‌ها را محدود می‌کند؟",
+    "a": "بستگی به طرح دارد. ولی طبق قانون برابری، اگر طرح سلامت روان را پوشش بدهد، محدودیت‌هایش نباید سخت‌گیرانه‌تر از درمان جسمی باشد. همین را مستقیم از بیمه بپرس."
+   },
+   {
+    "q": "بیمه‌ی آمریکایی جلسه‌ی آنلاین با درمانگر ساکن ایران را پوشش می‌دهد؟",
+    "a": "معمولاً نه. این جلسه‌ها داخل شبکه‌ی هیچ بیمه‌ی آمریکایی نیستند، پس اگر پوشش بیمه اولویت توست، اول گزینه‌های داخل شبکه را بررسی کن."
+   },
+   {
+    "q": "اگر حالم خیلی بد باشد چه کنم؟",
+    "a": "منتظر کارهای بیمه نمان. در شرایط اضطراری با ۹۱۱ تماس بگیر، یا با خط بحران ۹۸۸ تماس بگیر یا پیامک بزن؛ این خط رایگان است."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Do Marketplace insurance plans cover mental health and substance abuse services?",
+    "publisher": "HealthCare.gov (U.S. Centers for Medicare & Medicaid Services)",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.healthcare.gov/do-marketplace-insurance-plans-cover-mental-health-and-substance-abuse-services/",
+    "type": "official",
+    "evidence": "All Marketplace plans cover mental health and substance abuse services as essential health benefits."
+   },
+   {
+    "title": "Mental health & substance abuse coverage",
+    "publisher": "HealthCare.gov (U.S. Centers for Medicare & Medicaid Services)",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.healthcare.gov/coverage/mental-health-substance-abuse-coverage/index.html",
+    "type": "official",
+    "evidence": "Behavioral health treatment, such as psychotherapy and counseling"
+   },
+   {
+    "title": "Mental Health Benefits",
+    "publisher": "U.S. Department of Labor",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.dol.gov/general/topic/health-plans/mental",
+    "type": "official",
+    "evidence": "MHPAEA does not mandate that a plan provide MH/SUD benefits."
+   },
+   {
+    "title": "Glossary of health coverage and medical terms (SBC Glossary)",
+    "publisher": "HealthCare.gov (U.S. Centers for Medicare & Medicaid Services)",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.healthcare.gov/SBC-GLOSSARY/",
+    "type": "official",
+    "evidence": "A provider who has a contract with your health insurer or plan who has agreed to provide services to members of a plan."
+   },
+   {
+    "title": "Mental health care (outpatient)",
+    "publisher": "Medicare.gov",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.medicare.gov/coverage/mental-health-care-outpatient",
+    "type": "official",
+    "evidence": "Part B (Medical Insurance) covers a wide range of outpatient mental health services, including:"
+   },
+   {
+    "title": "Physician–Patient Language Discordance and Poor Health Outcomes: A Systematic Scoping Review",
+    "publisher": "Frontiers in Public Health",
+    "author": "Cano-Ibáñez N و همکاران",
+    "year": "2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017287",
+    "type": "review",
+    "evidence": "Eight studies (53%) showed a significant negative association between language discordance and at least one clinical outcome."
+   },
+   {
+    "title": "Get Help",
+    "publisher": "988 Suicide & Crisis Lifeline",
+    "author": "",
+    "year": "2026",
+    "url": "https://988lifeline.org/get-help/",
+    "type": "official",
+    "evidence": "Using the 988 Lifeline is free."
+   }
+  ]
+ },
+ "en": {
+  "title": "Does Insurance Cover Therapy in the US? A Plain Guide for Farsi Speakers",
+  "seo_title": "Does Insurance Cover Therapy in the US? Farsi Guide",
+  "meta_description": "Does insurance cover therapy in the US? Employer, Marketplace and Medicare plans, in-network vs out-of-network, and the questions to ask your insurer.",
+  "excerpt": "When US insurance pays for therapy, what in-network means, and why Farsi-speaking therapists in your network are hard to find.",
+  "primary_keyword": "does insurance cover therapy in the US",
+  "short_answer": "Does insurance cover therapy in the US? Usually, at least partly, but how much depends on your plan. Marketplace plans must cover mental health, and many employer plans include it too. An in-network therapist is the simplest route. In-network Farsi-speaking therapists are scarce, and US insurance usually won't cover sessions with a therapist based in Iran.",
+  "body_html": "<p>If you're new to the US, health insurance may be one of the most confusing parts of your new life. Every plan has its own rules, the vocabulary is technical, and a simple question like \"will my plan pay for a therapist?\" depends on several things: where your coverage comes from, which state you live in, and whether the therapist has a contract with your insurer. The only definite answer for your plan is in your own plan documents, so read what follows as a general map.</p>\n\n<h2>Where does your coverage come from? Four common routes</h2>\n<p>Start by knowing what kind of insurance you have, because the rules differ:</p>\n<table>\n<thead><tr><th>Type of coverage</th><th>Mental health</th><th>What to ask</th></tr></thead>\n<tbody>\n<tr><td>Employer plan</td><td>Many plans include it; if they do, federal parity rules apply</td><td>Ask HR or the number on your card; is there an Employee Assistance Program (EAP)?</td></tr>\n<tr><td>Marketplace plan</td><td>An essential health benefit</td><td>Which therapists are in this plan's network?</td></tr>\n<tr><td>Medicare</td><td>Outpatient mental health under Part B</td><td>Does the therapist accept Medicare?</td></tr>\n<tr><td>Medicaid or student plan</td><td>Depends on your state or school</td><td>Ask the program or your campus counseling center</td></tr>\n</tbody>\n</table>\n<p>If you bought coverage through HealthCare.gov, things are simpler. The site says <a href=\"https://www.healthcare.gov/do-marketplace-insurance-plans-cover-mental-health-and-substance-abuse-services/\">all Marketplace plans cover mental health and substance abuse services as essential health benefits</a>, and the required list includes <a href=\"https://www.healthcare.gov/coverage/mental-health-substance-abuse-coverage/index.html\">behavioral health treatment such as psychotherapy and counseling</a>. Exactly what is covered, and what you pay, still depends on your state and the plan you chose.</p>\n<p>Employer plans work a little differently. The Department of Labor explains that the federal parity law (MHPAEA) <a href=\"https://www.dol.gov/general/topic/health-plans/mental\">does not require a plan to offer mental health benefits at all</a>. But if a plan covers both medical care and mental health, its financial rules for mental health can't be stricter than for medical care. Many employer plans do include mental health benefits; the only way to be sure is to ask.</p>\n<p>If you or your parents have Medicare, <a href=\"https://www.medicare.gov/coverage/mental-health-care-outpatient\">Part B covers a wide range of outpatient mental health services</a>, and telehealth is listed among the ways to receive them. Medicaid varies by state and student plans vary by school. If you're a student, your campus counseling center is usually the easiest first stop; we wrote about the specific pressures of grad school in <a href=\"/en/blog/phd-student-mental-health-usa/\">PhD student mental health in the USA</a>.</p>\n\n<h2>In-network vs out-of-network: the difference that matters most</h2>\n<p>HealthCare.gov's official glossary defines a network provider as <a href=\"https://www.healthcare.gov/SBC-GLOSSARY/\">a provider who has a contract with your health insurer or plan</a> and has agreed to serve its members. The insurer pays them directly and you usually pay only your share. That tends to be the simplest and often the cheapest route.</p>\n<p>An out-of-network therapist has no contract with your plan. You usually pay them yourself, and some plans reimburse part of it later: the therapist gives you a detailed receipt called a superbill, and you send it to your insurer. Other plans have no out-of-network benefits at all.</p>\n<p>Three terms usually decide how much comes out of your pocket:</p>\n<ul>\n<li><strong>Deductible:</strong> what you pay yourself during the coverage period (usually a year) before your plan starts sharing costs.</li>\n<li><strong>Copay:</strong> a fixed amount you pay per session.</li>\n<li><strong>Coinsurance:</strong> your share of each session's cost under your plan.</li>\n</ul>\n\n<h3>Five questions to ask your insurer</h3>\n<ol>\n<li>Is outpatient mental health therapy covered?</li>\n<li>Are video (telehealth) sessions covered the same way?</li>\n<li>Do I need a referral or prior authorization to start?</li>\n<li>Do I have out-of-network benefits, and how do I submit a superbill?</li>\n<li>Is there a yearly limit on the number of sessions?</li>\n</ol>\n<p>Write down the answers, the date and the name of the person you spoke to. If there's a misunderstanding later, those notes help.</p>\n\n<h2>Why in-network Farsi-speaking therapists are hard to find</h2>\n<p>There are Farsi-speaking therapists in the US, but they are a small share of all therapists and many are concentrated in a few large metro areas. Not all of them take every plan, and many therapists in general, Farsi-speaking or not, choose to work out of network.</p>\n<p>There's another layer: US therapists can usually see only clients who live in a state where they hold a license, even online. So if you live somewhere with a small Iranian community, your options shrink further.</p>\n<p>Most insurers have an online directory of in-network therapists, and some let you filter by language. These directories aren't always current, so before booking, ask the therapist directly whether they still accept your plan. A short introductory call also helps you see whether you feel comfortable with them.</p>\n\n<h2>Language or coverage? A choice only you can make</h2>\n<p>For many people, all of this ends in a trade-off: an in-network therapist who speaks English, or a Farsi-speaking therapist insurance won't cover. If your English is strong and the issue is mostly about work or daily stress, an English-speaking in-network therapist can be very helpful.</p>\n<p>Language does matter in health care, though. A <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8017287\">systematic review of physician–patient language discordance</a> found that in about half of the included studies, not sharing a language was linked to at least one worse clinical outcome. That review covers health care in general, not therapy alone. Still, talking about your parents, about <em>taarof</em> (the Iranian etiquette of polite refusal and indirect courtesy), or about grief over news from Iran is often harder in a second language, and part of each session goes into translating.</p>\n<p>Some people take a middle path: they use insurance for psychiatric visits and medical follow-up, and choose separate Farsi sessions for talk therapy. For the bigger picture, see <a href=\"/en/blog/mental-health-after-immigration/\">mental health after immigration</a>.</p>\n\n<h3>Privacy and your insurance record</h3>\n<p>For insurance to pay for therapy, the therapist usually has to record a diagnosis. That's routine, but some people prefer their sessions not to go through insurance at all. If that matters to you, ask your therapist exactly what will be sent to your insurer.</p>\n\n<h2>Online sessions with a therapist based in Iran and US insurance</h2>\n<p>All NikMind therapists are based in Iran and sessions take place online. To be clear: these sessions are not in any US insurance network, and US insurance usually won't reimburse them. If coverage is your top priority, check your in-network options first.</p>\n<p>Online sessions also don't replace local care. If you need an in-person psychiatrist, medication, or you feel severely unwell, local services and your insurance are the right route. Online therapy in Farsi makes sense when you want deep conversations in your own language with someone who understands Iranian family culture and the pressures of migration without long explanations. See <a href=\"/en/blog/online-therapy-session-how-it-works/\">how a session actually works</a>, and compare options for US residents on <a href=\"/en/countries/usa/\">finding an Iranian therapist in the USA</a>.</p>\n<p>If you're not sure what kind of help fits, <a href=\"/en/#precounsel\">Therapy Matching</a> is a free 20-minute conversation in which your path in therapy is set under the supervision of the clinic's clinical director.</p>\n\n<h2>Two weeks of feeling low is reason enough to book, paperwork or not</h2>\n<p>Insurance tasks can drag on for weeks, but some signs mean it's time to talk to someone whether or not your coverage is sorted: feeling sad, flat or worried most days for more than two weeks, sleep or appetite falling apart, or struggling to keep up with work and home. Your primary care doctor is a good place to start; they can usually refer you, and some plans require that referral.</p>\n<p>If you're having thoughts of harming yourself, call 911 now, or call or text 988. <a href=\"https://988lifeline.org/get-help/\">Using the 988 Lifeline is free</a> and the conversation is confidential, so you don't need your insurance figured out first.</p>\n<p>Insurance is a tool, not a condition for getting help. One question per call, one step per week, and the picture slowly gets clearer.</p>",
+  "help_heading": "Two weeks of feeling low is reason enough to book, paperwork or not",
+  "faq": [
+   {
+    "q": "Does US health insurance cover therapy?",
+    "a": "Many plans include mental health benefits, and Marketplace plans must cover them. How much is covered and what you pay depends on your plan, so check your plan documents or call your insurer."
+   },
+   {
+    "q": "What's the difference between in-network and out-of-network?",
+    "a": "An in-network therapist has a contract with your insurer and you usually pay only your share. An out-of-network therapist doesn't, and some plans reimburse part of the cost later through a superbill."
+   },
+   {
+    "q": "Does insurance limit the number of therapy sessions?",
+    "a": "It depends on the plan. Under federal parity rules, if a plan covers mental health, its limits shouldn't be stricter than for medical care. Ask your insurer directly."
+   },
+   {
+    "q": "Will US insurance cover online therapy with a therapist based in Iran?",
+    "a": "Usually not. These sessions aren't part of any US insurance network, so if coverage is your priority, look at in-network options first."
+   },
+   {
+    "q": "What should I do if I'm in crisis?",
+    "a": "Don't wait for insurance. Call 911 in an emergency, or call or text 988 to reach the free Suicide and Crisis Lifeline."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Do Marketplace insurance plans cover mental health and substance abuse services?",
+    "publisher": "HealthCare.gov (U.S. Centers for Medicare & Medicaid Services)",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.healthcare.gov/do-marketplace-insurance-plans-cover-mental-health-and-substance-abuse-services/",
+    "type": "official",
+    "evidence": "All Marketplace plans cover mental health and substance abuse services as essential health benefits."
+   },
+   {
+    "title": "Mental health & substance abuse coverage",
+    "publisher": "HealthCare.gov (U.S. Centers for Medicare & Medicaid Services)",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.healthcare.gov/coverage/mental-health-substance-abuse-coverage/index.html",
+    "type": "official",
+    "evidence": "Behavioral health treatment, such as psychotherapy and counseling"
+   },
+   {
+    "title": "Mental Health Benefits",
+    "publisher": "U.S. Department of Labor",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.dol.gov/general/topic/health-plans/mental",
+    "type": "official",
+    "evidence": "MHPAEA does not mandate that a plan provide MH/SUD benefits."
+   },
+   {
+    "title": "Glossary of health coverage and medical terms (SBC Glossary)",
+    "publisher": "HealthCare.gov (U.S. Centers for Medicare & Medicaid Services)",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.healthcare.gov/SBC-GLOSSARY/",
+    "type": "official",
+    "evidence": "A provider who has a contract with your health insurer or plan who has agreed to provide services to members of a plan."
+   },
+   {
+    "title": "Mental health care (outpatient)",
+    "publisher": "Medicare.gov",
+    "author": "",
+    "year": "2026",
+    "url": "https://www.medicare.gov/coverage/mental-health-care-outpatient",
+    "type": "official",
+    "evidence": "Part B (Medical Insurance) covers a wide range of outpatient mental health services, including:"
+   },
+   {
+    "title": "Physician–Patient Language Discordance and Poor Health Outcomes: A Systematic Scoping Review",
+    "publisher": "Frontiers in Public Health",
+    "author": "Cano-Ibáñez N, et al.",
+    "year": "2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017287",
+    "type": "review",
+    "evidence": "Eight studies (53%) showed a significant negative association between language discordance and at least one clinical outcome."
+   },
+   {
+    "title": "Get Help",
+    "publisher": "988 Suicide & Crisis Lifeline",
+    "author": "",
+    "year": "2026",
+    "url": "https://988lifeline.org/get-help/",
+    "type": "official",
+    "evidence": "Using the 988 Lifeline is free."
+   }
+  ]
+ }
+}
