@@ -579,9 +579,10 @@
   },
   {
    "slug": "medicare-mental-health-plan-farsi",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 8.0؛ en 2 نمایش، جایگاه 15.5",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-21"
   },
   {
    "slug": "tech-layoff-visa-stress",
