@@ -1,0 +1,202 @@
+{
+ "slug": "green-card-waiting-anxiety",
+ "update_of": "green-card-waiting-anxiety",
+ "update_note": "برنده‌های گوگل روایت شخصی مرحله‌به‌مرحله (مصاحبه، سفر نرفتن، حس گناه) داشتند و متن ما بی‌منبع بود و با صحنه‌ی پاکت شروع می‌شد؛ جواب کوتاه، جدول دلشوره‌ی هر مرحله‌ی پرونده، صفحه‌های رسمی USCIS، مرور علمی تحمل‌نکردن بلاتکلیفی، پژوهش درباره‌ی ایرانی‌های آمریکا، WHO و NIMH، بخش وقت مراجعه و ۹۱۱ و ۹۸۸ اضافه شد.",
+ "byline": "team",
+ "clinical": true,
+ "question_type": "place",
+ "new_cover": true,
+ "image_prompt": "A married couple in their early thirties sitting side by side on a bench in a quiet federal office waiting area, the woman holding a thick folder of documents on her lap, the man resting his hand on her knee, both looking toward a closed door, seen from the side at medium distance.",
+ "image_queries": [
+  "couple waiting bench folder",
+  "woman folder documents lap",
+  "office waiting area couple"
+ ],
+ "date": "2026-12-21",
+ "fa": {
+  "title": "استرس انتظار گرین کارت: از رسید پرونده تا مصاحبه، ذهنت را چطور نگه داری",
+  "seo_title": "استرس انتظار گرین کارت و کنار آمدن با هر مرحله",
+  "meta_description": "استرس انتظار گرین کارت از بلاتکلیفی می‌آید. دلشوره‌ی هر مرحله از رسید تا مصاحبه، چک کردن حساب‌شده‌ی پرونده، سفر نرفتن و نشانه‌های وقت مراجعه.",
+  "excerpt": "چرا انتظار گرین کارت این‌قدر فرساینده است، هر مرحله‌ی پرونده چه دلشوره‌ای دارد و چطور زندگی‌ات را به «بعد از گرین کارت» نسپاری.",
+  "primary_keyword": "استرس انتظار گرین کارت",
+  "short_answer": "استرس انتظار گرین کارت واکنش آشنای ذهن به بلاتکلیفی طولانی است، نه نشانه‌ی ضعف. هر مرحله، از رسید پرونده تا مصاحبه، نگرانی خودش را دارد. وضعیت پرونده را هفته‌ای یک بار چک کن، کارهای شدنی را همین حالا شروع کن و سؤال حقوقی را به وکیل بسپار. اگر هفته‌هاست خواب و تمرکزت به هم ریخته، با درمانگر حرف بزن.",
+  "body_html": "<p>کسی که منتظر گرین کارت است معمولاً از بیرون آرام به نظر می‌رسد: سر کار می‌رود، خرید می‌کند، آخر هفته با خانواده تماس تصویری دارد. ولی گوشه‌ای از ذهنش همیشه پیش پرونده است. این انتظار گاهی ماه‌ها و گاهی سال‌ها طول می‌کشد و چون به کار، سفر، خانواده و حتی تصمیم بچه‌دار شدن گره خورده، خیلی بزرگ‌تر از یک دلشوره‌ی اداری می‌شود. جزئیات حقوقی پرونده کار وکیل مهاجرت است؛ حرف ما ذهن و زندگی تو در همین فاصله است.</p>\n<h2>چرا ذهن با «در جریان بررسی» کنار نمی‌آید</h2>\n<p>روانشناس‌ها به این ویژگی که ندانستن برای آدم بیش از حد آزاردهنده باشد، «تحمل‌نکردن بلاتکلیفی» می‌گویند. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4204511/\">یک مرور علمی درباره‌ی همین مفهوم</a> توضیح می‌دهد که در پژوهش‌های مختلف، تحمل‌نکردن بلاتکلیفی قوی‌ترین پیش‌بینی‌کننده‌ی نگرانی بوده است. یعنی مسئله فقط احتمال خبر بد نیست؛ خود ندانستن ذهن را به کار می‌اندازد.</p>\n<p>انتظار گرین کارت دقیقاً از همین جنس است. تاریخ مشخصی نداری، نمی‌دانی پرونده الان کجاست و کاری هم از دستت برنمی‌آید. ذهنی که عادت دارد با تلاش بیشتر نتیجه بگیرد، این‌جا راهی برای تلاش پیدا نمی‌کند و به‌جایش سناریو می‌سازد: اگر مدرک تازه بخواهند، اگر قانون عوض شود، اگر جواب منفی باشد.</p>\n<p>این تجربه برای ایرانی‌ها ناآشنا نیست. در <a href=\"https://link.springer.com/10.1007/s10903-025-01760-4\">یک پژوهش کیفی با ایرانی‌های تحصیل‌کرده و دانشجویان ایرانی در آمریکا</a>، شرکت‌کننده‌ها از اضطراب بیشتر، بی‌خوابی و احساس انزوا در روندهای نامعلوم مهاجرتی گفته‌اند و بعضی‌شان حس می‌کردند زندگی‌شان معلق مانده و نمی‌توانند برنامه‌ی بلندمدت بریزند. اگر چنین حسی داری، تنها نیستی و این حس نشانه‌ی ضعف تو نیست.</p>\n<h2>هر مرحله‌ی پرونده، یک جور دلشوره</h2>\n<p>انتظار گرین کارت یکدست نیست. هر مرحله فکر و واکنش خودش را دارد و شناختنش کمک می‌کند بدانی الان دقیقاً با چه چیزی طرفی.</p>\n<table><thead><tr><th>مرحله</th><th>چیزی که ذهن معمولاً می‌گوید</th><th>چیزی که کمک می‌کند</th></tr></thead><tbody>\n<tr><td>ماه‌های بی‌خبری بعد از رسید پرونده</td><td>«نکند پرونده‌ام گم شده باشد.»</td><td>چک کردن در ساعت ثابت، نه هر وقت دلشوره آمد</td></tr>\n<tr><td>نامه‌ی درخواست مدرک یا هر پاکت دولتی</td><td>«حتماً مشکلی پیش آمده.»</td><td>اول نامه را با وکیل بخوان، بعد درباره‌اش فکر کن</td></tr>\n<tr><td>هفته‌های پیش از مصاحبه</td><td>«اگر جوابی را اشتباه بدهم چه؟»</td><td>آماده شدن با وکیل و آرام نگه داشتن بدن</td></tr>\n<tr><td>روزهای بعد از مصاحبه</td><td>«همه‌چیز را خراب کردم.»</td><td>نوشتن آنچه واقعاً گذشت، نه آنچه ذهن بازسازی می‌کند</td></tr>\n<tr><td>سال‌های طولانی صف</td><td>«زندگی‌ام بعد از گرین کارت شروع می‌شود.»</td><td>جدا کردن کارهایی که واقعاً به اقامت بستگی دارند</td></tr>\n</tbody></table>\n<h2>چک کردن پرونده: کمتر، ولی حساب‌شده</h2>\n<p>چک کردن پرونده چند ثانیه حس کنترل می‌دهد و بعد اضطراب برمی‌گردد، این بار با میل چک کردن دوباره. خود USCIS، اداره‌ی خدمات شهروندی و مهاجرت آمریکا، برای دیدن وضعیت پرونده به <a href=\"https://www.uscis.gov/green-card/while-your-green-card-application-is-pending-with-uscis\">صفحه‌ی Case Status Online و شماره‌ی رسید پرونده</a> ارجاع می‌دهد. ابزار همین است و نگاه کردن ده‌باره در روز چیزی به آن اضافه نمی‌کند.</p>\n<p>صفحه‌ی <a href=\"https://egov.uscis.gov/processing-times/processing-times-faqs\">پرسش‌های رایج درباره‌ی زمان رسیدگی USCIS</a> دو نکته‌ی آرام‌کننده دارد. زمان‌هایی که نشان می‌دهد برای بیشتر فرم‌ها بر پایه‌ی داده‌های حدود یک ماه پیش است، و اگر پرونده‌ات هنوز در محدوده‌ی عادی باشد، تاریخ تقریبی‌ای می‌دهد که از آن به بعد می‌توانی پیگیری کنی. همان صفحه صریح می‌گوید این زمان‌ها تضمین نیست. پس بی‌خبری تا آن تاریخ به‌خودی‌خود نشانه‌ی خبر بد نیست.</p>\n<p>یک قرار ساده بگذار: هفته‌ای یک بار، در ساعتی ثابت، مثلاً صبح شنبه. بقیه‌ی هفته وقتی میل چک کردن آمد، به خودت بگو «شنبه نگاه می‌کنم» و چند دقیقه سراغ کار دیگری برو. گروه‌های تلگرامی و فروم‌ها را هم با همین قاعده باز کن؛ پرونده‌ی هر کس فرق دارد و داستان دیگران چیزی درباره‌ی پرونده‌ی تو نمی‌گوید.</p>\n<h2>مصاحبه، سفر و خانواده: جاهایی که فشار بالا می‌رود</h2>\n<h3>دلشوره‌ی پیش از مصاحبه</h3>\n<p>برای خیلی‌ها مصاحبه سخت‌ترین نقطه است، چون بعد از ماه‌ها انتظار، همه‌چیز در یک گفت‌وگوی کوتاه خلاصه می‌شود. آماده شدن محتوایی کار وکیل است. سهم تو این است که بدنت را آرام نگه داری: شب قبل خواب کافی، صبحانه، و چند نفس آرام و کشیده در راه. اگر همسرت هم در مصاحبه است، قبلش درباره‌ی ترس‌هایتان حرف بزنید، نه فقط درباره‌ی مدارک.</p>\n<h3>عروسی‌ها و خداحافظی‌هایی که از دست می‌روند</h3>\n<p>برای خیلی از ایرانی‌ها سخت‌ترین بخش انتظار، نرفتن است. USCIS در همان صفحه‌ی <a href=\"https://www.uscis.gov/green-card/while-your-green-card-application-is-pending-with-uscis\">دوران بررسی درخواست گرین کارت</a> برای سفر در این مدت بخش جداگانه‌ای دارد و پیش از هر تصمیمی باید با وکیل چکش کنی. این‌جا حرف از چیز دیگری است: عروسی خواهر، تولد برادرزاده، بیماری پدر یا مادر، و حس گناهی که از نبودن می‌آید.</p>\n<p>این حس شکلی از سوگ است، سوگ لحظه‌هایی که برنمی‌گردند، و اسم گذاشتن رویش کمک می‌کند. به‌جای «نباید این‌قدر ناراحت باشم» بگو «دارم برای چیزی که از دست داده‌ام غصه می‌خورم». برای همان روز هم می‌شود کاری کرد: تماس تصویری طولانی، پیامی صوتی برای عروس و داماد، یا دورهمی کوچکی همین‌جا با دوستانت. اگر سال‌هاست خانواده را ندیده‌ای، <a href=\"/blog/cant-see-family-visa-usa/\">کنار آمدن با سال‌ها ندیدن خانواده</a> را هم بخوان.</p>\n<h3>وقتی دو نفر منتظرند</h3>\n<p>اگر با همسرت منتظرید، احتمالاً هر کدام جور دیگری با اضطراب کنار می‌آیید. یکی می‌خواهد مدام درباره‌اش حرف بزند و دیگری حتی شنیدن اسمش اذیتش می‌کند. هیچ‌کدام اشتباه نمی‌کنید. هفته‌ای یک «جلسه‌ی پرونده» نیم‌ساعته بگذارید و بقیه‌ی هفته را برای زندگی مشترک نگه دارید. برای پدر و مادری که هر بار می‌پرسند «خبری نشد؟» هم یک جواب آماده داشته باشید: «هنوز در جریان است؛ خبری شد، اول به شما می‌گوییم.»</p>\n<h2>زندگی را به «بعد از گرین کارت» نسپار</h2>\n<p>جمله‌ی «بعد از گرین کارت» بی‌خطر به نظر می‌رسد، ولی وقتی سال‌ها تکرار شود، زندگی را به اتاق انتظار تبدیل می‌کند. بعضی تعویق‌ها واقعی‌اند، مثل تصمیم‌هایی درباره‌ی کار یا سفر که باید با وکیل یا کارفرما بررسی شوند. ولی خیلی‌هایشان فقط از ترس آمده‌اند. این تمرین را یک بار با کاغذ و قلم انجام بده:</p>\n<ol><li>همه‌ی کارهایی را که به «بعد از گرین کارت» سپرده‌ای بنویس.</li><li>کنار هر کدام بنویس واقعاً به وضعیت اقامتت بستگی دارد یا فقط حس موقتی بودن جلویش را گرفته.</li><li>از دسته‌ی دوم یکی را انتخاب کن و همین ماه شروعش کن: کلاس ورزش، دعوت یک همکار به شام، خرید مبلی که سال‌هاست می‌گویی «فعلاً نه».</li><li>برای بدترین سناریو هم یک بار روی کاغذ نقشه بکش: گزینه‌هایت چیست و قدم اولت کدام است. ترسی که نقشه دارد، شب‌ها کمتر در سرت می‌چرخد.</li></ol>\n<p>بدن هم سهم خودش را دارد. اضطراب طولانی در شانه‌های سفت، فک قفل‌شده و خواب سبک جا خوش می‌کند. پیاده‌روی کوتاه روزانه، ساعت خواب ثابت و چند دقیقه نفس آرام کارهای کوچکی‌اند که اثرشان روی هم جمع می‌شود. برای شناخت بیشتر این الگو، <a href=\"/blog/anxiety-after-immigration/\">اضطراب بعد از مهاجرت</a> و راهنمای کامل <a href=\"/blog/mental-health-after-immigration/\">سلامت روان بعد از مهاجرت</a> را هم ببین.</p>\n<h2>چند هفته بی‌خوابی و نگرانی هرروزه یعنی وقت مراجعه است</h2>\n<p>نگرانی در این دوره طبیعی است. ولی اگر بیشتر روزها با توست و چند هفته است خوابت به هم ریخته، سر کار تمرکز نداری، از آدم‌ها کناره می‌گیری یا دیگر از چیزی لذت نمی‌بری، وقت حرف زدن با متخصص است. <a href=\"https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad\">مؤسسه‌ی ملی سلامت روان آمریکا (NIMH)</a> در توضیح اختلال اضطراب فراگیر از نگرانی‌ای می‌گوید که دست‌کم شش ماه، بیشتر روزها، کنترلش سخت است. لازم نیست صبر کنی تا کار به آن‌جا برسد.</p>\n<p><a href=\"https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders\">سازمان جهانی بهداشت</a> مداخله‌های روان‌شناختی را درمان اصلی اختلال‌های اضطرابی می‌داند. درمان شناختی‌رفتاری (CBT) کمک می‌کند فکرهای فاجعه‌ساز را ببینی و چک کردن‌های پشت سر هم را کم کنی. همان مرور علمی درباره‌ی بلاتکلیفی هم از درمان‌هایی می‌گوید که مستقیم روی میل به پیش‌بینی‌پذیری کار می‌کنند. درمان مبتنی بر پذیرش و تعهد (ACT) هم کمک می‌کند با وجود ندانستن، به کارهایی برگردی که برایت مهم است.</p>\n<p>حرف زدن به زبان مادری درباره‌ی ترس از جواب منفی، حس گناه و دلتنگی معمولاً راحت‌تر است. درمانگرهای نیک‌مایند در ایران هستند و جلسه‌ها آنلاین برگزار می‌شود؛ ایران چند ساعت از آمریکا جلوتر است، ولی معمولاً می‌شود ساعتی پیدا کرد که با کارت جور باشد. برای دیدن گزینه‌ها، صفحه‌ی <a href=\"/countries/usa/\">روانشناس فارسی‌زبان برای ایرانی‌های ساکن آمریکا</a> را ببین. قدم اول <a href=\"/#precounsel\">مسیریابی درمان</a> است: گفت‌وگویی رایگان و ۲۰ دقیقه‌ای که بعد از آن مسیر درمانت زیر نظر مدیر علمی کلینیک تعیین می‌شود.</p>\n<p>اگر فکر آسیب زدن به خودت داری یا حس می‌کنی دیگر نمی‌کشی، همین حالا با ۹۱۱ تماس بگیر. می‌توانی با <a href=\"https://988lifeline.org/\">خط ۹۸۸</a> هم تماس بگیری، پیامک بدهی یا چت کنی؛ این خط شبانه‌روزی است.</p>",
+  "help_heading": "چند هفته بی‌خوابی و نگرانی هرروزه یعنی وقت مراجعه است",
+  "faq": [
+   {
+    "q": "استرس انتظار گرین کارت طبیعی است؟",
+    "a": "بله. بلاتکلیفی طولانی برای بیشتر آدم‌ها سخت است. وقتی جای نگرانی دارد که چند هفته خواب، کار یا رابطه‌هایت را به هم بزند."
+   },
+   {
+    "q": "چند وقت یک بار وضعیت پرونده را چک کنم؟",
+    "a": "هفته‌ای یک بار در ساعتی ثابت کافی است. به گفته‌ی USCIS، زمان‌های رسیدگی که نشان می‌دهد برای بیشتر فرم‌ها بر پایه‌ی داده‌های حدود یک ماه پیش است."
+   },
+   {
+    "q": "روانشناس می‌تواند درباره‌ی پرونده‌ی گرین کارتم راهنمایی کند؟",
+    "a": "نه. سؤال حقوقی را از وکیل مهاجرت بپرس. کار روانشناس کمک به کنار آمدن با اضطراب و فشاری است که این دوره روی زندگی‌ات می‌گذارد."
+   },
+   {
+    "q": "با پدر و مادری که مدام می‌پرسند «خبری نشد؟» چه کنم؟",
+    "a": "یک جواب کوتاه و صادقانه آماده کن، مثل «هنوز در جریان است؛ خبری شد، اول به شما می‌گویم». لازم نیست هر بار جزئیات بدهی."
+   }
+  ],
+  "sources": [
+   {
+    "title": "While Your Green Card Application Is Pending with USCIS",
+    "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.uscis.gov/green-card/while-your-green-card-application-is-pending-with-uscis",
+    "type": "official",
+    "evidence": "Go to our Case Status Online page and use your Form I-485 receipt number to look up your case status."
+   },
+   {
+    "title": "Frequently Asked Questions About Processing Times",
+    "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+    "author": "",
+    "year": "2026",
+    "url": "https://egov.uscis.gov/processing-times/processing-times-faqs",
+    "type": "official",
+    "evidence": "For most forms, the processing times displayed are based on data that are one month old."
+   },
+   {
+    "title": "Extension of the Transdiagnostic Model to Focus on Intolerance of Uncertainty: A Review of the Literature and Implications for Treatment",
+    "publisher": "Clinical Psychology: Science and Practice",
+    "author": "Einstein DA",
+    "year": "2014",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4204511/",
+    "type": "review",
+    "evidence": "In a range of studies, IU has been found to be the most salient predictor of worry."
+   },
+   {
+    "title": "Health Impacts of Restrictive Migration Policies: A Qualitative Study of Highly Educated Iranian Immigrants and International Students in the U.S.",
+    "publisher": "Journal of Immigrant and Minority Health",
+    "author": "Taridashti S, et al.",
+    "year": "2026",
+    "url": "https://link.springer.com/10.1007/s10903-025-01760-4",
+    "type": "study",
+    "evidence": "heightened anxiety, insomnia, and feelings of isolation"
+   },
+   {
+    "title": "Anxiety disorders",
+    "publisher": "World Health Organization (WHO)",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders",
+    "type": "guideline",
+    "evidence": "Psychological interventions are essential treatments for anxiety disorders"
+   },
+   {
+    "title": "Generalized Anxiety Disorder: What You Need to Know",
+    "publisher": "National Institute of Mental Health (NIMH)",
+    "author": "",
+    "year": "2024",
+    "url": "https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad",
+    "type": "official",
+    "evidence": "To be diagnosed with GAD, a person must find it difficult to control worry on most days for at least 6 months."
+   },
+   {
+    "title": "988 Suicide & Crisis Lifeline",
+    "publisher": "988 Suicide & Crisis Lifeline",
+    "author": "",
+    "year": "2026",
+    "url": "https://988lifeline.org/",
+    "type": "official",
+    "evidence": "Call, text, or chat with a 988 Lifeline counselor for help during difficult moments anytime, day or night."
+   }
+  ]
+ },
+ "en": {
+  "title": "Green Card Waiting Anxiety: Coping From Receipt Notice to Interview",
+  "seo_title": "Green Card Waiting Anxiety: Coping at Every Stage",
+  "meta_description": "Green card waiting anxiety comes from long uncertainty. The worry each stage brings, how to check your case less, missing family events, and when to get help.",
+  "excerpt": "Why the green card wait wears you down, what each stage of the case does to your mind, and how to stop saving your life for later.",
+  "primary_keyword": "green card waiting anxiety",
+  "short_answer": "Green card waiting anxiety is a common response to long uncertainty, not a sign of weakness. Each stage, from the receipt notice to the interview, brings its own worry. Check your case once a week, start the things you can do now, and leave legal questions to your attorney. If sleep or focus suffer for weeks, talk to a therapist.",
+  "body_html": "<p>From the outside, someone waiting for a green card usually looks fine. They go to work, run errands and video-call family on the weekend. But part of their mind never leaves the case. The wait can last months or years, and because it is tied to your job, your travel, your family and even when to have kids, it grows into much more than paperwork stress. The legal details belong with an immigration attorney. What follows is about your mind and your life while you wait.</p>\n<h2>Why \"case is being actively reviewed\" is so hard to live with</h2>\n<p>Psychologists call the tendency to find not knowing distressing \"intolerance of uncertainty.\" <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4204511/\">A review of research on this trait</a> notes that across many studies it has been the strongest predictor of worry. In other words, the problem is not only that the news might be bad; not knowing is what keeps the mind running.</p>\n<p>A green card wait is uncertainty in its purest form. There is no fixed date, you can't see where your file is, and there is nothing left for you to do. A mind used to solving problems by working harder finds nothing to work on, so it builds scenarios instead: what if they ask for more evidence, what if the rules change, what if the answer is no.</p>\n<p>This is a familiar experience for Iranians in the US. In <a href=\"https://link.springer.com/10.1007/s10903-025-01760-4\">a qualitative study of highly educated Iranian immigrants and Iranian international students</a>, participants described heightened anxiety, insomnia and isolation linked to unpredictable immigration processes, and some said their lives felt on hold, with no way to plan long term. If that sounds like you, you are not alone, and it is not a sign of weakness.</p>\n<h2>Each stage of the case brings its own kind of worry</h2>\n<p>The wait is not one long stretch of the same feeling. Each stage comes with its own thoughts, and naming them helps you see what you are actually dealing with.</p>\n<table><thead><tr><th>Stage</th><th>What your mind tends to say</th><th>What helps</th></tr></thead><tbody>\n<tr><td>Months of silence after the receipt notice</td><td>\"What if they lost my file?\"</td><td>Checking at a set time, not whenever worry spikes</td></tr>\n<tr><td>A request for evidence or any government envelope</td><td>\"Something must be wrong.\"</td><td>Reading it with your attorney first, then thinking about it</td></tr>\n<tr><td>The weeks before the interview</td><td>\"What if I give a wrong answer?\"</td><td>Preparing with your attorney and keeping your body calm</td></tr>\n<tr><td>The days after the interview</td><td>\"I ruined everything.\"</td><td>Writing down what really happened, not what your mind replays</td></tr>\n<tr><td>Years in a long queue</td><td>\"My life starts after the green card.\"</td><td>Separating what truly depends on your status from what doesn't</td></tr>\n</tbody></table>\n<h2>Check your case less often, but on purpose</h2>\n<p>Checking gives a few seconds of control, then the anxiety returns along with the urge to check again. U.S. Citizenship and Immigration Services (USCIS) points applicants to its <a href=\"https://www.uscis.gov/green-card/while-your-green-card-application-is-pending-with-uscis\">Case Status Online page and their receipt number</a> to follow a case. That is the tool, and opening it ten times a day adds nothing to it.</p>\n<p>The <a href=\"https://egov.uscis.gov/processing-times/processing-times-faqs\">USCIS processing times FAQ</a> has two calming details. For most forms, the times it shows are based on data about a month old, and if your case is still within normal processing times, it gives you an estimated date after which you can contact USCIS. The same page says plainly that these times are not a guarantee. So silence before that date is not, by itself, a sign of bad news.</p>\n<p>Make a simple rule: check once a week at a fixed time, say Saturday morning. When the urge shows up midweek, tell yourself \"I'll look on Saturday\" and turn to something else for a few minutes. Apply the same rule to forums and group chats. Every case is different, and other people's timelines say nothing about yours.</p>\n<h2>Interviews, travel and family: where the pressure peaks</h2>\n<h3>Nerves before the interview</h3>\n<p>For many people the interview is the hardest point, because months of waiting come down to one short conversation. Preparing the content is your attorney's job. Your part is keeping your body steady: enough sleep the night before, breakfast, a few slow breaths on the way. If your spouse is coming too, talk about your fears beforehand, not only about the documents.</p>\n<h3>The weddings and goodbyes you miss</h3>\n<p>For many Iranians, the hardest part of the wait is not being able to go home. USCIS has a separate section on travel on its <a href=\"https://www.uscis.gov/green-card/while-your-green-card-application-is-pending-with-uscis\">page about pending green card applications</a>, and any travel decision should be checked with your attorney first. The point here is something else: a sister's wedding, a nephew's birthday, a parent's illness, and the guilt of not being there.</p>\n<p>That feeling is a kind of grief for moments that won't come back, and naming it helps. Instead of \"I shouldn't be this upset,\" try \"I'm grieving something I've lost.\" You can still mark the day: a long video call, a voice message for the couple, a small gathering with friends where you are. If it has been years since you saw your family, <a href=\"/en/blog/cant-see-family-visa-usa/\">living with years of not seeing family</a> may help too.</p>\n<h3>When two people are waiting</h3>\n<p>If you and your spouse are waiting together, you may cope in opposite ways. One wants to talk about it constantly; the other can't stand hearing about it. Neither is wrong. Set one half-hour \"case meeting\" a week and keep the rest of the week for your life together. For parents in Iran who ask \"Any news?\" every call, agree on one honest answer: \"It's still in process, and you'll be the first to know.\"</p>\n<h2>Stop saving your life for \"after the green card\"</h2>\n<p>\"After the green card\" sounds harmless, but said for years, it turns life into a waiting room. Some delays are real, like job or travel decisions that need your attorney's or employer's input. Many others come only from fear. Try this once, on paper:</p>\n<ol><li>List everything you have put off until after the green card.</li><li>Next to each item, note whether it truly depends on your status or only on the feeling of being temporary.</li><li>Pick one item from the second group and start it this month: a fitness class, dinner with a coworker, the couch you keep saying \"not yet\" to.</li><li>Write a plan for the worst case, once: your options and your first step. A fear with a plan circles less at night.</li></ol>\n<p>Your body counts too. Long-term anxiety settles into tight shoulders, a clenched jaw and light sleep. A short daily walk, a steady bedtime and a few minutes of slow breathing are small habits that add up. For more on this pattern, see <a href=\"/en/blog/anxiety-after-immigration/\">anxiety after immigration</a> and the full guide to <a href=\"/en/blog/mental-health-after-immigration/\">mental health after immigration</a>.</p>\n<h2>Weeks of poor sleep and daily worry mean it's time for support</h2>\n<p>Worry is normal during this period. But if it is with you most days and for weeks your sleep has been off, your focus at work has slipped, you are pulling away from people or nothing feels enjoyable, it is time to talk to a professional. The <a href=\"https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad\">National Institute of Mental Health (NIMH)</a> describes generalized anxiety disorder as worry that is hard to control on most days for at least six months. You don't need to wait that long.</p>\n<p>The <a href=\"https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders\">World Health Organization</a> calls psychological interventions essential treatments for anxiety disorders. Cognitive behavioral therapy (CBT) helps you spot catastrophic thoughts and cut back on repeated checking. The same review on uncertainty describes treatments that work directly on the need for predictability. Acceptance and commitment therapy (ACT) helps you return to what matters to you even while the answer is unknown.</p>\n<p>Talking about fear of a denial, guilt and homesickness is often easier in your first language. NikMind's therapists are based in Iran and sessions are held online; Iran is several hours ahead of the US, but there is usually a time that fits your workday. To compare options, see <a href=\"/en/countries/usa/\">Farsi-speaking therapists for Iranians in the US</a>. The first step is <a href=\"/en/#precounsel\">Therapy Matching</a>, a free 20-minute conversation, after which your treatment path is set under the supervision of the clinic's scientific director.</p>\n<p>If you are having thoughts of harming yourself, call 911 now, or call, text or chat with the <a href=\"https://988lifeline.org/\">988 Suicide &amp; Crisis Lifeline</a>, which is available day and night.</p>",
+  "help_heading": "Weeks of poor sleep and daily worry mean it's time for support",
+  "faq": [
+   {
+    "q": "Is it normal to feel anxious while waiting for a green card?",
+    "a": "Yes. Long uncertainty is hard for most people. It becomes a concern when it disrupts your sleep, work or relationships for weeks."
+   },
+   {
+    "q": "How often should I check my case status?",
+    "a": "Once a week at a set time is enough. USCIS says the processing times it shows for most forms are based on data about a month old."
+   },
+   {
+    "q": "Can a therapist advise me on my green card case?",
+    "a": "No. Legal questions belong with an immigration attorney. A therapist helps with the anxiety and strain the wait puts on your life."
+   },
+   {
+    "q": "What do I tell parents who keep asking for news?",
+    "a": "Prepare one short, honest answer, such as \"It's still in process, and you'll be the first to know.\" You don't owe them every detail each time."
+   }
+  ],
+  "sources": [
+   {
+    "title": "While Your Green Card Application Is Pending with USCIS",
+    "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.uscis.gov/green-card/while-your-green-card-application-is-pending-with-uscis",
+    "type": "official",
+    "evidence": "Go to our Case Status Online page and use your Form I-485 receipt number to look up your case status."
+   },
+   {
+    "title": "Frequently Asked Questions About Processing Times",
+    "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+    "author": "",
+    "year": "2026",
+    "url": "https://egov.uscis.gov/processing-times/processing-times-faqs",
+    "type": "official",
+    "evidence": "For most forms, the processing times displayed are based on data that are one month old."
+   },
+   {
+    "title": "Extension of the Transdiagnostic Model to Focus on Intolerance of Uncertainty: A Review of the Literature and Implications for Treatment",
+    "publisher": "Clinical Psychology: Science and Practice",
+    "author": "Einstein DA",
+    "year": "2014",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4204511/",
+    "type": "review",
+    "evidence": "In a range of studies, IU has been found to be the most salient predictor of worry."
+   },
+   {
+    "title": "Health Impacts of Restrictive Migration Policies: A Qualitative Study of Highly Educated Iranian Immigrants and International Students in the U.S.",
+    "publisher": "Journal of Immigrant and Minority Health",
+    "author": "Taridashti S, et al.",
+    "year": "2026",
+    "url": "https://link.springer.com/10.1007/s10903-025-01760-4",
+    "type": "study",
+    "evidence": "heightened anxiety, insomnia, and feelings of isolation"
+   },
+   {
+    "title": "Anxiety disorders",
+    "publisher": "World Health Organization (WHO)",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders",
+    "type": "guideline",
+    "evidence": "Psychological interventions are essential treatments for anxiety disorders"
+   },
+   {
+    "title": "Generalized Anxiety Disorder: What You Need to Know",
+    "publisher": "National Institute of Mental Health (NIMH)",
+    "author": "",
+    "year": "2024",
+    "url": "https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad",
+    "type": "official",
+    "evidence": "To be diagnosed with GAD, a person must find it difficult to control worry on most days for at least 6 months."
+   },
+   {
+    "title": "988 Suicide & Crisis Lifeline",
+    "publisher": "988 Suicide & Crisis Lifeline",
+    "author": "",
+    "year": "2026",
+    "url": "https://988lifeline.org/",
+    "type": "official",
+    "evidence": "Call, text, or chat with a 988 Lifeline counselor for help during difficult moments anytime, day or night."
+   }
+  ]
+ }
+}

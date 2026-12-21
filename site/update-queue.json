@@ -579,34 +579,39 @@
   },
   {
    "slug": "medicare-mental-health-plan-farsi",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 8.0؛ en 2 نمایش، جایگاه 15.5",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-21"
   },
   {
    "slug": "tech-layoff-visa-stress",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 1.0؛ en 2 نمایش، جایگاه 5.0",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-21"
   },
   {
    "slug": "therapy-insurance-usa-farsi",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 3 نمایش، جایگاه 4.3",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-21"
   },
   {
    "slug": "turkey-residence-permit-stress",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 3 نمایش، جایگاه 4.3؛ en 0 نمایش",
    "queries": {},
-   "en_noindex": true
+   "en_noindex": true,
+   "drafted": "2026-12-21"
   },
   {
    "slug": "green-card-waiting-anxiety",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 3.0؛ en 1 نمایش، جایگاه 7.0",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-21"
   },
   {
    "slug": "living-in-limbo-armenia",
