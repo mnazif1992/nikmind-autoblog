@@ -600,10 +600,11 @@
   },
   {
    "slug": "turkey-residence-permit-stress",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 3 نمایش، جایگاه 4.3؛ en 0 نمایش",
    "queries": {},
-   "en_noindex": true
+   "en_noindex": true,
+   "drafted": "2026-12-21"
   },
   {
    "slug": "green-card-waiting-anxiety",
