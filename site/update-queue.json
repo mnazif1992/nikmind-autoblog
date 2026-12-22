@@ -630,10 +630,11 @@
   },
   {
    "slug": "hurricane-anxiety-houston",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 1؛ fa 1 نمایش، جایگاه 2.0؛ en 0 نمایش",
    "queries": {},
-   "en_noindex": true
+   "en_noindex": true,
+   "drafted": "2026-12-22"
   },
   {
    "slug": "parents-visiting-from-iran-australia",
