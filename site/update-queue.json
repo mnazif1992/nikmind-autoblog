@@ -615,10 +615,11 @@
   },
   {
    "slug": "living-in-limbo-armenia",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 2 نمایش، جایگاه 5.0؛ en 0 نمایش",
    "queries": {},
-   "en_noindex": true
+   "en_noindex": true,
+   "drafted": "2026-12-22"
   },
   {
    "slug": "waiting-for-pr-australia-anxiety",
