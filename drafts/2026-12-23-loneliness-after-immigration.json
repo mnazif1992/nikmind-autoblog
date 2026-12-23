@@ -1,0 +1,202 @@
+{
+ "update_of": "loneliness-after-immigration",
+ "slug": "loneliness-after-immigration",
+ "update_note": "متن قبلی هیچ منبعی نداشت، به دو مقاله‌ی بیرون از ایندکس لینک می‌داد و نام قدیمی خدمت را داشت؛ برنده‌های گوگل بلاگ‌های بی‌منبع شرکت‌های بیمه‌ی مهاجران بودند. جواب کوتاه، هفت منبع (WHO ۲۰۲۵، سرجنرال آمریکا، NHS، فراتحلیل Masi، پژوهش مهاجران هلند)، جدول فرق تنهایی و افسردگی، بخش تنهایی بعد از بازگشت (شوک فرهنگی معکوس) برای پرسش انگلیسی، و بخش وقت مراجعه با شماره‌های اضطراری اضافه شد.",
+ "byline": "team",
+ "clinical": true,
+ "question_type": "definition",
+ "new_cover": true,
+ "image_prompt": "A man in his early thirties sitting alone at the far end of a long shared table in a busy office kitchen at lunchtime, eating from a lunch box and glancing toward three coworkers laughing together at the other end, rain streaking the large window behind them.",
+ "image_queries": [
+  "man alone office lunch",
+  "coworkers kitchen table",
+  "man eating alone"
+ ],
+ "date": "2026-12-23",
+ "fa": {
+  "title": "تنهایی بعد از مهاجرت: چرا وسط آدم‌ها هم سراغت می‌آید و چه کمکی می‌کند",
+  "seo_title": "تنهایی بعد از مهاجرت: چرا می‌آید و چه کمکی می‌کند",
+  "meta_description": "تنهایی بعد از مهاجرت یعنی رابطه داری ولی کسی تو را نمی‌شناسد. از کجا می‌آید، فرقش با افسردگی چیست، چه کارهایی کمک می‌کند و کی وقت مراجعه است.",
+  "excerpt": "تنهایی بعد از مهاجرت حتی با سلام‌وعلیک هر روزه هم می‌آید؛ از کجا می‌آید، کی نگران‌کننده است و چه چیزهایی واقعاً کمک می‌کند.",
+  "primary_keyword": "تنهایی بعد از مهاجرت",
+  "short_answer": "تنهایی بعد از مهاجرت یعنی فاصله‌ی دردناک بین رابطه‌هایی که داری و رابطه‌هایی که لازم داری، حتی وقتی هر روز آدم می‌بینی. تنهایی بعد از مهاجرت رایج است و معمولاً با دیدارهای تکراری و ثابت سبک‌تر می‌شود. اگر بیش از دو هفته با دل‌گرفتگی، بی‌خوابی یا ناامیدی همراه شد، وقت حرف زدن با درمانگر است.",
+  "body_html": "<p>با مهاجرت، شبکه‌ای که سال‌ها خودبه‌خود دورت ساخته شده بود یک‌باره پشت سر می‌ماند: خاله و عمو، دوست‌های دبیرستان، همسایه‌ای که لازم نبود برای دیدنش قرار بگذاری. حالا باید همه‌اش را از صفر بسازی، آن هم در زبانی که هنوز در آن راحت نیستی. <a href=\"https://who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death\">سازمان جهانی بهداشت</a> تنهایی را حسی دردناک توصیف می‌کند که از فاصله‌ی ارتباطِ دلخواه و ارتباطِ واقعی می‌آید. برای همین تنهایی با «تنها بودن» یکی نیست؛ می‌شود هر روز با ده نفر حرف بزنی و باز کسی تو را آن‌طور که هستی نشناسد.</p>\n<h2>چرا بعد از مهاجرت وسط آدم‌ها هم تنهایی؟</h2>\n<p>تعداد آدم‌های دور و برت همه‌ی ماجرا نیست. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7039375\">پژوهشی در هلند</a> که مهاجران نسل اول را با هلندی‌های هم‌سن مقایسه کرد، نشان داد مهاجرها به همان اندازه با دیگران در تماس‌اند، ولی از رابطه‌هایشان رضایت کمتری دارند. یعنی کمبود بیشتر در عمق رابطه است تا در تعدادش.</p>\n<p>چند چیز این فاصله را بیشتر می‌کند:</p>\n<ul>\n<li><strong>زبان.</strong> شوخی کردن، درد دل کردن و حرف زدن از احساس به زبان دوم سخت‌تر است. جمله را در ذهنت داری، ولی کلمه‌اش نمی‌آید.</li>\n<li><strong>ریتم دیگرِ دوستی.</strong> در خیلی از کشورها دوستی آرام‌تر شکل می‌گیرد، قرار قبلی می‌خواهد و سرزده رفتن خانه‌ی کسی عجیب است. این بخشی از همان <a href=\"/blog/culture-shock-after-immigration/\">شوک فرهنگی بعد از مهاجرت</a> است.</li>\n<li><strong>اختلاف ساعت.</strong> وقتی بیشتر از همه به حرف زدن نیاز داری، آدم‌های نزدیکت در ایران خواب‌اند.</li>\n<li><strong>از دست رفتن جایگاه.</strong> آنجا کسی بودی که همه می‌شناختند. اینجا گاهی فقط «تازه‌وارد» هستی.</li>\n<li><strong>تبعیض.</strong> نگاه و برخورد ناخوشایند آدم را توی لاک خودش فرو می‌برد. در <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9957511\">پژوهشی روی مهاجران مسن‌تر</a>، تبعیض یکی از عامل‌های خطر تنهایی بود.</li>\n</ul>\n<p>با همسر یا خانواده آمدن هم جلوی تنهایی را نمی‌گیرد. معمولاً یک نفر سر کار یا دانشگاه است و هر روز آدم تازه می‌بیند، و دیگری بیشتر روز را در خانه می‌گذراند. این فرق را زود و بلند به هم بگویید، قبل از اینکه به دلخوری تبدیل شود.</p>\n<h2>تنهایی طولانی فقط یک حس بد نیست</h2>\n<p>تنهایی مثل گرسنگی پیام می‌دهد که چیزی کم است، این بار ارتباط. چند روز یا چند هفته‌اش طبیعی است؛ مشکل وقتی است که ماه‌ها می‌ماند. طبق <a href=\"https://who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death\">گزارش سال ۲۰۲۵ سازمان جهانی بهداشت</a>، از هر شش نفر در دنیا یک نفر با تنهایی درگیر است و آدم‌های تنها دو برابر بیشتر افسرده می‌شوند. همین گزارش مهاجران و پناهندگان را جزو گروه‌هایی می‌شمارد که برای ارتباط مانع بیشتری سر راهشان است.</p>\n<p>اثرش به بدن هم می‌رسد. <a href=\"https://www.hhs.gov/surgeongeneral/reports-and-publications/connection/index.html\">دفتر سرجنرال آمریکا، یعنی بالاترین مقام سلامت عمومی آن کشور،</a> هشدار داده که انزوای اجتماعی خطر مرگ زودرس را بالا می‌برد. این‌ها برای ترساندن نیست؛ برای این است که تنهایی را «لوس‌بازی» یا «ناشکری» حساب نکنی. نیازی واقعی است که جواب می‌خواهد.</p>\n<h2>تنهایی یا افسردگی؟ فرق‌هایی که به کارت می‌آید</h2>\n<p>تنهایی طولانی می‌تواند زمینه‌ی افسردگی شود، ولی این دو یکی نیستند. این جدول کمک می‌کند حال خودت را دقیق‌تر ببینی:</p>\n<table>\n<thead><tr><th>نشانه</th><th>بیشتر شبیه تنهایی</th><th>بیشتر شبیه افسردگی</th></tr></thead>\n<tbody>\n<tr><td>بعد از یک دیدار خوب</td><td>حالت کمی بهتر می‌شود</td><td>فرقی نمی‌کند</td></tr>\n<tr><td>وقتی دعوتت می‌کنند</td><td>دلت می‌خواهد بروی، ولی خجالت یا تردید داری</td><td>حوصله نداری، چون هیچ چیز ارزشش را ندارد</td></tr>\n<tr><td>لذت</td><td>چیزهای قبلی هنوز لذت دارند، فقط کسی نیست که با او قسمتش کنی</td><td>لذت بیشتر چیزها رفته است</td></tr>\n<tr><td>خواب و اشتها</td><td>معمولاً سر جایش است</td><td>به‌وضوح عوض شده</td></tr>\n<tr><td>مدت</td><td>با تغییر شرایط بالا و پایین می‌رود</td><td>بیشتر روزها، چند هفته پشت سر هم</td></tr>\n</tbody>\n</table>\n<p>اگر بیشتر خانه‌های ستون سوم شبیه حال توست، این جدول تشخیص نیست؛ ولی نشانه‌ی خوبی است که کمک گرفتن را عقب نیندازی.</p>\n<h2>چرا ما ایرانی‌ها کمتر از تنهایی حرف می‌زنیم</h2>\n<p>وقتی مامان پشت تلفن می‌پرسد «خوبی؟»، جواب اغلب «آره، همه‌چی خوبه» است. نمی‌خواهی نگرانش کنی؛ او هم آنجا گرفتاری‌های خودش را دارد. خیلی‌ها هم حس می‌کنند حق گله ندارند، چون «خودم خواستم بیایم» یا «خیلی‌ها آرزوی جای من را دارند».</p>\n<p>تعارف هم سهم دارد: عادت به کوچک کردن نیاز خودمان تا باری روی دوش کسی نگذاریم. همین عادت گفتن یک جمله‌ی ساده را سخت می‌کند: «تنهام و دلم هم‌صحبت می‌خواهد.» شبکه‌های اجتماعی هم اوضاع را بدتر می‌کنند؛ عکس سفر و مهمانی دیگران را می‌بینی و خیال می‌کنی فقط تو این‌قدر تنهایی. تنهایی نشانه‌ی شکست نیست؛ نتیجه‌ی طبیعی جدا شدن از شبکه‌ای است که ساختنش سال‌ها طول کشید.</p>\n<h2>شش کار کوچک برای همین هفته</h2>\n<p>قرار نیست یک‌شبه دوست صمیمی پیدا کنی. هدف این است که فرصت‌های ارتباط را کم‌کم بیشتر کنی و فکرهایی را که راهت را می‌بندند بشناسی.</p>\n<ol>\n<li><strong>یک جای تکراری پیدا کن.</strong> کلاس هفتگی، باشگاه، گروه کوهنوردی یا کار داوطلبانه، جایی که هر هفته همان آدم‌ها را ببینی. دوستی بیشتر از دیدارهای تکراری ساخته می‌شود تا از یک گفت‌وگوی عالی.</li>\n<li><strong>دعوت اول را خودت بده.</strong> از همکاری که با او راحتی بپرس بعد از کار قهوه می‌خورید یا نه. اگر نه گفت، احتمالاً به تو ربطی ندارد؛ آدم‌ها سرشان شلوغ است.</li>\n<li><strong>فکرهای خودکار را بگیر.</strong> «کسی واقعاً من را نمی‌خواهد» یا «حتماً مزاحمم» فکرهایی‌اند که آدم را در خانه نگه می‌دارند. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3865701\">یک فراتحلیل از مداخله‌های کاهش تنهایی</a> نشان داد موفق‌ترین روش‌ها همان‌هایی بودند که روی این نوع فکرهای منفی درباره‌ی رابطه کار می‌کردند. فکر را بنویس و از خودت بپرس: «شاهدم برایش چیست؟»</li>\n<li><strong>از ایرانی‌ها فرار نکن، به آن‌ها هم محدود نشو.</strong> با هم‌زبان‌ها راحت درد دل می‌کنی و دوستان محلی کمک می‌کنند در جامعه‌ی تازه ریشه بدوانی.</li>\n<li><strong>تماس با خانه را منظم کن.</strong> به‌جای تماس‌های پراکنده و پر از عذاب وجدان، یک وقت ثابت در هفته بگذار. اگر دلتنگی خانواده سنگین‌تر از تنهایی است، <a href=\"/blog/homesickness-family-after-immigration/\">دلتنگی خانواده بعد از مهاجرت</a> را بخوان.</li>\n<li><strong>روزهای سخت را از قبل برنامه بریز.</strong> نوروز، یلدا، تولدها و تعطیلی‌های طولانی. دو سه نفر را دعوت کن یا دست‌کم از خانه بیرون برو، و خواب و نور روز و کمی حرکت را جدی بگیر. <a href=\"https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/feeling-lonely/\">سایت NHS بریتانیا</a> هم توصیه می‌کند هدف‌های کوچک و دست‌یافتنی بگذاری و همه‌چیز را با هم شروع نکنی.</li>\n</ol>\n<h2>وقتی برگشتن به خانه هم تنهایی می‌آورد</h2>\n<p>تنهایی فقط مال رفتن نیست. خیلی‌ها وقتی بعد از چند سال به ایران یا شهر قبلی برمی‌گردند، می‌بینند دوست‌ها زندگی تازه‌ای ساخته‌اند، شوخی‌ها عوض شده و خودشان هم دیگر همان آدم سابق نیستند. به این حالت «شوک فرهنگی معکوس» می‌گویند. <a href=\"https://www.frontiersin.org/articles/10.3389/fpsyg.2024.1515406/full\">پژوهشی کیفی روی مهاجرانی که به لتونی برگشته بودند</a> انتظارهای برآورده‌نشده، حس غریبگی و کشمکش هویت را از سرچشمه‌های اصلی فشار بعد از بازگشت دانست.</p>\n<p>اینجا هم همان قاعده کار می‌کند: انتظار نداشته باش رابطه‌ها خودبه‌خود به جای قبلی برگردند، تجربه‌ات را با یکی دو نفر که واقعاً کنجکاوند در میان بگذار و به خودت چند ماه وقت بده. جزئیات بیشتر در <a href=\"/blog/returning-to-iran-after-immigration/\">بازگشت به ایران بعد از مهاجرت</a> آمده است.</p>\n<h2>دو هفته دل‌گرفتگی که با هیچ دیداری سبک نمی‌شود یعنی وقت مراجعه</h2>\n<p>تنهایی همیشه درمان نمی‌خواهد. ولی اگر این‌ها را در خودت می‌بینی، وقت حرف زدن با متخصص است:</p>\n<ul>\n<li>بیش از دو هفته، بیشتر روزها دل‌گرفته‌ای یا هیچ حسی نداری؛ <a href=\"https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/feeling-lonely/\">NHS</a> هم همین مرز دو هفته را برای مراجعه به پزشک می‌گذارد.</li>\n<li>چند ماه گذشته و تنهایی سبک‌تر نشده، سنگین‌تر هم شده است.</li>\n<li>نزدیک شدن به آدم‌ها برایت به‌شدت اضطراب‌آور است.</li>\n<li>تنهایی روی کار، درس یا رابطه‌ی زناشویی‌ات اثر گذاشته است.</li>\n</ul>\n<p>در <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3865701\">پژوهش‌ها</a> روش‌هایی که روی فکرهای منفی درباره‌ی رابطه کار می‌کنند بهترین نتیجه را داشته‌اند، و درمان شناختی‌رفتاری (CBT) دقیقاً همین کار را می‌کند. درمان بین‌فردی هم روی ساختن رابطه‌های تازه و کنار آمدن با تغییر نقش‌ها تمرکز دارد، که بعد از مهاجرت کم پیش نمی‌آید.</p>\n<p>اگر فکر آسیب به خودت داری، همین حالا با اورژانس محل زندگی‌ات تماس بگیر (اروپا ۱۱۲، آمریکا و کانادا ۹۱۱ یا ۹۸۸، بریتانیا ۹۹۹، استرالیا ۰۰۰).</p>\n<p>درمانگرهای نیک‌مایند در ایران‌اند و جلسه‌ها آنلاین و به فارسی است؛ لازم نیست توضیح بدهی تعارف چیست یا چرا تماس هفتگی با مامان این‌قدر مهم است. اگر در بحرانی یا به ویزیت حضوری روانپزشک نیاز داری، خدمات محلی کشورت اولویت دارد. برای قدم اول، <a href=\"/#precounsel\">مسیریابی درمان</a> گفت‌وگویی رایگان و ۲۰ دقیقه‌ای است و مسیر درمانت زیر نظر مدیر علمی کلینیک تعیین می‌شود. برای تصویر کامل‌تری از فشارهای این دوره، <a href=\"/blog/mental-health-after-immigration/\">راهنمای سلامت روان بعد از مهاجرت</a> را ببین.</p>",
+  "help_heading": "دو هفته دل‌گرفتگی که با هیچ دیداری سبک نمی‌شود یعنی وقت مراجعه",
+  "faq": [
+   {
+    "q": "تنهایی بعد از مهاجرت چقدر طول می‌کشد؟",
+    "a": "زمان ثابتی ندارد. برای خیلی‌ها با رابطه‌های تکراری و منظم کم‌کم سبک‌تر می‌شود. اگر بعد از چند ماه بدتر شده، بهتر است کمک بگیری."
+   },
+   {
+    "q": "از کجا بفهمم تنها هستم یا افسرده؟",
+    "a": "تنهایی معمولاً بعد از یک دیدار خوب کمی سبک‌تر می‌شود. اگر بیش از دو هفته بیشتر روزها دل‌گرفته‌ای، از چیزی لذت نمی‌بری و خواب و اشتهایت به هم ریخته، با یک متخصص حرف بزن."
+   },
+   {
+    "q": "چرا بعد از برگشتن به ایران هم احساس تنهایی می‌کنم؟",
+    "a": "به این حالت شوک فرهنگی معکوس می‌گویند. تو و دوست‌هایت هر دو عوض شده‌اید و رابطه‌ها خودبه‌خود به جای قبلی برنمی‌گردند. چند ماه وقت و گفت‌وگوی صادقانه معمولاً کمک می‌کند."
+   },
+   {
+    "q": "جلسه‌ی آنلاین برای تنهایی فایده دارد؟",
+    "a": "برای کار منظم روی فکرهایی که جلوی ارتباط را می‌گیرند و مهارت ساختن رابطه، جلسه‌ی آنلاین به فارسی گزینه‌ی مناسبی است. در بحران، اورژانس محلی اولویت دارد."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Social connection linked to improved health and reduced risk of early death",
+    "publisher": "World Health Organization",
+    "author": "",
+    "year": "2025",
+    "url": "https://who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+    "type": "guideline",
+    "evidence": "Loneliness is described as the painful feeling that arises from a gap between desired and actual social connections"
+   },
+   {
+    "title": "Social Connection — Our Epidemic of Loneliness and Isolation",
+    "publisher": "U.S. Department of Health and Human Services, Office of the Surgeon General",
+    "author": "",
+    "year": "2024",
+    "url": "https://www.hhs.gov/surgeongeneral/reports-and-publications/connection/index.html",
+    "type": "official",
+    "evidence": "Living in isolation reduces our chances of survival and social isolation increases the risk for premature mortality by 29%."
+   },
+   {
+    "title": "Feeling lonely",
+    "publisher": "NHS",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/feeling-lonely/",
+    "type": "official",
+    "evidence": "you've had a low mood for more than 2 weeks"
+   },
+   {
+    "title": "A Meta-Analysis of Interventions to Reduce Loneliness",
+    "publisher": "Personality and Social Psychology Review",
+    "author": "Masi CM, et al.",
+    "year": "2011",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3865701",
+    "type": "review",
+    "evidence": "Among studies that used the latter design, the most successful interventions addressed maladaptive social cognition."
+   },
+   {
+    "title": "A Closer Look at Loneliness: Why Do First-Generation Migrants Feel More Lonely Than Their Native Dutch Counterparts?",
+    "publisher": "The Gerontologist",
+    "author": "ten Kate RLF, et al.",
+    "year": "2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039375",
+    "type": "study",
+    "evidence": "Migrants have a similar contact frequency as the native Dutch, but are less satisfied with their social relationships"
+   },
+   {
+    "title": "Loneliness in Older Migrants: Exploring the Role of Cultural Differences in Their Loneliness Experience",
+    "publisher": "International Journal of Environmental Research and Public Health",
+    "author": "Pan H, et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9957511",
+    "type": "study",
+    "evidence": "Discrimination and ageism are both risk factors for loneliness across the three groups."
+   },
+   {
+    "title": "Identification of stress factors in returning migrants in Latvia",
+    "publisher": "Frontiers in Psychology",
+    "author": "Ozola-Cīrule I, Martinsone B",
+    "year": "2025",
+    "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2024.1515406/full",
+    "type": "study",
+    "evidence": "Key contributors to return migration stress include unmet expectations, feelings of alienation, identity struggles"
+   }
+  ]
+ },
+ "en": {
+  "title": "Loneliness After Moving Abroad: Why It Happens and What Helps",
+  "seo_title": "Loneliness After Moving Abroad: Causes and What Helps",
+  "meta_description": "Loneliness after moving abroad is the gap between the relationships you have and the ones you need. Why it happens, how it differs from depression, what helps.",
+  "excerpt": "Loneliness after moving abroad can hit even when you see people every day. Where it comes from, when to worry, what helps, and why returning home can bring it too.",
+  "primary_keyword": "loneliness after moving abroad",
+  "short_answer": "Loneliness after moving abroad is the painful gap between the relationships you have and the ones you need, even if you see people every day. Loneliness after moving abroad is common and usually eases with regular, repeated contact. If it comes with low mood, poor sleep or hopelessness for more than two weeks, talk to a therapist.",
+  "body_html": "<p>When you move abroad, the network that grew around you over decades stays behind: aunts and uncles, school friends, the neighbor you never had to make plans to see. The <a href=\"https://who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death\">World Health Organization</a> describes loneliness as the painful feeling that comes from the distance between the connection you want and the connection you actually have. That is why loneliness is not the same as being alone. You can talk to ten people a day and still feel unknown.</p>\n<h2>Why you can feel lonely abroad even when you are surrounded by people</h2>\n<p>The number of people around you is only part of the story. A <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7039375\">study from the Netherlands</a> that compared first-generation migrants with Dutch-born adults of the same age found that migrants had just as much contact with others but were less satisfied with their relationships. In other words, what is missing is usually depth, not headcount.</p>\n<p>A few things widen the gap:</p>\n<ul>\n<li><strong>Language.</strong> Joking, opening up and describing feelings are harder in a second language. You know what you want to say, but the words don't come.</li>\n<li><strong>A different pace of friendship.</strong> In many countries friendships form slowly, plans are made weeks ahead, and dropping by unannounced feels odd. That is part of the <a href=\"/en/blog/culture-shock-after-immigration/\">culture shock after moving abroad</a> many Iranians describe.</li>\n<li><strong>Time zones.</strong> When you most need to talk, the people closest to you back in Iran are asleep.</li>\n<li><strong>Lost status.</strong> At home you were someone people knew. Here you are often just \"the new person.\"</li>\n<li><strong>Discrimination.</strong> Unfriendly looks and comments make people pull back. In a <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9957511\">study of older migrants</a>, discrimination was one of the risk factors for loneliness.</li>\n</ul>\n<p>Moving with a partner does not fully protect you either: often one of you meets new people every day while the other stays home, so name that difference early. If you came on your own, <a href=\"/en/blog/moving-abroad-alone/\">moving abroad alone</a> covers that side of it.</p>\n<h2>Long-lasting loneliness is more than a bad mood</h2>\n<p>Loneliness works a bit like hunger: it signals that something is missing, in this case connection. A few days or weeks of it are normal. The problem is when it stays for months. According to the <a href=\"https://who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death\">WHO's 2025 report on social connection</a>, one in six people worldwide is affected by loneliness, and lonely people are twice as likely to become depressed. The same report names migrants and refugees among the groups who face extra barriers to connection.</p>\n<p>It reaches the body too. The <a href=\"https://www.hhs.gov/surgeongeneral/reports-and-publications/connection/index.html\">US Surgeon General</a> has warned that social isolation raises the risk of dying early. That is a reason to stop treating loneliness as weakness or ingratitude: it is a real need.</p>\n<h2>Loneliness or depression? Differences worth knowing</h2>\n<p>Long-lasting loneliness can feed into depression, but the two are not the same thing. This table can help you read your own state more clearly:</p>\n<table>\n<thead><tr><th>Sign</th><th>More like loneliness</th><th>More like depression</th></tr></thead>\n<tbody>\n<tr><td>After a good evening with someone</td><td>You feel a little better</td><td>Nothing changes</td></tr>\n<tr><td>When someone invites you</td><td>You want to go but feel shy or unsure</td><td>You don't want to, because nothing feels worth it</td></tr>\n<tr><td>Enjoyment</td><td>Old pleasures still work, you just have no one to share them with</td><td>Most things have lost their pleasure</td></tr>\n<tr><td>Sleep and appetite</td><td>Usually about the same</td><td>Clearly changed</td></tr>\n<tr><td>How long</td><td>Rises and falls with circumstances</td><td>Most days, for weeks in a row</td></tr>\n</tbody>\n</table>\n<p>If most of the right-hand column sounds like you, the table is not a diagnosis, but it is a good reason not to put off getting support.</p>\n<h2>Why Iranians rarely admit to feeling lonely</h2>\n<p>When your mom asks on the phone, \"Are you okay?\", the answer is usually, \"Yes, everything's great.\" Many people also feel they have no right to complain: \"I chose to leave,\" or \"so many people would love to be in my place.\"</p>\n<p>There is also <em>taarof</em>, the Persian habit of polite self-effacement, where you play down your own needs so as not to burden anyone. It makes it very hard to say plainly, \"I'm lonely and I need company.\" Loneliness after moving abroad is not a sign of failure. It is the natural result of being cut off from a network that took years to build.</p>\n<h2>Six small things to try this week</h2>\n<p>You are not going to find a best friend overnight. The aim is to slowly increase your chances of connection and to notice the thoughts that keep you home.</p>\n<ol>\n<li><strong>Find something that repeats.</strong> A weekly class, a gym, a hiking group or volunteering, somewhere you see the same faces every week.</li>\n<li><strong>Make the first invitation.</strong> Suggest a coffee after work to a colleague you get along with. A no is usually about their schedule, not you.</li>\n<li><strong>Catch the automatic thoughts.</strong> \"Nobody really wants me around\" or \"I'm probably bothering them\" are the thoughts that keep people on the couch. A <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3865701\">meta-analysis of interventions to reduce loneliness</a> found that the most successful ones targeted exactly these negative thoughts about relationships. Write it down and ask, \"What is my evidence?\"</li>\n<li><strong>Don't avoid other Iranians, but don't stop there.</strong> Each kind of friend gives you something different.</li>\n<li><strong>Give your calls home a rhythm.</strong> Instead of scattered, guilt-filled calls, set a regular weekly time. If missing your family weighs more than loneliness itself, read <a href=\"/en/blog/homesickness-family-after-immigration/\">how to deal with homesickness abroad</a>.</li>\n<li><strong>Plan the hard days in advance.</strong> Nowruz (the Persian New Year in March), Yalda night in December, birthdays and long holidays. Invite two or three people, or at least get out of the house, and protect your sleep, daylight and some movement. The <a href=\"https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/feeling-lonely/\">NHS</a> also suggests setting small, achievable targets rather than trying to do everything at once.</li>\n</ol>\n<h2>Loneliness after returning home from abroad</h2>\n<p>Loneliness is not only about leaving. Many people who go back to Iran or their old city after years away find that friends have built new lives, the jokes have changed, and they themselves are no longer the same person. This is often called reverse culture shock. A <a href=\"https://www.frontiersin.org/articles/10.3389/fpsyg.2024.1515406/full\">qualitative study of migrants who returned to Latvia</a> found that unmet expectations, feelings of alienation and identity struggles were key sources of stress after coming back.</p>\n<p>Don't expect old relationships to snap back into place, share your experience with one or two people who are genuinely curious, and give yourself a few months. For more, see <a href=\"/en/blog/returning-to-iran-after-immigration/\">reverse culture shock returning home to Iran</a>.</p>\n<h2>Two weeks of low mood that no good evening lifts: time to see someone</h2>\n<p>Loneliness does not always need therapy. But it is time to talk to a professional if:</p>\n<ul>\n<li>You have felt low or numb most days for more than two weeks. The <a href=\"https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/feeling-lonely/\">NHS</a> uses the same two-week mark for seeing a doctor.</li>\n<li>Months have passed and the loneliness has not eased.</li>\n<li>Reaching out to people feels extremely hard or makes you anxious.</li>\n<li>Loneliness is affecting your work, studies or marriage.</li>\n</ul>\n<p>In <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3865701\">research on loneliness</a>, approaches that work on negative thoughts about relationships have done best, and cognitive behavioral therapy (CBT) does exactly that. Interpersonal therapy focuses on building new relationships and adjusting to changed roles.</p>\n<p>If you are having thoughts of harming yourself, call your local emergency number right now (112 in Europe, 911 or 988 in the US and Canada, 999 in the UK, 000 in Australia).</p>\n<p>NikMind's therapists are based in Iran and all sessions are online and in Farsi, so you don't have to explain what <em>taarof</em> is or why the weekly call with your mom matters so much. If you are in crisis or need an in-person psychiatric visit, local services in your country come first. As a first step, <a href=\"/en/#precounsel\">Therapy Matching</a> is a free 20-minute conversation, and your treatment path is set under the supervision of the clinic's scientific director. For the bigger picture, see our guide to <a href=\"/en/blog/mental-health-after-immigration/\">mental health after immigration</a>.</p>",
+  "help_heading": "Two weeks of low mood that no good evening lifts: time to see someone",
+  "faq": [
+   {
+    "q": "How long does loneliness after moving abroad last?",
+    "a": "There is no fixed timeline. For many people it eases as they build regular, repeated contact with others. If it is getting worse after several months, it is worth getting support."
+   },
+   {
+    "q": "How can I tell loneliness from depression?",
+    "a": "Loneliness usually lifts a little after a good evening with someone. If you feel low most days for more than two weeks, have lost interest in things and your sleep or appetite has changed, talk to a professional."
+   },
+   {
+    "q": "Why do I feel lonely after returning home from abroad?",
+    "a": "This is often called reverse culture shock. You and your friends have both changed, and old relationships don't automatically snap back into place. Time and honest conversations usually help."
+   },
+   {
+    "q": "Can online therapy help with loneliness?",
+    "a": "Yes. Online therapy in Farsi can help you work on the thoughts that hold you back from connecting and on relationship skills. In a crisis, local emergency services come first."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Social connection linked to improved health and reduced risk of early death",
+    "publisher": "World Health Organization",
+    "author": "",
+    "year": "2025",
+    "url": "https://who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+    "type": "guideline",
+    "evidence": "Loneliness is described as the painful feeling that arises from a gap between desired and actual social connections"
+   },
+   {
+    "title": "Social Connection — Our Epidemic of Loneliness and Isolation",
+    "publisher": "U.S. Department of Health and Human Services, Office of the Surgeon General",
+    "author": "",
+    "year": "2024",
+    "url": "https://www.hhs.gov/surgeongeneral/reports-and-publications/connection/index.html",
+    "type": "official",
+    "evidence": "Living in isolation reduces our chances of survival and social isolation increases the risk for premature mortality by 29%."
+   },
+   {
+    "title": "Feeling lonely",
+    "publisher": "NHS",
+    "author": "",
+    "year": "2025",
+    "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/feeling-lonely/",
+    "type": "official",
+    "evidence": "you've had a low mood for more than 2 weeks"
+   },
+   {
+    "title": "A Meta-Analysis of Interventions to Reduce Loneliness",
+    "publisher": "Personality and Social Psychology Review",
+    "author": "Masi CM, et al.",
+    "year": "2011",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3865701",
+    "type": "review",
+    "evidence": "Among studies that used the latter design, the most successful interventions addressed maladaptive social cognition."
+   },
+   {
+    "title": "A Closer Look at Loneliness: Why Do First-Generation Migrants Feel More Lonely Than Their Native Dutch Counterparts?",
+    "publisher": "The Gerontologist",
+    "author": "ten Kate RLF, et al.",
+    "year": "2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039375",
+    "type": "study",
+    "evidence": "Migrants have a similar contact frequency as the native Dutch, but are less satisfied with their social relationships"
+   },
+   {
+    "title": "Loneliness in Older Migrants: Exploring the Role of Cultural Differences in Their Loneliness Experience",
+    "publisher": "International Journal of Environmental Research and Public Health",
+    "author": "Pan H, et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9957511",
+    "type": "study",
+    "evidence": "Discrimination and ageism are both risk factors for loneliness across the three groups."
+   },
+   {
+    "title": "Identification of stress factors in returning migrants in Latvia",
+    "publisher": "Frontiers in Psychology",
+    "author": "Ozola-Cīrule I, Martinsone B",
+    "year": "2025",
+    "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2024.1515406/full",
+    "type": "study",
+    "evidence": "Key contributors to return migration stress include unmet expectations, feelings of alienation, identity struggles"
+   }
+  ]
+ }
+}

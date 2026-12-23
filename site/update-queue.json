@@ -690,7 +690,7 @@
   },
   {
    "slug": "loneliness-after-immigration",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 6 نمایش، جایگاه 6.8؛ en 30 نمایش، جایگاه 9.0",
    "queries": {
     "en": [
@@ -701,7 +701,8 @@
      }
     ]
    },
-   "group": "control"
+   "group": "control",
+   "drafted": "2026-12-23"
   },
   {
    "slug": "culture-shock-canada",
