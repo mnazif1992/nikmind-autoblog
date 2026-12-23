@@ -666,10 +666,11 @@
   },
   {
    "slug": "raising-iranian-kids-in-texas",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 2.0؛ en 0 نمایش",
    "queries": {},
-   "en_noindex": true
+   "en_noindex": true,
+   "drafted": "2026-12-23"
   },
   {
    "slug": "nhs-therapy-waiting-list",
