@@ -674,7 +674,7 @@
   },
   {
    "slug": "nhs-therapy-waiting-list",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 9.0؛ en 52 نمایش، جایگاه 31.1",
    "queries": {
     "en": [
@@ -685,7 +685,8 @@
      }
     ]
    },
-   "group": "control"
+   "group": "control",
+   "drafted": "2026-12-23"
   },
   {
    "slug": "loneliness-after-immigration",
