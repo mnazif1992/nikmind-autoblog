@@ -659,9 +659,10 @@
   },
   {
    "slug": "phd-student-mental-health-usa",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 1 نمایش، جایگاه 1.0",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-23"
   },
   {
    "slug": "raising-iranian-kids-in-texas",
