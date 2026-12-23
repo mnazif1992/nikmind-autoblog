@@ -652,9 +652,10 @@
   },
   {
    "slug": "international-student-stress-melbourne",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 1 نمایش، جایگاه 54.0",
-   "queries": {}
+   "queries": {},
+   "drafted": "2026-12-23"
   },
   {
    "slug": "phd-student-mental-health-usa",
