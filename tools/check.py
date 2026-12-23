@@ -289,6 +289,37 @@ def check_repeat(slug, arts, links, errs, warns):
             warns.append(f"very close to /blog/{s}/ — make sure it answers a different question")
 
 
+# Copy check (owner's decision, 2 Dey 1405): two articles of the blog must not share sentences. On 23 Dec 2026 two rewrites
+# shared 20-33% of their 8-word phrases with a sister article, while every other pair was under 8%.
+OVERLAP_MAX, OVERLAP_WARN = 0.10, 0.07
+
+def prose_grams(d, lang, k=8):
+    a = d.get(lang) if isinstance(d.get(lang), dict) else {}
+    parts = [text(str(a.get("short_answer") or "")), text(str(a.get("body_html") or ""))]
+    parts += [text(str(x.get("q", "")) + " " + str(x.get("a", ""))) for x in (a.get("faq") or []) if isinstance(x, dict)]
+    w = re.sub(r"[^\w\s]", " ", norm(" ".join(parts))).split()
+    return {" ".join(w[i:i + k]) for i in range(len(w) - k + 1)}
+
+def check_overlap(d, slug, retired, errs, warns):
+    newest = {}
+    for f in sorted(glob.glob(str(ROOT / "drafts" / "*.json"))):
+        try: o = json.load(open(f, encoding="utf-8"))
+        except Exception: continue
+        if o.get("slug") and o["slug"] != slug: newest[o["slug"]] = o
+    for lang in ("fa", "en"):
+        mine = prose_grams(d, lang)
+        if not mine: continue
+        for s, o in newest.items():
+            if s in retired.get("fa", []): continue
+            g = prose_grams(o, lang)
+            if not g: continue
+            both = mine & g
+            r = len(both) / min(len(mine), len(g))
+            if r > OVERLAP_MAX:
+                errs.append(f'{lang.upper()}: {r:.0%} of the phrases are the same as /blog/{s}/ (max {OVERLAP_MAX:.0%}) — change the angle and the order of sections, not only the words; e.g. «{sorted(both)[0]}»')
+            elif r > OVERLAP_WARN: warns.append(f"{lang.upper()}: {r:.0%} of the phrases are the same as /blog/{s}/")
+
+
 def main(path):
     d = json.load(open(path, encoding="utf-8"))
     links = json.load(open(ROOT / "site/links.json", encoding="utf-8"))
@@ -401,6 +432,7 @@ def main(path):
         if political:
             href = POLITICS_AUTHOR_PAGE[lang]
             href in body or warns.append(f"{lang.upper()}: link to Ms. Nikdanesh's page ({href})")
+    check_overlap(d, slug, retired, errs, warns)
     for w in warns: print("WARN ", w)
     for e in errs: print("ERROR", e)
     print("OK" if not errs else f"{len(errs)} error(s)")
