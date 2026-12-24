@@ -714,10 +714,11 @@
   },
   {
    "slug": "anxiety-before-immigration",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 6.0؛ en 9 نمایش، جایگاه 7.1",
    "queries": {},
-   "group": "control"
+   "group": "control",
+   "drafted": "2026-12-24"
   },
   {
    "slug": "iranian-american-parents-and-kids",
