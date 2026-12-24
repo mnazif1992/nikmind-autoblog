@@ -738,7 +738,7 @@
   },
   {
    "slug": "iranian-students-in-italy-stress",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 8.0؛ en 4 نمایش، جایگاه 7.2",
    "queries": {
     "fa": [
@@ -749,7 +749,8 @@
      }
     ]
    },
-   "group": "control"
+   "group": "control",
+   "drafted": "2026-12-24"
   },
   {
    "slug": "marrying-a-non-iranian",
