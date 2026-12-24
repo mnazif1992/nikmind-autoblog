@@ -706,10 +706,11 @@
   },
   {
    "slug": "culture-shock-canada",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 1؛ fa 4 نمایش، جایگاه 7.8؛ en 18 نمایش، جایگاه 3.8",
    "queries": {},
-   "group": "control"
+   "group": "control",
+   "drafted": "2026-12-24"
   },
   {
    "slug": "anxiety-before-immigration",
