@@ -722,7 +722,7 @@
   },
   {
    "slug": "iranian-american-parents-and-kids",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 3 نمایش، جایگاه 8.3؛ en 5 نمایش، جایگاه 2.4",
    "queries": {
     "fa": [
@@ -733,7 +733,8 @@
      }
     ]
    },
-   "group": "control"
+   "group": "control",
+   "drafted": "2026-12-24"
   },
   {
    "slug": "iranian-students-in-italy-stress",
