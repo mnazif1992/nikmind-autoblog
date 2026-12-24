@@ -754,10 +754,11 @@
   },
   {
    "slug": "marrying-a-non-iranian",
-   "status": "queued",
+   "status": "drafted",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 3.0؛ en 3 نمایش، جایگاه 2.3",
    "queries": {},
-   "group": "control"
+   "group": "control",
+   "drafted": "2026-12-24"
   },
   {
    "slug": "cant-see-family-visa-usa",
