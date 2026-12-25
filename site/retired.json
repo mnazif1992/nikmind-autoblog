@@ -96,7 +96,6 @@
    "community-pressure-los-angeles-iranians",
    "cost-of-living-stress-london",
    "couples-conflict-sydney",
-   "culture-shock-usa",
    "divorce-iranian-community-orange-county",
    "earthquake-anxiety-istanbul",
    "elderly-iranians-loneliness-los-angeles",
@@ -168,5 +167,5 @@
  },
  "merged_note": "Ten pages were merged by 301 on 2026-12-09 (six Nik-Negar articles in both languages, four older Persian pages). They stay on this list so the kit keeps them out of the blog index, sitemap and related blocks; their folders are in the server backup.",
  "legacy_note": "2026-12-11 (Nik-Negar 2, verdicts of the five older WordPress pages): immigrant-mental-health (0 clicks, 2 impressions), life-after-immigration (0/10) and depression-after-immigration (0/1) answer the same question as the pillar page /blog/mental-health-after-immigration/ and are out of the index until their 301 to it; online-therapy-turkey (1 click/15) stays and is judged again on 20 Dey; mental-health-after-immigration is replaced by the new pillar article (replace_legacy).",
- "merged_note_2": "2026-12-25 (Nik-Negar 3 cleanup, owner's decision of 4 Dey 1405): 37 more articles join the list in both languages, to be merged by 301 with kit/hosts/nikmind/merge-59.py together with the 22 articles that were already out of the index (59 in all): 31 low-demand articles go to the general article of the same problem or to the page of their city, country or service, and 6 \"service + city\" articles go to their city or country page. Verdicts by Search Console, 90 days to 2026-12-23 («جدول ادغام» in the review document). online-therapy-turkey is still judged on 20 Dey."
+ "merged_note_2": "2026-12-25 (Nik-Negar 3 cleanup, owner's decision of 4 Dey 1405): 37 more articles join the list in both languages, to be merged by 301 with kit/hosts/nikmind/merge-59.py together with the 22 articles that were already out of the index (59 in all): 31 low-demand articles go to the general article of the same problem or to the page of their city, country or service, and 6 \"service + city\" articles go to their city or country page. Verdicts by Search Console, 90 days to 2026-12-23 («جدول ادغام» in the review document). online-therapy-turkey is still judged on 20 Dey. The English version of culture-shock-usa is back in the index: the Persian article stays (5 clicks), and kit 1.5.5 rejects any update of an article whose version in one language is on this list (published_slugs() leaves retired posts out), which is what paused the kit on 2026-12-22 after three such drafts in a row."
 }
