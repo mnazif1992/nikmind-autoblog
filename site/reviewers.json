@@ -1,0 +1,91 @@
+{
+ "note": "Nik-Negar 3: who reads an article before it is published. A draft names one of these ids in \"reviewer\"; the label on the page is built from this file. department is empty where the clinic has not named one; nothing is invented here. \"author\": this reviewer is also the site's author of that id, so an article under their own name gets no review label.",
+ "reviewers": {
+  "meysam-nikdanesh": {
+   "name": {
+    "fa": "دکتر میثم نیک‌دانش",
+    "en": "Dr. Meysam Nikdanesh"
+   },
+   "title": {
+    "fa": "روانشناس بالینی",
+    "en": "Clinical Psychologist"
+   },
+   "url": {
+    "fa": "/therapists/meysam-nikdanesh/",
+    "en": "/en/therapists/meysam-nikdanesh/"
+   },
+   "call": "دکتر نیک‌دانش",
+   "department": {
+    "fa": "دپارتمان درمان فردی"
+   },
+   "author": "main"
+  },
+  "zeinab-nikdanesh": {
+   "name": {
+    "fa": "زینب نیک‌دانش",
+    "en": "Zeinab Nikdanesh"
+   },
+   "title": {
+    "fa": "روانشناس شخصیت",
+    "en": "Personality Psychologist"
+   },
+   "url": {
+    "fa": "/therapists/zeinab-nikdanesh/",
+    "en": "/en/therapists/zeinab-nikdanesh/"
+   },
+   "call": "خانم نیک‌دانش",
+   "author": "zeynab"
+  },
+  "sadaf-mafhoom": {
+   "name": {
+    "fa": "دکتر صدف مفهوم",
+    "en": "Dr. Sadaf Mafhoom"
+   },
+   "title": {
+    "fa": "زوج‌درمانگر",
+    "en": "Couples Therapist"
+   },
+   "url": {
+    "fa": "/therapists/sadaf-mafhoom/",
+    "en": "/en/therapists/sadaf-mafhoom/"
+   },
+   "call": "دکتر مفهوم",
+   "department": {
+    "fa": "دپارتمان زوج‌درمانی"
+   }
+  },
+  "zahra-rezazadeh": {
+   "name": {
+    "fa": "دکتر زهرا رضازاده",
+    "en": "Dr. Zahra Rezazadeh"
+   },
+   "title": {
+    "fa": "روان‌درمانگر",
+    "en": "Psychotherapist"
+   },
+   "url": {
+    "fa": "/therapists/zahra-rezazadeh/",
+    "en": "/en/therapists/zahra-rezazadeh/"
+   },
+   "call": "دکتر رضازاده",
+   "department": {
+    "fa": "دپارتمان کودک و نوجوان"
+   }
+  },
+  "mahsa-naseri": {
+   "name": {
+    "fa": "دکتر مهسا ناصری",
+    "en": "Dr. Mahsa Naseri"
+   },
+   "title": {
+    "fa": "روانپزشک",
+    "en": "Psychiatrist"
+   },
+   "url": {
+    "fa": "/therapists/mahsa-naseri/",
+    "en": "/en/therapists/mahsa-naseri/"
+   },
+   "call": "دکتر ناصری"
+  }
+ }
+}

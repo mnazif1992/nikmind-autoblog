@@ -1,14 +1,17 @@
 {
- "note": "Publish times (Tehran) used by the website server for approved new articles (updates go live when they arrive). Nik-Negar 2: exact times (no random shift), the \"✍️ new article\" button closed until 2027-01-10 (20 Dey 1405), a weekly report on Saturdays. 'announce' is sent once to the team with the change message.",
- "posts_per_day": 1,
+ "note": "Read by the Nik-Negar kit on iranian.nikmindclinic.com (1.6.0+). Nik-Negar 3 (owner, 4 Dey 1405): review_first true = no article, new or rewrite, goes live before the therapist named in the draft said yes and a person approved the photo (buttons in Telegram). Rewrites go live at that moment; a new article at the next publish time (Tehran), at most new_per_week in any 7 days and not before new_articles_closed_until. min_words = shortest text the server accepts.",
+ "review_first": true,
+ "new_per_week": 1,
+ "new_articles_closed_until": "2027-01-02",
  "publish_slots": [
   "10:10"
  ],
- "announce": "*نیک‌نگار ۲ شروع شد*\nاز فردا هر روز تا ۵ مقاله‌ی منتشرشده با استاندارد تازه بازنویسی می‌شود: جواب کوتاه بالای مقاله، منبع معتبر برای هر ادعا با فهرست «منابع» آخر مقاله، و تاریخ به‌روزرسانی روی صفحه. این به‌روزرسانی‌ها به نام «تحریریه نیک‌مایند» و بدون تأیید منتشر می‌شوند؛ اگر یکی را نپسندیدید، دکمه‌ی «↩️ برگردان» زیر پیامش نسخه‌ی قبلی را همان لحظه برمی‌گرداند.\nدکمه‌ی «✍️ مقاله‌ی جدید» تا ۲۰ دی بسته است. مقاله‌ی تازه (ماهانه‌ی روانشناسی سیاسی و دگرباشان) مثل قبل منتظر تأیید می‌ماند. شنبه‌ها گزارش هفتگی می‌آید.",
  "slot_jitter_minutes": [
   0,
   0
  ],
- "new_articles_closed_until": "2027-01-10",
+ "posts_per_day": 1,
+ "min_words": 350,
+ "auto_update_bylines": [],
  "weekly_report": true
 }

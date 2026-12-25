@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Checks a draft JSON against the Nik-Negar 2 standard (plus the rules the server enforces).
+"""Checks a draft JSON against the Nik-Negar 3 standard (plus the rules the server enforces).
 Usage: python3 tools/check.py drafts/2026-12-12-some-slug.json   -> exit 0 if OK, prints problems otherwise.
 
 Nik-Negar 2 (owner's decisions of 18 Azar 1405, «طرح نیک‌نگار ۲»): a short answer box, sources for every clinical or
 statistical claim (at least 2, ranked), a numbered source list that the server opens, the editorial byline, length by
 question type, no keyword stuffing, no stock headings."""
-import json, re, sys, html, pathlib, glob, os
+import json, re, sys, html, pathlib, glob, os, hashlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ALLOWED = {"p", "h2", "h3", "h4", "ul", "ol", "li", "strong", "em", "b", "i", "a", "blockquote", "br", "table", "thead", "tbody", "tr", "th", "td"}
@@ -62,8 +62,13 @@ CLINICAL_WORDS = {
 HIGH_RISK = {"fa": ["افسردگی", "خودکشی", "آسیب به خود", "پانیک", "حمله‌ی هراس", "سوگ", "اضطراب شدید", "ناامیدی", "تروما"],
              "en": ["depression", "suicid", "self-harm", "panic", "grief", "hopeless", "trauma"]}
 EMERGENCY = re.compile(r"(۱۱۲|۹۱۱|۹۹۹|۰۰۰|۱۱۱|۹۸۸|۱۱۳|\b112\b|\b911\b|\b999\b|\b000\b|\b111\b|\b988\b|\b113\b|13 ?11 ?14|۱۳ ?۱۱ ?۱۴|116 ?123|۱۱۶ ?۱۲۳|اورژانس|emergency)", re.I)
-TYPE_WORDS = {"definition": (900, 1300), "place": (900, 1400), "pillar": (2500, 4000)}
+# Nik-Negar 3 (4 Dey 1405): the length follows the question. MIN_WORDS is only a floor against an empty page; nobody pads up to a number.
+MIN_WORDS = 350
+TYPE_WORDS = {"definition": (450, 1300), "place": (450, 1400), "pillar": (1800, 4000)}
 WORD_SLACK = 150      # the English version and edge cases: a warning inside the slack, an error beyond it
+KEYWORD_MAX = 8       # the exact main keyword in the body; forced repetition lowers visibility in chatbots
+# Headings of the «… یعنی وقت مراجعه است» family: they were on dozens of articles, only with another symptom in front
+TIRED_HEADING = {"fa": re.compile(r"یعنی وقت|وقت مراجعه|وقت کمک"), "en": re.compile(r"\bmeans? it'?s time\b|\btime to (get|seek) help\b", re.I)}
 
 LGBTQ_HUBS = {"/lgbtq/", "/lgbtq/coming-out-to-family/", "/lgbtq/relationships/", "/lgbtq/gender-identity/",
               "/lgbtq/shame-and-guilt/", "/lgbtq/mixed-orientation-marriage/", "/lgbtq/loneliness-abroad/", "/lgbtq/for-parents/"}
@@ -181,8 +186,10 @@ def check_lang(lang, a, d, slug, links, arts, retired, errs, warns):
     t = text(body)
     wc = words(t)
     lo, hi = TYPE_WORDS.get(d.get("question_type"), (900, 1400))
-    if wc < 900 or wc > hi + WORD_SLACK * (3 if d.get("question_type") == "pillar" else 1): errs.append(P + f"{wc} words ({lo}–{hi} for {d.get('question_type')}; server min 900)")
-    elif not lo <= wc <= hi: warns.append(P + f"{wc} words (aim for {lo}–{hi} for {d.get('question_type')})")
+    if wc < MIN_WORDS or wc > hi + WORD_SLACK * (3 if d.get("question_type") == "pillar" else 1): errs.append(P + f"{wc} words (at least {MIN_WORDS}, at most {hi} for {d.get('question_type')})")
+    elif not lo <= wc <= hi: warns.append(P + f"{wc} words (usual for {d.get('question_type')}: {lo}–{hi}; keep it if the question is fully answered)")
+    n = norm(t).count(kw)
+    n <= KEYWORD_MAX or errs.append(P + f"the main keyword is {n} times in the body (max {KEYWORD_MAX}) — say it the way people talk")
 
     # first paragraph: no stock scene, no signposting, and it does not repeat the short answer
     m = re.search(r"<p>(.*?)</p>", body, re.S)
@@ -198,9 +205,13 @@ def check_lang(lang, a, d, slug, links, arts, retired, errs, warns):
 
     h2 = [text(x) for x in re.findall(r"<h2>(.*?)</h2>", body, re.S)]
     h23 = h2 + [text(x) for x in re.findall(r"<h3>(.*?)</h3>", body, re.S)]
-    len(h2) >= 3 or errs.append(P + f"only {len(h2)} H2")
+    len(h2) >= 2 or errs.append(P + f"only {len(h2)} H2")
     for h in h23:
         if norm(h).strip(" ؟?.:!") in [norm(x) for x in STOCK_HEADINGS[lang]]: errs.append(P + f"stock heading «{h}» — say something specific about this topic")
+        if TIRED_HEADING[lang].search(h): errs.append(P + f"heading «{h}»: the «… means it is time for help» pattern is worn out — name what the reader should do or say")
+    for h in h2:
+        other = heading_owner(lang, h, slug, retired)
+        if other: errs.append(P + f"heading «{h}» is also in /blog/{other}/ — write one of this article's own")
 
     clinical = bool(d.get("clinical"))
     if clinical:
@@ -239,7 +250,7 @@ def check_lang(lang, a, d, slug, links, arts, retired, errs, warns):
             errs.append(P + f"a percentage without a source in the same paragraph: «{bt[:60]}…»")
 
     faq = a.get("faq") or []
-    (len(faq) == 0 or 3 <= len(faq) <= 5) or errs.append(P + "FAQ needs 3–5 items")
+    len(faq) <= 6 or errs.append(P + "FAQ has more than 6 items — only questions people really ask")
     if lang == "en":
         prose = " ".join([a["title"], a["seo_title"], a["meta_description"], a["excerpt"], sa, t]
                          + [str(x.get("q", "")) + " " + str(x.get("a", "")) for x in faq if isinstance(x, dict)])
@@ -320,6 +331,75 @@ def check_overlap(d, slug, retired, errs, warns):
             elif r > OVERLAP_WARN: warns.append(f"{lang.upper()}: {r:.0%} of the phrases are the same as /blog/{s}/")
 
 
+def newest_drafts(slug, retired):
+    """slug => newest draft of every other article that is still on the blog"""
+    out = {}
+    for f in sorted(glob.glob(str(ROOT / "drafts" / "*.json"))):
+        try: o = json.load(open(f, encoding="utf-8"))
+        except Exception: continue
+        if o.get("slug") and o["slug"] != slug and o["slug"] not in retired.get("fa", []): out[o["slug"]] = o
+    return out
+
+_HEADS = {}
+def heading_owner(lang, h, slug, retired):
+    if lang not in _HEADS:
+        _HEADS[lang] = {}
+        for s, o in newest_drafts(slug, retired).items():
+            for x in re.findall(r"<h2>(.*?)</h2>", str((o.get(lang) or {}).get("body_html") or ""), re.S): _HEADS[lang].setdefault(norm(text(x)).strip(" ؟?.:!"), s)
+    return _HEADS[lang].get(norm(text(h)).strip(" ؟?.:!"))
+
+def image_size(b):
+    """(width, height) of a JPEG, PNG or WebP, without any library"""
+    if b[:8] == b"\x89PNG\r\n\x1a\n": return int.from_bytes(b[16:20], "big"), int.from_bytes(b[20:24], "big")
+    if b[:4] == b"RIFF" and b[8:12] == b"WEBP":
+        if b[12:16] == b"VP8X": return 1 + int.from_bytes(b[24:27], "little"), 1 + int.from_bytes(b[27:30], "little")
+        if b[12:16] == b"VP8 ": return int.from_bytes(b[26:28], "little") & 0x3fff, int.from_bytes(b[28:30], "little") & 0x3fff
+        if b[12:16] == b"VP8L": v = int.from_bytes(b[21:25], "little"); return (v & 0x3fff) + 1, ((v >> 14) & 0x3fff) + 1
+    if b[:2] == b"\xff\xd8":
+        i = 2
+        while i + 9 < len(b):
+            if b[i] != 0xff: i += 1; continue
+            m = b[i + 1]
+            if 0xc0 <= m <= 0xcf and m not in (0xc4, 0xc8, 0xcc): return int.from_bytes(b[i + 7:i + 9], "big"), int.from_bytes(b[i + 5:i + 7], "big")
+            i += 2 if m in (0xff, 0x01) or 0xd0 <= m <= 0xd9 else 2 + int.from_bytes(b[i + 2:i + 4], "big")
+    return None
+
+def check_cover(d, path, errs, warns):
+    """The photo is made and looked at before the draft is sent; the server never picks a stock photo any more."""
+    f = str(d.get("cover_file") or "")
+    if not f: errs.append('cover_file missing: "covers/<slug>.jpg" — make the photo, look at it, commit it with the draft (guide: «عکس کاور»)'); return
+    if not re.fullmatch(r"covers/[a-z0-9-]+\.(jpg|jpeg|png|webp)", f): errs.append(f"cover_file: must be covers/<name>.jpg, not {f}"); return
+    p = ROOT / f
+    if not p.is_file(): errs.append(f"cover_file: {f} is not in the repo"); return
+    b = p.read_bytes(); sz = image_size(b)
+    if not sz: errs.append(f"cover_file: {f} is not a readable JPEG, PNG or WebP"); return
+    if sz[0] < 1200 or sz[1] < 700 or not 1.3 <= sz[0] / sz[1] <= 1.8: errs.append(f"cover_file: {sz[0]}×{sz[1]} — a landscape photo of at least 1200×800 (3:2) is needed")
+    if len(b) > 1_500_000: errs.append(f"cover_file: {len(b) // 1000} KB — at most 1500 KB")
+    h = hashlib.md5(b).hexdigest()
+    for o in sorted(glob.glob(str(ROOT / "covers" / "*"))):
+        if os.path.basename(o) == p.name or hashlib.md5(open(o, "rb").read()).hexdigest() != h: continue
+        errs.append(f"cover_file: the same photo as covers/{os.path.basename(o)}"); break
+    for o in sorted(glob.glob(str(ROOT / "drafts" / "*.json"))):
+        if os.path.basename(o) == os.path.basename(path): continue
+        try: x = json.load(open(o, encoding="utf-8"))
+        except Exception: continue
+        if x.get("cover_file") == f and x.get("slug") != d.get("slug"): errs.append(f"cover_file: already the photo of /blog/{x.get('slug')}/"); break
+
+def check_review(d, new, errs, warns):
+    """Every article names the therapist who reads it before it goes live; a new one also carries a therapist's real answer."""
+    try: people = json.load(open(ROOT / "site/reviewers.json", encoding="utf-8"))["reviewers"]
+    except Exception: people = {}
+    if d.get("reviewer") not in people: errs.append('reviewer: one of the ids in site/reviewers.json (guide: «بازبین»)')
+    if not new: return
+    dem = d.get("demand") if isinstance(d.get("demand"), dict) else {}
+    if not str(dem.get("query") or "").strip() or not isinstance(dem.get("impressions"), int) or dem["impressions"] < 1 or not str(dem.get("source") or "").strip():
+        errs.append('new article: "demand": {"query": …, "impressions": <number>, "source": "site/gsc/<file>"} — a real search from Search Console; without one the article is not written')
+    note = d.get("therapist_note") if isinstance(d.get("therapist_note"), dict) else {}
+    words_ = text(str(note.get("text") or ""))
+    if note.get("from") not in people or len(words_.split()) < 12: errs.append('new article: "therapist_note": {"from": <reviewer id>, "text": …} — the therapist\'s own answer from topics.json, word for word')
+    elif norm(words_) not in norm(text(str((d.get("fa") or {}).get("body_html") or ""))): errs.append("therapist_note: the therapist's words are not in the Persian text exactly as they were given")
+
+
 def main(path):
     d = json.load(open(path, encoding="utf-8"))
     links = json.load(open(ROOT / "site/links.json", encoding="utf-8"))
@@ -339,9 +419,11 @@ def main(path):
     elif d.get("replace_legacy"):
         any(l["url"] == f"/blog/{slug}/" for l in links["fa"]) or errs.append("replace_legacy: /blog/<slug>/ must be an old page listed in site/links.json")
     else:
-        if any(x.get("slug") == slug for x in arts): errs.append("slug already drafted before")
+        if any(x.get("slug") == slug for x in arts) and not re.search(r"-r\d+\.json$", path): errs.append("slug already drafted before")
         check_repeat(slug, arts, links, errs, warns)
-    pathlib.Path(path).name.endswith(f"-{slug}.json") or errs.append("file name must be YYYY-MM-DD-<slug>.json")
+    re.fullmatch(r"\d{4}-\d{2}-\d{2}-" + re.escape(slug) + r"(-r\d+)?\.json", pathlib.Path(path).name) or errs.append("file name must be YYYY-MM-DD-<slug>.json, or YYYY-MM-DD-<slug>-r2.json for the next version")
+    check_cover(d, path, errs, warns)
+    check_review(d, not update and not d.get("replace_legacy"), errs, warns)
 
     d.get("question_type") in TYPE_WORDS or errs.append('question_type must be "definition", "place" or "pillar" (sets the length)')
     isinstance(d.get("clinical"), bool) or errs.append('clinical must be true or false (true for anything about symptoms, conditions, treatment or when to get help)')
@@ -351,17 +433,9 @@ def main(path):
             hits = [w for w in CLINICAL_WORDS[lang] if norm(w) in norm(text(str(a.get("body_html", ""))))]
             if len(hits) >= 2: errs.append(f'{lang.upper()}: the text talks about {", ".join(hits[:3])} — "clinical" must be true (when in doubt, clinical)'); break
 
-    iq = d.get("image_queries")
-    new_cover = bool(d.get("new_cover"))
-    if update and not new_cover: iq = d.get("image_queries") or ["kept cover", "kept cover"]
-    if not (isinstance(iq, list) and 2 <= len(iq) <= 3 and all(isinstance(q, str) and 2 <= len(q.split()) <= 5 and q.isascii() for q in iq)):
-        errs.append("image_queries must be 2–3 short English phrases")
-    elif any(w in " ".join(iq).lower() for w in ["iranian", "persian", "anxiety", "depression", "therapy", "suicide", "crying"]):
-        errs.append("image_queries: use concrete visual scenes, not abstract/sensitive words")
     ip = d.get("image_prompt")
-    if update and not new_cover and not ip: ip = None
-    elif not isinstance(ip, str) or not ip.strip():
-        errs.append("image_prompt missing: 1–3 English sentences describing this article's cover scene")
+    if not isinstance(ip, str) or not ip.strip():
+        errs.append("image_prompt missing: the 1–3 English sentences the cover photo was made from")
     else:
         n = len(ip.split())
         if not ip.isascii(): errs.append("image_prompt must be English")
@@ -379,8 +453,10 @@ def main(path):
         mine = grams(ip)
         for f in sorted(glob.glob(str(ROOT / "drafts" / "*.json")))[-40:]:
             if os.path.basename(f) == os.path.basename(path): continue
-            try: other = json.load(open(f, encoding="utf-8")).get("image_prompt") or ""
+            try: o = json.load(open(f, encoding="utf-8"))
             except Exception: continue
+            if o.get("slug") == slug: continue                      # an earlier version of this very article
+            other = o.get("image_prompt") or ""
             g = grams(other)
             if mine and g and len(mine & g) / min(len(mine), len(g)) > 0.3:
                 errs.append("image_prompt is too close to the cover of " + os.path.basename(f) + "; describe a different scene"); break
