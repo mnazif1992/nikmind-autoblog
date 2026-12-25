@@ -1,0 +1,140 @@
+{
+    "note": "Written by the website server; do not edit. fixes = write the next version (or make the photo); refused = drafts the server did not accept, with the reason; set_aside = a person dropped it, do not send it again.",
+    "kit": "1.6.0",
+    "paused": false,
+    "fixes": [],
+    "refused": [
+        {
+            "file": "2026-12-11-farsi-therapist-toronto-vancouver.json",
+            "slug": "",
+            "errors": [
+                "EN: word count 899 (900–4500)"
+            ],
+            "at": "2026-12-11T21:56:03+03:30"
+        },
+        {
+            "file": "2026-12-14-anxiety-after-immigration.json",
+            "slug": "",
+            "errors": [
+                "FA: source page not found (404): https://www.nice.org.uk/guidance/cg113/chapter/Key-priorities-",
+                "EN: source page not found (404): https://www.nice.org.uk/guidance/cg113/chapter/Key-priorities-"
+            ],
+            "at": "2026-12-14T12:03:03+03:30"
+        },
+        {
+            "file": "2026-12-15-culture-shock-usa.json",
+            "slug": "",
+            "errors": [
+                "EN: update_of — no published article /culture-shock-usa/"
+            ],
+            "at": "2026-12-15T12:05:02+03:30"
+        },
+        {
+            "file": "2026-12-18-caring-for-aging-parents-in-the-us.json",
+            "slug": "",
+            "errors": [
+                "FA: source page not found (404): https://www.cdc.gov/aging/caregiving/caregiver-brief.html",
+                "EN: source page not found (404): https://www.cdc.gov/aging/caregiving/caregiver-brief.html"
+            ],
+            "at": "2026-12-18T12:04:18+03:30"
+        },
+        {
+            "file": "2026-12-19-auslanderbehorde-stress-germany.json",
+            "slug": "",
+            "errors": [
+                "FA: source page not found (404): https://www.nice.org.uk/guidance/cg113/chapter/Key-priorities-",
+                "EN: source page not found (404): https://www.nice.org.uk/guidance/cg113/chapter/Key-priorities-"
+            ],
+            "at": "2026-12-19T12:08:04+03:30"
+        },
+        {
+            "file": "2026-12-19-loneliness-after-moving-to-perth.json",
+            "slug": "",
+            "errors": [
+                "FA: source page not found (404): https://www.healthdirect.gov.au/loneliness-isolation-mental",
+                "EN: source page not found (404): https://www.healthdirect.gov.au/loneliness-isolation-mental"
+            ],
+            "at": "2026-12-19T12:08:12+03:30"
+        },
+        {
+            "file": "2026-12-19-persian-psychologist-australia.json",
+            "slug": "",
+            "errors": [
+                "EN: update_of — no published article /persian-psychologist-australia/"
+            ],
+            "at": "2026-12-19T12:08:13+03:30"
+        },
+        {
+            "file": "2026-12-20-winter-blues-melbourne.json",
+            "slug": "",
+            "errors": [
+                "EN: update_of — no published article /winter-blues-melbourne/"
+            ],
+            "at": "2026-12-20T12:03:24+03:30"
+        },
+        {
+            "file": "2026-12-21-turkey-residence-permit-stress.json",
+            "slug": "",
+            "errors": [
+                "EN: update_of — no published article /turkey-residence-permit-stress/"
+            ],
+            "at": "2026-12-21T12:11:33+03:30"
+        },
+        {
+            "file": "2026-12-22-hurricane-anxiety-houston.json",
+            "slug": "",
+            "errors": [
+                "EN: update_of — no published article /hurricane-anxiety-houston/"
+            ],
+            "at": "2026-12-22T12:13:02+03:30"
+        },
+        {
+            "file": "2026-12-22-living-in-limbo-armenia.json",
+            "slug": "",
+            "errors": [
+                "EN: update_of — no published article /living-in-limbo-armenia/"
+            ],
+            "at": "2026-12-22T12:13:03+03:30"
+        },
+        {
+            "file": "2026-12-23-r2-culture-shock-usa.json",
+            "slug": "",
+            "errors": [
+                "FA: word count 893 (900–4500)"
+            ],
+            "at": "2026-12-25T12:18:14+03:30"
+        },
+        {
+            "file": "2026-12-25-anxiety-after-immigration.json",
+            "slug": "",
+            "errors": [
+                "FA: source page not found (404): https://www.nice.org.uk/guidance/cg113/chapter/Key-priorities-",
+                "EN: source page not found (404): https://www.nice.org.uk/guidance/cg113/chapter/Key-priorities-"
+            ],
+            "at": "2026-12-25T12:33:03+03:30"
+        },
+        {
+            "file": "2026-12-25-r2-anxiety-after-immigration.json",
+            "slug": "",
+            "errors": [
+                "FA: source page not found (404): https://www.nice.org.uk/guidance/cg113/chapter/Key-priorities-for-implementation",
+                "EN: source page not found (404): https://www.nice.org.uk/guidance/cg113/chapter/Key-priorities-for-implementation"
+            ],
+            "at": "2026-12-25T13:08:03+03:30"
+        },
+        {
+            "file": "2026-12-25-r3-anxiety-after-immigration.json",
+            "slug": "",
+            "errors": [
+                "FA: source page not found (404): https://www.nice.org.uk/guidance/cg113/chapter/Key-priorities-for-implementation",
+                "EN: source page not found (404): https://www.nice.org.uk/guidance/cg113/chapter/Key-priorities-for-implementation"
+            ],
+            "at": "2026-12-25T14:03:03+03:30"
+        }
+    ],
+    "waiting": [],
+    "set_aside": [],
+    "queued": [],
+    "last_new_article": "2026-12-12",
+    "updated": "2026-12-25T19:21:03+03:30"
+}
