@@ -7,8 +7,9 @@ declare(strict_types=1);
 function clusters(): array { return (array)site('clusters', ['general' => 'عمومی']); }
 
 function gh_can_write(): bool { return defined('GH_TOKEN') && (bool)preg_match('/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/', GH_TOKEN); }
+function gh_base(): string { return rtrim((string)site('github_api', 'https://api.github.com'), '/'); }
 function gh_api(string $method, string $path, ?array $body = null): array {
-    $c = curl_init('https://api.github.com/repos/' . GITHUB_REPO . $path);
+    $c = curl_init(gh_base() . '/repos/' . GITHUB_REPO . $path);
     $h = ['Accept: application/vnd.github+json', 'X-GitHub-Api-Version: 2022-11-28', 'User-Agent: nik-negar/' . KIT_VERSION];
     if (gh_can_write()) $h[] = 'Authorization: Bearer ' . GH_TOKEN;
     $opt = [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 30, CURLOPT_CUSTOMREQUEST => $method, CURLOPT_HTTPHEADER => $h];

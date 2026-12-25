@@ -116,6 +116,7 @@ function members_buttons(array $s): array {
 
 /* ---------------- welcome + catching up a new member ---------------- */
 function welcome_text(array $s): string {
+    if (review_first()) return review_welcome($s);
     $host = (string)parse_url(SITE, PHP_URL_HOST);
     $labels = array_map(fn($l) => L($l)['label'], langs());
     $langTxt = count($labels) > 1 ? implode(' و ', $labels) : $labels[0];
@@ -165,6 +166,10 @@ function resend_open_drafts(array &$s, int $cid): void {
         $a = json_decode((string)@file_get_contents(AB . "/drafts/$key.json"), true);
         if (!is_array($a)) continue;
         if ($n === 0) tg('sendMessage', ['chat_id' => $cid, 'text' => 'پیش‌نویس‌هایی که الان باز هستند 👇']);
+        if (review_first() && !empty($d['reviewer'])) {
+            if ($st === 'pending') review_send($s, (string)$key, $a, [$cid]); else review_send_queued($s, (string)$key, $a, $cid);
+            $n++; continue;
+        }
         $r = tg('sendMessage', ['chat_id' => $cid, 'parse_mode' => 'HTML', 'disable_web_page_preview' => true,
             'text' => draft_msg($s, $a, $st === 'queued'), 'reply_markup' => ['inline_keyboard' => draft_buttons((string)$key, $st, byline_of($a))]]);
         if ($r) $s['drafts'][$key]['msgs'][] = [$cid, $r['result']['message_id']];

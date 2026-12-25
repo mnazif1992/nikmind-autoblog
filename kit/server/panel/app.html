@@ -461,7 +461,8 @@ function render() {
   $('cPending').textContent = fa(nP); $('cQueued').textContent = fa(nQ); $('cPublished').textContent = fa(nD);
   $('heroHead').textContent = S.paused ? '⏸ نیک‌نگار فعلاً متوقف است'
     : nP ? fa(nP) + ' پیش‌نویس منتظر نگاه توست' : nQ ? 'همه‌چیز مرتب است؛ ' + fa(nQ) + ' مقاله در صف انتشار' : 'همه‌چیز مرتب است';
-  $('heroNote').textContent = S.auto ? 'حالت خودکار روشن است؛ پیش‌نویس‌ها بدون تأیید در نوبت منتشر می‌شوند.'
+  { const box = $('auto').closest('.item'); if (box) box.style.display = S.review ? 'none' : ''; }
+  $('heroNote').textContent = S.review ? 'هر مقاله فقط با تأیید بازبین و تأیید عکس منتشر می‌شود.' : S.auto ? 'حالت خودکار روشن است؛ پیش‌نویس‌ها بدون تأیید در نوبت منتشر می‌شوند.'
     : 'حالت بازبینی: هر مقاله فقط بعد از تأیید تو منتشر می‌شود.';
   $('next').innerHTML = 'انتشار بعدی: <b>' + esc(S.next) + '</b>' + (S.write_pending ? ' · ' + fa(S.write_pending) + ' مقاله در حال نوشتن' : '');
   $('auto').checked = !!S.auto; $('active').checked = !S.paused;
@@ -487,9 +488,12 @@ function card(i) {
   const when = i.at ? new Date(i.at).toLocaleString('fa-IR', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }) : '';
   const g = (a, ic, t, cls) => '<button class="ghost ' + (cls || '') + '" data-a="' + a + '" data-k="' + i.key + '"><svg><use href="#i-' + ic + '"/></svg>' + t + '</button>';
   let acts = '';
-  if (i.status === 'pending') acts = '<button class="primary" data-a="publish" data-k="' + i.key + '"><svg><use href="#i-send"/></svg>انتشار همین حالا</button>'
+  if (i.status === 'pending' && S.review) acts = (i.need_ok ? '<button class="primary" data-a="review_ok" data-k="' + i.key + '"><svg><use href="#i-send"/></svg>بازبین تأیید کرد</button>' : '')
+    + '<div class="row3' + (i.need_photo_ok ? '' : ' row2') + '">' + (i.need_photo_ok ? g('photo_ok', 'image', 'عکس خوب است') : '') + g('photos', 'image', 'انتخاب عکس') + g('reject', 'x', 'کنار بگذار', 'red') + '</div>';
+  else if (i.status === 'pending') acts = '<button class="primary" data-a="publish" data-k="' + i.key + '"><svg><use href="#i-send"/></svg>انتشار همین حالا</button>'
     + '<div class="row3">' + g('approve', 'clock', 'در نوبت') + g('photos', 'image', 'انتخاب عکس') + g('reject', 'x', 'رد', 'red') + '</div>';
-  if (i.status === 'queued') acts = '<button class="primary" data-a="publish" data-k="' + i.key + '"><svg><use href="#i-send"/></svg>انتشار همین حالا</button>'
+  if (i.status === 'queued' && S.review) acts = '<div class="row3 row2">' + g('review_back', 'clock', 'از نوبت بیرون بیاید') + g('photos', 'image', 'انتخاب عکس') + '</div>';
+  else if (i.status === 'queued') acts = '<button class="primary" data-a="publish" data-k="' + i.key + '"><svg><use href="#i-send"/></svg>انتشار همین حالا</button>'
     + '<div class="row3 row2">' + g('photos', 'image', 'انتخاب عکس') + g('reject', 'x', 'رد', 'red') + '</div>';
   acts += i.status === 'published'
     ? '<div class="row3">' + g('edit', 'pen', 'ویرایش متن') + g('photos', 'image', 'انتخاب عکس') + g('mycover', 'upload', 'عکس خودم') + '</div>'
@@ -501,6 +505,7 @@ function card(i) {
   return '<article class="post">'
     + '<div class="cover" style="background-image:url(\'' + esc(i.cover) + '\')"><span class="badge ' + i.status + '">' + label + '</span><span class="when">' + when + '</span></div>'
     + '<div class="pbody"><h3>' + esc(i.title) + '</h3>' + (i.title2 ? '<p class="en" dir="auto">' + esc(i.title2) + '</p>' : '')
+    + (i.review_state ? '<p class="en" dir="rtl">🩺 ' + esc(i.reviewer) + ' · ' + esc(i.review_state) + '</p>' : '')
     + '<div class="chips"><span class="chip">' + fa(i.words) + ' کلمه</span><span class="chip">' + esc(i.kw) + '</span></div>'
     + '<div class="links">' + (i.links || []).map((l, n) => '<a href="' + esc(l.url) + '" data-link>' + (n ? esc(l.label) : (i.status === 'published' ? 'مقاله' : 'پیش‌نمایش') + ' ' + esc(l.label)) + '</a>').join('') + '</div>'
     + by + acts + '</div></article>';
@@ -601,8 +606,9 @@ document.addEventListener('click', async e => {
   if (a === 'photos') { openPhotos(key); return; }
   if (a === 'mycover') { pickPhoto('cover', key); return; }
   if (a === 'publish' && !(await ask('همین حالا روی سایت منتشر شود؟'))) return;
+  if (a === 'review_ok' && !(await ask('بازبین این متن را خوانده و تأیید کرده است؟ نامش بالای مقاله می‌آید.'))) return;
   if (a === 'reject' && !(await ask('این مقاله رد شود و پیش‌نمایشش از سایت برداشته شود؟'))) return;
-  act(a, { key }, { publish: 'منتشر شد ✅', approve: 'رفت در صف انتشار', reject: 'رد شد', cover: 'عکس عوض شد' }[a]);
+  act(a, { key }, { review_ok: 'ثبت شد ✅', review_back: 'از نوبت بیرون آمد', photo_ok: 'عکس تأیید شد ✅', publish: 'منتشر شد ✅', approve: 'رفت در صف انتشار', reject: 'رد شد', cover: 'عکس عوض شد' }[a]);
 });
 $('auto').addEventListener('change', async e => {
   const on = e.target.checked;

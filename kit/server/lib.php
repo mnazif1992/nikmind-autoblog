@@ -214,10 +214,10 @@ function panel_token_uid(string $t): int {
 }
 function tg(string $method, array $params): ?array {
     if (TG_BOT_TOKEN === '' || str_contains(TG_BOT_TOKEN, 'PASTE')) return null;
-    $base = 'https://api.telegram.org/bot';
+    $base = rtrim((string)site('telegram_api', 'https://api.telegram.org'), '/') . '/bot';
     if (messenger() === 'bale') {
         if (in_array($method, BALE_SKIP, true)) return null;
-        $base = 'https://tapi.bale.ai/bot';
+        $base = rtrim((string)site('bale_api', 'https://tapi.bale.ai'), '/') . '/bot';
         foreach (['text', 'caption'] as $k) if (isset($params[$k]) && ($params['parse_mode'] ?? '') === 'HTML') $params[$k] = html_to_bale((string)$params[$k]);
         unset($params['parse_mode'], $params['disable_web_page_preview'], $params['disable_notification'], $params['is_persistent']);
     }
@@ -285,7 +285,7 @@ function heading_id(string $text): string {
     return trim(preg_replace('/\s+/u', '-', $t), '-');
 }
 function word_count(string $html): int {
-    $t = trim(preg_replace('/\s+/u', ' ', strip_tags($html)));
+    $t = trim(preg_replace('/\s+/u', ' ', strip_tags(str_replace('<', ' <', $html))));   // "…</h2><p>…" is two words, not one
     return $t === '' ? 0 : count(explode(' ', $t));
 }
 function kw_in(string $needle, string $hay): bool {
@@ -422,10 +422,12 @@ function prepare_lang(string $lang, array $a, string $slug, string $date, array 
     $body = sanitize_body($a['body_html'], $errors);
     $wc = word_count($body);
     $maxW = (int)site('max_words', 4500);              // a pillar page runs to about 4,000 words
-    if ($wc < $Lc['min_words'] || $wc > $maxW) $errors[] = $P . "word count $wc ({$Lc['min_words']}–$maxW)";
+    $minW = (int)site('min_words', 0) ?: (int)$Lc['min_words'];      // site/schedule.json may lower it: the length follows the question, not a quota
+    if ($wc < $minW || $wc > $maxW) $errors[] = $P . "word count $wc ($minW–$maxW)";
     if (!kw_in($a['primary_keyword'], $a['short_answer'] . ' ' . mb_substr(strip_tags($body), 0, 900))) $errors[] = $P . 'primary keyword not in the opening paragraphs';
     preg_match_all('#<h2>(.*?)</h2>#su', $body, $hm);
-    if (count($hm[1]) < 3) $errors[] = $P . 'needs at least 3 H2';
+    $free = review_first();                             // Nik-Negar 3: no fixed number of sections or questions
+    if (count($hm[1]) < ($free ? 2 : 3)) $errors[] = $P . 'needs at least ' . ($free ? 2 : 3) . ' H2';
 
     $known = known_urls();
     $internal = 0;
@@ -447,7 +449,8 @@ function prepare_lang(string $lang, array $a, string $slug, string $date, array 
     $minInternal = (int)site('min_internal_links', 2);
     if ($internal < $minInternal) $errors[] = $P . "only $internal valid internal links (min $minInternal)";
     if (!empty($Lc['cta']) && !str_contains($body, (string)$Lc['cta'])) $errors[] = $P . "call-to-action link {$Lc['cta']} missing";
-    if ($a['faq'] && (count($a['faq']) < 3 || count($a['faq']) > 6)) $errors[] = $P . 'FAQ must have 3–6 items';
+    if (!$free && $a['faq'] && (count($a['faq']) < 3 || count($a['faq']) > 6)) $errors[] = $P . 'FAQ must have 3–6 items';
+    if ($free && count($a['faq']) > 8) $errors[] = $P . 'FAQ has more than 8 items';
 
     $toc = []; $seen = [];
     $body = preg_replace_callback('#<h2>(.*?)</h2>#su', function ($m) use (&$toc, &$seen) {
@@ -486,10 +489,10 @@ function validate_draft(array $d, array &$errors, array &$warnings): array {
     if (!preg_match('/^[a-z0-9]+(-[a-z0-9]+)*$/', $slug) || strlen($slug) > 60) $errors[] = 'bad slug';
     elseif ($upd !== '') {   // a rewrite of a published article: same address, must already be live on every language
         if ($upd !== $slug) $errors[] = 'update_of must be the same as slug';
-        else foreach (langs() as $l) if (!in_array($slug, published_slugs($l), true)) { $errors[] = strtoupper($l) . ": update_of — no published article /$slug/"; break; }
+        else foreach (langs() as $l) if (!in_array($slug, published_slugs($l), true) && !is_retired($l, $slug)) { $errors[] = strtoupper($l) . ": update_of — no published article /$slug/"; break; }
     }
     // "replace_legacy": a page that was on the site before Nik-Negar (e.g. an old WordPress page) gets this article at its address
-    else foreach (langs() as $l) if (is_dir(L($l)['dir'] . '/' . $slug) && empty($d['replace_legacy'])) { $errors[] = 'slug already exists'; break; }
+    else foreach (langs() as $l) if (is_dir(L($l)['dir'] . '/' . $slug) && empty($d['replace_legacy']) && empty($d['_next_version'])) { $errors[] = 'slug already exists'; break; }
     if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $date)) $date = date('Y-m-d');
     $cl = (string)($d['cluster'] ?? '');
     if ($cl !== '' && !array_key_exists($cl, (array)site('clusters', []))) { $warnings[] = "unknown cluster $cl"; $cl = ''; }
@@ -500,6 +503,7 @@ function validate_draft(array $d, array &$errors, array &$warnings): array {
     if (isset($d['clinical'])) $out['clinical'] = (bool)$d['clinical'];
     foreach (langs() as $lang) {
         if (!isset($d[$lang]) || !is_array($d[$lang])) { $errors[] = strtoupper($lang) . ': version missing'; continue; }
+        unset($d[$lang]['reviewed'], $d[$lang]['preview_for'], $d[$lang]['cover'], $d[$lang]['body_clean']);      // only the server sets these; a draft cannot say it was reviewed
         $out[$lang] = prepare_lang($lang, $d[$lang], $slug, $date, $errors, $warnings);
         $out[$lang]['cluster'] = $cl;
     }
@@ -531,11 +535,16 @@ function fill_alts(string $html, callable $urlOf): string {
     return $html;
 }
 
-/** The reviewer's check of an article: ['by' => author id, 'date' => Y-m-d, 'note' => text], or null. */
-function review_of(array $a): ?array {
+/** The reviewer's check of an article: who, when, their own words; or null. Since Nik-Negar 3 the name, title, department and profile
+ *  link are stored with the article; older reviews only have the author id. */
+function review_of(array $a, string $lang = ''): ?array {
     $r = $a['reviewed'] ?? null;
-    if (!is_array($r) || !preg_match('/^\d{4}-\d{2}-\d{2}$/', (string)($r['date'] ?? '')) || !in_array((string)($r['by'] ?? ''), author_ids(), true)) return null;
-    return ['by' => (string)$r['by'], 'date' => (string)$r['date'], 'note' => trim((string)($r['note'] ?? ''))];
+    if (!is_array($r) || !preg_match('/^\d{4}-\d{2}-\d{2}$/', (string)($r['date'] ?? ''))) return null;
+    $out = ['by' => (string)($r['by'] ?? ''), 'date' => (string)$r['date'], 'note' => trim((string)($r['note'] ?? '')), 'department' => (string)($r['department'] ?? '')];
+    if (($r['name'] ?? '') !== '') return $out + ['name' => (string)$r['name'], 'title' => (string)($r['title'] ?? ''), 'url' => (string)($r['url'] ?? '')];
+    if (!in_array($out['by'], author_ids(), true)) return null;
+    $i = author_info($lang ?: lang1(), $out['by']);
+    return $out + ['name' => $i['name'], 'title' => $i['title'], 'url' => $i['url']];
 }
 function render_article(string $lang, array $a, bool $live): string {
     $Lc = L($lang);
@@ -555,12 +564,11 @@ function render_article(string $lang, array $a, bool $live): string {
         'author' => !empty($x['author']) ? ['@type' => 'Person', 'name' => $x['author']] : null,
         'publisher' => !empty($x['publisher']) ? ['@type' => 'Organization', 'name' => $x['publisher']] : null,
         'datePublished' => $x['year'] ?? null]), $sources);
-    $rev = review_of($a);                                  // set only by the reviewer's own "بازبینی کردم" tap
+    $rev = review_of($a, $lang);                           // set only after a person confirmed the reviewer's yes
     $page = $url;
     if ($rev) {
-        $ri = author_info($lang, $rev['by']);
         $page = array_filter(['@type' => 'WebPage', '@id' => $url, 'url' => $url, 'lastReviewed' => $rev['date'],
-            'reviewedBy' => array_filter(['@type' => 'Person', 'name' => $ri['name'], 'url' => $ri['url'], 'jobTitle' => $ri['title']])]);
+            'reviewedBy' => array_filter(['@type' => 'Person', 'name' => $rev['name'], 'url' => $rev['url'], 'jobTitle' => $rev['title']])]);
     }
     $ld = [array_filter([
         '@context' => 'https://schema.org', '@type' => 'BlogPosting', 'headline' => $a['title'], 'description' => $a['meta_description'],
@@ -586,18 +594,21 @@ function render_article(string $lang, array $a, bool $live): string {
         $toc .= '</ol></details>';
     }
     $prose = '';
+    if (!$live && !empty($a['preview_for']))
+        $prose .= '<p class="nn-preview" style="background:#fff4d6;color:#5c4400;border-radius:12px;padding:12px 16px;margin:0 0 20px;font-size:.95em">'
+            . h($lang === 'en' ? 'Preview for review by ' . $a['preview_for'] . '. This version is not published yet.' : 'پیش‌نمایش برای بازبینی ' . $a['preview_for'] . '. این نسخه هنوز منتشر نشده است.') . '</p>';
     if (!empty($a['short_answer']))
         $prose .= '<div class="nn-answer" style="background:var(--mint-soft,#eaf6f2);border-inline-start:4px solid var(--mint,#3f9e86);border-radius:12px;padding:14px 18px;margin:0 0 24px">'
             . '<p style="margin:0 0 6px;font-weight:700">' . h($Lc['short_answer']) . '</p><p style="margin:0">' . h($a['short_answer']) . '</p></div>';
     if ($rev) {
-        $ri = author_info($lang, $rev['by']);
-        $who = $ri['url'] ? '<a href="' . h($ri['url']) . '">' . h($ri['name']) . '</a>' : h($ri['name']);
+        $who = $rev['url'] ? '<a href="' . h($rev['url']) . '">' . h($rev['name']) . '</a>' : h($rev['name']);
+        $what = implode($lang === 'en' ? ', ' : '، ', array_filter([$rev['title'], $rev['department']]));
         $prose .= '<p class="nn-reviewed" style="font-size:.92em;opacity:.85;margin:0 0 20px">' . h($Lc['reviewed']) . ' ' . $who
-            . ($ri['title'] !== '' ? ($lang === 'en' ? ', ' : '، ') . h($ri['title']) : '') . ' · <time datetime="' . h($rev['date']) . '">' . show_date($lang, $rev['date']) . '</time></p>';
+            . ($what !== '' ? ($lang === 'en' ? ', ' : '، ') . h($what) : '') . ' · <time datetime="' . h($rev['date']) . '">' . show_date($lang, $rev['date']) . '</time></p>';
     }
     $prose .= $a['body_clean'];
     if ($rev && ($rev['note'] ?? '') !== '')
-        $prose .= '<blockquote class="nn-review-note"><p><strong>' . h($Lc['reviewer_note']) . ':</strong> ' . h($rev['note']) . '</p></blockquote>';
+        $prose .= '<blockquote class="nn-review-note"><p><strong>' . h($Lc['reviewer_note'] . (review_first() && $lang !== 'en' ? '، ' . $rev['name'] : '')) . ':</strong> ' . h($rev['note']) . '</p></blockquote>';
     if ($a['faq']) {
         $prose .= '<h2 id="faq-section">' . h($Lc['faq']) . '</h2>';
         foreach ($a['faq'] as $f) $prose .= '<h3>' . h($f['q']) . '</h3><p>' . h($f['a']) . '</p>';
@@ -638,6 +649,8 @@ function render_article(string $lang, array $a, bool $live): string {
         '{{MODIFIED}}' => '<time datetime="' . $mod . '">' . show_date($lang, $mod) . '</time>',
         '{{RELATED}}' => '<!--nn:related-->' . related_cards($lang, $a['slug'], (string)($a['cluster'] ?? '')) . '<!--/nn:related-->',
     ]);
+    // templates copied from a site's own page carry the publish date in this tag; it is the date of the last change
+    $html = preg_replace('#(<meta property="article:modified_time" content=")[^"]*#', '${1}' . $isoMod, $html);
     return fill_alts($html, fn($l) => post_url($l, $a['slug']));
 }
 

@@ -97,8 +97,16 @@ if (in_array($action, ['draft_get', 'draft_save', 'upload_cover', 'upload_image'
 $res = with_state(function (array &$s) use ($action, $key, $req, $uid) {
     switch ($action) {
         case 'state': break;
-        case 'approve': approve_key($s, $key); break;
-        case 'publish': publish_key($s, $key); break;
+        case 'approve': case 'publish':
+            if (($why = review_blocks($s, $key)) !== '') return ['ok' => false, 'error' => $why];
+            if (review_first() && ($s['drafts'][$key]['status'] ?? '') === 'queued') return ['ok' => false, 'error' => 'نوبت این مقاله ' . next_new_text($s) . ' است'];
+            $action === 'approve' ? approve_key($s, $key) : publish_key($s, $key);
+            break;
+        case 'review_back': review_back($s, $key); break;
+        case 'review_ok': case 'photo_ok':                                        // the same two answers as the buttons in the messenger
+            if (!review_open($s, $key)) return ['ok' => false, 'error' => 'این مقاله دیگر منتظر بازبینی نیست'];
+            $action === 'review_ok' ? review_ok($s, $key) : review_photo_ok($s, $key);
+            break;
         case 'reject': reject_key($s, $key); break;
         case 'cover': if (in_array($s['drafts'][$key]['status'] ?? '', ['pending', 'queued'], true)) swap_cover($s, $key); break;
         case 'mode':

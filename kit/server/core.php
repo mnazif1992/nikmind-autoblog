@@ -5,6 +5,7 @@ require_once __DIR__ . '/lib.php';
 require_once __DIR__ . '/ondemand.php';
 require_once __DIR__ . '/access.php';
 require_once __DIR__ . '/topics.php';
+require_once __DIR__ . '/review.php';
 
 /* ---------------- locking ---------------- */
 function with_state(callable $fn, int $waitSec = 40) {
@@ -15,7 +16,7 @@ function with_state(callable $fn, int $waitSec = 40) {
     try { $s = state_load(); $r = $fn($s); state_save($s); return $r; }
     finally { flock($lock, LOCK_UN); fclose($lock); }
 }
-function auto_mode(array $s): bool { return array_key_exists('auto_publish', $s) ? (bool)$s['auto_publish'] : !REQUIRE_APPROVAL; }
+function auto_mode(array $s): bool { return review_first() ? false : (array_key_exists('auto_publish', $s) ? (bool)$s['auto_publish'] : !REQUIRE_APPROVAL); }
 function panel_url(): string { return SITE . '/' . PANEL_DIR . '/app/'; }
 
 /* ---------------- keyboards ---------------- */
@@ -36,15 +37,15 @@ function set_buttons(array $s, string $key): void {
     foreach ($s['drafts'][$key]['msgs'] ?? [] as [$c, $m]) tg('editMessageReplyMarkup', ['chat_id' => $c, 'message_id' => $m, 'reply_markup' => ['inline_keyboard' => $kb]]);
 }
 function settings_text(array $s): string {
-    return "⚙️ <b>تنظیمات</b>\n\nحالت انتشار: " . (auto_mode($s) ? '🤖 <b>خودکار</b> — پیش‌نویس‌ها بدون تأیید در نوبت منتشر می‌شوند' : '👀 <b>با بازبینی</b> — هر پیش‌نویس منتظر تأیید توست')
+    return "⚙️ <b>تنظیمات</b>\n\nحالت انتشار: " . (review_first() ? '🩺 <b>با تأیید بازبین</b> — هیچ مقاله‌ای بی‌تأیید متن و عکس منتشر نمی‌شود' : (auto_mode($s) ? '🤖 <b>خودکار</b> — پیش‌نویس‌ها بدون تأیید در نوبت منتشر می‌شوند' : '👀 <b>با بازبینی</b> — هر پیش‌نویس منتظر تأیید توست'))
         . "\nوضعیت: " . (!empty($s['paused']) ? '⏸ متوقف' : '▶️ فعال')
-        . "\nنوبت‌های امروز: " . implode(' و ', array_map(fn($t) => fa_digits(date('H:i', $t)), todays_slots($s)))
+        . (review_first() ? "\nنوبت مقاله‌ی تازه: " . next_new_text($s) : "\nنوبت‌های امروز: " . implode(' و ', array_map(fn($t) => fa_digits(date('H:i', $t)), todays_slots($s))))
         . "\nاعضا: " . fa_digits((string)count($s['chat_ids'])) . ' نفر · /members';
 }
 function settings_buttons(array $s): array {
-    return [[auto_mode($s) ? ['text' => '👀 برگرد به بازبینی دستی', 'callback_data' => 'm:manual'] : ['text' => '🤖 انتشار خودکار (بدون تأیید)', 'callback_data' => 'm:auto']],
-            [!empty($s['paused']) ? ['text' => '▶️ ادامه', 'callback_data' => 's:resume'] : ['text' => '⏸ توقف موقت', 'callback_data' => 's:pause']],
-            [['text' => '🗂 باز کردن پنل نیک‌نگار', 'web_app' => ['url' => panel_url()]]]];
+    return array_merge(review_first() ? [] : [[auto_mode($s) ? ['text' => '👀 برگرد به بازبینی دستی', 'callback_data' => 'm:manual'] : ['text' => '🤖 انتشار خودکار (بدون تأیید)', 'callback_data' => 'm:auto']]],
+           [[!empty($s['paused']) ? ['text' => '▶️ ادامه', 'callback_data' => 's:resume'] : ['text' => '⏸ توقف موقت', 'callback_data' => 's:pause']],
+            [['text' => '🗂 باز کردن پنل نیک‌نگار', 'web_app' => ['url' => panel_url()]]]]);
 }
 
 function draft_body(array $a): string {
@@ -270,6 +271,17 @@ function schedule_clean($j): ?array {
     if (isset($j['weekly_report'])) $out['weekly_report'] = (bool)$j['weekly_report'];
     if (isset($j['legacy_in_lists'])) $out['legacy_in_lists'] = (bool)$j['legacy_in_lists'];
     if (isset($j['auto_legacy'])) $out['auto_legacy'] = (bool)$j['auto_legacy'];
+    if (isset($j['review_first'])) $out['review_first'] = (bool)$j['review_first'];      // Nik-Negar 3 (review.php): nothing goes live without the reviewer's yes
+    if (isset($j['new_per_week'])) {                       // ceiling of new articles in any 7 days; 0 = no ceiling
+        $n = (int)$j['new_per_week'];
+        if ($n < 0 || $n > 14) return null;
+        $out['new_per_week'] = $n;
+    }
+    if (isset($j['min_words'])) {                          // shortest article the server accepts, instead of the number in site.json
+        $n = (int)$j['min_words'];
+        if ($n < 200 || $n > 2000) return null;
+        $out['min_words'] = $n;
+    }
     if (isset($j['auto_update_bylines'])) {               // authors whose updates go live without approval; [] = every update waits for approval
         $v = array_values(array_filter(array_map('strval', (array)$j['auto_update_bylines']), fn($x) => preg_match('/^[a-z0-9_-]{1,40}$/', $x)));
         if (count($v) > 10) return null;
@@ -448,6 +460,7 @@ function check_drafts(array &$s): void {
     if (GITHUB_REPO !== '') {
         sync_schedule($s);
         try { sync_retired($s); } catch (Throwable $e) { logline('retired sync failed: ' . $e->getMessage()); }
+        if (review_first()) sync_reviewers($s);
         $r = gh_api('GET', '/contents/drafts?ref=main');      // uses GH_TOKEN when set, so the content repo may be private
         if ($r['code'] === 200) $files = array_values(array_filter((array)$r['json'], fn($x) => ($x['type'] ?? '') === 'file'));
         elseif ($r['code'] !== 404) logline('github list failed ' . $r['code']);
@@ -462,30 +475,46 @@ function check_drafts(array &$s): void {
         else { $g = gh_api('GET', '/contents/' . rawurlencode('drafts') . '/' . rawurlencode($f['name']) . '?ref=main'); $raw = (string)base64_decode((string)($g['json']['content'] ?? '')); }
         $d = json_decode($raw, true);
         $errors = []; $warnings = [];
+        if (isset($g) && !isset($f['local']) && $g['code'] !== 200) { logline("draft {$f['name']}: GitHub answered {$g['code']}, tried again later"); continue; }   // a failed download is not a broken draft
+        $olds = [];
+        if (is_array($d)) { unset($d['_next_version']); if (review_first() && ($olds = open_versions($s, (string)($d['slug'] ?? '')))) $d['_next_version'] = true; }
         $a = is_array($d) ? validate_draft($d, $errors, $warnings) : [];
         if (!is_array($d)) $errors[] = 'broken JSON';
         $n0 = count($errors);
         if (!$errors) { try { verify_sources($a, $errors); } catch (Throwable $e) { logline('source check failed: ' . $e->getMessage()); } }
         if (!$errors && !empty($a['replace_legacy']) && orig_key($s, $a['slug']) !== '') $errors[] = 'replace_legacy: /' . $a['slug'] . '/ is already a Nik-Negar article; use update_of';
+        if (!$errors && review_first()) review_check($d, $a, $errors);
         if ($errors) {
-            $s['drafts'][$key] = ['file' => $f['name'], 'status' => 'invalid', 'errors' => $errors, 'at' => date('c')];
+            $s['drafts'][$key] = ['file' => $f['name'], 'for' => (string)($d['slug'] ?? ''), 'status' => 'invalid', 'errors' => $errors, 'at' => date('c')];
             if ($n0 > 0) $s['fails'] = (int)$s['fails'] + 1;       // a dead source link alone does not count toward the three-strikes pause
             tg_all($s, "⚠️ <b>یک پیش‌نویس رد شد و منتشر نمی‌شود</b>\n<code>" . h($f['name']) . "</code>\n\n• " . implode("\n• ", array_map('h', $errors)));
             logline("invalid {$f['name']}: " . implode(' | ', $errors));
-            if ($s['fails'] >= 3) { $s['paused'] = true; tg_all($s, '⏸ سه پیش‌نویس پشت سر هم خطا داشتند؛ سیستم متوقف شد. از ⚙️ تنظیمات ادامه بده.'); }
+            // with review nothing goes live by itself, so three bad drafts need no full stop (the reasons go to site/server-status.json)
+            if ($s['fails'] >= 3 && !review_first()) { $s['paused'] = true; tg_all($s, '⏸ سه پیش‌نویس پشت سر هم خطا داشتند؛ سیستم متوقف شد. از ⚙️ تنظیمات ادامه بده.'); }
             continue;
         }
         $orig = '';
         if (!empty($a['update_of'])) {
             $orig = orig_key($s, $a['slug']);
             if ($orig === '') {
-                $s['drafts'][$key] = ['file' => $f['name'], 'status' => 'invalid', 'errors' => ['update_of: this article was not published by Nik-Negar'], 'at' => date('c')];
+                $s['drafts'][$key] = ['file' => $f['name'], 'for' => (string)$a['slug'], 'status' => 'invalid', 'errors' => ['update_of: this article was not published by Nik-Negar'], 'at' => date('c')];
                 tg_all($s, "⚠️ <b>به‌روزرسانی رد شد</b>\n<code>" . h($f['name']) . "</code>\nمقاله‌ی <code>" . h($a['slug']) . '</code> را نیک‌نگار منتشر نکرده و نمی‌تواند به‌روزش کند.');
                 logline("invalid update {$f['name']}: no published draft for {$a['slug']}");
                 continue;
             }
         }
         $s['fails'] = 0;
+        if (review_first()) {
+            if (!empty($d['on_demand'])) done_request($s);
+            if ($warnings) logline("warnings {$a['slug']}: " . implode(' | ', $warnings));
+            try { review_take($s, $key, $f['name'], $d, $a, $orig, $olds); }
+            catch (Throwable $e) {
+                $s['drafts'][$key] = ['file' => $f['name'], 'for' => (string)$a['slug'], 'status' => 'invalid', 'errors' => ['server: ' . $e->getMessage()], 'at' => date('c')];
+                logline("review_take {$f['name']}: " . $e->getMessage());
+                tg_all($s, '⚠️ یک پیش‌نویس روی سرور آماده نشد: <code>' . h($f['name']) . '</code>' . "\n" . h($e->getMessage()));
+            }
+            continue;
+        }
         if ($orig !== '') {
             $o = draft_load($orig);
             $a['key'] = $key;
@@ -553,11 +582,13 @@ function check_drafts(array &$s): void {
         if ($orig === '') send_cover_preview($s, $key, $a);
         logline("draft ready {$a['slug']} ($status)");
     }
+    if (review_first()) review_tick($s);
 }
 
 /* ---------------- schedule & publishing ---------------- */
 function run_schedule(array &$s): void {
     if (!$s['queue'] || !empty($s['paused'])) return;
+    if (review_first()) { run_new_articles($s); return; }                          // rewrites go live with the reviewer's yes; the queue only holds new articles
     foreach (todays_slots($s) as $t) {
         if ($t <= time() && time() < $t + 2400 && (int)$s['last_pub'] < $t) { publish_next($s); return; }
     }
@@ -569,6 +600,7 @@ function publish_next(array &$s): void {
 function publish_key(array &$s, string $key): bool {
     $st = $s['drafts'][$key]['status'] ?? '';
     if (!in_array($st, ['pending', 'queued'], true)) return false;
+    if (($why = review_blocks($s, $key)) !== '') { tg_all($s, '⏳ «' . h((string)($s['drafts'][$key]['title'] ?? '')) . '» منتشر نشد. ' . h($why)); return false; }
     $s['queue'] = array_values(array_diff($s['queue'], [$key]));
     try { do_publish($s, $key); return true; }
     catch (Throwable $e) {
@@ -602,7 +634,7 @@ function do_publish_update(array &$s, string $key, array $a): void {
     }
     $done[] = 'IndexNow ' . indexnow($urls);
     if (!empty($o['cover']) && empty($a['new_cover'])) $a['cover'] = $o['cover'];
-    unset($a['key'], $a['update_of'], $a['update_note'], $a['update_stats'], $a['source_warnings'], $a['new_cover']);
+    unset($a['key'], $a['update_of'], $a['update_note'], $a['update_stats'], $a['source_warnings'], $a['new_cover'], $a['cover_file'], $a['reviewer']);
     @mkdir(AB . '/backups/updates', 0700, true);
     json_save(AB . "/backups/updates/$key-prev.json", $o);       // the text before this update, for "↩️ برگردان"
     $d['prev'] = "$key-prev.json";
@@ -618,7 +650,7 @@ function do_publish_update(array &$s, string $key, array $a): void {
     $msgs = tg_all($s, ($ok ? '♻️' : '⚠️') . ' <b>' . ($auto ? 'به‌روز شد (خودکار، مقاله‌ی تحریریه):' : 'به‌روز شد:') . '</b> ' . h($a[lang1()]['title'])
         . ($auto && !empty($d['note']) ? "\n" . h((string)$d['note']) : '') . "\n" . implode("\n", $urls)
         . ($auto ? "\n" . update_stats_line($d) . (string)($d['quality'] ?? '') : '') . ($auto && !empty($d['src_warn']) ? "\n⚠️ منبع: " . h(implode(' · ', array_slice((array)$d['src_warn'], 0, 4))) : '')
-        . "\n\n" . ($ok ? 'صفحه‌ی زنده با متن تازه چک شد؛ تاریخ به‌روزرسانی امروز است.' : 'به‌روز شد ولی چک نهایی کامل رد نشد؛ لاگ را ببین.')
+        . published_reviewer($d) . "\n\n" . ($ok ? 'صفحه‌ی زنده با متن تازه چک شد؛ تاریخ به‌روزرسانی امروز است.' : 'به‌روز شد ولی چک نهایی کامل رد نشد؛ لاگ را ببین.')
         . ($auto ? "\nاگر نسخه‌ی تازه را نمی‌پسندی، «↩️ برگردان» متن قبلی را همان لحظه برمی‌گرداند." : '')
         . actor_note($s), draft_buttons($key, 'applied', '', review_wanted($s, $key)));
     $d['msgs'] = array_merge((array)($d['msgs'] ?? []), $msgs);
@@ -654,7 +686,7 @@ function do_publish(array &$s, string $key): void {
         $ok = $ok && $r['code'] === 200 && str_contains($r['body'], '<link rel="canonical" href="' . $url . '">') && str_contains($r['body'], 'index, follow');
     }
     $done[] = 'IndexNow ' . indexnow(array_merge($urls, array_map(fn($l) => SITE . L($l)['base'], langs())));
-    unset($a['key'], $a['replace_legacy'], $a['source_warnings']);
+    unset($a['key'], $a['replace_legacy'], $a['source_warnings'], $a['cover_file'], $a['reviewer']);
     draft_store($key, $a);                         // with the publish date, so later edits and byline changes keep it
     $d['status'] = 'published';
     unset($d['legacy']);
@@ -664,13 +696,15 @@ function do_publish(array &$s, string $key): void {
     set_buttons($s, $key);
     $undo = !empty($d['legacy_prev']) && !site('legacy_in_lists', true);
     tg_all($s, ($ok ? '✅' : '⚠️') . ' <b>' . ($undo ? 'بازنویسی منتشر شد' . (!empty($d['auto']) ? ' (خودکار)' : '') : 'منتشر شد') . ':</b> ' . h($a[lang1()]['title']) . "\n" . implode("\n", $urls)
-        . "\n\n" . ($ok ? (count($urls) > 1 ? 'هر دو صفحه زنده‌اند و چک شدند.' : 'صفحه زنده است و چک شد.') : 'منتشر شد ولی چک نهایی کامل رد نشد؛ لاگ را ببین.')
+        . published_reviewer($d) . "\n\n" . ($ok ? (count($urls) > 1 ? 'هر دو صفحه زنده‌اند و چک شدند.' : 'صفحه زنده است و چک شد.') : 'منتشر شد ولی چک نهایی کامل رد نشد؛ لاگ را ببین.')
         . ($undo ? "\nصفحه‌ی قدیمی نگه داشته شده؛ اگر نسخه‌ی تازه را نپسندیدید، «↩️ برگردان» آن را برمی‌گرداند." : '')
         . "\nدر صف انتشار: " . fa_digits((string)count($s['queue'])) . actor_note($s), $undo ? [[['text' => '↩️ برگردان به صفحه‌ی قبلی', 'callback_data' => "b:$key"]]] : null);
     logline("published {$a['slug']} verify=" . ($ok ? 'ok' : 'fail') . ' ' . implode(',', $done));
 }
+function published_reviewer(array $d): string { return !empty($d['reviewer']) && !empty($d['reviewed']) ? "\n🩺 با تأیید " . h(reviewer_name((string)$d['reviewer'])) : ''; }
 function approve_key(array &$s, string $key): bool {
     if (($s['drafts'][$key]['status'] ?? '') !== 'pending') return false;
+    if (($why = review_blocks($s, $key)) !== '') { tg_all($s, '⏳ ' . h($why)); return false; }
     $s['drafts'][$key]['status'] = 'queued';
     $s['queue'][] = $key;
     set_buttons($s, $key);
@@ -685,15 +719,20 @@ function reject_key(array &$s, string $key): bool {
         $dir = page_dir($lang, (string)$d['slug'], $key, $upd);
         if (is_dir($dir)) { @mkdir(AB . '/rejected', 0700, true); rename($dir, AB . "/rejected/{$d['slug']}-$lang-" . ($upd ? 'update-' : '') . date('Ymd-His')); }
     }
-    if (!$upd) foreach (glob(COVER_DIR . '/' . $d['slug'] . '*.webp') ?: [] as $f) { @mkdir(AB . '/rejected', 0700, true); rename($f, AB . '/rejected/' . basename($f)); }
+    // only this article's own photos: «grief» must not take «grief-and-loss.webp» with it
+    if (!$upd) foreach (glob(COVER_DIR . '/' . $d['slug'] . '*.webp') ?: [] as $f) if (preg_match('#/' . preg_quote((string)$d['slug'], '#') . '(-[0-9a-f]{6})?(-card)?(-in-[0-9a-f]{8})?\.webp$#', $f)) { @mkdir(AB . '/rejected', 0700, true); rename($f, AB . '/rejected/' . basename($f)); }
     $d['status'] = 'rejected';
+    $d['rejected_at'] = date('c');
     $s['queue'] = array_values(array_diff($s['queue'], [$key]));
     set_buttons($s, $key);
     tg_all($s, ($upd ? '🗑 به‌روزرسانی رد شد؛ صفحه‌ی منتشرشده همان قبلی ماند: ' : '🗑 رد شد و پیش‌نمایش‌ها از سایت برداشته شدند: ') . h($d['title']) . actor_note($s));
     logline("rejected {$d['slug']}");
+    review_refresh($s, $key);
+    push_status($s, true);
     return true;
 }
 function set_mode(array &$s, bool $auto): void {
+    if (review_first()) return;                           // automatic publishing does not exist while articles go through a reviewer
     $s['auto_publish'] = $auto;
     if ($auto) {   // everything waiting for review joins the queue
         foreach ($s['drafts'] as $k => $d) if (($d['status'] ?? '') === 'pending') { $s['drafts'][$k]['status'] = 'queued'; $s['queue'][] = $k; set_buttons($s, $k); }
@@ -706,7 +745,7 @@ function main_kb2(): array {
     $last = messenger() === 'bale' ? [['text' => '🗂 پنل', 'web_app' => ['url' => panel_url()]], ['text' => '/status']] : [['text' => '/status']];
     $until = (string)site('new_articles_closed_until', '');
     $row = $until !== '' && date('Y-m-d') < $until ? [['text' => '⚙️ تنظیمات']] : [['text' => '✍️ مقاله‌ی جدید'], ['text' => '⚙️ تنظیمات']];
-    return ['keyboard' => [$row, $last], 'resize_keyboard' => true, 'is_persistent' => true];
+    return ['keyboard' => array_merge(review_first() ? [[['text' => '📋 منتظر بازبینی']]] : [], [$row, $last]), 'resize_keyboard' => true, 'is_persistent' => true];
 }
 
 /* ---------------- weekly report (site/schedule.json "weekly_report": true) ---------------- */
@@ -722,6 +761,12 @@ function weekly_report(array &$s): void {
     $pub = array_values(array_filter((array)($s['published'] ?? []), $in));
     $t = "📊 <b>گزارش هفتگی نیک‌نگار</b> (۷ روز گذشته)\n\n"
        . '• مقاله‌ی به‌روزشده: ' . fa_digits((string)count($upd)) . ' · مقاله‌ی تازه: ' . fa_digits((string)count($pub)) . "\n";
+    if (review_first()) {
+        $open = array_filter($s['drafts'], fn($d) => ($d['status'] ?? '') === 'pending' && !empty($d['reviewer']));
+        $by = [];
+        foreach ($open as $d) if (empty($d['ok']) && empty($d['fix'])) $by[$d['reviewer']] = ($by[$d['reviewer']] ?? 0) + 1;
+        $t .= '• منتظر جواب بازبین: ' . ($by ? implode('، ', array_map(fn($id, $n) => h(reviewer_name((string)$id)) . ' (' . fa_digits((string)$n) . ')', array_keys($by), $by)) : 'هیچ') . "\n";
+    }
     $f = PUB . '/_data/submissions.jsonl';
     if (is_file($f)) {
         $forms = 0; $wa = 0; $blogForms = 0; $blogWa = 0; $arts = [];
@@ -778,6 +823,8 @@ function handle_update(array &$s, array $u): void {
         if (!in_array($cid, $s['chat_ids'], true)) { handle_stranger($s, $u['message']); return; }
         remember_member($s, $u['message']['from'] ?? []);
         set_actor($u['message']['from'] ?? []);
+        if (review_first() && collect_message($s, (int)$cid, $u['message'])) return;
+        if ($text === '📋 منتظر بازبینی' || $text === '/waiting') { review_list($s, (int)$cid); return; }
         $wait = $s['await_note'][(string)$cid] ?? null;
         if ($wait && (int)($u['message']['reply_to_message']['message_id'] ?? 0) === (int)$wait['mid'] && $text !== '' && $text[0] !== '/') {
             unset($s['await_note'][(string)$cid]);
@@ -808,8 +855,8 @@ function handle_update(array &$s, array $u): void {
             $pend = count(array_filter($s['drafts'], fn($d) => ($d['status'] ?? '') === 'pending'));
             $last = end($s['published']) ?: null;
             tg('sendMessage', ['chat_id' => $cid, 'parse_mode' => 'HTML', 'reply_markup' => main_kb2(), 'text' =>
-                'وضعیت: ' . (!empty($s['paused']) ? '⏸ متوقف' : '▶️ فعال') . ' · حالت: ' . (auto_mode($s) ? '🤖 خودکار' : '👀 بازبینی')
-                . "\nمنتظر تأیید: " . fa_digits((string)$pend) . ' · در صف انتشار: ' . fa_digits((string)count($s['queue'])) . ' · نوبت بعدی: ' . next_slot_text($s)
+                'وضعیت: ' . (!empty($s['paused']) ? '⏸ متوقف' : '▶️ فعال') . ' · حالت: ' . (review_first() ? '🩺 با تأیید بازبین' : (auto_mode($s) ? '🤖 خودکار' : '👀 بازبینی'))
+                . "\nمنتظر تأیید: " . fa_digits((string)$pend) . ' · در صف انتشار: ' . fa_digits((string)count($s['queue'])) . ' · نوبت بعدی: ' . (review_first() ? next_new_text($s) : next_slot_text($s))
                 . "\nدر صف نوشتن: " . fa_digits((string)(int)($s['write_pending'] ?? 0)) . ' · منتشرشده‌ها: ' . fa_digits((string)count($s['published']))
                 . ($last ? "\nآخرین: " . h($last['title']) : '')]);
             return;
@@ -922,6 +969,14 @@ function handle_update(array &$s, array $u): void {
         }
         $st = $s['drafts'][$arg]['status'] ?? '';
         try {
+            if (in_array($act, ['ok', 'pok', 'back', 'fix', 'pno', 'note', 'done', 'show'], true)) {      // review.php
+                if ($act === 'done') { $ack(collect_finish($s, (int)$cid, $arg === '1')); return; }
+                if ($act === 'show') { $ack('پایین صفحه آمد'); if (review_open($s, $arg)) review_send($s, $arg, draft_load($arg), [$cid]); return; }
+                if ($act === 'back') { $ack(review_back($s, $arg)); return; }
+                if ($act === 'ok' || $act === 'pok') { $ack('در حال ثبت…'); $act === 'ok' ? review_ok($s, $arg) : review_photo_ok($s, $arg); return; }
+                $ack(collect_start($s, (int)$cid, $arg, ['fix' => 'fix', 'pno' => 'photo', 'note' => 'note'][$act]));
+                return;
+            }
             if ($act === 'w' || $act === 'v' || $act === 'u') {        // author: open the list / pick one / close the list
                 [$k, $id] = array_pad(explode(':', $arg, 2), 2, '');
                 if (!editable($s, $k)) { $ack('این مقاله دیگر قابل تغییر نیست'); return; }
@@ -962,11 +1017,13 @@ function panel_state(array $s): array {
             'cover' => $a['cover']['card'] ?? '', 'at' => $d['published_at'] ?? $d['at'] ?? '', 'byline' => byline_of($a),
             'links' => array_map(fn($l) => ['label' => L($l)['label'], 'url' => page_url($l, (string)($d['slug'] ?? ''), (string)$k, update_preview($s, (string)$k))], langs()),
             'update' => !empty($d['update_of']),
+            'reviewer' => !empty($d['reviewer']) ? reviewer_name((string)$d['reviewer']) : '', 'review_state' => !empty($d['reviewer']) ? review_state($d) : '',
+            'need_ok' => $d['status'] === 'pending' && !empty($d['reviewer']) && empty($d['ok']), 'need_photo_ok' => $d['status'] === 'pending' && !empty($d['reviewer']) && ($d['photo'] ?? '') === 'wait',
             'queue_pos' => ($i = array_search($k, $s['queue'], true)) === false ? null : $i + 1];
         if (count($items) >= 40) break;
     }
-    return ['auto' => auto_mode($s), 'paused' => !empty($s['paused']), 'write_pending' => (int)($s['write_pending'] ?? 0),
-            'slots' => array_map(fn($t) => date('H:i', $t), todays_slots($s)), 'next' => next_slot_text($s), 'items' => $items,
+    return ['review' => review_first(), 'auto' => auto_mode($s), 'paused' => !empty($s['paused']), 'write_pending' => (int)($s['write_pending'] ?? 0),
+            'slots' => array_map(fn($t) => date('H:i', $t), todays_slots($s)), 'next' => review_first() ? next_new_text($s) : next_slot_text($s), 'items' => $items,
             'published_total' => count($s['published']),
             'published_week' => count(array_filter($s['published'], fn($p) => strtotime($p['at'] ?? '') > time() - 7 * 86400)),
             'site' => site('site_name', ''), 'langs' => array_map(fn($l) => ['code' => $l, 'label' => L($l)['label'], 'dir' => L($l)['dir_attr']], langs()),
@@ -1080,6 +1137,7 @@ function upload_cover(array &$s, string $key, string $data, array $user, int $ui
     if (!editable($s, $key)) throw new RuntimeException('این مقاله دیگر قابل ویرایش نیست');
     $a = set_uploaded_cover($s, draft_load($key), $data, trim(($user['first_name'] ?? '') . ' ' . ($user['last_name'] ?? '')));
     rerender_draft($s, $key, $a);
+    photo_chosen($s, $key);
     notify_others($s, $uid, '🖼 عکس کاور <b>' . h($a[lang1()]['title']) . '</b> با عکسی که از پنل آپلود شد عوض شد.'
         . ($s['drafts'][$key]['status'] === 'published' ? ' صفحه‌ی منتشرشده هم به‌روز شد.' : '') . actor_note($s));
     return ['cover' => $a['cover']['card']];
@@ -1088,7 +1146,8 @@ function upload_cover(array &$s, string $key, string $data, array $user, int $ui
 /* ---------------- byline: main author or editorial team ---------------- */
 /** A published article keeps the date it went live (drafts saved before v1.3 only had the writing date). */
 function live_dates(array $a): array {
-    foreach (langs() as $l) foreach (posts($l) as $p) if ($p['slug'] === ($a['slug'] ?? '') && !empty($p['date'])) $a[$l]['date'] = $p['date'];
+    // a language that is out of Google's index keeps its row (and its date) in the retired list
+    foreach (langs() as $l) foreach (array_merge(array_values(retired($l)), posts($l)) as $p) if (($p['slug'] ?? '') === ($a['slug'] ?? '') && !empty($p['date'])) $a[$l]['date'] = $p['date'];
     return $a;
 }
 /** Credits an article to one of the site's authors and re-renders its pages (preview or live). */

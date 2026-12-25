@@ -235,6 +235,10 @@ function send_cover_preview(array &$s, string $key, array $a, ?array $to = null)
     }
 }
 
+/** File name of a draft's photo. A rewrite that is still waiting gets its own name, so the photo of the live page stays until it goes live. */
+function cover_name(array $a): string {
+    return !empty($a['key']) && (review_first() || !empty($a['update_of'])) ? $a['slug'] . '-' . substr(md5((string)$a['key']), 0, 6) : (string)$a['slug'];
+}
 /** Swaps the cover of a pending/queued draft and rebuilds its previews. */
 function swap_cover(array &$s, string $key): void {
     $f = AB . "/drafts/$key.json";
@@ -435,12 +439,16 @@ function cover_pick(array &$s, string $key, string $n, int $uid): array {
     @ini_set('memory_limit', '512M');
     $im = @imagecreatefromstring($bin);
     if (!$im) throw new RuntimeException('فایل عکس خوانده نشد');
-    $saved = save_cover_files($im, $a['slug'], 88);
+    $as = array_merge($a, ['slug' => cover_name($a)]);
+    $saved = save_cover_files($im, $as['slug'], 88);
     imagedestroy($im);
     if (!$saved) throw new RuntimeException('ذخیره‌ی عکس روی سرور نشد');
-    $a = set_cover_meta($a, $meta + ['w' => $saved[0], 'h' => $saved[1]]);
+    $a['cover'] = set_cover_meta($as, $meta + ['w' => $saved[0], 'h' => $saved[1]])['cover'];
+    foreach (langs() as $l) if (isset($a[$l])) $a[$l]['cover'] = $a['cover'];
+    if (!empty($a['update_of'])) $a['new_cover'] = true;
     if ($meta['source'] !== 'ai') $s['used_images'][] = $meta['id'];
     rerender_draft($s, $key, $a);
+    photo_chosen($s, $key);
     $live = ($s['drafts'][$key]['status'] ?? '') === 'published';
     foreach ($s['chat_ids'] as $cid) if ((int)$cid !== $uid) tg('sendPhoto', ['chat_id' => $cid, 'photo' => strtok($a['cover']['url'], '?') . '?t=' . time(),
         'caption' => '🖼 کاور «' . $a[lang1()]['title'] . '» از پنل انتخاب شد' . ($live ? '؛ صفحه‌ی منتشرشده هم عوض شد.' : '.') . html_entity_decode(strip_tags(actor_note($s)))]);
@@ -475,11 +483,13 @@ function upload_image_decode(string $data, int $minW, int $minH): GdImage {
 /** Uploaded cover: same crops and files as a found photo, no credit line. Returns the updated article. */
 function set_uploaded_cover(array &$s, array $a, string $data, string $who): array {
     $im = upload_image_decode($data, 600, 400);
-    $saved = save_cover_files($im, $a['slug']);
+    $name = cover_name($a);
+    $saved = save_cover_files($im, $name);
     imagedestroy($im);
     if (!$saved) throw new RuntimeException('ذخیره‌ی عکس روی سرور نشد');
+    if (!empty($a['update_of'])) $a['new_cover'] = true;
     $v = substr(md5($data . microtime()), 0, 6);
-    $a['cover'] = ['id' => 'upload-' . $v, 'url' => COVER_URL . '/' . $a['slug'] . '.webp?v=' . $v, 'card' => COVER_URL . '/' . $a['slug'] . '-card.webp?v=' . $v,
+    $a['cover'] = ['id' => 'upload-' . $v, 'url' => COVER_URL . '/' . $name . '.webp?v=' . $v, 'card' => COVER_URL . '/' . $name . '-card.webp?v=' . $v,
                    'w' => $saved[0], 'h' => $saved[1], 'creator' => $who, 'source' => 'upload', 'page' => '', 'license' => '', 'query' => '', 'own' => true];
     foreach (langs() as $l) if (isset($a[$l])) $a[$l]['cover'] = $a['cover'];
     logline("cover {$a['slug']}: uploaded from the panel" . ($who !== '' ? " by $who" : ''));
