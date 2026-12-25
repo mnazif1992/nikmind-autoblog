@@ -15,7 +15,7 @@ The person is not watching; do not ask questions. Decide, do it, and keep the fi
    **a. What the reviewer asked for (`fixes`), always first, all of them.** Guide: «نسخه‌ی اصلاح‌شده». Copy the newest draft of that slug to `drafts/<today>-<slug>-r2.json` (then `-r3` …) and
    change what was asked. `"what": "photo"`: leave every word as it is and only give a new `cover_file`. Skip a fix whose newer version is already in `drafts/`.
 
-   **b. Drafts the server refused (`refused`).** Read the reason, repair exactly that, and send it as the next `-rN` file, once per slug. A source the server could not open (404) is replaced by another page that says the same.
+   **b. Drafts the server refused (`refused`).** Ignore every entry with an empty `slug` or an `at` before 2026-12-25T19:16: they are old, already repaired or merged. For the others read the reason, repair exactly that, and send it as the next `-rN` file, once per slug. A source the server could not open (404) is replaced by another page that says the same.
    If the same slug was refused twice, set its queue entry to `"needs_review"` with the reason and leave it.
 
    **c. Rewrites**, only while `site/update-queue.json` does not have `"paused": true`. The limit is what the reviewers can read, not what can be written:
