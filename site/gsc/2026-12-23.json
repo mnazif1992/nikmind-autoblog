@@ -1,0 +1,1138 @@
+{
+ "source": "Google Search Console, domain property nikmindclinic.com, pages under iranian.nikmindclinic.com/blog/ and /en/blog/",
+ "taken": "2026-12-24",
+ "data_until": "2026-12-23",
+ "note": "Baseline taken one day before the 59-article merge of 2026-12-25 (kit/hosts/nikmind/merge-59.py). Slugs include articles that are now merged; (index) is the blog index page.",
+ "totals": {
+  "fa_blog_90d": {
+   "clicks": 32,
+   "impressions": 1240
+  },
+  "en_blog_90d": {
+   "clicks": 10,
+   "impressions": 759
+  },
+  "fa_blog_28d": {
+   "clicks": 29,
+   "impressions": 1000
+  },
+  "en_blog_28d": {
+   "clicks": 9,
+   "impressions": 602
+  },
+  "whole_site_28d": {
+   "clicks": 102,
+   "impressions": 3650
+  }
+ },
+ "fa_90d": [
+  {
+   "slug": "homesickness-family-after-immigration",
+   "clicks": 3,
+   "impressions": 129,
+   "position": 6.4
+  },
+  {
+   "slug": "regret-immigration-australia",
+   "clicks": 3,
+   "impressions": 119,
+   "position": 8.8
+  },
+  {
+   "slug": "online-therapy-canada",
+   "clicks": 0,
+   "impressions": 84,
+   "position": 34.7
+  },
+  {
+   "slug": "returning-to-iran-after-immigration",
+   "clicks": 3,
+   "impressions": 59,
+   "position": 5.5
+  },
+  {
+   "slug": "regret-after-immigration",
+   "clicks": 0,
+   "impressions": 55,
+   "position": 6.4
+  },
+  {
+   "slug": "dark-winter-sweden",
+   "clicks": 0,
+   "impressions": 54,
+   "position": 7.5
+  },
+  {
+   "slug": "iranian-psychiatrist-germany",
+   "clicks": 0,
+   "impressions": 52,
+   "position": 30.5
+  },
+  {
+   "slug": "time-difference-family-australia-iran",
+   "clicks": 0,
+   "impressions": 51,
+   "position": 9.0
+  },
+  {
+   "slug": "online-therapy-session-how-it-works",
+   "clicks": 0,
+   "impressions": 51,
+   "position": 64.1
+  },
+  {
+   "slug": "culture-shock-germany",
+   "clicks": 0,
+   "impressions": 49,
+   "position": 5.4
+  },
+  {
+   "slug": "farsi-therapist-toronto-vancouver",
+   "clicks": 1,
+   "impressions": 40,
+   "position": 59.2
+  },
+  {
+   "slug": "farsi-speaking-psychologist-for-immigrants",
+   "clicks": 0,
+   "impressions": 39,
+   "position": 71.8
+  },
+  {
+   "slug": "culture-shock-usa",
+   "clicks": 5,
+   "impressions": 38,
+   "position": 6.4
+  },
+  {
+   "slug": "iranian-psychologist-istanbul",
+   "clicks": 0,
+   "impressions": 35,
+   "position": 12.7
+  },
+  {
+   "slug": "regret-immigration-canada",
+   "clicks": 2,
+   "impressions": 32,
+   "position": 7.8
+  },
+  {
+   "slug": "online-therapy-europe",
+   "clicks": 0,
+   "impressions": 26,
+   "position": 49.7
+  },
+  {
+   "slug": "marriage-counseling-iranians-abroad",
+   "clicks": 0,
+   "impressions": 23,
+   "position": 44.7
+  },
+  {
+   "slug": "online-therapy-turkey",
+   "clicks": 1,
+   "impressions": 16,
+   "position": 34.7
+  },
+  {
+   "slug": "(index)",
+   "clicks": 0,
+   "impressions": 16,
+   "position": 77.2
+  },
+  {
+   "slug": "regret-immigration-usa",
+   "clicks": 4,
+   "impressions": 15,
+   "position": 10.9
+  },
+  {
+   "slug": "loneliness-after-immigration",
+   "clicks": 0,
+   "impressions": 15,
+   "position": 7.1
+  },
+  {
+   "slug": "culture-shock-after-immigration",
+   "clicks": 0,
+   "impressions": 15,
+   "position": 8.5
+  },
+  {
+   "slug": "long-distance-relationship-immigration",
+   "clicks": 0,
+   "impressions": 14,
+   "position": 15.9
+  },
+  {
+   "slug": "life-after-immigration",
+   "clicks": 0,
+   "impressions": 13,
+   "position": 7.8
+  },
+  {
+   "slug": "moving-abroad-alone",
+   "clicks": 0,
+   "impressions": 12,
+   "position": 6.5
+  },
+  {
+   "slug": "online-therapy-netherlands",
+   "clicks": 0,
+   "impressions": 11,
+   "position": 7.5
+  },
+  {
+   "slug": "seasonal-depression-seattle",
+   "clicks": 0,
+   "impressions": 11,
+   "position": 7.7
+  },
+  {
+   "slug": "homesick-in-new-zealand",
+   "clicks": 0,
+   "impressions": 10,
+   "position": 11.4
+  },
+  {
+   "slug": "farsi-therapist-london",
+   "clicks": 1,
+   "impressions": 8,
+   "position": 16.8
+  },
+  {
+   "slug": "adjusting-to-life-in-brisbane",
+   "clicks": 0,
+   "impressions": 8,
+   "position": 9.2
+  },
+  {
+   "slug": "turkey-residence-permit-stress",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 6.0
+  },
+  {
+   "slug": "iranian-american-parents-and-kids",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 7.6
+  },
+  {
+   "slug": "farsi-therapist-los-angeles-usa",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 10.9
+  },
+  {
+   "slug": "immigrant-mental-health",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 13.7
+  },
+  {
+   "slug": "housing-stress-netherlands",
+   "clicks": 1,
+   "impressions": 6,
+   "position": 4.7
+  },
+  {
+   "slug": "winter-blues-melbourne",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 6.2
+  },
+  {
+   "slug": "auslanderbehorde-stress-germany",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 6.3
+  },
+  {
+   "slug": "homesick-in-adelaide",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 28.3
+  },
+  {
+   "slug": "marrying-a-non-iranian",
+   "clicks": 2,
+   "impressions": 5,
+   "position": 2.8
+  },
+  {
+   "slug": "regret-immigration-germany",
+   "clicks": 2,
+   "impressions": 5,
+   "position": 3.8
+  },
+  {
+   "slug": "imposter-syndrome-international-students",
+   "clicks": 1,
+   "impressions": 5,
+   "position": 6.8
+  },
+  {
+   "slug": "anxiety-after-immigration",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 6.6
+  },
+  {
+   "slug": "bilingual-children",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 8.6
+  },
+  {
+   "slug": "persian-psychologist-australia",
+   "clicks": 1,
+   "impressions": 4,
+   "position": 21.2
+  },
+  {
+   "slug": "living-in-limbo-armenia",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 6.8
+  },
+  {
+   "slug": "loneliness-in-berlin",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 7.2
+  },
+  {
+   "slug": "culture-shock-canada",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 7.8
+  },
+  {
+   "slug": "family-counseling-iranians-abroad",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 17.0
+  },
+  {
+   "slug": "cant-see-family-visa-usa",
+   "clicks": 1,
+   "impressions": 3,
+   "position": 5.0
+  },
+  {
+   "slug": "medicare-mental-health-plan-farsi",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 6.0
+  },
+  {
+   "slug": "nhs-therapy-waiting-list",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 6.0
+  },
+  {
+   "slug": "iranian-students-in-italy-stress",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 8.0
+  },
+  {
+   "slug": "stress-learning-german",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 8.0
+  },
+  {
+   "slug": "farsi-speaking-psychiatrist-online",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 17.7
+  },
+  {
+   "slug": "raising-iranian-kids-in-texas",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 2.0
+  },
+  {
+   "slug": "loneliness-after-moving-to-perth",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 4.5
+  },
+  {
+   "slug": "green-card-waiting-anxiety",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 5.0
+  },
+  {
+   "slug": "parents-visiting-from-iran-australia",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 5.5
+  },
+  {
+   "slug": "iranian-therapist-dubai",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 7.5
+  },
+  {
+   "slug": "financial-stress-immigrants-usa",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 8.0
+  },
+  {
+   "slug": "mental-health-after-immigration",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 46.5
+  },
+  {
+   "slug": "depression-after-immigration",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 66.5
+  },
+  {
+   "slug": "hurricane-anxiety-houston",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 2.0
+  },
+  {
+   "slug": "tech-layoff-visa-stress",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1.0
+  },
+  {
+   "slug": "caring-for-aging-parents-in-the-us",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3.0
+  },
+  {
+   "slug": "international-student-stress-melbourne",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3.0
+  },
+  {
+   "slug": "job-search-stress-toronto",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4.0
+  },
+  {
+   "slug": "new-mum-no-family-support-perth",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4.0
+  },
+  {
+   "slug": "raising-iranian-teenagers-australia",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4.0
+  },
+  {
+   "slug": "fifo-work-mental-health-perth",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5.0
+  },
+  {
+   "slug": "therapy-insurance-usa-farsi",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5.0
+  },
+  {
+   "slug": "anxiety-before-immigration",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6.0
+  },
+  {
+   "slug": "persian-couples-therapy-los-angeles",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6.0
+  },
+  {
+   "slug": "waiting-for-pr-australia-anxiety",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6.0
+  },
+  {
+   "slug": "cost-of-living-stress-london",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7.0
+  },
+  {
+   "slug": "earthquake-anxiety-istanbul",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7.0
+  }
+ ],
+ "en_90d": [
+  {
+   "slug": "regret-after-immigration",
+   "clicks": 1,
+   "impressions": 80,
+   "position": 7.0
+  },
+  {
+   "slug": "regret-immigration-canada",
+   "clicks": 3,
+   "impressions": 78,
+   "position": 9.4
+  },
+  {
+   "slug": "nhs-therapy-waiting-list",
+   "clicks": 0,
+   "impressions": 52,
+   "position": 31.1
+  },
+  {
+   "slug": "farsi-therapist-london",
+   "clicks": 0,
+   "impressions": 51,
+   "position": 14.3
+  },
+  {
+   "slug": "farsi-therapist-toronto-vancouver",
+   "clicks": 0,
+   "impressions": 47,
+   "position": 23.3
+  },
+  {
+   "slug": "culture-shock-canada",
+   "clicks": 2,
+   "impressions": 46,
+   "position": 4.9
+  },
+  {
+   "slug": "farsi-therapist-los-angeles-usa",
+   "clicks": 0,
+   "impressions": 37,
+   "position": 39.4
+  },
+  {
+   "slug": "anxiety-after-immigration",
+   "clicks": 0,
+   "impressions": 33,
+   "position": 7.3
+  },
+  {
+   "slug": "loneliness-after-immigration",
+   "clicks": 0,
+   "impressions": 32,
+   "position": 8.5
+  },
+  {
+   "slug": "regret-immigration-germany",
+   "clicks": 0,
+   "impressions": 27,
+   "position": 9.8
+  },
+  {
+   "slug": "iranian-psychiatrist-toronto",
+   "clicks": 1,
+   "impressions": 24,
+   "position": 20.6
+  },
+  {
+   "slug": "culture-shock-germany",
+   "clicks": 0,
+   "impressions": 19,
+   "position": 9.1
+  },
+  {
+   "slug": "culture-shock-after-immigration",
+   "clicks": 0,
+   "impressions": 17,
+   "position": 20.5
+  },
+  {
+   "slug": "homesickness-family-after-immigration",
+   "clicks": 0,
+   "impressions": 16,
+   "position": 8.9
+  },
+  {
+   "slug": "fifo-work-mental-health-perth",
+   "clicks": 0,
+   "impressions": 14,
+   "position": 34.8
+  },
+  {
+   "slug": "anxiety-before-immigration",
+   "clicks": 0,
+   "impressions": 12,
+   "position": 6.5
+  },
+  {
+   "slug": "time-difference-family-australia-iran",
+   "clicks": 0,
+   "impressions": 11,
+   "position": 6.8
+  },
+  {
+   "slug": "dark-winter-sweden",
+   "clicks": 0,
+   "impressions": 10,
+   "position": 5.3
+  },
+  {
+   "slug": "marriage-counseling-germany",
+   "clicks": 0,
+   "impressions": 10,
+   "position": 19.0
+  },
+  {
+   "slug": "caring-for-aging-parents-in-the-us",
+   "clicks": 1,
+   "impressions": 9,
+   "position": 8.6
+  },
+  {
+   "slug": "immigration-stress",
+   "clicks": 0,
+   "impressions": 9,
+   "position": 8.3
+  },
+  {
+   "slug": "persian-family-counseling-irvine",
+   "clicks": 0,
+   "impressions": 8,
+   "position": 10.4
+  },
+  {
+   "slug": "regret-immigration-usa",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 6.4
+  },
+  {
+   "slug": "homesick-in-new-zealand",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 12.7
+  },
+  {
+   "slug": "seasonal-depression-seattle",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 19.7
+  },
+  {
+   "slug": "iranian-american-parents-and-kids",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 2.4
+  },
+  {
+   "slug": "loneliness-in-berlin",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 6.6
+  },
+  {
+   "slug": "iranian-psychiatrist-germany",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 8.8
+  },
+  {
+   "slug": "waiting-for-canadian-pr-anxiety",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 1.0
+  },
+  {
+   "slug": "adhd-myths",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 3.2
+  },
+  {
+   "slug": "social-anxiety-after-moving-to-australia",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 5.2
+  },
+  {
+   "slug": "loneliness-after-moving-to-perth",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 6.2
+  },
+  {
+   "slug": "iranian-students-in-italy-stress",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 7.2
+  },
+  {
+   "slug": "marrying-a-non-iranian",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 2.3
+  },
+  {
+   "slug": "marriage-counseling-iranians-abroad",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 3.3
+  },
+  {
+   "slug": "therapy-insurance-usa-farsi",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 4.3
+  },
+  {
+   "slug": "family-counseling-iranians-abroad",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 4.7
+  },
+  {
+   "slug": "persian-couples-therapy-los-angeles",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 5.0
+  },
+  {
+   "slug": "winter-blues-melbourne",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 6.3
+  },
+  {
+   "slug": "regret-immigration-australia",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 16.3
+  },
+  {
+   "slug": "farsi-speaking-psychiatrist-online",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 22.0
+  },
+  {
+   "slug": "returning-to-iran-after-immigration",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 2.0
+  },
+  {
+   "slug": "adjusting-to-life-in-brisbane",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 3.0
+  },
+  {
+   "slug": "waiting-for-pr-australia-anxiety",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 4.0
+  },
+  {
+   "slug": "tech-layoff-visa-stress",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 5.0
+  },
+  {
+   "slug": "bilingual-children",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6.0
+  },
+  {
+   "slug": "green-card-waiting-anxiety",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 7.0
+  },
+  {
+   "slug": "iranian-psychologist-istanbul",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 7.5
+  },
+  {
+   "slug": "long-distance-relationship-immigration",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 9.0
+  },
+  {
+   "slug": "stress-learning-german",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 10.5
+  },
+  {
+   "slug": "medicare-mental-health-plan-farsi",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 15.5
+  },
+  {
+   "slug": "raising-iranian-teenagers-australia",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1.0
+  },
+  {
+   "slug": "parents-visiting-from-iran-australia",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 2.0
+  },
+  {
+   "slug": "earthquake-anxiety-istanbul",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1.0
+  },
+  {
+   "slug": "moving-abroad-alone",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1.0
+  },
+  {
+   "slug": "phd-student-mental-health-usa",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1.0
+  },
+  {
+   "slug": "work-life-balance-sydney",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1.0
+  },
+  {
+   "slug": "(index)",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6.0
+  },
+  {
+   "slug": "auslanderbehorde-stress-germany",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6.0
+  },
+  {
+   "slug": "housing-stress-netherlands",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6.0
+  },
+  {
+   "slug": "french-language-stress-montreal",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7.0
+  },
+  {
+   "slug": "mental-health-after-immigration",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8.0
+  },
+  {
+   "slug": "homesick-in-adelaide",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10.0
+  },
+  {
+   "slug": "cant-see-family-visa-usa",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 11.0
+  },
+  {
+   "slug": "work-stress-in-dubai",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 11.0
+  },
+  {
+   "slug": "online-therapy-session-how-it-works",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 42.0
+  },
+  {
+   "slug": "imposter-syndrome-international-students",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 52.0
+  },
+  {
+   "slug": "international-student-stress-melbourne",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 54.0
+  }
+ ],
+ "fa_7d": [
+  {
+   "slug": "regret-immigration-australia",
+   "clicks": 1,
+   "impressions": 35,
+   "position": 7.4
+  },
+  {
+   "slug": "homesickness-family-after-immigration",
+   "clicks": 1,
+   "impressions": 34,
+   "position": 6.2
+  },
+  {
+   "slug": "dark-winter-sweden",
+   "clicks": 0,
+   "impressions": 13,
+   "position": 10.1
+  },
+  {
+   "slug": "culture-shock-usa",
+   "clicks": 2,
+   "impressions": 10,
+   "position": 10.0
+  },
+  {
+   "slug": "regret-after-immigration",
+   "clicks": 0,
+   "impressions": 9,
+   "position": 5.8
+  },
+  {
+   "slug": "regret-immigration-canada",
+   "clicks": 1,
+   "impressions": 7,
+   "position": 7.9
+  },
+  {
+   "slug": "returning-to-iran-after-immigration",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 6.3
+  },
+  {
+   "slug": "seasonal-depression-seattle",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 7.5
+  },
+  {
+   "slug": "loneliness-after-immigration",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 8.3
+  },
+  {
+   "slug": "long-distance-relationship-immigration",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 30.8
+  },
+  {
+   "slug": "immigrant-mental-health",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 9.2
+  },
+  {
+   "slug": "homesick-in-new-zealand",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 12.2
+  },
+  {
+   "slug": "online-therapy-europe",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 26.5
+  },
+  {
+   "slug": "marrying-a-non-iranian",
+   "clicks": 2,
+   "impressions": 3,
+   "position": 2.3
+  },
+  {
+   "slug": "culture-shock-germany",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 3.3
+  },
+  {
+   "slug": "housing-stress-netherlands",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 5.3
+  },
+  {
+   "slug": "iranian-american-parents-and-kids",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 6.3
+  },
+  {
+   "slug": "regret-immigration-usa",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 8.0
+  },
+  {
+   "slug": "time-difference-family-australia-iran",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 8.7
+  },
+  {
+   "slug": "marriage-counseling-iranians-abroad",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 12.0
+  },
+  {
+   "slug": "auslanderbehorde-stress-germany",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 5.0
+  },
+  {
+   "slug": "turkey-residence-permit-stress",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6.5
+  },
+  {
+   "slug": "financial-stress-immigrants-usa",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 8.0
+  },
+  {
+   "slug": "iranian-students-in-italy-stress",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 8.0
+  },
+  {
+   "slug": "life-after-immigration",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 10.0
+  },
+  {
+   "slug": "online-therapy-session-how-it-works",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 62.5
+  },
+  {
+   "slug": "homesick-in-adelaide",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 68.5
+  },
+  {
+   "slug": "anxiety-after-immigration",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3.0
+  },
+  {
+   "slug": "medicare-mental-health-plan-farsi",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3.0
+  },
+  {
+   "slug": "parents-visiting-from-iran-australia",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3.0
+  },
+  {
+   "slug": "fifo-work-mental-health-perth",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5.0
+  },
+  {
+   "slug": "waiting-for-pr-australia-anxiety",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6.0
+  },
+  {
+   "slug": "cost-of-living-stress-london",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7.0
+  },
+  {
+   "slug": "living-in-limbo-armenia",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7.0
+  },
+  {
+   "slug": "(index)",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8.0
+  },
+  {
+   "slug": "moving-abroad-alone",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8.0
+  },
+  {
+   "slug": "winter-blues-melbourne",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9.0
+  },
+  {
+   "slug": "farsi-therapist-toronto-vancouver",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 16.0
+  },
+  {
+   "slug": "farsi-therapist-los-angeles-usa",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 22.0
+  },
+  {
+   "slug": "farsi-therapist-london",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 49.0
+  }
+ ]
+}
