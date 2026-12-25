@@ -6,6 +6,7 @@ require_once __DIR__ . '/ondemand.php';
 require_once __DIR__ . '/access.php';
 require_once __DIR__ . '/topics.php';
 require_once __DIR__ . '/review.php';
+require_once __DIR__ . '/livecovers.php';
 
 /* ---------------- locking ---------------- */
 function with_state(callable $fn, int $waitSec = 40) {
@@ -583,6 +584,7 @@ function check_drafts(array &$s): void {
         if ($orig === '') send_cover_preview($s, $key, $a);
         logline("draft ready {$a['slug']} ($status)");
     }
+    try { live_covers_tick($s); } catch (Throwable $e) { logline('live covers: ' . $e->getMessage()); }
     if (review_first()) review_tick($s);
 }
 
@@ -935,6 +937,15 @@ function handle_update(array &$s, array $u): void {
                 'reply_markup' => ['force_reply' => true, 'selective' => true]]);
             $s['await_note'][(string)$cid] = ['key' => $arg, 'mid' => (int)($m['result']['message_id'] ?? 0), 'at' => time()];
             notify_others($s, $cid, '🩺 «' . h((string)($s['drafts'][$arg]['title'] ?? $s['drafts'][$arg]['slug'] ?? '')) . '» بازبینی علمی شد.' . actor_note($s));
+            return;
+        }
+        if ($act === 'lc') {                                        // a new photo on a live article is not liked (livecovers.php)
+            $slug = preg_replace('/[^a-z0-9-]/', '', $arg);
+            $full = array_values(array_filter(array_keys((array)($s['live_covers'] ?? [])), fn($x) => str_starts_with((string)$x, $slug)));
+            if ($full && !in_array($slug, $full, true)) $slug = (string)$full[0];
+            $r = $full ? live_cover_undo($s, $slug) : 'پیدا نشد';
+            $ack($r);
+            if (str_starts_with($r, 'عکس قبلی برگشت')) tg_all($s, '↩️ عکس قبلی «' . h((string)($s['live_covers'][$slug]['title'] ?? $slug)) . '» برگشت و عکس دیگری ساخته می‌شود.' . actor_note($s));
             return;
         }
         if ($act === 'z' || $act === 'Z') {                         // pruning suggestion

@@ -486,7 +486,7 @@ function server_status(array $s): array {
     $last = end($new) ?: null;
     return ['note' => 'Written by the website server; do not edit. fixes = write the next version (or make the photo); refused = drafts the server did not accept, with the reason; set_aside = a person dropped it, do not send it again.',
         'kit' => KIT_VERSION, 'paused' => !empty($s['paused']), 'fixes' => $fix, 'refused' => array_slice($bad, -15), 'waiting' => $wait, 'set_aside' => array_slice($gone, -20),
-        'queued' => array_values(array_map(fn($k) => (string)($s['drafts'][$k]['slug'] ?? ''), $s['queue'])), 'last_new_article' => (string)($last['pub_day'] ?? '')];
+        'queued' => array_values(array_map(fn($k) => (string)($s['drafts'][$k]['slug'] ?? ''), $s['queue'])), 'last_new_article' => (string)($last['pub_day'] ?? '')] + live_covers_status($s);
 }
 function push_status(array &$s, bool $now = false): void {
     if (!review_first() || !gh_can_write()) return;
