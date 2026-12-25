@@ -1,10 +1,10 @@
 <?php
 // New photos for articles that are already live. The writer puts a finished photo in the content repo (covers/<slug>.jpg) and names it
 // in site/live-covers.json:
-//   {"covers": {"<slug>": {"id": "<10 hex, changes with the photo>", "file": "covers/<slug>.jpg", "alt": "…", "alt_en": "…", "drop": ["old-inline.webp"]}}}
+//   {"covers": {"<slug>": {"id": "<10 hex, changes with the photo>", "file": "covers/<slug>.jpg", "alt": "…", "alt_en": "…"}}, "drops": {…}}
 // The server puts it on the page (Nik-Negar articles and pages from before it), on the cards of that article and in og:image.
-// Only pictures change: the text, the title, the dates and the reviewer line stay as they are. "drop" takes named decorative
-// pictures out of the text of the same page. The team gets the new photos in one message, up to six at a time, and one tap on
+// Only pictures change: the text, the title, the dates and the reviewer line stay as they are. "drops" (its own list) takes named
+// decorative pictures out of the text of old articles. The team gets the new photos in one message, up to six at a time, and one tap on
 // a photo's number brings the old one back and asks for another (site/server-status.json, "photo_again").
 declare(strict_types=1);
 
@@ -29,16 +29,64 @@ function live_swap_cards(string $html, array $hrefs, string $src): string {
         }, $m[0], 1);
     }, $html);
 }
-/** Takes one decorative picture (by file name) out of the article text, with the empty wrapper it sat in. */
-function live_drop_picture(string $html, string $name): string {
+/** Takes one decorative picture (by file name) out of the article text, with the empty wrapper it sat in (and an empty heading's line in the table of contents). */
+function live_drop_picture(string $html, string $name, string &$toc = ''): string {
     $img = '<img\b[^>]*\bsrc="[^"]*/' . preg_quote($name, '#') . '"[^>]*>';
-    foreach (["<figure[^>]*>\s*$img\s*(?:<figcaption[^>]*>(?:(?!</figcaption>).)*</figcaption>\s*)?</figure>\s*",
-              "<(h[2-6]|p)\b[^>]*>\s*(?:<strong>)?\s*$img\s*(?:</strong>)?\s*</\\1>\s*", $img] as $re)
-        $html = (string)preg_replace('#' . $re . '#s', '', $html);
+    $ids = [];
+    $html = (string)preg_replace('#<figure[^>]*>\s*' . $img . '\s*(?:<figcaption[^>]*>(?:(?!</figcaption>).)*</figcaption>\s*)?</figure>\s*#s', '', $html);
+    $html = (string)preg_replace_callback('#<(h[2-6]|p)\b([^>]*)>\s*(?:<strong>)?\s*' . $img . '\s*(?:</strong>)?\s*</\1>\s*#s', function ($m) use (&$ids) {
+        if ($m[1] !== 'p' && preg_match('#\bid="([^"]+)"#', $m[2], $x)) $ids[] = $x[1];
+        return '';
+    }, $html);
+    $html = (string)preg_replace(['#<strong>\s*' . $img . '\s*</strong>\s*#s', '#' . $img . '\s*#s'], '', $html);
+    foreach ($ids as $id) $toc = (string)preg_replace('#<li>\s*<a href="\#' . preg_quote($id, '#') . '">\s*</a>\s*</li>#', '', $toc);
     return $html;
 }
+/** Only the pictures named for an old article leave its text; not a word may change, or the page stays as it is. */
+function live_drop_apply(string $slug, array $files): int {
+    $n = 0; $plain = fn(string $h) => preg_replace('/\s+/u', '', strip_tags((string)preg_replace('#<(script|style|figcaption)\b.*?</\1>#s', '', $h)));
+    foreach (langs() as $l) {
+        $f = L($l)['dir'] . "/$slug/index.html";
+        if (!is_file($f)) continue;
+        $old = (string)file_get_contents($f);
+        $a = strpos($old, '<div class="prose');                   // only the article text: not its cover, the author's photo or the cards below
+        if ($a === false) continue;
+        $b = strpos($old, '<div class="byline"', $a) ?: strlen($old);
+        $toc = substr($old, 0, $a); $mid = substr($old, $a, $b - $a);
+        foreach ($files as $x) if (preg_match('/^[^\/"<>]{3,200}\.(?:webp|jpe?g|png|gif)$/i', (string)$x)) $mid = live_drop_picture($mid, (string)$x, $toc);
+        $new = $toc . $mid . substr($old, $b);
+        if ($new === $old) continue;
+        if ($plain($new) !== $plain($old) || substr_count($new, '<h1') !== 1 || !str_contains($new, '</html>')) throw new RuntimeException('the text would have changed');
+        $keep = AB . "/state/live-drops/$slug-$l.html";
+        if (!is_file($keep)) { @mkdir(dirname($keep), 0700, true); file_put_contents($keep, $old); }
+        write_file($f, $new);
+        $n += substr_count($old, '<img') - substr_count($new, '<img');
+    }
+    return $n;
+}
+/** site/live-covers.json "drops": {"<slug>": {"id": "…", "files": ["old-stock.webp", …]}}: eight articles a run, one message when the list is done. */
+function live_drops_tick(array &$s, array $drops): void {
+    $done = 0; $left = false;
+    foreach ($drops as $slug => $d) {
+        $slug = (string)$slug; $id = (string)($d['id'] ?? '');
+        if (!preg_match('/^[a-z0-9-]{1,120}$/', $slug) || $id === '' || ($s['live_drops'][$slug] ?? '') === $id) continue;
+        if ($done >= 8) { $left = true; break; }
+        $done++;
+        $s['live_drops'][$slug] = $id;                        // tried once per list: a page that cannot be changed stays as it is and is named in the log
+        try {
+            $n = live_drop_apply($slug, (array)($d['files'] ?? []));
+            if ($n) { $s['live_drops_sum'][0] = ($s['live_drops_sum'][0] ?? 0) + 1; $s['live_drops_sum'][1] = ($s['live_drops_sum'][1] ?? 0) + $n; }
+            logline("old pictures $slug: $n taken out");
+        } catch (Throwable $e) { logline("old pictures $slug: left alone, " . $e->getMessage()); }
+    }
+    $hour = (int)date('G');
+    if (!$done && !$left && !empty($s['live_drops_sum']) && $hour >= 9 && $hour < 22) {
+        tg_all($s, '🧹 از داخل متن ' . fa_digits((string)$s['live_drops_sum'][0]) . ' مقاله‌ی قدیمی، ' . fa_digits((string)$s['live_drops_sum'][1]) . ' عکس تزئینی و بی‌ربط برداشته شد. متن‌ها عوض نشده‌اند و نسخه‌ی قبلی هر صفحه روی سرور هست.');
+        unset($s['live_drops_sum']);
+    }
+}
 /** The article's own page with the new photo: cover figure, og:image, preload and the BlogPosting image. */
-function live_patch_page(string $html, string $url, int $w, int $h, string $alt, array $drop): string {
+function live_patch_page(string $html, string $url, int $w, int $h, string $alt): string {
     $path = str_starts_with($url, SITE . '/') ? substr($url, strlen(SITE)) : $url;
     $old = preg_match('#<meta property="og:image" content="([^"]*)"#', $html, $m) ? html_entity_decode($m[1]) : '';
     $fig = '<figure class="article-cover nn-cover"><img src="' . h($path) . '" alt="' . h($alt) . '" width="' . $w . '" height="' . $h . '" fetchpriority="high"></figure>';
@@ -65,7 +113,6 @@ function live_patch_page(string $html, string $url, int $w, int $h, string $alt,
         if (!$c) { $j = (string)preg_replace('/"@type"\s*:\s*"(?:BlogPosting|Article)"\s*,/', '${0}"image":"' . $abs . '",', $j, 1); }
         return $m[1] . (json_decode($j) === null ? $m[2] : $j) . $m[3];
     }, $html);
-    foreach ($drop as $d) $html = live_drop_picture($html, basename((string)$d));
     if (substr_count($html, '<h1') !== 1 || !str_contains($html, '</html>')) throw new RuntimeException('the changed page does not look right');
     return $html;
 }
@@ -107,7 +154,7 @@ function live_cover_apply(array &$s, string $slug, array $c): void {
         $html = (string)file_get_contents($f);
         if (preg_match('#<h1[^>]*>(.*?)</h1>#s', $html, $m)) { $t = trim(html_entity_decode(strip_tags($m[1]))); if ($l === lang1()) $title = $t; $alts[$l] = $t; }
         $alt = trim((string)($c[$l === lang1() ? 'alt' : "alt_$l"] ?? '')) ?: ($alts[$l] ?? $slug);
-        $new[$l] = live_patch_page($html, $url, $saved[0], $saved[1], $alt, (array)($c['drop'] ?? []));
+        $new[$l] = live_patch_page($html, $url, $saved[0], $saved[1], $alt);
     }
     $keep = ['slug' => $slug, 'id' => $id, 'at' => date('c'), 'title' => $title, 'url' => $url, 'pages' => [], 'cards' => [], 'cover' => null, 'key' => ''];
     foreach ($files as $l => $f) { $keep['pages'][] = [$f, (string)file_get_contents($f), md5($new[$l])]; write_file($f, $new[$l]); }
@@ -132,7 +179,7 @@ function live_cover_apply(array &$s, string $slug, array $c): void {
         write_file($f, $n);
     }
     json_save(live_covers_store($slug), $keep);
-    logline("live cover $slug: $id, " . count($files) . ' page(s), ' . count($keep['cards']) . ' list page(s)' . (!empty($c['drop']) ? ', ' . count($c['drop']) . ' old picture(s) taken out' : ''));
+    logline("live cover $slug: $id, " . count($files) . ' page(s), ' . count($keep['cards']) . ' list page(s)');
     $s['live_covers'][$slug] = ['id' => $id, 'at' => date('c'), 'title' => $title, 'card' => $card];
     $s['live_covers_news'][] = $slug;
 }
@@ -210,6 +257,7 @@ function live_covers_tick(array &$s): void {
     if ($r['code'] !== 200) return;
     $j = json_decode((string)base64_decode((string)($r['json']['content'] ?? '')), true);
     if (!is_array($j) || !is_array($j['covers'] ?? null)) { if (($s['live_covers_bad'] ?? '') !== date('Y-m-d')) { $s['live_covers_bad'] = date('Y-m-d'); logline('site/live-covers.json ignored: not valid'); } return; }
+    if (is_array($j['drops'] ?? null)) live_drops_tick($s, $j['drops']);
     $n = 0; $start = time();
     foreach ($j['covers'] as $slug => $c) {
         $slug = (string)$slug; $id = (string)($c['id'] ?? '');
