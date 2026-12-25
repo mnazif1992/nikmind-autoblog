@@ -33,6 +33,10 @@ function next_check_text(): string {
     return fa_digits(date('H:i', $n));
 }
 function request_write(array &$s, $cid): void {
+    if (review_first()) {
+        tg('sendMessage', ['chat_id' => $cid, 'reply_markup' => main_kb(), 'text' => '✍️ مقاله‌ی تازه دیگر با دکمه سفارش داده نمی‌شود: هفته‌ای حداکثر یکی، فقط برای موضوعی که مردم واقعاً جست‌وجو می‌کنند و یک درمانگر به آن جواب داده است.']);
+        return;
+    }
     $until = (string)site('new_articles_closed_until', '');
     if ($until !== '' && date('Y-m-d') < $until) {
         tg('sendMessage', ['chat_id' => $cid, 'reply_markup' => main_kb(), 'text' => '✍️ نوشتن مقاله‌ی تازه تا ' . show_date('fa', $until) . ' بسته است. '

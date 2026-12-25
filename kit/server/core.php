@@ -461,6 +461,7 @@ function check_drafts(array &$s): void {
         sync_schedule($s);
         try { sync_retired($s); } catch (Throwable $e) { logline('retired sync failed: ' . $e->getMessage()); }
         if (review_first()) sync_reviewers($s);
+        if (review_first() && !reviewers()) { logline('review mode without site/reviewers.json: no draft is read until the file is there'); return; }
         $r = gh_api('GET', '/contents/drafts?ref=main');      // uses GH_TOKEN when set, so the content repo may be private
         if ($r['code'] === 200) $files = array_values(array_filter((array)$r['json'], fn($x) => ($x['type'] ?? '') === 'file'));
         elseif ($r['code'] !== 404) logline('github list failed ' . $r['code']);
@@ -744,8 +745,8 @@ function set_mode(array &$s, bool $auto): void {
 function main_kb2(): array {
     $last = messenger() === 'bale' ? [['text' => '🗂 پنل', 'web_app' => ['url' => panel_url()]], ['text' => '/status']] : [['text' => '/status']];
     $until = (string)site('new_articles_closed_until', '');
-    $row = $until !== '' && date('Y-m-d') < $until ? [['text' => '⚙️ تنظیمات']] : [['text' => '✍️ مقاله‌ی جدید'], ['text' => '⚙️ تنظیمات']];
-    return ['keyboard' => array_merge(review_first() ? [[['text' => '📋 منتظر بازبینی']]] : [], [$row, $last]), 'resize_keyboard' => true, 'is_persistent' => true];
+    $row = review_first() || ($until !== '' && date('Y-m-d') < $until) ? [['text' => '⚙️ تنظیمات']] : [['text' => '✍️ مقاله‌ی جدید'], ['text' => '⚙️ تنظیمات']];
+    return ['keyboard' => array_merge(review_first() ? [array_merge([['text' => '📋 منتظر بازبینی']], $row)] : [$row], [$last]), 'resize_keyboard' => true, 'is_persistent' => true];
 }
 
 /* ---------------- weekly report (site/schedule.json "weekly_report": true) ---------------- */

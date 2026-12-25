@@ -512,7 +512,7 @@ function card(i) {
 }
 
 function setMain() {
-  if (ED || PH) { if (MB) MB.hide(); $('fab').style.display = 'none'; return; }
+  if (ED || PH || (S && S.review)) { if (MB) MB.hide(); $('fab').style.display = 'none'; return; }
   const txt = S && S.write_pending ? '✍️ مقاله‌ی جدید (' + fa(S.write_pending) + ' در صف نوشتن)' : '✍️ نوشتن مقاله‌ی جدید';
   if (MB) { MB.setParams({ text: txt, color: BLUE, text_color: '#ffffff', is_visible: true }); }
   else { $('fab').textContent = txt; $('fab').style.display = 'block'; }
