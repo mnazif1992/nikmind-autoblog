@@ -117,12 +117,15 @@ def save(p, text):
     os.chmod(tmp, st.st_mode); os.chown(tmp, st.st_uid, st.st_gid); os.replace(tmp, p)
 
 CARD = r'<a (?=[^>]*class="(?:post|nn-card)\b)[^>]*href="(?:%s)?%s?"[^>]*>.*?</a>\s*'
-def relink(h):
-    """کارت‌های مقاله‌های ادغامی را برمی‌دارد و بقیه‌ی لینک‌ها را به مقصد تازه می‌برد"""
+def relink(h, me=''):
+    """کارت‌های مقاله‌های ادغامی را برمی‌دارد و بقیه‌ی لینک‌ها را به مقصد تازه می‌برد.
+    لینکی که مقصد تازه‌اش خود همین صفحه است باز می‌شود و متنش می‌ماند (صفحه به خودش لینک نمی‌دهد)."""
     cards = links = 0
     for old, new in MOVES.items():
         if old.rstrip('/') not in h: continue
         h, n = re.subn(CARD % (re.escape(SITE), re.escape(old)), '', h, flags=re.S); cards += n
+        if new == me:
+            h, n = re.subn(r'<a [^>]*href="(?:%s)?%s?"[^>]*>(.*?)</a>' % (re.escape(SITE), re.escape(old)), r'\1', h, flags=re.S); links += n
         h, n = re.subn(r'(href=")(%s)?%s?(["#?])' % (re.escape(SITE), re.escape(old)),
                        lambda m: m.group(1) + (m.group(2) or '') + new + m.group(3), h); links += n
     return h, cards, links
@@ -173,7 +176,8 @@ def main():
             if not f.endswith('.html'): continue
             p = os.path.join(d, f)
             h = read(p)
-            h2, c, l = relink(h)
+            me = '/' + os.path.relpath(d, PUB).replace(os.sep, '/').strip('./')
+            h2, c, l = relink(h, (me + '/').replace('//', '/'))
             if h2 != h:
                 save(p, h2); files += 1; cards += c; links += l
     print('لینک داخلی: %d فایل عوض شد (%d کارت برداشته شد، %d لینک به مقصد تازه رفت)' % (files, cards, links))
