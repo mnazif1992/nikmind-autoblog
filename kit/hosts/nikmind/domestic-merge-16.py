@@ -3,13 +3,17 @@
 #
 # اجرا با یوزر meysam روی هاست ایران:  python3 merge-16.py
 #
+# نسخه‌ی ۲: وب‌سرور این هاست خط‌های تازه‌ی .htaccess را فوری نمی‌خواند (بار اول هر ۱۶ نشانی ۴۰۴ داد و همه‌چیز برگشت).
+# برای همین جای هر مقاله یک صفحه‌ی کوچک انتقال می‌نشیند که همان لحظه به مقصد می‌برد. قاعده‌ی ۳۰۱ هم در .htaccess هست
+# و از اولین بارگذاری دوباره‌ی وب‌سرور جای آن را می‌گیرد (در ادغام ۴۴ مقاله همین‌طور شد).
+#
 # کارش به ترتیب:
 #   ۱) اول فقط می‌شمارد. اگر یکی از صفحه‌ها سر جایش نباشد، متوقف می‌شود و به هیچ فایلی دست نمی‌زند.
 #   ۲) از هر فایلی که عوض می‌شود نسخه‌ی پشتیبان می‌گیرد. هیچ چیزی پاک نمی‌شود.
 #   ۳) پوشه‌ی ۱۶ مقاله را به پشتیبان می‌برد و نشانی هر کدام را با ریدایرکت دائمی به مقصدش می‌فرستد.
 #   ۴) کارت‌ها و لینک‌های این مقاله‌ها را در بقیه‌ی سایت درست می‌کند و نقشه‌ی سایت و llms.txt را مرتب می‌کند.
-#   ۵) هر ۱۶ نشانی را روی سایت زنده امتحان می‌کند. اگر حتی یکی درست نبود، همه‌چیز را خودش به حالت قبل برمی‌گرداند.
-import io, os, re, shutil, subprocess, sys, time
+#   ۵) هر ۱۶ نشانی را روی سایت زنده امتحان می‌کند. اگر حتی یکی به مقصدش نرسد، همه‌چیز را خودش به حالت قبل برمی‌گرداند.
+import collections, io, os, re, shutil, subprocess, sys, time
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', line_buffering=True)
 
 SITE = 'https://nikmindclinic.com'
@@ -69,7 +73,27 @@ def undo(pub):
             s = os.path.join(d, f); shutil.copy2(s, os.path.join(pub, os.path.relpath(s, base)))
     for s in MERGE:
         src, dst = os.path.join(BK, 'merged', s), os.path.join(pub, 'blog', s)
-        if os.path.isdir(src) and not os.path.exists(dst): shutil.copytree(src, dst, symlinks=True)
+        if not os.path.isdir(src): continue
+        f = os.path.join(dst, 'index.html')
+        if os.path.isfile(f) and MARK in read(f):                          # صفحه‌ی انتقالی که خودمان گذاشتیم کنار می‌رود
+            os.makedirs(os.path.join(BK, 'stubs', s), exist_ok=True); shutil.move(f, os.path.join(BK, 'stubs', s, 'index.html'))
+        if os.path.isdir(dst) and not os.listdir(dst): os.rmdir(dst)
+        if not os.path.exists(dst): shutil.copytree(src, dst, symlinks=True)
+
+MARK = '<!-- nikmind merge-16 -->'
+def stub(new):
+    u = SITE + new
+    return ('<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8">%s<title>انتقال…</title>'
+            '<link rel="canonical" href="%s"><meta http-equiv="refresh" content="0; url=%s">'
+            '<script>location.replace("%s")</script></head>'
+            '<body><p>این مطلب به <a href="%s">این صفحه</a> منتقل شده است.</p></body></html>\n') % (MARK, u, u, new, new)
+
+def is_stub(h): return len(h) < 3000 and 'http-equiv="refresh"' in h
+
+def restub(h):
+    """صفحه‌ی انتقال ادغام قبلی که مقصدش یکی از این ۱۶ مقاله بود، مستقیم به مقصد تازه برود"""
+    for s, (new, _) in MERGE.items(): h = re.sub(r'/blog/%s/?(?![a-z0-9-])' % re.escape(s), new, h)
+    return h
 
 def href(slug): return r'(?:%s)?/blog/%s/?' % (re.escape(SITE), re.escape(slug))
 
@@ -124,6 +148,10 @@ def status(path):
     r = subprocess.run(['curl', '-s', '-o', '/dev/null', '-m', '20', '-w', '%{http_code} %{redirect_url}', SITE + path + '?nm=%d' % time.time()], capture_output=True, text=True)
     return r.stdout.strip().split('?')[0]                                  # ?nm= برای رد شدن از حافظه‌ی موقت شبکه است
 
+def body(path):
+    r = subprocess.run(['curl', '-s', '-m', '20', SITE + path + '?nm=%d' % time.time()], stdout=subprocess.PIPE)
+    return r.stdout.decode('utf-8', 'replace')
+
 def main():
     pub = find_pub()
     if not pub: print('پوشه‌ی سایت پیدا نشد؛ به هیچ فایلی دست نزدم.'); return False
@@ -171,18 +199,29 @@ def main():
         # ---------- ۲) پوشه‌ها به پشتیبان ----------
         for s in MERGE:
             os.makedirs(os.path.join(BK, 'merged'), exist_ok=True)
-            shutil.move(os.path.join(pub, 'blog', s), os.path.join(BK, 'merged', s))
+            d = os.path.join(pub, 'blog', s); st = os.stat(d); fm = os.stat(os.path.join(d, 'index.html')).st_mode
+            shutil.move(d, os.path.join(BK, 'merged', s))
+            os.mkdir(d); os.chmod(d, st.st_mode)
+            f = os.path.join(d, 'index.html'); open(f, 'w', encoding='utf-8').write(stub(MERGE[s][0])); os.chmod(f, fm)
+        print('صفحه‌ی انتقال به‌جای مقاله: %d' % len(MERGE))
         # ---------- ۳) کارت‌ها و لینک‌ها ----------
-        files = cards = links = 0
+        files = cards = links = 0; where = collections.Counter(); stubs = 0
         for d, dirs, fs in os.walk(pub):
             dirs[:] = [x for x in dirs if x not in SKIP and not x.startswith('.')]
             for f in fs:
                 if not f.endswith('.html'): continue
                 p = os.path.join(d, f); h = read(p)
                 rel = os.path.relpath(d, pub).replace(os.sep, '/')
+                if MARK in h: continue
+                if is_stub(h):
+                    h2 = restub(h)
+                    if h2 != h: save(pub, p, h2); stubs += 1
+                    continue
                 h2, c, l = relink(h, '/' if rel == '.' else '/%s/' % rel)
-                if h2 != h: save(pub, p, h2); files += 1; cards += c; links += l
+                if h2 != h: save(pub, p, h2); files += 1; cards += c; links += l; where['/'.join(rel.split('/')[:2 if rel.startswith('blog/') and rel.count('/') > 1 else 1])] += 1
         print('صفحه‌ی اصلاح‌شده: %d (کارت برداشته‌شده: %d، لینک درست‌شده: %d)' % (files, cards, links))
+        print('   در پوشه‌ها: ' + '، '.join('%s: %d' % ('صفحه‌ی اصلی' if k == '.' else k, n) for k, n in where.most_common(14)))
+        if stubs: print('صفحه‌ی انتقال قدیمی که مستقیم به مقصد تازه رفت: %d' % stubs)
         # ---------- ۴) نقشه‌ی سایت و llms.txt ----------
         gone = 0
         for p in (os.path.join(pub, 'sitemap.xml'), os.path.join(pub, 'blog', 'sitemap-blog.xml')):
@@ -197,7 +236,8 @@ def main():
             t = read(p); L = t.split('\n')
             def stale(ln):                                                 # سطرِ مقاله‌ای که دیگر صفحه‌ی خودش را ندارد
                 k = re.match(r'\s*[-*]\s*\[[^\]]*\]\((?:%s)?/blog/([a-z0-9-]+)/?\)' % re.escape(SITE), ln)
-                return k and not os.path.isfile(os.path.join(pub, 'blog', k.group(1), 'index.html'))
+                f = k and os.path.join(pub, 'blog', k.group(1), 'index.html')
+                return k and (not os.path.isfile(f) or is_stub(read(f)))
             K = [ln for ln in L if not stale(ln)]
             if len(K) != len(L): save(pub, p, '\n'.join(K))
             print('سطر کهنه‌ی برداشته‌شده از llms.txt: %d' % (len(L) - len(K)))
@@ -212,15 +252,17 @@ def main():
         print('لینک جامانده: %d' % len(left))
         # ---------- ۶) امتحان روی سایت زنده ----------
         if not can_test: print('\nتمام شد. سرور نتوانست سایت زنده را از داخل خودش باز کند؛ ریدایرکت‌ها از بیرون بررسی شود.'); return True
-        time.sleep(2); wrong = []
+        time.sleep(2); wrong = []; perm = 0
         for s, (new, _) in MERGE.items():
             r = status('/blog/%s/' % s)
-            if not (r.startswith('301') and r.endswith(new)): wrong.append('/blog/%s/ → %s' % (s, r or 'بی‌جواب'))
+            if r.startswith('301') and r.endswith(new): perm += 1
+            elif not (r.startswith('200') and 'url=%s%s"' % (SITE, new) in body('/blog/%s/' % s)): wrong.append('/blog/%s/ → %s' % (s, r or 'بی‌جواب'))
         for u in ['/', '/blog/'] + sorted({v[0] for v in MERGE.values()}):
             r = status(u)
             if not r.startswith('200'): wrong.append('%s → %s' % (u, r or 'بی‌جواب'))
         if wrong: raise RuntimeError('این نشانی‌ها درست جواب ندادند:\n- ' + '\n- '.join(wrong))
-        print('امتحان سایت زنده: هر %d ریدایرکت و همه‌ی صفحه‌های مقصد درست است.' % len(MERGE))
+        print('امتحان سایت زنده: هر %d نشانی به مقصدش می‌رسد و همه‌ی صفحه‌های مقصد باز می‌شوند.' % len(MERGE))
+        print('   با ریدایرکت ۳۰۱: %d، با صفحه‌ی انتقال (تا بارگذاری دوباره‌ی وب‌سرور): %d' % (perm, len(MERGE) - perm))
     except Exception as e:
         undo(pub)
         print('\nخطا: %s\n\nهمه‌چیز از پشتیبان به حالت قبل برگشت.' % e); return False
