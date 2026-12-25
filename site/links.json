@@ -392,6 +392,66 @@
     {
       "url": "/services/attention-assessment/",
       "title": "ارزیابی توجه و تمرکز (نقص توجه یا ADHD؛ پرسشنامه‌ها و مصاحبه‌ی بالینی، آنلاین)"
+    },
+    {
+      "url": "/licenses/",
+      "title": "مجوزها و پروانه‌ها"
+    },
+    {
+      "url": "/services/",
+      "title": "خدمات نیک‌مایند"
+    },
+    {
+      "url": "/services/couples-therapy/",
+      "title": "زوج‌درمانی آنلاین به فارسی (صفحه‌ی خدمت)"
+    },
+    {
+      "url": "/services/sex-therapy/",
+      "title": "سکس‌تراپی آنلاین به فارسی (صفحه‌ی خدمت)"
+    },
+    {
+      "url": "/services/immigration-psychology/",
+      "title": "روانشناسی مهاجرت، آنلاین و به فارسی (صفحه‌ی خدمت)"
+    },
+    {
+      "url": "/services/schema-therapy/",
+      "title": "طرحواره‌درمانی آنلاین به فارسی (صفحه‌ی خدمت)"
+    },
+    {
+      "url": "/services/transdiagnostic-therapy/",
+      "title": "درمان فراتشخیصی آنلاین به فارسی (صفحه‌ی خدمت)"
+    },
+    {
+      "url": "/services/psychoanalysis/",
+      "title": "روانکاوی و روان‌درمانی تحلیلی آنلاین به فارسی (صفحه‌ی خدمت)"
+    },
+    {
+      "url": "/services/cbt/",
+      "title": "درمان شناختی‌رفتاری (CBT) آنلاین به فارسی (صفحه‌ی خدمت)"
+    },
+    {
+      "url": "/services/emotion-focused-therapy/",
+      "title": "درمان هیجان‌مدار (EFT) آنلاین به فارسی (صفحه‌ی خدمت)"
+    },
+    {
+      "url": "/services/individual-therapy/",
+      "title": "درمان فردی آنلاین به فارسی (صفحه‌ی خدمت)"
+    },
+    {
+      "url": "/services/child-teen/",
+      "title": "روانشناس کودک و نوجوان به فارسی (صفحه‌ی خدمت)"
+    },
+    {
+      "url": "/services/psychiatry/",
+      "title": "روانپزشک فارسی‌زبان آنلاین (صفحه‌ی خدمت)"
+    },
+    {
+      "url": "/students/",
+      "title": "روانشناس فارسی‌زبان برای دانشجوهای ایرانی خارج از کشور"
+    },
+    {
+      "url": "/self-pay-insurance/",
+      "title": "پرداخت شخصی و بیمه"
     }
   ],
   "en": [
@@ -778,6 +838,66 @@
     {
       "url": "/en/services/attention-assessment/",
       "title": "ADHD assessment in Farsi or English (questionnaires and a clinical interview, online)"
+    },
+    {
+      "url": "/en/licenses/",
+      "title": "Licenses & Accreditation"
+    },
+    {
+      "url": "/en/services/",
+      "title": "NikMind services"
+    },
+    {
+      "url": "/en/services/couples-therapy/",
+      "title": "Online couples therapy in Farsi"
+    },
+    {
+      "url": "/en/services/sex-therapy/",
+      "title": "Sex therapy online in Farsi"
+    },
+    {
+      "url": "/en/services/immigration-psychology/",
+      "title": "Migration Psychology, online in Farsi"
+    },
+    {
+      "url": "/en/services/schema-therapy/",
+      "title": "Schema therapy online in Farsi"
+    },
+    {
+      "url": "/en/services/transdiagnostic-therapy/",
+      "title": "Transdiagnostic therapy online in Farsi"
+    },
+    {
+      "url": "/en/services/psychoanalysis/",
+      "title": "Psychoanalysis and psychoanalytic therapy online in Farsi"
+    },
+    {
+      "url": "/en/services/cbt/",
+      "title": "Cognitive behavioral therapy (CBT) online in Farsi"
+    },
+    {
+      "url": "/en/services/emotion-focused-therapy/",
+      "title": "Emotion-focused therapy (EFT) online in Farsi"
+    },
+    {
+      "url": "/en/services/individual-therapy/",
+      "title": "Online therapy in Farsi"
+    },
+    {
+      "url": "/en/services/child-teen/",
+      "title": "Farsi-speaking child and teen psychologist"
+    },
+    {
+      "url": "/en/services/psychiatry/",
+      "title": "Online Farsi-speaking psychiatrist"
+    },
+    {
+      "url": "/en/students/",
+      "title": "Farsi-Speaking Therapist for Iranian Students Abroad"
+    },
+    {
+      "url": "/en/self-pay-insurance/",
+      "title": "Self-Pay and Insurance"
     }
   ]
 }

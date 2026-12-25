@@ -2,11 +2,11 @@
  "paused": true,
  "open_from": "2026-12-11",
  "per_run": 5,
- "note": "Nik-Negar 2 rewrite queue (owner's verdict table of 2026-12-09: 63 Persian articles stay and are rewritten). Order: Search Console impressions (Persian + English, 90 days to 2026-12-09, domain property), most first. The last 10 (\"group\": \"control\", every 6th article of the ranking) are rewritten last so the effect of the rewrite can be compared with similar articles for a few days. \"queries\": the article's visible Search Console queries (impressions, average position; most queries of small pages are anonymised by Google). \"en_noindex\": the English version is out of Google's index (site/retired.json); keep it correct but do not invest in it. Each update carries \"byline\": \"team\" and goes live without approval; «↩️ برگردان» undoes it. Articles out of the index or merged are not here.",
+ "note": "PAUSED since 2026-12-25 (owner's decision of 4 Dey 1405, Nik-Negar 3 cleanup): the blog goes from 66 to 29 Persian articles; entries with \"status\": \"merged\" are redirected to \"merged_into\" by kit/hosts/nikmind/merge-59.py and are never rewritten again. No rewrite is written until the Nik-Negar 3 standard is in this repo. Earlier note: Nik-Negar 2 rewrite queue (owner's verdict table of 2026-12-09: 63 Persian articles stay and are rewritten). Order: Search Console impressions (Persian + English, 90 days to 2026-12-09, domain property), most first. The last 10 (\"group\": \"control\", every 6th article of the ranking) are rewritten last so the effect of the rewrite can be compared with similar articles for a few days. \"queries\": the article's visible Search Console queries (impressions, average position; most queries of small pages are anonymised by Google). \"en_noindex\": the English version is out of Google's index (site/retired.json); keep it correct but do not invest in it. Each update carries \"byline\": \"team\" and goes live without approval; «↩️ برگردان» undoes it. Articles out of the index or merged are not here.",
  "items": [
   {
    "slug": "farsi-therapist-toronto-vancouver",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 1؛ fa 35 نمایش، جایگاه 66.1؛ en 44 نمایش، جایگاه 23.3",
    "queries": {
     "fa": [
@@ -54,7 +54,8 @@
      }
     ]
    },
-   "drafted": "2026-12-11"
+   "drafted": "2026-12-11",
+   "merged_into": "/countries/canada/"
   },
   {
    "slug": "homesickness-family-after-immigration",
@@ -187,7 +188,7 @@
   },
   {
    "slug": "farsi-therapist-london",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 1؛ fa 4 نمایش، جایگاه 16.5؛ en 37 نمایش، جایگاه 14.2",
    "queries": {
     "en": [
@@ -203,7 +204,8 @@
      }
     ]
    },
-   "drafted": "2026-12-13"
+   "drafted": "2026-12-13",
+   "merged_into": "/cities/london/"
   },
   {
    "slug": "returning-to-iran-after-immigration",
@@ -296,7 +298,7 @@
   },
   {
    "slug": "iranian-psychiatrist-toronto",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 1؛ fa 0 نمایش؛ en 24 نمایش، جایگاه 20.6",
    "queries": {
     "en": [
@@ -317,7 +319,8 @@
      }
     ]
    },
-   "drafted": "2026-12-14"
+   "drafted": "2026-12-14",
+   "merged_into": "/cities/toronto/"
   },
   {
    "slug": "marriage-counseling-iranians-abroad",
@@ -367,7 +370,7 @@
   },
   {
    "slug": "fifo-work-mental-health-perth",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 14 نمایش، جایگاه 34.8",
    "queries": {
     "en": [
@@ -378,7 +381,8 @@
      }
     ]
    },
-   "drafted": "2026-12-15"
+   "drafted": "2026-12-15",
+   "merged_into": "/cities/perth/"
   },
   {
    "slug": "seasonal-depression-seattle",
@@ -419,10 +423,11 @@
   },
   {
    "slug": "loneliness-in-berlin",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 4 نمایش، جایگاه 7.2؛ en 5 نمایش، جایگاه 6.6",
    "queries": {},
-   "drafted": "2026-12-16"
+   "drafted": "2026-12-16",
+   "merged_into": "/blog/loneliness-after-immigration/"
   },
   {
    "slug": "long-distance-relationship-immigration",
@@ -433,7 +438,7 @@
   },
   {
    "slug": "homesick-in-new-zealand",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 3 نمایش، جایگاه 7.0؛ en 5 نمایش، جایگاه 14.2",
    "queries": {
     "fa": [
@@ -444,18 +449,20 @@
      }
     ]
    },
-   "drafted": "2026-12-16"
+   "drafted": "2026-12-16",
+   "merged_into": "/blog/homesickness-family-after-immigration/"
   },
   {
    "slug": "persian-family-counseling-irvine",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 8 نمایش، جایگاه 10.4",
    "queries": {},
-   "drafted": "2026-12-18"
+   "drafted": "2026-12-18",
+   "merged_into": "/cities/orange-county/"
   },
   {
    "slug": "adjusting-to-life-in-brisbane",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 5 نمایش، جایگاه 9.0؛ en 2 نمایش، جایگاه 3.0",
    "queries": {
     "fa": [
@@ -466,7 +473,8 @@
      }
     ]
    },
-   "drafted": "2026-12-18"
+   "drafted": "2026-12-18",
+   "merged_into": "/cities/brisbane/"
   },
   {
    "slug": "bilingual-children",
@@ -484,21 +492,23 @@
   },
   {
    "slug": "caring-for-aging-parents-in-the-us",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 3.0؛ en 4 نمایش، جایگاه 10.5",
    "queries": {},
-   "drafted": "2026-12-18"
+   "drafted": "2026-12-18",
+   "merged_into": "/blog/homesickness-family-after-immigration/"
   },
   {
    "slug": "stress-learning-german",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 3 نمایش، جایگاه 8.0؛ en 2 نمایش، جایگاه 10.5",
    "queries": {},
-   "drafted": "2026-12-19"
+   "drafted": "2026-12-19",
+   "merged_into": "/blog/immigration-stress/"
   },
   {
    "slug": "persian-psychologist-australia",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 1؛ fa 4 نمایش، جایگاه 21.2؛ en 0 نمایش",
    "queries": {
     "fa": [
@@ -510,53 +520,60 @@
     ]
    },
    "en_noindex": true,
-   "drafted": "2026-12-19"
+   "drafted": "2026-12-19",
+   "merged_into": "/countries/australia/"
   },
   {
    "slug": "auslanderbehorde-stress-germany",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 3 نمایش، جایگاه 9.0؛ en 1 نمایش، جایگاه 6.0",
    "queries": {},
-   "drafted": "2026-12-19"
+   "drafted": "2026-12-19",
+   "merged_into": "/blog/immigration-stress/"
   },
   {
    "slug": "imposter-syndrome-international-students",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 3 نمایش، جایگاه 7.3؛ en 1 نمایش، جایگاه 52.0",
    "queries": {},
-   "drafted": "2026-12-19"
+   "drafted": "2026-12-19",
+   "merged_into": "/students/"
   },
   {
    "slug": "loneliness-after-moving-to-perth",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 2 نمایش، جایگاه 4.5؛ en 2 نمایش، جایگاه 8.5",
    "queries": {},
-   "drafted": "2026-12-19"
+   "drafted": "2026-12-19",
+   "merged_into": "/blog/loneliness-after-immigration/"
   },
   {
    "slug": "persian-couples-therapy-los-angeles",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 6.0؛ en 3 نمایش، جایگاه 5.0",
    "queries": {},
-   "drafted": "2026-12-20"
+   "drafted": "2026-12-20",
+   "merged_into": "/cities/los-angeles/"
   },
   {
    "slug": "social-anxiety-after-moving-to-australia",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 4 نمایش، جایگاه 5.2",
    "queries": {},
-   "drafted": "2026-12-20"
+   "drafted": "2026-12-20",
+   "merged_into": "/blog/anxiety-after-immigration/"
   },
   {
    "slug": "waiting-for-canadian-pr-anxiety",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 4 نمایش، جایگاه 1.0",
    "queries": {},
-   "drafted": "2026-12-20"
+   "drafted": "2026-12-20",
+   "merged_into": "/blog/immigration-stress/"
   },
   {
    "slug": "winter-blues-melbourne",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 4 نمایش، جایگاه 6.8؛ en 0 نمایش",
    "queries": {
     "fa": [
@@ -568,109 +585,124 @@
     ]
    },
    "en_noindex": true,
-   "drafted": "2026-12-20"
+   "drafted": "2026-12-20",
+   "merged_into": "/cities/melbourne/"
   },
   {
    "slug": "housing-stress-netherlands",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 1؛ fa 2 نمایش، جایگاه 5.0؛ en 1 نمایش، جایگاه 6.0",
    "queries": {},
-   "drafted": "2026-12-20"
+   "drafted": "2026-12-20",
+   "merged_into": "/blog/immigration-stress/"
   },
   {
    "slug": "medicare-mental-health-plan-farsi",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 8.0؛ en 2 نمایش، جایگاه 15.5",
    "queries": {},
-   "drafted": "2026-12-21"
+   "drafted": "2026-12-21",
+   "merged_into": "/countries/australia/"
   },
   {
    "slug": "tech-layoff-visa-stress",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 1.0؛ en 2 نمایش، جایگاه 5.0",
    "queries": {},
-   "drafted": "2026-12-21"
+   "drafted": "2026-12-21",
+   "merged_into": "/blog/immigration-stress/"
   },
   {
    "slug": "therapy-insurance-usa-farsi",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 3 نمایش، جایگاه 4.3",
    "queries": {},
-   "drafted": "2026-12-21"
+   "drafted": "2026-12-21",
+   "merged_into": "/self-pay-insurance/"
   },
   {
    "slug": "turkey-residence-permit-stress",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 3 نمایش، جایگاه 4.3؛ en 0 نمایش",
    "queries": {},
    "en_noindex": true,
-   "drafted": "2026-12-21"
+   "drafted": "2026-12-21",
+   "merged_into": "/blog/immigration-stress/"
   },
   {
    "slug": "green-card-waiting-anxiety",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 3.0؛ en 1 نمایش، جایگاه 7.0",
    "queries": {},
-   "drafted": "2026-12-21"
+   "drafted": "2026-12-21",
+   "merged_into": "/blog/immigration-stress/"
   },
   {
    "slug": "living-in-limbo-armenia",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 2 نمایش، جایگاه 5.0؛ en 0 نمایش",
    "queries": {},
    "en_noindex": true,
-   "drafted": "2026-12-22"
+   "drafted": "2026-12-22",
+   "merged_into": "/blog/immigration-stress/"
   },
   {
    "slug": "waiting-for-pr-australia-anxiety",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 2 نمایش، جایگاه 4.0",
    "queries": {},
-   "drafted": "2026-12-22"
+   "drafted": "2026-12-22",
+   "merged_into": "/blog/immigration-stress/"
   },
   {
    "slug": "hurricane-anxiety-houston",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 1؛ fa 1 نمایش، جایگاه 2.0؛ en 0 نمایش",
    "queries": {},
    "en_noindex": true,
-   "drafted": "2026-12-22"
+   "drafted": "2026-12-22",
+   "merged_into": "/cities/houston/"
   },
   {
    "slug": "parents-visiting-from-iran-australia",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 1؛ fa 0 نمایش؛ en 1 نمایش، جایگاه 2.0",
    "queries": {},
-   "drafted": "2026-12-22"
+   "drafted": "2026-12-22",
+   "merged_into": "/blog/homesickness-family-after-immigration/"
   },
   {
    "slug": "raising-iranian-teenagers-australia",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 1؛ fa 0 نمایش؛ en 1 نمایش، جایگاه 1.0",
    "queries": {},
-   "drafted": "2026-12-22"
+   "drafted": "2026-12-22",
+   "merged_into": "/blog/family-counseling-iranians-abroad/"
   },
   {
    "slug": "international-student-stress-melbourne",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 1 نمایش، جایگاه 54.0",
    "queries": {},
-   "drafted": "2026-12-23"
+   "drafted": "2026-12-23",
+   "merged_into": "/students/"
   },
   {
    "slug": "phd-student-mental-health-usa",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 1 نمایش، جایگاه 1.0",
    "queries": {},
-   "drafted": "2026-12-23"
+   "drafted": "2026-12-23",
+   "merged_into": "/students/"
   },
   {
    "slug": "raising-iranian-kids-in-texas",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 2.0؛ en 0 نمایش",
    "queries": {},
    "en_noindex": true,
-   "drafted": "2026-12-23"
+   "drafted": "2026-12-23",
+   "merged_into": "/blog/family-counseling-iranians-abroad/"
   },
   {
    "slug": "nhs-therapy-waiting-list",
@@ -722,7 +754,7 @@
   },
   {
    "slug": "iranian-american-parents-and-kids",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 3 نمایش، جایگاه 8.3؛ en 5 نمایش، جایگاه 2.4",
    "queries": {
     "fa": [
@@ -734,11 +766,12 @@
     ]
    },
    "group": "control",
-   "drafted": "2026-12-24"
+   "drafted": "2026-12-24",
+   "merged_into": "/blog/family-counseling-iranians-abroad/"
   },
   {
    "slug": "iranian-students-in-italy-stress",
-   "status": "drafted",
+   "status": "merged",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 8.0؛ en 4 نمایش، جایگاه 7.2",
    "queries": {
     "fa": [
@@ -750,7 +783,8 @@
     ]
    },
    "group": "control",
-   "drafted": "2026-12-24"
+   "drafted": "2026-12-24",
+   "merged_into": "/students/"
   },
   {
    "slug": "marrying-a-non-iranian",
@@ -762,24 +796,27 @@
   },
   {
    "slug": "cant-see-family-visa-usa",
-   "status": "queued",
+   "status": "merged",
    "why": "کلیک 0؛ fa 2 نمایش، جایگاه 5.5؛ en 1 نمایش، جایگاه 11.0",
    "queries": {},
-   "group": "control"
+   "group": "control",
+   "merged_into": "/blog/homesickness-family-after-immigration/"
   },
   {
    "slug": "homesick-in-adelaide",
-   "status": "queued",
+   "status": "merged",
    "why": "کلیک 0؛ fa 1 نمایش، جایگاه 10.0؛ en 1 نمایش، جایگاه 10.0",
    "queries": {},
-   "group": "control"
+   "group": "control",
+   "merged_into": "/blog/homesickness-family-after-immigration/"
   },
   {
    "slug": "french-language-stress-montreal",
-   "status": "queued",
+   "status": "merged",
    "why": "کلیک 0؛ fa 0 نمایش؛ en 1 نمایش، جایگاه 7.0",
    "queries": {},
-   "group": "control"
+   "group": "control",
+   "merged_into": "/blog/immigration-stress/"
   }
  ],
  "per_day": 5

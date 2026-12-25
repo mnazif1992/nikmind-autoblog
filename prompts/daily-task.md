@@ -1,5 +1,7 @@
 # Daily task — iranian.nikmindclinic.com (Nik-Negar 2)
 
+**PAUSED since 2026-12-25 (owner's decision of 4 Dey 1405, Nik-Negar 3 cleanup).** `site/update-queue.json` has `"paused": true`: write nothing and stop with the final message «update queue paused». The blog is going from 66 to 29 Persian articles (entries with `"status": "merged"` are redirected and never rewritten). Rewrites start again only when the Nik-Negar 3 standard replaces this file. Everything below is kept for reference.
+
 Nik-Negar 2 started on 2026-12-12 (owner's decisions of 18 Azar 1405, «طرح نیک‌نگار ۲»). The site gets **fewer, better, maintained pages**:
 until 2027-01-10 (20 Dey 1405) no new general articles are written; every run **rewrites up to 5 published articles** from
 `site/update-queue.json` to the new standard, and those rewrites go live without approval (each has a «↩️ برگردان» button).
