@@ -1,6 +1,6 @@
 {
     "note": "Written by the website server; do not edit. fixes = write the next version (or make the photo); refused = drafts the server did not accept, with the reason; set_aside = a person dropped it, do not send it again.",
-    "kit": "1.6.0",
+    "kit": "1.6.1",
     "paused": false,
     "fixes": [],
     "refused": [
@@ -136,5 +136,5 @@
     "set_aside": [],
     "queued": [],
     "last_new_article": "2026-12-12",
-    "updated": "2026-12-25T19:21:03+03:30"
+    "updated": "2026-12-26T04:01:02+03:30"
 }
