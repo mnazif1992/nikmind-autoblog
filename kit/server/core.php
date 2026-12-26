@@ -479,6 +479,7 @@ function check_drafts(array &$s): void {
         $errors = []; $warnings = [];
         if (isset($g) && !isset($f['local']) && $g['code'] !== 200) { logline("draft {$f['name']}: GitHub answered {$g['code']}, tried again later"); continue; }   // a failed download is not a broken draft
         $olds = [];
+        if (is_array($d)) { unset($d['_known_article']); if (!empty($d['update_of']) && orig_key($s, (string)$d['update_of']) !== '') $d['_known_article'] = true; }   // an old page Nik-Negar rewrote is not in its lists (legacy_in_lists: false)
         if (is_array($d)) { unset($d['_next_version']); if (review_first() && ($olds = open_versions($s, (string)($d['slug'] ?? '')))) $d['_next_version'] = true; }
         $a = is_array($d) ? validate_draft($d, $errors, $warnings) : [];
         if (!is_array($d)) $errors[] = 'broken JSON';
@@ -619,6 +620,7 @@ function do_publish_update(array &$s, string $key, array $a): void {
     $orig = (string)($d['orig'] ?? '') ?: orig_key($s, $a['slug']);
     if ($orig === '') throw new RuntimeException('مقاله‌ی اصلی این به‌روزرسانی پیدا نشد');
     $o = draft_load($orig);
+    foreach (langs() as $lang) if (!in_array($a['slug'], published_slugs($lang), true) && !empty($o[$lang]['date'])) $a[$lang]['date'] = $o[$lang]['date'];
     $a = live_dates($a);
     $today = date('Y-m-d');
     $done = []; $urls = []; $ok = true;
