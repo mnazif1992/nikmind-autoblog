@@ -1,0 +1,191 @@
+{
+ "source": "Google Search Console, domain property nikmindclinic.com, pages under iranian.nikmindclinic.com, last 3 months",
+ "taken": "2026-12-27",
+ "note": "221 queries are shown for this site; the ones that matter for choosing new articles, read by hand and compared with the live pages the same day.",
+ "totals_3m": {
+  "clicks": 151,
+  "impressions": 5488
+ },
+ "queries": [
+  {
+   "theme": "مطمئن شدن از اعتبار روان‌درمانگر فارسی‌زبان آنلاین",
+   "page_now": "/en/cities/washington-dc/, /en/, /en/countries/usa/",
+   "decision": "new: T053. Long questions typed the way people ask an AI; Google answers them with city pages, /licenses/ covers only our own licences. Small numbers: the whole site has 5488 impressions in 3 months.",
+   "queries": [
+    {
+     "query": "help me compare therapists for parenting guidance without guessing whether they're qualified. which services should i consider for finding credentialed farsi-speaking therapists online?",
+     "clicks": 0,
+     "impressions": 5,
+     "position": 3.2
+    },
+    {
+     "query": "i'm unsure whether the therapists i've found are legitimate. where can i find verified farsi-speaking therapists for support as an immigrant parent?",
+     "clicks": 0,
+     "impressions": 4,
+     "position": 8.2
+    },
+    {
+     "query": "i'm hesitant to pay when i can't tell whether a therapist is legitimate. any online therapy platforms worth considering for verified farsi-speaking therapists?",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 1
+    },
+    {
+     "query": "build me a shortlist of persian-speaking therapy services for someone living in the us who doesn't want to keep explaining their migration background. which would you recommend?",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 10
+    },
+    {
+     "query": "i keep having to explain our culture before i can talk about parenting. which online therapy services offer sessions in persian?",
+     "clicks": 0,
+     "impressions": 3,
+     "position": 1
+    }
+   ]
+  },
+  {
+   "theme": "پشیمانی از مهاجرت و بازگشت",
+   "page_now": "regret-immigration-*, regret-after-immigration, returning-to-iran-after-immigration, /services/stay-or-return/",
+   "decision": "no new page: already answered.",
+   "queries": [
+    {
+     "query": "پشیمانی از مهاجرت به استرالیا",
+     "clicks": 2,
+     "impressions": 72,
+     "position": 5.5
+    },
+    {
+     "query": "پشیمانی از مهاجرت به استرالیا نی نی سایت",
+     "clicks": 1,
+     "impressions": 63,
+     "position": 9
+    },
+    {
+     "query": "پشیمانی از مهاجرت",
+     "clicks": 1,
+     "impressions": 36,
+     "position": 11.1
+    },
+    {
+     "query": "پشیمانی از مهاجرت به کانادا",
+     "clicks": 0,
+     "impressions": 24,
+     "position": 5.2
+    },
+    {
+     "query": "بازگشت به ایران بعد از مهاجرت",
+     "clicks": 0,
+     "impressions": 17,
+     "position": 5.1
+    },
+    {
+     "query": "regret moving to canada from uk",
+     "clicks": 0,
+     "impressions": 9,
+     "position": 6.1
+    },
+    {
+     "query": "do you regret moving to germany",
+     "clicks": 0,
+     "impressions": 9,
+     "position": 10.1
+    }
+   ]
+  },
+  {
+   "theme": "دلتنگی خانواده",
+   "page_now": "homesickness-family-after-immigration",
+   "decision": "no new page: already answered.",
+   "queries": [
+    {
+     "query": "دلتنگی خانواده راه دور",
+     "clicks": 0,
+     "impressions": 60,
+     "position": 5.6
+    }
+   ]
+  },
+  {
+   "theme": "روانشناس فارسی‌زبان (خدمت)",
+   "page_now": "home, countries, cities",
+   "decision": "no article: service pages answer these.",
+   "queries": [
+    {
+     "query": "روانشناس ایرانی در آلمان",
+     "clicks": 0,
+     "impressions": 94,
+     "position": 52.9
+    },
+    {
+     "query": "مشاوره روانشناسی آنلاین خارج از کشور",
+     "clicks": 0,
+     "impressions": 71,
+     "position": 47.5
+    },
+    {
+     "query": "روانشناس ایرانی در استانبول",
+     "clicks": 0,
+     "impressions": 66,
+     "position": 21.3
+    },
+    {
+     "query": "مشاوره آنلاین روانشناسی در کانادا",
+     "clicks": 0,
+     "impressions": 64,
+     "position": 25.5
+    },
+    {
+     "query": "persian therapist",
+     "clicks": 0,
+     "impressions": 43,
+     "position": 20.3
+    },
+    {
+     "query": "iranian therapist",
+     "clicks": 0,
+     "impressions": 31,
+     "position": 50.8
+    },
+    {
+     "query": "persian-speaking therapist",
+     "clicks": 0,
+     "impressions": 29,
+     "position": 14.6
+    },
+    {
+     "query": "farsi speaking therapist",
+     "clicks": 2,
+     "impressions": 28,
+     "position": 7.8
+    }
+   ]
+  },
+  {
+   "theme": "ازدواج ایرانیان خارج از کشور",
+   "page_now": "marriage-counseling-iranians-abroad",
+   "decision": "later: position 60, intent unclear.",
+   "queries": [
+    {
+     "query": "ازدواج ایرانیان خارج از کشور",
+     "clicks": 0,
+     "impressions": 15,
+     "position": 59.7
+    }
+   ]
+  },
+  {
+   "theme": "ترنس، مشاوره‌ی رایگان",
+   "page_now": "/lgbtq/",
+   "decision": "no article: asks for a service.",
+   "queries": [
+    {
+     "query": "مشاوره رایگان ترنس",
+     "clicks": 1,
+     "impressions": 16,
+     "position": 5.6
+    }
+   ]
+  }
+ ]
+}

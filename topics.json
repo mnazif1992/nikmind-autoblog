@@ -1857,8 +1857,16 @@
   "fa_keyword": "چطور روانشناس فارسی زبان انتخاب کنیم",
   "en_keyword": "how to choose a persian therapist",
   "cluster": "online",
-  "angle": "چک‌لیست عملی انتخاب روان‌درمانگر فارسی‌زبان",
-  "status": "queued"
+  "angle": "از کجا بفهمم روان‌درمانگر فارسی‌زبانی که آنلاین پیدا کرده‌ام معتبر است: نوع مدرک و پروانه، استعلام آن در کشور محل زندگی و در سازمان نظام روانشناسی ایران، سؤال‌هایی که پیش از پرداخت باید پرسید و نشانه‌های هشدار. روشن بگو پروانه‌ی ایران در کشورهای دیگر جای پروانه‌ی محلی را نمی‌گیرد. بدون نام بردن از سرویس‌های دیگر.",
+  "status": "queued",
+  "demand": {
+   "query": "i'm unsure whether the therapists i've found are legitimate. where can i find verified farsi-speaking therapists for support as an immigrant parent?",
+   "impressions": 10,
+   "source": "site/gsc/2026-12-27.json",
+   "note": "sum of three long questions about checking a therapist"
+  },
+  "reviewer": "meysam-nikdanesh",
+  "needs": "therapist_answer from meysam-nikdanesh, then status ready"
  },
  {
   "id": "T054",
