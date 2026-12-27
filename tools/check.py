@@ -386,7 +386,7 @@ def check_cover(d, path, errs, warns):
         if x.get("cover_file") == f and x.get("slug") != d.get("slug"): errs.append(f"cover_file: already the photo of /blog/{x.get('slug')}/"); break
 
 def check_review(d, new, errs, warns):
-    """Every article names the therapist who reads it before it goes live; a new one also carries a therapist's real answer."""
+    """Every article names the therapist who reads it before it goes live; a new one also names the real search it answers."""
     try: people = json.load(open(ROOT / "site/reviewers.json", encoding="utf-8"))["reviewers"]
     except Exception: people = {}
     if d.get("reviewer") not in people: errs.append('reviewer: one of the ids in site/reviewers.json (guide: «بازبین»)')
@@ -396,8 +396,9 @@ def check_review(d, new, errs, warns):
         errs.append('new article: "demand": {"query": …, "impressions": <number>, "source": "site/gsc/<file>"} — a real search from Search Console; without one the article is not written')
     note = d.get("therapist_note") if isinstance(d.get("therapist_note"), dict) else {}
     words_ = text(str(note.get("text") or ""))
-    if note.get("from") not in people or len(words_.split()) < 12: errs.append('new article: "therapist_note": {"from": <reviewer id>, "text": …} — the therapist\'s own answer from topics.json, word for word')
-    elif norm(words_) not in norm(text(str((d.get("fa") or {}).get("body_html") or ""))): errs.append("therapist_note: the therapist's words are not in the Persian text exactly as they were given")
+    if not note: return
+    if note.get("from") != d.get("reviewer") or len(words_.split()) < 12: errs.append('therapist_note: only the words of the article\'s own reviewer may be quoted by name (that person approves them before it goes live): {"from": <the draft\'s reviewer>, "text": …}')
+    elif norm(words_) not in norm(text(str((d.get("fa") or {}).get("body_html") or ""))): errs.append("therapist_note: the words are not in the Persian text exactly as they were given")
 
 
 def main(path):

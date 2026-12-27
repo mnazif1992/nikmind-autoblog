@@ -43,12 +43,12 @@ Political-psychology and LGBTQ+ articles stay paused until the owner says otherw
 
 ## New article
 
-1. Take the first topic of `topics.json` with `"status": "ready"`. Ready means a person has filled `demand` (query, impressions, source file) and `therapist_answer` ({"from": reviewer id, "text": word for word}). Never set a topic to `ready` yourself.
+1. Take the first topic of `topics.json` with `"status": "ready"`. Ready means it has `demand` (query, impressions, source file), `expert_core` (the heart of the answer) and `cover_ready` (a finished photo). A ready topic without `cover_ready` is skipped and the next one taken. Never set a topic to `ready` yourself.
 2. Compare it with every title in `site/articles.json` and the service, city and country pages in `site/links.json`. If a page of ours already answers it, set the topic to `"duplicate"` with a note and take the next ready one.
 3. Open the top three Google results for the query first: write the page that answers it better than they do.
-4. Write the draft as in «Rewrite», steps 3 to 6, with `"topic_id"`, `"demand"` and `"therapist_note"`, without `update_of`. The therapist's words go into the Persian text exactly as given, in a `blockquote` with the name; the English version may translate them, marked as a translation.
+4. Write the draft as in «Rewrite», steps 3 to 6, with `"topic_id"`, `"demand"` and the topic's `reviewer` and `cover_ready`, without `update_of`. `expert_core` is the backbone: say it in the article's own voice, develop it, and source every claim. Only if the topic has `therapist_note` do its words go into the Persian text exactly as given, in a `blockquote` with the name; the English version may translate them, marked as a translation; without it nobody is quoted by name.
 5. Set the topic to `"status": "drafted"` with the date, and append the article to `site/articles.json` (the `fa` and the `en` line).
 
 ## On-demand mode
 
-The «new article» button is closed for good in Nik-Negar 3: a new article needs a real search and a therapist's answer, and the ceiling is one a week. The hourly task reads `requests.json`; if `pending` > 0, write nothing and stop.
+The «new article» button is closed for good in Nik-Negar 3: a new article needs a real search and a gap on our site, and the ceiling is one a week. The hourly task reads `requests.json`; if `pending` > 0, write nothing and stop.
