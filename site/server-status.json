@@ -132,7 +132,23 @@
             "at": "2026-12-25T14:03:03+03:30"
         }
     ],
-    "waiting": [],
+    "waiting": [
+        {
+            "slug": "how-to-choose-persian-therapist",
+            "file": "2026-12-30-how-to-choose-persian-therapist.json",
+            "reviewer": "meysam-nikdanesh",
+            "since": "2026-12-30T12:10:05+03:30",
+            "text": "waiting",
+            "photo": "wait",
+            "source_warnings": [
+                "جمله‌ی شاهد در صفحه‌ی www.apa.org پیدا نشد",
+                "جمله‌ی شاهد در صفحه‌ی www.apa.org پیدا نشد",
+                "جمله‌ی شاهد در صفحه‌ی www.nhs.uk پیدا نشد",
+                "جمله‌ی شاهد در صفحه‌ی pmc.ncbi.nlm.nih.gov پیدا نشد",
+                "جمله‌ی شاهد در صفحه‌ی www.apa.org پیدا نشد"
+            ]
+        }
+    ],
     "set_aside": [],
     "queued": [],
     "last_new_article": "2026-12-12",
@@ -142,5 +158,5 @@
     },
     "photo_again": [],
     "photo_refused": [],
-    "updated": "2026-12-30T05:23:02+03:30"
+    "updated": "2026-12-30T12:10:10+03:30"
 }
