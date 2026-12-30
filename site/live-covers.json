@@ -1,0 +1,11 @@
+{
+ "note": "Photos the server puts on articles that are already live (kit 1.6.1, livecovers.php). Written by tools/cover_done.py; id = first 10 hex of the file's md5.",
+ "covers": {
+  "culture-shock-usa": {
+   "id": "5eb8c43665",
+   "file": "covers/culture-shock-usa.jpg",
+   "alt": "زن ایرانی تازه‌مهاجر با ظرف برنج زعفرانی در حیاط ایستاده و دودل به جمع همسایه‌های آمریکایی کنار کباب‌پز نگاه می‌کند",
+   "alt_en": "A newly arrived Iranian woman holding a dish of saffron rice in a backyard, looking hesitantly at her American neighbours around the grill"
+  }
+ }
+}
