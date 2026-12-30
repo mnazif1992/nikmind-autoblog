@@ -1858,7 +1858,7 @@
   "en_keyword": "how to choose a persian therapist",
   "cluster": "online",
   "angle": "از کجا بفهمم روان‌درمانگر فارسی‌زبانی که آنلاین پیدا کرده‌ام معتبر است: نوع مدرک و پروانه، استعلام آن در کشور محل زندگی و در سازمان نظام روانشناسی ایران، سؤال‌هایی که پیش از پرداخت باید پرسید و نشانه‌های هشدار. روشن بگو پروانه‌ی ایران در کشورهای دیگر جای پروانه‌ی محلی را نمی‌گیرد. بدون نام بردن از سرویس‌های دیگر.",
-  "status": "ready",
+  "status": "drafted",
   "demand": {
    "query": "i'm unsure whether the therapists i've found are legitimate. where can i find verified farsi-speaking therapists for support as an immigrant parent?",
    "impressions": 10,
@@ -1872,7 +1872,8 @@
    "text": "اول پروانه را نگاه کنید، نه تعداد دنبال‌کننده را. اسم کامل، شماره‌ی پروانه و نهادی را که آن را صادر کرده از خود درمانگر بپرسید و بعد خودتان در سایت همان نهاد دنبالش بگردید. درمانگری که کارش درست است از این سؤال ناراحت نمی‌شود. این را هم بپرسید که پروانه‌اش مال کدام کشور است، چون پروانه‌ی ایران جای پروانه‌ی کشور محل زندگی شما را نمی‌گیرد. از قول درمان قطعی و از جواب سربالا درباره‌ی مدرک هم باید ترسید."
   },
   "cover_ready": "covers/how-to-choose-persian-therapist.jpg",
-  "image_prompt": "Winter evening in a small European apartment kitchen. An Iranian woman of about thirty-five with dark wavy hair, in a thick grey knitted cardigan over a high-neck top, sits at a wooden table writing a comparison list by hand in a notebook, her pen paused in the air; she looks doubtfully at an open laptop that is seen from behind. Beside her a glass of tea, a bowl of pistachios and a small Persian termeh cloth. Snowy brick row houses outside the window, one warm lamp. The notebook page is turned away from the camera."
+  "image_prompt": "Winter evening in a small European apartment kitchen. An Iranian woman of about thirty-five with dark wavy hair, in a thick grey knitted cardigan over a high-neck top, sits at a wooden table writing a comparison list by hand in a notebook, her pen paused in the air; she looks doubtfully at an open laptop that is seen from behind. Beside her a glass of tea, a bowl of pistachios and a small Persian termeh cloth. Snowy brick row houses outside the window, one warm lamp. The notebook page is turned away from the camera.",
+  "drafted": "2026-12-30"
  },
  {
   "id": "T054",
